@@ -13,15 +13,7 @@ However, how to generate whole genome alignments, identify orthologous
 regions, etc, are the subject of considerable interest, so some
 background reading is listed below:
 
-- <a
- href="http://www.eecs.berkeley.edu/Pubs/TechRpts/2006/EECS-2006-104.html"
- class="external text" rel="nofollow">Primer on Hierarchical Genome
- Alignment Strategies</a>
-- <a
- href="http://www.pubmedcentral.nih.gov/articlerender.fcgi?artid=2577869"
- class="external text" rel="nofollow">article on PECAN and ENREDO</a>
-- <a href="http://www.ebi.ac.uk/~bjp/pecan/" class="external text"
- rel="nofollow">all about PECAN</a>
+- <a href="http://www.eecs.berkeley.edu/Pubs/TechRpts/2006/EECS-2006-104.html" - <a href="http://www.pubmedcentral.nih.gov/articlerender.fcgi?artid=2577869" -  rel="nofollow">all about PECAN</a>
 - The gene annotations for each species are in [GFF](/wiki/GFF) files.
 - The alignment data are in a [constrained CLUSTALW
  format](/wiki/GBrowse_syn_Database#Clustal_alignment_format)

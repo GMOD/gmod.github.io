@@ -46,26 +46,10 @@ Back to [Chado New Users](/wiki/Chado_New_Users)
 [Installation section of Getting
 Started](/wiki/Chado_-_Getting_Started#Installation)
 describes how to get Chado from CVS. Note, when updating, be sure to be
-at the directory level just above schema. Getting Started refers to <a
-href="http://gmod.cvs.sourceforge.net/*checkout*/gmod/schema/chado/INSTALL"
-class="external text" rel="nofollow">the INSTALL document</a>
-
-### Prerequisites
-
-#### PostgreSQL
-
-- I installed PostgreSQL using the
- <a href="http://www.entropy.ch/software/macosx/postgresql/"
- class="external text" rel="nofollow">Installer Package from Marc
- Liyanage</a>
- - There are a couple of tools to make working with PostgreSQL easier
- - <a href="http://www.pgadmin.org/" class="external text"
- rel="nofollow">pgAdmin</a> is a GUI desktop app. I have this but
+at the directory level just above schema. Getting Started refers to <a href="http://gmod.cvs.sourceforge.net/*checkout*/gmod/schema/chado/INSTALL" ### Prerequisites #### PostgreSQL - I installed PostgreSQL using the <a href="http://www.entropy.ch/software/macosx/postgresql/" - There are a couple of tools to make working with PostgreSQL easier -  rel="nofollow">pgAdmin</a> is a GUI desktop app. I have this but
  haven't figured out how to do anything useful with it.
- - <a href="http://phppgadmin.sourceforge.net/" class="external text"
- rel="nofollow">phppgadmin</a> web based admin tool analogous to
- <a href="http://www.phpmyadmin.net/" class="external text"
- rel="nofollow">phpmyadmin</a> for mysql
+ -  rel="nofollow">phppgadmin</a> web based admin tool analogous to
+  rel="nofollow">phpmyadmin</a> for mysql
 
 #### Apache
 
@@ -75,66 +59,18 @@ Comes installed on OS X
 
 BioPerl is currently not installed on my laptop, as I ran into the
 dreaded gd installation problems. Let's try again.
-<a href="http://www.bioperl.org/wiki/Installing_Bioperl_for_Unix"
-class="external text" rel="nofollow">Installing BioPerl on Unix</a>
-applies to Mac OSX once the prereqs are done (I think). Some incomplete
-notes <a
-href="http://dimer.tamu.edu/simplog/archive.php?blogid=1&amp;pid=3535"
-class="external text" rel="nofollow">here</a> from installing on the
+<a href="http://www.bioperl.org/wiki/Installing_Bioperl_for_Unix" applies to Mac OSX once the prereqs are done (I think). Some incomplete notes <a href="http://dimer.tamu.edu/simplog/archive.php?blogid=1&amp;pid=3535" class="external text" rel="nofollow">here</a> from installing on the
 server. As I recall, this failed the last time I tried on my laptop.
 However, I think Matías Giovannini updated his
-<a href="http://www.paginar.net/matias/articles/gd_x_howto.html"
-class="external text" rel="nofollow">Installation guide for gd</a> since
-the last time I tried it. With the new instructions gd went smoothly. <a
-href="http://dimer.tamu.edu/simplog/archive.php?blogid=1&amp;pid=4789"
-class="external text" rel="nofollow">notes here</a>.
+<a href="http://www.paginar.net/matias/articles/gd_x_howto.html" class="external text" rel="nofollow">Installation guide for gd</a> since
+the last time I tried it. With the new instructions gd went smoothly. <a href="http://dimer.tamu.edu/simplog/archive.php?blogid=1&amp;pid=4789" class="external text" rel="nofollow">notes here</a>.
 
 To get BioPerl from cvs see
-<a href="http://www.bioperl.org/wiki/Using_CVS" class="external text"
-
 #### GO perl
 
-- The url provided in the <a
- href="http://gmod.cvs.sourceforge.net/*checkout*/gmod/schema/chado/INSTALL"
- class="external text" rel="nofollow">Chado install document</a> is not
+- The url provided in the <a href="http://gmod.cvs.sourceforge.net/*checkout*/gmod/schema/chado/INSTALL" class="external text" rel="nofollow">Chado install document</a> is not
  working for me. Contacted Mike Cherry, who provided an alternative
- url: <a href="http://171.65.76.113/latest-full/" class="external free"
- rel="nofollow">http://171.65.76.113/latest-full/</a>. Downloaded <a
- href="http://171.65.76.113/latest-full/go_200703-utilities-src.tar.gz"
- class="external free"
- rel="nofollow">http://171.65.76.113/latest-full/go_200703-utilities-src.tar.gz</a>
- (this URL will change with their next update, use the other to browse
- the available downloads from the GO consortium).
-- go_perl is only one module inside the utilities. From its install
- docs, there are more CPAN modules to install:
- - install GO::Parser
-
- got this warning:
-
- > NOTICE: \*\* You do not have XML::Parser::PerlSAX installed \*\*
- >
- > This module is not required for go-perl, but it is required if you
- > wish to parse Obo-XML files. It is also required by the go-db-perl
- > library for loading the GO Database.
- >
- > If you do not intend to use either Obo-XML or go-db-perl, then you
- > may continue. Even if you do care about these, you may continue
- > and install XML::Parser::PerlSAX at some future time.
-
- - I'm going to need the XML::Parser at some point, I suspect. I recall
- having problems with this during BioPerl installation. install
- XML::Parser::PerlSAX follows dependency to install XML::Parser,
- which complains about not having expat.
- - installing expat: get it from
- <a href="http://sourceforge.net/projects/expat/" class="external free"
- rel="nofollow">http://sourceforge.net/projects/expat/</a>
- - install XML::Parser. Note that quitting and restarting CPAN helps
- if an installation already failed once.
- - install XML::Parser::PerlSAX
-
- - install
- <a href="http://www.ryandesign.com/graphviz/" class="external text"
- rel="nofollow">GraphViz</a> - also optional, but likely to be useful
+ url: <a href="http://171.65.76.113/latest-full/" class="external free" rel="nofollow">http://171.65.76.113/latest-full/</a>. Downloaded <a href="http://171.65.76.113/latest-full/go_200703-utilities-src.tar.gz" <a href="http://sourceforge.net/projects/expat/" class="external free" - install XML::Parser. Note that quitting and restarting CPAN helps if an installation already failed once. - install XML::Parser::PerlSAX - install rel="nofollow">GraphViz</a> - also optional, but likely to be useful
 
 Curiously, the install instructions suggest that this is all I need to
 do for go_perl. So despite downloading the tarball, all I needed was the
@@ -348,7 +284,6 @@ It's a different GraphViz. I still need GraphViz.
  cpan>install GraphViz
 
 identifies a C library dependency, graphviz. Shades of gd. Follow
-<a href="http://www.graphviz.org/" class="external free"
 
 OS X package installers, which is a good thing, since graphviz has many
 other dependencies of its own. Download 2.12 revision 1 for PPC and
@@ -384,8 +319,7 @@ on.
 
 ### Load the yeast sample data
 
-Per instructions: get the yeast file from <a href="/wiki/ftp://ftp.yeastgenome.org/pub/yeast/data_download/chromosomal_feature/saccharomyces_cerevisiae.gff"
-
+Per instructions: get the yeast file from 
 cd to my downloads directory and do
 
  gmod_bulk_load_gff3.pl --organism yeast --gfffile saccharomyces_cerevisiae.gff

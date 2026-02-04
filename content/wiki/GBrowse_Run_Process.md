@@ -9,9 +9,7 @@ and { DATABASE } is the name of the current genomic data set being
 viewed) it runs the following process. It is described here for
 developers to get used to the structure of the program.
 
-The script that initiates the whole process is <a
-href="http://gmod.svn.sourceforge.net/viewvc/gmod/Generic-Genome-Browser/trunk/cgi-bin/gbrowse?view=markup"
-class="external text" rel="nofollow">/cgi-bin/gbrowse</a>. It calls
+The script that initiates the whole process is <a href="http://gmod.svn.sourceforge.net/viewvc/gmod/Generic-Genome-Browser/trunk/cgi-bin/gbrowse?view=markup" class="external text" rel="nofollow">/cgi-bin/gbrowse</a>. It calls
 FastCGI, if applicable and sets the variables there. Then it calls the
 following objects:
 

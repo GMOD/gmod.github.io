@@ -30,8 +30,7 @@ It mainly consists of the *grp* (group) table and supporting tables.
 - Metabolic pathways
 - Functional sets
 - Gene sets (a la
- <a href="http://www.broadinstitute.org/gsea/msigdb/index.jsp"
- class="external text" rel="nofollow">MSigDB</a>)
+ <a href="http://www.broadinstitute.org/gsea/msigdb/index.jsp" class="external text" rel="nofollow">MSigDB</a>)
 - Collections of genes/organisms (a la Entrez)
 
 ### Potential issues
@@ -57,18 +56,7 @@ Not shown: grp_cvterm, analysisgrpmember
 
 ## SQL Implementation
 
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/48/ChadoGroupModule.sql" class="internal"
-title="ChadoGroupModule.sql">Source Code</a>
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/48/ChadoGroupModule.sql" class="internal" title="ChadoGroupModule.sql">Source Code</a>
 
-<a href="https://github.com/autochthe/Chado-group-module.git"
-class="external text" rel="nofollow">GitHub</a>
-
-Mailing list <a
-href="http://generic-model-organism-system-database.450254.n5.nabble.com/Chado-Group-Module-td5712158.html"
-class="external text" rel="nofollow">discussion</a>
-
-Original <a
-href="http://generic-model-organism-system-database.450254.n5.nabble.com/Chado-Comparative-Module-tp5712078.html"
-class="external text" rel="nofollow">discussion</a>
-
-<a href="http://youtu.be/Soam8O3g1jg" class="external text"
+Mailing list 
+Original 

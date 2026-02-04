@@ -4,13 +4,10 @@ title: "Using the topoview Glyph"
 # Using the topoview Glyph
 
 This glyph is derived from the FlyBase
-<a href="http://flybase.org/static_pages/docs/software/topoview.html"
-class="external text" rel="nofollow">fb_shmiggle Glyph</a>, 2009-2010
+<a href="http://flybase.org/static_pages/docs/software/topoview.html" class="external text" rel="nofollow">fb_shmiggle Glyph</a>, 2009-2010
 Victor Strelets, FlyBase.org
 
 It is maintained by
-<a href="mailto:sheldon.mckay@gmail.com" class="external text"
-
 <img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/8/82/Topoview_sample.png/550px-Topoview_sample.png"
 
@@ -123,8 +120,7 @@ script.
  actual read count/normalized read count
 
 The output of this script looks like (note the
-<a href="http://genomewiki.ucsc.edu/index.php/Coordinate_Transforms"
-class="external text" rel="nofollow">zero-based, half-open</a>
+
 coordinates):
 
  track type=wiggle_0 name="root-R1" description="read coverage for bam/root-R1.bam (window size 25)"

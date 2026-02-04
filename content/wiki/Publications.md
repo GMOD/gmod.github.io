@@ -8,15 +8,11 @@ GMOD components or databases and applications built using GMOD
 components. For a list of databases see [GMOD
 Users](/wiki/GMOD_Users).
 
-An RSS feed is also available of <a
-href="http://eutils.ncbi.nlm.nih.gov/entrez/eutils/erss.cgi?rss_guid=1rYqyBTl7b-RGg0Z2VyJ3qxRyk9isw5zsgp2OSmpJNKSu0PoPh"
-class="external text" rel="nofollow">new GMOD articles on PubMed</a>.
+An RSS feed is also available of <a href="http://eutils.ncbi.nlm.nih.gov/entrez/eutils/erss.cgi?rss_guid=1rYqyBTl7b-RGg0Z2VyJ3qxRyk9isw5zsgp2OSmpJNKSu0PoPh" class="external text" rel="nofollow">new GMOD articles on PubMed</a>.
 
 ## GMOD on Mendeley
 
-If you use Mendeley, please join the <a
-href="http://www.mendeley.com/groups/2472261/generic-model-organism-database-gmod-project/"
-class="external text" rel="nofollow">GMOD group</a> and contribute GMOD
+If you use Mendeley, please join the <a href="http://www.mendeley.com/groups/2472261/generic-model-organism-database-gmod-project/" class="external text" rel="nofollow">GMOD group</a> and contribute GMOD
 and GMOD-related papers to the pool there. The following feed shows
 papers recently added to the GMOD Mendeley group.
 
@@ -24,10 +20,6 @@ papers recently added to the GMOD Mendeley group.
 
 Sorted by PubMed ID, highest (most recent) first. This listing is
 compatible with the
-<a href="http://www.mendeley.com" class="external text"
-
-<a href="http://en.wikipedia.org/wiki/COinS" class="external text"
-
 - Canto: An online tool for community literature curation
  DOI:10.1093/bioinformatics/btu103
  <sup>[\[1\]](#cite_note-DOI:10.1093.2Fbioinformatics.2Fbtu103-1)</sup>
@@ -55,8 +47,7 @@ compatible with the
  Paramecium tetraurelia. <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F20952411">PMID:20952411</span>
  <sup>[\[7\]](#cite_note-PMID:20952411-7)</sup>
-- The <a href="http://solgenomics.net" class="external text"
- rel="nofollow">Sol Genomics Network</a> (solgenomics.net): growing
+- The  rel="nofollow">Sol Genomics Network</a> (solgenomics.net): growing
  tomatoes using Perl. <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F20935049">PMID:20935049</span>
  <sup>[\[8\]](#cite_note-PMID:20935049-8)</sup>
@@ -69,16 +60,13 @@ compatible with the
  the life sciences. <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F20738864">PMID:20738864</span>
  <sup>[\[10\]](#cite_note-PMID:20738864-10)</sup>
-- <a href="http://database.oxfordjournals.org/cgi/content/abstract/baq007"
- class="external text" rel="nofollow">Choosing a genome browser for a
+- 
  Model Organism Database: surveying the Maize community</a>.
  <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F20627860">PMID:20627860</span>
  <sup>[\[11\]](#cite_note-PMID:20627860-11)</sup>
- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/50/ChoosingAGenomeBrowser.pdf"
- class="internal" title="ChoosingAGenomeBrowser.pdf">PDF</a>
-- <a href="http://www.aphidbase.com/" class="external text"
- rel="nofollow">AphidBase</a>: a centralized bioinformatic resource for
+ <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/50/ChoosingAGenomeBrowser.pdf" class="internal" title="ChoosingAGenomeBrowser.pdf">PDF</a>
+-  rel="nofollow">AphidBase</a>: a centralized bioinformatic resource for
  annotation of the pea aphid genome. <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F20482635">PMID:20482635</span>
  <sup>[\[12\]](#cite_note-PMID:20482635-12)</sup>
@@ -116,8 +104,7 @@ compatible with the
  annotation editing. <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F19439563">PMID:19439563</span>
  <sup>[\[20\]](#cite_note-PMID:19439563-20)</sup>
-- <a href="http://www.popgenie.org/" class="external text"
- rel="nofollow">PopGenIE</a>: The Populus Genome Integrative Explorer.
+-  rel="nofollow">PopGenIE</a>: The Populus Genome Integrative Explorer.
  <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F19383103">PMID:19383103</span>
  <sup>[\[21\]](#cite_note-PMID:19383103-21)</sup>
@@ -160,46 +147,36 @@ compatible with the
  genome-associated biological information. <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F17646315">PMID:17646315</span>
  <sup>[\[30\]](#cite_note-PMID:17646315-30)</sup>
-- <a href="http://celsius.genomics.ctrl.ucla.edu/" class="external text"
- rel="nofollow">Celsius</a>: a community resource for Affymetrix
+-  rel="nofollow">Celsius</a>: a community resource for Affymetrix
  microarray data <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F17570842">PMID:17570842</span>
  <sup>[\[31\]](#cite_note-PMID:17570842-31)</sup>
- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/df/Gb-2007-8-6-r112.pdf" class="internal"
- title="Gb-2007-8-6-r112.pdf">PDF</a>
+ <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/df/Gb-2007-8-6-r112.pdf" class="internal" title="Gb-2007-8-6-r112.pdf">PDF</a>
 - Genome-Wide Analysis of Nucleotide-Level Variation in Commonly Used
  Saccharomyces cerevisiae Strains. <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F17389913">PMID:17389913</span>
- <sup>[\[32\]](#cite_note-PMID:17389913-32)</sup> (See <a
- href="http://gbrowse.princeton.edu/cgi-bin/gbrowse/yeast_strains_snps/"
- class="external text" rel="nofollow">YSB</a>.)
+ <sup>[\[32\]](#cite_note-PMID:17389913-32)</sup> (See <a href="http://gbrowse.princeton.edu/cgi-bin/gbrowse/yeast_strains_snps/" class="external text" rel="nofollow">YSB</a>.)
 - The development of BAC-end sequence-based microsatellite markers and
  placement in the
- <a href="http://soybeangenome.siu.edu/" class="external text"
- rel="nofollow">physical and genetic maps of soybean</a>.
+  rel="nofollow">physical and genetic maps of soybean</a>.
  <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F17287974">PMID:17287974</span>
  <sup>[\[33\]](#cite_note-PMID:17287974-33)</sup>
-- <a href="http://www.aphidbase.com/" class="external text"
- rel="nofollow">AphidBase</a>: a database for aphid genomic resources.
+-  rel="nofollow">AphidBase</a>: a database for aphid genomic resources.
  <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F17237053">PMID:17237053</span>
  <sup>[\[34\]](#cite_note-PMID:17237053-34)</sup>
-- <a href="http://insects.eugenes.org/DroSpeGe/" class="external text"
- rel="nofollow">DroSpeGe</a>: rapid access database for new Drosophila
+-  rel="nofollow">DroSpeGe</a>: rapid access database for new Drosophila
  species genomes. <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F17202166">PMID:17202166</span>
  <sup>[\[35\]](#cite_note-PMID:17202166-35)</sup>
- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/b1/D480.pdf" class="internal"
- title="D480.pdf">PDF</a>
-- <a href="http://t1dbase.org" class="external text"
- rel="nofollow">T1DBase</a>: integration and presentation of complex
+ <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/b1/D480.pdf" class="internal" title="D480.pdf">PDF</a>
+-  rel="nofollow">T1DBase</a>: integration and presentation of complex
  data for type 1 diabetes research. <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F17169983">PMID:17169983</span>
  <sup>[\[36\]](#cite_note-PMID:17169983-36)</sup>
 - Gbrowse Moby: a Web-based browser for
- <a href="http://biomoby.open-bio.org/" class="external text"
- rel="nofollow">BioMoby</a> Services. <span class="Z3988"
+  rel="nofollow">BioMoby</a> Services. <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F17147784">PMID:17147784</span>
  <sup>[\[37\]](#cite_note-PMID:17147784-37)</sup>
 - [ParameciumDB](/wiki/ParameciumDB): a community resource that
@@ -207,31 +184,25 @@ compatible with the
  data. <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F17142227">PMID:17142227</span>
  <sup>[\[38\]](#cite_note-PMID:17142227-38)</sup>
- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a8/Gkl777.pdf" class="internal"
- title="Gkl777.pdf">PDF</a>
+ <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a8/Gkl777.pdf" class="internal" title="Gkl777.pdf">PDF</a>
 - Expanded protein information at SGD: new pages and proteome browser.
  <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F17142221">PMID:17142221</span>
  <sup>[\[39\]](#cite_note-PMID:17142221-39)</sup>
-- <a href="http://www.swissregulon.unibas.ch/" class="external text"
- rel="nofollow">SwissRegulon</a>: a database of genome-wide annotations
+-  rel="nofollow">SwissRegulon</a>: a database of genome-wide annotations
  of regulatory sites. <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F17130146">PMID:17130146</span>
  <sup>[\[40\]](#cite_note-PMID:17130146-40)</sup>
-- <a href="http://rna.bmb.uga.edu/kiss/" class="external text"
- rel="nofollow">KISS</a>: the kinetoplastid RNA editing sequence search
+-  rel="nofollow">KISS</a>: the kinetoplastid RNA editing sequence search
  tool. <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F17123956">PMID:17123956</span>
  <sup>[\[41\]](#cite_note-PMID:17123956-41)</sup>
-- <a href="http://bioinformatics.ksu.edu/BeetleBase/"
- class="external text" rel="nofollow">BeetleBase</a>: the model
+- <a href="http://bioinformatics.ksu.edu/BeetleBase/" class="external text" rel="nofollow">BeetleBase</a>: the model
  organism database for Tribolium castaneum. <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F17090595">PMID:17090595</span>
  <sup>[\[42\]](#cite_note-PMID:17090595-42)</sup>
- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/b3/Gkl776.pdf" class="internal"
- title="Gkl776.pdf">PDF</a>
-- <a href="http://xanthusbase.org/" class="external text"
- rel="nofollow">Xanthusbase</a>: adapting wikipedia principles to a
+ <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/b3/Gkl776.pdf" class="internal" title="Gkl776.pdf">PDF</a>
+-  rel="nofollow">Xanthusbase</a>: adapting wikipedia principles to a
  model organism database. <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F17090585">PMID:17090585</span>
  <sup>[\[43\]](#cite_note-PMID:17090585-43)</sup>
@@ -240,13 +211,11 @@ compatible with the
  comparative genome data. <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F16844709">PMID:16844709</span>
  <sup>[\[44\]](#cite_note-PMID:16844709-44)</sup>
-- <a href="http://orygenesdb.cirad.fr/" class="external text"
- rel="nofollow">OryGenesDB</a>: a database for rice reverse genetics.
+-  rel="nofollow">OryGenesDB</a>: a database for rice reverse genetics.
  <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F16381969">PMID:16381969</span>
  <sup>[\[45\]](#cite_note-PMID:16381969-45)</sup>
-- <a href="http://dictybase.org" class="external text"
- rel="nofollow">dictyBase</a>, the model organism database for
+-  rel="nofollow">dictyBase</a>, the model organism database for
  Dictyostelium discoideum. <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F16381903">PMID:16381903</span>
  <sup>[\[46\]](#cite_note-PMID:16381903-46)</sup>
@@ -259,10 +228,8 @@ compatible with the
  browser for comparative sequence analysis. <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F15994196">PMID:15994196</span>
  <sup>[\[48\]](#cite_note-PMID:15994196-48)</sup>
- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/23/3461.pdf" class="internal"
- title="3461.pdf">PDF</a>
-- <a href="http://www.genome.arizona.edu/" class="external text"
- rel="nofollow">FPC Web tools</a> for rice, maize, and distribution.
+ <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/23/3461.pdf" class="internal" title="3461.pdf">PDF</a>
+-  rel="nofollow">FPC Web tools</a> for rice, maize, and distribution.
  <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F15888684">PMID:15888684</span>
  <sup>[\[49\]](#cite_note-PMID:15888684-49)</sup>
@@ -271,23 +238,18 @@ compatible with the
  the annotation of Arabidopsis thaliana. <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F15805491">PMID:15805491</span>
  <sup>[\[50\]](#cite_note-PMID:15805491-50)</sup>
-- <a href="http://wfleabase.org/" class="external text"
- rel="nofollow">wFleaBase</a>: the Daphnia genome database.
+-  rel="nofollow">wFleaBase</a>: the Daphnia genome database.
  <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F15752432">PMID:15752432</span>
  <sup>[\[51\]](#cite_note-PMID:15752432-51)</sup>
- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/5e/1471-2105-6-45.pdf" class="internal"
- title="1471-2105-6-45.pdf">PDF</a>
-- <a href="http://www.comparative-legumes.org/" class="external text"
- rel="nofollow">The Legume Information System (LIS)</a>: an integrated
+ <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/5e/1471-2105-6-45.pdf" class="internal" title="1471-2105-6-45.pdf">PDF</a>
+-  rel="nofollow">The Legume Information System (LIS)</a>: an integrated
  information resource for comparative legume biology.
  <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F15608283">PMID:15608283</span>
  <sup>[\[52\]](#cite_note-PMID:15608283-52)</sup>
-- <a href="http://www.pseudomonas.com/" class="external text"
- rel="nofollow">Pseudomonas aeruginosa Genome Database</a> and
- <a href="http://www.cmdr.ubc.ca/bobh/PAAP.html" class="external text"
- rel="nofollow">PseudoCAP</a>: facilitating community-based,
+-  rel="nofollow">Pseudomonas aeruginosa Genome Database</a> and
+  rel="nofollow">PseudoCAP</a>: facilitating community-based,
  continually updated, genome annotation. <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F15608211">PMID:15608211</span>
  <sup>[\[53\]](#cite_note-PMID:15608211-53)</sup>
@@ -300,26 +262,22 @@ compatible with the
  for viewing microarray data in a genomic context. <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F15488149">PMID:15488149</span>
  <sup>[\[55\]](#cite_note-PMID:15488149-55)</sup>
-- <a href="http://www.atidb.org/" class="external text"
- rel="nofollow">ATIDB</a>: Arabidopsis thaliana insertion database.
+-  rel="nofollow">ATIDB</a>: Arabidopsis thaliana insertion database.
  <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F12582244">PMID:12582244</span>
  <sup>[\[56\]](#cite_note-PMID:12582244-56)</sup>
- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/07/Gkg222.pdf" class="internal"
- title="Gkg222.pdf">PDF</a>
+ <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/07/Gkg222.pdf" class="internal" title="Gkg222.pdf">PDF</a>
 - [Apollo](/wiki/Apollo): a sequence annotation editor.
  <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F12537571">PMID:12537571</span>
  <sup>[\[57\]](#cite_note-PMID:12537571-57)</sup>
- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c2/Gb-2002-3-12-research0082.pdf"
- class="internal" title="Gb-2002-3-12-research0082.pdf">PDF</a>
+ <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c2/Gb-2002-3-12-research0082.pdf" class="internal" title="Gb-2002-3-12-research0082.pdf">PDF</a>
 - The [generic genome browser (GBrowse)](/wiki/GBrowse): a
  building block for a model organism system database.
  <span class="Z3988"
  title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%253Aofi%2Ffmt%253Akev%253Amtx%253Ajournal&amp;rfr_id=info%253Asid%2Focoins.info%253Agenerator&amp;rft.genre=article&amp;rft_id=info%253Apmid%2F12368253">PMID:12368253</span>
  <sup>[\[58\]](#cite_note-PMID:12368253-58)</sup>
- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e7/1599-1.pdf" class="internal"
- title="1599-1.pdf">PDF</a>
+ <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e7/1599-1.pdf" class="internal" title="1599-1.pdf">PDF</a>
 
 ## Adding Citations
 

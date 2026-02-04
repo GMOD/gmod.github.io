@@ -32,9 +32,7 @@ up and running using Amazon's cloud services.
 
 ## Amazon Web Services: Registration
 
-Start off at <a href="http://aws.amazon.com" class="external text"
-
-<img
+Start off at <img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/9/98/Screen_shot_2012-08-25_at_10.38.41.png/750px-Screen_shot_2012-08-25_at_10.38.41.png"
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/9/98/Screen_shot_2012-08-25_at_10.38.41.png/1125px-Screen_shot_2012-08-25_at_10.38.41.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/9/98/Screen_shot_2012-08-25_at_10.38.41.png 2x"
 width="750" height="482" alt="Amazon Web Services welcome screen" />
@@ -75,7 +73,6 @@ width="750" height="482" alt="AWS login" />
 ## Credit Where Credit's Due
 
 If you have a voucher for free compute credit, you can apply it at
-<a href="http://aws.amazon.com/awscredits" class="external free"
 
 <img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/c/cc/Screen_shot_2012-08-25_at_10.58.30.png/750px-Screen_shot_2012-08-25_at_10.58.30.png"
@@ -87,8 +84,7 @@ width="750" height="482" alt="AWS credit applied - woohoo!" />
 ### Launch an Instance
 
 Return to the
-<a href="http://aws.amazon.com" class="external text" rel="nofollow">AWS
-home page</a> (confusingly, the "sign up" link is still present and
+<a href="http://aws.amazon.com" class="external text" rel="nofollow">AWS home page</a> (confusingly, the "sign up" link is still present and
 there's no indication that you're logged in). Select the **AWS
 Management Console** link under **My Account/Console**.
 

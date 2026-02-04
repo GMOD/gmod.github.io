@@ -33,13 +33,8 @@ title: "Web-apollo-meeting-2011-1-6"
  - Added some new editing features
  - Working on Chado write-back, should be done in the next week or two
 - Mitch
- - Discussion of <a
- href="http://www.codecommit.com/blog/java/understanding-and-applying-operational-transformation"
- class="external text" rel="nofollow">Operational Transformation</a>,
- <a href="http://www.waveprotocol.org/whitepapers/operational-transform"
- class="external text" rel="nofollow">wave protocol</a>, and <a
- href="http://code.google.com/p/wave-protocol/source/browse/src/org/waveprotocol/wave/model/document/operation/algorithm/Transformer.java"
- class="external text" rel="nofollow">the code</a>
+ - Discussion of <a href="http://www.codecommit.com/blog/java/understanding-and-applying-operational-transformation" class="external text" rel="nofollow">Operational Transformation</a>,
+ <a href="http://www.waveprotocol.org/whitepapers/operational-transform" class="external text" rel="nofollow">wave protocol</a>, and 
  - Having trouble with the release, but thinks he is on the last bug
  and will release ASAP.
  - Owes an email to CC

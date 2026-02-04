@@ -12,16 +12,13 @@ This [Tripal](/wiki/Tripal) tutorial was presented by Stephen
 Ficklin at the [2012 GMOD Summer
 School](/wiki/2012_GMOD_Summer_School), August 2012.
 The most recent Tripal tutorial can be found at the
-<a href="/wiki/Tripal_Tutorial" class="mw-redirect"
-title="Tripal Tutorial">Tripal Tutorial</a> page.
+<a href="/wiki/Tripal_Tutorial" class="mw-redirect" title="Tripal Tutorial">Tripal Tutorial</a> page.
 
 Welcome to the [Tripal](/wiki/Tripal) v1.0 Tutorial. Here you will
 find instructions for installation, usage and administration of a
 Tripal-based genome website.
 
 **Note:** An updated tutorial for Tripal v1.1 can be found
-<a href="http://www.gmod.org/wiki/Tripal_Tutorial_v1.1"
-class="external text" rel="nofollow">here</a>
 
 To follow along with the tutorial, you will need to use **AMI ID:
 ami-b7fa4dde, name: GMOD 2012 day 2 start**, available in the US East
@@ -223,11 +220,7 @@ and existing sites. Features of Drupal
  edit content.
 - Easy to install and maintain
 
-Drupal website: <a href="http://www.drupal.org" class="external free"
-
-<a href="http://www.drupal.org/project/modules" class="external free"
-
-<a href="http://www.drupal.org/project/themes" class="external free"
+Drupal website: 
 
 Tripal v1.0 is compatible with Drupal v6. This is the final Drupal 6
 compatible version. Later releases will be compatible with Drupal v7.
@@ -235,7 +228,6 @@ compatible version. Later releases will be compatible with Drupal v7.
 ### Chado
 
 You can find more detailed information about Chado here:
-<a href="/wiki/Chado_-_Getting_Started" class="external free"
 
 However, one thing to remember in regards to Tripal organization is that
 Chado has a modular structure:
@@ -329,13 +321,10 @@ Applications:
 ### Resources
 
 The Tripal Sourceforge home site where you can find everything about
-Tripal: <a href="http://tripal.sourceforge.net" class="external free"
-
+Tripal: 
 GMOD Tripal mailing lists:
-<a href="/wiki/GMOD_Mailing_Lists" class="external free"
 
 GMOD Tutorials from previous GMOD schools:
-<a href="/wiki/Tripal" class="external free"
 
 ### Contributing Organizations
 
@@ -368,8 +357,7 @@ various sources. For a complete list, please see the recent publication:
 
 Stephen P. Ficklin, Lacey-Anne Sanderson, Chun-Huai Cheng, Margaret
 Staton, Taein Lee, Il-Hyung Cho, Sook Jung, Kirstin E Bett, Dorrie Main.
-<a href="http://database.oxfordjournals.org/content/2011/bar044.full%7C"
-class="external text" rel="nofollow">Tripal: a construction Toolkit for
+
 Online Genome Databases</a>. *Database*, Sept 2011. Vol 2011.
 
 ## Pre-planning
@@ -461,8 +449,6 @@ access. ***So why use Tripal?***
 ## Server Installation
 
 The following instructions are for setup of Tripal on an
-<a href="http://www.ubuntu.com/" class="external text"
-
 alternative command-line statements have been added to this tutorial as
 users of other Linux version have provided feedback. Unless specifically
 identified, all commands are for Ubuntu 12.04 linux.
@@ -488,7 +474,6 @@ Reboot your server after installation of the Ubuntu Desktop.
 
 Apache is the web server software. Apache should be installed. On the
 Ubuntu server, navigate to your new website using this address:
-<a href="http://localhost/" class="external free"
 
 works!".
 
@@ -594,8 +579,7 @@ very useful.
 ```
 
 Now navigate to the URL
-\[<a href="http://localhost/phppgadmin" class="external free"
-
+\[
 following:
 
 <img
@@ -706,7 +690,6 @@ for the group.
 
 Tripal currently requires version 6.x of Drupal. Drupal can be freely
 downloaded from the
-<a href="http://www.drupal.org" class="external free"
 
 Tutorial the most recent version of Drupal 6 is version 6.26. The
 software can be downloaded manually from the Drupal website through a
@@ -842,7 +825,6 @@ Locate the line `DirectoryIndex` and change it to mach the following:
 ### Web-based Steps
 
 Navigate to the installation page of our new web site
-<a href="http://localhost/install.php" class="external free"
 
 <img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e6/800px-Install1.png" width="800"
@@ -1094,9 +1076,6 @@ The first field is the path. We need to find the path for our home page.
 The path for a page can be found in the address bar for the page. In
 Drupal pages of content are generally referred to as **nodes**. So, in
 the address bar for our home page you'll see the address is
-<a href="http://localhost/node/1" class="external free"
-
-<a href="http://localhost/node/2" class="external free"
 
 pages we created).
 
@@ -1144,13 +1123,9 @@ srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/ima
 width="800" height="336" alt="Drupal url.png" />
 
 Since this is our about page, we simply want the URL to be
-<a href="http://localhost/about" class="external free"
 
 **about** in the text box. You will now notice that the URL for this
 page is no longer
-<a href="http://localhost/node/2" class="external free"
-
-<a href="http://localhost/about" class="external free"
 
 still get you to our About page.
 
@@ -1205,14 +1180,12 @@ Drupal allows us to install new themes. Installation of themes involves
 these steps:
 
 1. Locate and download a theme from the Drupal website
- (<a href="http://www.drupal.org/themes" class="external free"
- rel="nofollow">http://www.drupal.org/themes</a>)
+ (<a href="http://www.drupal.org/themes" class="external free" rel="nofollow">http://www.drupal.org/themes</a>)
 2. Unpack the theme in the /var/www/sites/all/themes directory
 3. Return to the Drupal **Administer** → **Site Building** → **Themes**
  page and enable the theme
 
 For this tutorial, we will use the Sky theme which is available from
-<a href="http://drupal.org/project/sky" class="external free"
 
 ``` enter
  cd /var/www/sites/all/themes
@@ -1229,7 +1202,6 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 height="522" alt="800px-DrupalThemes3.png" />
 
 The sky theme was obtained at this address:
-<a href="http://drupal.org/project/sky" class="external free"
 
 ### Theme Configuration
 
@@ -1277,7 +1249,6 @@ these steps:
 
 For an example, let's install the **Views** module needed for this
 workshop. The Views module can be found here:
-<a href="http://drupal.org/project/views" class="external free"
 
 current version as of the writing of this tutorial:
 
@@ -1346,159 +1317,10 @@ Now, return to our Drupal website and enable all the new modules.
 
 For reference, the modules installed above can be found here:
 
-- Views: <a href="http://drupal.org/project/views" class="external free"
- rel="nofollow">http://drupal.org/project/views</a>
-- CCK: <a href="http://drupal.org/project/cck" class="external free"
- rel="nofollow">http://drupal.org/project/cck</a>
+- Views: 
+- CCK: 
 - Views Data Export:
- <a href="http://drupal.org/project/views_data_export"
- class="external free"
- rel="nofollow">http://drupal.org/project/views_data_export</a>
-- CKEditor:
- <a href="http://drupal.org/project/ckeditor" class="external free"
- rel="nofollow">http://drupal.org/project/ckeditor</a>
-
-## Drush
-
-Drush is a command-line utility that allows for non-graphical access to
-the Drupal website. You can use it to automatically download and install
-themes and modules, clear the Drupal cache, upgrade the site and more.
-Tripal v1.0 supports Drush. For this tutorial we will use Drush and
-therefore we want the most recent version installed. Drush can be found
-on the Drupa website at
-<a href="http://drupal.org/project/drush" class="external free"
-
-To install drush first retrieve the most recent version from it's Drupal
-project page. The current version at the writing of this document is
-version 7.x-5.7. While this version is intended for use with Drupal 7,
-it is backwards compatible with Drupal 6 and provides the most
-functionality.
-
-We want Drush to reside in /usr/local which is where 3rd party software
-is normally installed. We'll download the package to /usr/local/src and
-uncompress into /usr/local:
-
-``` enter
-cd /usr/local/src
-sudo wget http://ftp.drupal.org/files/projects/drush-7.x-5.7.tar.gz
-cd /usr/local
-sudo tar -zxvf src/drush-7.x-5.7.tar.gz
-```
-
-Next, we want the operating system to know about drush. We'll create a
-symbolic link to the Drush executable in the /usr/local/bin directory
-where the operating systems looks for executables:
-
-``` enter
-sudo ln -s /usr/local/drush/drush /usr/local/bin/drush
-```
-
-Finally Drush needs to perform updates the first time it is run, so
-we'll run it with elevated privileges (using sudo) so that it can
-perform it's updates. In the future we no longer need 'sudo' to run
-drush:
-
-``` enter
-sudo drush
-```
-
-You must always run drush commands within the Drupal installation. It
-does not matter what subdirectory so long as you are in the Drupal
-directory structure. To see a list of available commands type the
-following:
-
-``` enter
-cd /var/www/
-drush
-```
-
-## Tripal Installation
-
-### Get the Software
-
-As of the writing of this Tutorial Tripoal v1.0 is near release. But
-until then is only available from the developmental source code. The
-source code is easily obtained using **git**. To download Tripal and the
-Extension modules change to the directory where Drupal keeps it's
-modules:
-
-``` enter
-cd /var/www/sites/all/modules
-```
-
-To obtain Tripal, issue the following '*git* commands:
-
-``` enter
-git clone http://git.drupal.org/sandbox/spficklin/1337878.git tripal
-cd tripal; git checkout 6.x-1.0-fix1; cd ../
-```
-
-We also want to obtain several Extension modules that will be used in
-this tutorial. Those modules are available on the
-<a href="http://tripal.info/extensions" class="external text"
-
-extension modules are also available via a git repository so we will use
-a git commands to obtain these.
-
-``` enter
-git clone http://git.drupal.org/sandbox/spficklin/1578226.git tripal_blast_analysis
-cd tripal_blast_analysis; git checkout 6.x-1.0-tripal_v1.0; cd ../
-
-git clone http://git.drupal.org/sandbox/spficklin/1578234.git tripal_kegg_analysis
-cd tripal_kegg_analysis; git checkout 6.x-1.0-tripal_v1.0-fix1; cd ../
-
-git clone http://git.drupal.org/sandbox/spficklin/1578232.git tripal_interpro_analysis
-cd tripal_interpro_analysis; git checkout 6.x-1.0-tripal_v1.0; cd ../
-
-git clone http://git.drupal.org/sandbox/spficklin/1578230.git tripal_go_analysis
-cd tripal_go_analysis; git checkout 6.x-1.0-tripal_v1.0; cd ../
-
-git clone http://git.drupal.org/sandbox/spficklin/1578246.git tripal_unigene_analysis
-cd tripal_unigene_analysis; git checkout 6.x-1.0-tripal_v1.0; cd ../
-```
-
-The above commands will download the main tripal package as well as the
-Blast, KEGG, InterPro, GO and Unigene extension modules. Tripal also has
-a theme as well. Change to the theme directory:
-
-``` enter
-cd /var/www/sites/all/themes
-```
-
-And issue the following **git** commands:
-
-``` enter
-git clone http://git.drupal.org/sandbox/spficklin/1342972.git tripal_theme
-cd tripal_theme
-git checkout 6.x-1.0
-```
-
-### Installation
-
-Previously in this Tutorial we enabled the **Path** and **Search**
-modules. The process for enabling the Tripal modules is the same. The
-site administrator can navigate to the **Administer** → **Site
-Building** → **Modules** page and enable each of the Tripal modules.
-However, Drush make it easier to enable modules from the command-line.
-To enable a module use the drush command in the following way:
-
-``` enter
-drush pm-enable <module name>
-```
-
-First, we must enable the tripal_core module. Enter the following
-command
-
-``` enter
-drush pm-enable tripal_core
-```
-
-Now that the core module is enabled, we must next install Chado. In the
-web browser, navigate to **Administer** → **Tripal Management** →
-**Install Chado Schema**. Since this is a fresh install, select the
-option to install Chado v1.2 and click the button **Install/ugrapde
-Chado**
-
+ 
 <img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/3/35/Chado_install.png/800px-Chado_install.png"
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/3/35/Chado_install.png/1200px-Chado_install.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/35/Chado_install.png 2x"
@@ -1815,7 +1637,6 @@ srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/ima
 width="800" height="448" alt="TripalOrganismFruitFly2.png" />
 
 For the description add the following text (taken from wikipedia:
-<a href="http://en.wikipedia.org/wiki/Drosophila_melanogaster"
 
 "The genome of D. melanogaster (sequenced in 2000, and curated at the
 FlyBase database) contains four pairs of chromosomes: an X/Y pair, and
@@ -1929,8 +1750,7 @@ source of your data. For this tutorial, enter the following:
 - Program Version: v1.0
 - Source Name: JGI Citrus sinensis assembly/annotation v1.0 (154)
 - Source URI:
- <a href="http://www.phytozome.net/citrus.php" class="external free"
- rel="nofollow">http://www.phytozome.net/citrus.php</a>
+ 
 - Time Executed: Feb 1, 2011
 - Description:
 
@@ -1989,63 +1809,8 @@ Enter the following values for the fields:
  Energy's Joint Genome Institute and the Center for Integrative
  Genomics to facilitate comparative genomic studies amongst green
  plants
-- URL: <a href="http://www.phytozome.net/" class="external free"
- rel="nofollow">http://www.phytozome.net/</a>
-- URL prefix: <a
- href="http://www.phytozome.net/genePage.php?search=1&amp;detail=1&amp;er=1&amp;crown&amp;method=0&amp;searchText=transcriptid%253A"
- class="external free"
- rel="nofollow">http://www.phytozome.net/genePage.php?search=1&amp;detail=1&amp;er=1&amp;crown&amp;method=0&amp;searchText=transcriptid%253A</a>
-
-The URL prefix is important as it will be used to create the links on
-our gene pages. Our gene name will be appended to this URL to create the
-link that will take us to the corresponding gene page on Flybase.
-
-Click **Add**.
-
-We now have added a new database!
-
-Later we will also load Blast data. We need to create two new databases
-for those as well. Creat the following entries for NCBI nr, and ExPASy
-SwissProt:
-
-- Name: NCBI nr
-- Description: NCBI's non-redundant database.
-- URL: <a href="http://www.ncbi.nlm.nih.gov/" class="external free"
- rel="nofollow">http://www.ncbi.nlm.nih.gov/</a>
-- URL prefix:
- <a href="http://www.ncbi.nlm.nih.gov/protein/" class="external free"
- rel="nofollow">http://www.ncbi.nlm.nih.gov/protein/</a>
-
-- Name: ExPASy Swiss-Prot
-- Description: A curated protein sequence database which strives to
- provide a high level of annotation, a minimal level of redundancy and
- high level of integration with other databases
-- URL: <a href="http://expasy.org/sprot/" class="external free"
- rel="nofollow">http://expasy.org/sprot/</a>
-- URL prefix:
- <a href="http://www.uniprot.org/uniprot/" class="external free"
- rel="nofollow">http://www.uniprot.org/uniprot/</a>
-
-### Loading Feature Data
-
-Now that we have our organism and whole genome analysis ready, we can
-being loading genomic data. For this tutorial only a single gene from
-sweet orange will be loaded into the database. This is to ensure we can
-move through the tutorial rather quickly. The following datasets will be
-used for this tutorial:
-
-- <a
- href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/dc/Citrus_sinensis-orange1.1g015632m.g.gff3"
- class="internal" title="Citrus sinensis-orange1.1g015632m.g.gff3">Citrus
- sinensis-orange1.1g015632m.g.gff3</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/87/Citrus_sinensis-scaffold00001.fasta"
- class="internal" title="Citrus sinensis-scaffold00001.fasta">Citrus
- sinensis-scaffold00001.fasta</a>
-- <a
- href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/9/90/Citrus_sinensis-orange1.1g015632m.g.fasta"
- class="internal"
- title="Citrus sinensis-orange1.1g015632m.g.fasta">Citrus
- sinensis-orange1.1g015632m.g.fasta</a>
+- URL: <a href="http://www.phytozome.net/" class="external free" - URL prefix: <a href="http://www.phytozome.net/genePage.php?search=1&amp;detail=1&amp;er=1&amp;crown&amp;method=0&amp;searchText=transcriptid%253A" - <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/87/Citrus_sinensis-scaffold00001.fasta" class="internal" title="Citrus sinensis-scaffold00001.fasta">Citrus sinensis-scaffold00001.fasta</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/9/90/Citrus_sinensis-orange1.1g015632m.g.fasta" class="internal" title="Citrus sinensis-orange1.1g015632m.g.fasta">Citrus sinensis-orange1.1g015632m.g.fasta</a>
 
 Download these to the `/var/www/sites/default/files` directory:
 
@@ -2365,7 +2130,6 @@ width="800" height="599" alt="Tripal feature config.png" />
 
 First, we can alter the feature URL path. This is the URL path that
 visitors can bookmark or link to for each feature. The URL would be
-<a href="http://localhost/" class="external free"
 
 could be the name of the feature, unique name or internal ID number. If
 you are certain that all features can be uniquely identified by a name
@@ -2386,7 +2150,6 @@ drush trpjob-run administrator
 ```
 
 The URLs for feature are now similar to
-<a href="http://localhost/orange1.1g015632m" class="external free"
 
 contained the default ID numbers.
 
@@ -2437,27 +2200,10 @@ modules were installed previously. Blast, KEGG and InterPro analyses
 were completed prior to this tutorial and results files are available
 for downloading:
 
-- <a
- href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0c/Citrus_sinensis-orange1.1g015632m.g.iprscan.xml"
- class="internal"
- title="Citrus sinensis-orange1.1g015632m.g.iprscan.xml">Citrus
- sinensis-orange1.1g015632m.g.iprscan.xml</a>
-- <a
- href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/13/Citrus_sinensis-orange1.1g015632m.g.KEGG.heir.tar.gz"
- class="internal"
- title="Citrus sinensis-orange1.1g015632m.g.KEGG.heir.tar.gz">Citrus
- sinensis-orange1.1g015632m.g.KEGG.heir.tar.gz</a>
-- <a
- href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e8/Blastx_citrus_sinensis-orange1.1g015632m.g.fasta.0_vs_uniprot_sprot.fasta.out"
- class="internal"
- title="Blastx citrus sinensis-orange1.1g015632m.g.fasta.0 vs uniprot sprot.fasta.out">Blastx
- citrus sinensis-orange1.1g015632m.g.fasta.0 vs uniprot
- sprot.fasta.out</a>
-- <a
- href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/24/Blastx_citrus_sinensis-orange1.1g015632m.g.fasta.0_vs_nr.out"
- class="internal"
- title="Blastx citrus sinensis-orange1.1g015632m.g.fasta.0 vs nr.out">Blastx
- citrus sinensis-orange1.1g015632m.g.fasta.0 vs nr.out</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0c/Citrus_sinensis-orange1.1g015632m.g.iprscan.xml" class="internal" title="Citrus sinensis-orange1.1g015632m.g.iprscan.xml">Citrus sinensis-orange1.1g015632m.g.iprscan.xml</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/13/Citrus_sinensis-orange1.1g015632m.g.KEGG.heir.tar.gz" class="internal" title="Citrus sinensis-orange1.1g015632m.g.KEGG.heir.tar.gz">Citrus sinensis-orange1.1g015632m.g.KEGG.heir.tar.gz</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e8/Blastx_citrus_sinensis-orange1.1g015632m.g.fasta.0_vs_uniprot_sprot.fasta.out" class="internal" title="Blastx citrus sinensis-orange1.1g015632m.g.fasta.0 vs uniprot sprot.fasta.out">Blastx citrus sinensis-orange1.1g015632m.g.fasta.0 vs uniprot sprot.fasta.out</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/24/Blastx_citrus_sinensis-orange1.1g015632m.g.fasta.0_vs_nr.out" class="internal" title="Blastx citrus sinensis-orange1.1g015632m.g.fasta.0 vs nr.out">Blastx citrus sinensis-orange1.1g015632m.g.fasta.0 vs nr.out</a>
 
 Download these files to the `/var/www/sites/default/files` directory.
 
@@ -2556,8 +2302,7 @@ drush trpjob-run administrator
 
 The results should now be loaded. if we visit our feature page, for
 feature 'orange1.1g015615m'
-(<a href="http://localhost/orange1.1g015615m" class="external free"
-
+(
 blast results by clicking the 'ExPASy SwissProt' link on the right
 sidebar:
 
@@ -2595,7 +2340,6 @@ drush trpjob-run administrator
 ```
 
 Return to the example feature page to view the newly added results:
-<a href="http://localhost/orange1.1g015615m" class="external free"
 
 #### Loading InterProScan Results
 
@@ -2641,7 +2385,6 @@ drush trpjob-run administrator
 ```
 
 The results should now be loaded. if we visit our feature page,
-<a href="http://localhost/orange1.1g015615m" class="external free"
 
 interpro results by clicking on the "Interpro Report" link on the right
 sidebar.
@@ -2656,8 +2399,7 @@ width="800" height="489" alt="Tripal-Interpro-Results.png" />
 When we setup the InterPro analysis we requested that it parse GO terms
 from the InterProScan results. As a result, we now have a new **GO
 Assignments** item in the **Resources** sidebar. For our example feature
-(<a href="http://localhost/orange1.1g015615m" class="external free"
-
+(
 as follows:
 
 <img
@@ -2691,8 +2433,7 @@ features annotated with the term.
 #### Loading KEGG Analysis Results
 
 Now we want to load results from a KEGG/KAAS analysis
-(<a href="http://www.genome.ad.jp/tools/kaas/" class="external free"
-
+(
 receives as input a FASTA file of sequences and annotates those with
 KEGG terms. The tool also generates an hierarchy (heir) output file.
 This output file can be read directly by the Tripal Analysis KEGG
@@ -2738,8 +2479,7 @@ re-check the box titled "Submit a job to parse the kegg output into
 Chado", click **Save** and then re-run the job.
 
 If we navigate to our feature page
-(<a href="http://localhost/orange1.1g015615m" class="external free"
-
+(
 the KEGG results by clicking the **KEGG Assignments** link in the
 **Resources** sidebar.
 
@@ -2780,8 +2520,7 @@ Drupal allows you to customize the templates. For this tutorial we will
 not cover customization of template files. However, a tutorial for
 customizing the look-and-feel of the site using templates can be found
 in the
-<a href="http://gmod.org/wiki/Tripal_Developer%27s_Handbook%7CTripal"
-class="external text" rel="nofollow">Developers Handbook</a>.
+<a href="http://gmod.org/wiki/Tripal_Developer%27s_Handbook%7CTripal" class="external text" rel="nofollow">Developers Handbook</a>.
 
 ### Adding Additional Resources
 
@@ -2922,15 +2661,15 @@ following text:
  <tr>
  <th>C. sinensis v1.0 scaffolds (FASTA format)</th>
  <td><a href="/sites/default/files/citrus_sinensis-scaffold00001.fasta">citrus_sinensis-scaffold00001.fasta</a></td>
- </tr>
+
  <tr>
  <th>C. siensis v1.0 genes sequences (FASTA format)</th>
  <td><a href="/sites/default/files/citrus_sinensis-orange1.1g015632m.g.fasta">citrus_sinensis-orange1.1g015632m.g.fasta</a></td>
- </tr>
+
  <tr>
  <th>C. siensis v1.0 genes (GFF3 format)</th>
  <td><a href="/sites/default/files/citrus_sinensis-orange1.1g015632m.g.gff3">citrus_sinensis-orange1.1g015632m.g.gff3</a></td>
- </tr>
+
 </table>
 
 <b>Functional Annotations</b>
@@ -2938,19 +2677,19 @@ following text:
  <tr>
  <th>Blast of C. sinensis v1.0 mRNA vs NCBI nr (XML format)</th>
  <td><a href="/sites/default/files/blastx_citrus_sinensis-orange1.1g015632m.g.fasta.0_vs_nr.out">blastx_citrus_sinensis-orange1.1g015632m.g.fasta.0_vs_nr.out</a></td>
- </tr>
+
  <tr>
  <th>Blast of C. sinensis v1.0 mRNA vs ExPASy SwissProt (XML format)</th>
  <td><a href="/sites/default/files/blastx_citrus_sinensis-orange1.1g015632m.g.fasta.0_vs_uniprot_sprot.fasta.out">blastx_citrus_sinensis-orange1.1g015632m.g.fasta.0_vs_uniprot_sprot.fasta.out</a></td>
- </tr>
+
  <tr>
  <th>InterPro analysis of C. sinensis v1.0 mRNA (XML format)</th>
  <td><a href="/sites/default/files/citrus_sinensis-orange1.1g015632m.g.iprscan.xml">citrus_sinensis-orange1.1g015632m.g.iprscan.xml</a></td>
- </tr>
+
  <tr>
  <th>KEGG analysis of C. sinensis v1.0 mRNA (KEGG heir format)</th>
  <td><a href="/sites/default/files/citrus_sinensis-orange1.1g015632m.g.KEGG.heir.tar.gz">citrus_sinensis-orange1.1g015632m.g.KEGG.heir.tar.gz</td>
- </tr>
+
 </table>
 ```
 
@@ -3026,7 +2765,6 @@ Materialized views, Views Integration and Drupal Views, you can create
 custom pages not currently supported by Tripal.
 
 For information on working with Views see the Views project page:
-<a href="http://drupal.org/project/views" class="external free"
 
 v1.0 runs on Drupal 6.x using Views 2 (no need to learn Views 3 on
 Drupal 7).
@@ -3060,7 +2798,6 @@ A Tripal API has been developed to help others who want to extend the
 functionality of Tripal. Anyone is welcome to develop modules for Tripal
 to suit their own needs and perhaps share them back with the community.
 The Tripal API can be found on the home page:
-<a href="http://tripal.sourceforge.net/" class="external free"
 
 developing new module can be found in the [Tripal Developer's
 Handbook](/wiki/Tripal_Developer's_Handbook).
@@ -3072,7 +2809,6 @@ the Drupal module repository for download.
 
 Anyone wishing to extend Tripal should sign up for the developers
 mailing list
-<a href="https://lists.sourceforge.net/lists/listinfo/gmod-tripal-devel"
 
 and try to attend one of the monthly developer's meetings to discuss the
 desired extensions.

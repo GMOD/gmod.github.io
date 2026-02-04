@@ -169,10 +169,8 @@ excellent platform for annotation of biological data.
 Chado is considered to be one of the key components in the GMOD suite.
 It should not be considered **the** database of GMOD, there are other
 ways of storing data within GMOD (e.g. [BioSQL](/wiki/BioSQL),
-<a href="http://search.cpan.org/perldoc?Bio::DB::GFF"
-class="external text" rel="nofollow">Bio::DB::GFF</a>,
-<a href="http://search.cpan.org/perldoc?Bio::DB::SeqFeature"
-class="external text" rel="nofollow">Bio::DB::SeqFeature</a>) but it is
+<a href="http://search.cpan.org/perldoc?Bio::DB::GFF" class="external text" rel="nofollow">Bio::DB::GFF</a>,
+<a href="http://search.cpan.org/perldoc?Bio::DB::SeqFeature" class="external text" rel="nofollow">Bio::DB::SeqFeature</a>) but it is
 the database of choice when complexity and breadth are required. Because
 of this central position in GMOD it has been the focus of much software
 development, not just the design of the schema itself but in terms of
@@ -197,11 +195,7 @@ However it can become difficult to work with simpler schemas when one
 wants to describe _trans_-splicing or non-coding genes or other
 departures from the simple model that are commonly found in viral or
 bacterial genomes. The Chado schema is in use at model organism
-databases such as <a href="http://flybase.org" class="external text"
-
-<a href="http://xenbase.org" class="external text"
-
-developers and these model organism communities has resulted in a
+databases such as developers and these model organism communities has resulted in a
 extensively tested data model, capable of handling both detail and
 departures from the _standard model_.
 
@@ -237,11 +231,7 @@ community is active and supports a number of different [mailing
 lists](/wiki/GMOD_Mailing_Lists). It is also notable that
 there are close ties not just between GMOD and Chado users but also
 between these two groups and the community of ontology developers (for
-example, <a href="http://obofoundry.org" class="external text"
-
-<a href="http://www.bioontology.org/" class="external text"
-
-There is also Chado Documentation in this Wiki:
+example, There is also Chado Documentation in this Wiki:
 
 - [Chado - Getting
  Started](/wiki/Chado_-_Getting_Started)

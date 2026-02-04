@@ -6,8 +6,7 @@ title: "SOBA 2011 Tutorial"
 The following tutorial was presented as part of the [2011 GMOD Spring
 Training](/wiki/2011_GMOD_Spring_Training).
 
-**<a href="http://www.sequenceontology.org/cgi-bin/soba.cgi"
-class="external text" rel="nofollow">SOBA</a>** is a command line tool
+**<a href="http://www.sequenceontology.org/cgi-bin/soba.cgi" class="external text" rel="nofollow">SOBA</a>** is a command line tool
 and web application for analyzing [GFF3](/wiki/GFF3) annotations.
 [GFF3](/wiki/GFF3) is a standard file format for genomic annotation
 data. SOBA gathers statistics from GFF3 files and renders them as tables
@@ -18,8 +17,7 @@ The web version of SOBA will produce the following:
 - Summary statistics of feature types and attributes used
 - Histograms of feature lengths
 - Graphs of
- <a href="http://www.sequenceontology.org" class="external text"
- rel="nofollow">Sequence Ontology</a> terms used
+  rel="nofollow">Sequence Ontology</a> terms used
 - Histograms of intron density
 - Suggestions to improve SO compliance for invalid terms
 
@@ -39,12 +37,9 @@ genome of multiple organisms. SOBA complements genome browsers by
 providing a summary of all the features annotated in the genome.
 
 SOBA is built with Perl (and JavaScript for the web interface). The web
-interface uses <a href="http://search.cpan.org/perldoc?CGI::Application"
-class="external text" rel="nofollow">CGI::Application</a> as a Perl
+interface uses <a href="http://search.cpan.org/perldoc?CGI::Application" class="external text" rel="nofollow">CGI::Application</a> as a Perl
 webapp framework and the JQuery JavaScript library for Web 2.0 effects
 and [AJAX](/wiki/Glossary#AJAX). Both versions of SOBA use the
-<a href="http://template-toolkit.org/" class="external text"
-
 graphviz for the ontology graphs, and GD for charts. Template Toolkit
 makes extensibility very easy, at least for someone who's willing to
 learn the fairly simple template language of TT (you don't need to know
@@ -59,14 +54,11 @@ Perl or any other programming to use TT).
 
 ## SOBA Web Application
 
-Documentation for the web interface to SOBA is available on the <a
-href="http://www.sequenceontology.org/wiki/index.php/SOBA_-_Sequence_Ontology_Bioinformatics_Analysis"
-class="external text" rel="nofollow">Sequence Ontology Wiki</a> as well
+Documentation for the web interface to SOBA is available on the <a href="http://www.sequenceontology.org/wiki/index.php/SOBA_-_Sequence_Ontology_Bioinformatics_Analysis" class="external text" rel="nofollow">Sequence Ontology Wiki</a> as well
 as via tool-tips on the site itself.
 
 Navigate to the
-<a href="http://www.sequenceontology.org/cgi-bin/soba.cgi"
-class="external text" rel="nofollow">SOBA Web Application</a> with any
+<a href="http://www.sequenceontology.org/cgi-bin/soba.cgi" class="external text" rel="nofollow">SOBA Web Application</a> with any
 modern browser that has JavaScript enabled.
 
 <table>
@@ -74,16 +66,13 @@ modern browser that has JavaScript enabled.
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td>
 
 <strong>Figure:8</strong> SOBA feature lengths by chromosome
 
-</td>
 <td></td>
-</tr>
-</tbody>
+
 </table>
 
 We can constrain the features reported in other ways as well.

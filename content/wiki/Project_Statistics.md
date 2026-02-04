@@ -94,43 +94,33 @@ Website hits were measured using AWStats during this period.
 <th>Men</th>
 <th>Women</th>
 <th>Geography</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
-<td><a href="/wiki/2008_GMOD_Summer_School"
-title="2008 GMOD Summer School">2008 GMOD Summer School</a>
+<td><a href="/wiki/2008_GMOD_Summer_School" title="2008 GMOD Summer School">2008 GMOD Summer School</a>
 first school ever offered</td>
 <td>2.5</td>
-<td><a href="http://nescent.org" class="external text"
-
-<td>5</td>
+<td><td>5</td>
 <td>4</td>
 <td>29</td>
 <td>25</td>
 <td>20</td>
 <td>5</td>
 <td>from 15 states and 4 countries</td>
-</tr>
-<tr class="even">
-<td><a href="/wiki/2009_GMOD_Summer_School_-_Americas"
-title="2009 GMOD Summer School - Americas">2009 GMOD Summer School -
-Americas</a></td>
-<td>4.0</td>
-<td><a href="http://nescent.org" class="external text"
 
-<td>8</td>
+<tr class="even">
+<td><a href="/wiki/2009_GMOD_Summer_School_-_Americas" title="2009 GMOD Summer School - Americas">2009 GMOD Summer School - Americas</a></td>
+<td>4.0</td>
+<td><td>8</td>
 <td>9</td>
 <td>52</td>
 <td>25</td>
 <td>21</td>
 <td>4</td>
 <td>from 15 states and 4 countries, including India and Brazil.</td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/2009_GMOD_Summer_School_-_Europe"
-title="2009 GMOD Summer School - Europe">2009 GMOD Summer School -
-Europe</a>
+<td><a href="/wiki/2009_GMOD_Summer_School_-_Europe" title="2009 GMOD Summer School - Europe">2009 GMOD Summer School - Europe</a>
 First school outside of NESCent.</td>
 <td>3.5</td>
 <td>University of Oxford</td>
@@ -142,29 +132,22 @@ First school outside of NESCent.</td>
 <td>5</td>
 <td>from 9 countries, including Kenya and Macau; instructors from 3
 countries</td>
-</tr>
-<tr class="even">
-<td><a href="/wiki/2010_GMOD_Summer_School_-_Americas"
-title="2010 GMOD Summer School - Americas">2010 GMOD Summer School -
-Americas</a></td>
-<td>4.0</td>
-<td><a href="http://nescent.org" class="external text"
 
-<td>8</td>
+<tr class="even">
+<td><a href="/wiki/2010_GMOD_Summer_School_-_Americas" title="2010 GMOD Summer School - Americas">2010 GMOD Summer School - Americas</a></td>
+<td>4.0</td>
+<td><td>8</td>
 <td>8</td>
 <td>62</td>
 <td>25</td>
 <td>17</td>
 <td>8</td>
 <td>from 16 states and 4 countries, including Ireland and Spain.</td>
-</tr>
-<tr class="odd">
-<td><a href="/wiki/2011_GMOD_Spring_Training"
-title="2011 GMOD Spring Training">2011 GMOD Spring Training</a></td>
-<td>5.0</td>
-<td><a href="http://nescent.org" class="external text"
 
-<td>10</td>
+<tr class="odd">
+<td><a href="/wiki/2011_GMOD_Spring_Training" title="2011 GMOD Spring Training">2011 GMOD Spring Training</a></td>
+<td>5.0</td>
+<td><td>10</td>
 <td>8</td>
 <td>55</td>
 <td>25</td>
@@ -172,14 +155,11 @@ title="2011 GMOD Spring Training">2011 GMOD Spring Training</a></td>
 <td>5</td>
 <td>from 13 states and 4 countries, including South Africa and
 Portugal.</td>
-</tr>
-<tr class="even">
-<td><a href="/wiki/2012_GMOD_Summer_School"
-title="2012 GMOD Summer School">2012 GMOD Summer School</a></td>
-<td>5.0</td>
-<td><a href="http://nescent.org" class="external text"
 
-<td>10</td>
+<tr class="even">
+<td><a href="/wiki/2012_GMOD_Summer_School" title="2012 GMOD Summer School">2012 GMOD Summer School</a></td>
+<td>5.0</td>
+<td><td>10</td>
 <td>8</td>
 <td>28</td>
 <td>18</td>
@@ -187,14 +167,11 @@ title="2012 GMOD Summer School">2012 GMOD Summer School</a></td>
 <td>4</td>
 <td>from 7 states and 5 countries, including the UK, India, and the
 Philippines</td>
-</tr>
-<tr class="odd">
-<td><a href="/wiki/2013_GMOD_Summer_School"
-title="2013 GMOD Summer School">2013 GMOD Summer School</a></td>
-<td>5.0</td>
-<td><a href="http://nescent.org" class="external text"
 
-<td>10</td>
+<tr class="odd">
+<td><a href="/wiki/2013_GMOD_Summer_School" title="2013 GMOD Summer School">2013 GMOD Summer School</a></td>
+<td>5.0</td>
+<td><td>10</td>
 <td>8</td>
 <td>42</td>
 <td>24</td>
@@ -202,10 +179,9 @@ title="2013 GMOD Summer School">2013 GMOD Summer School</a></td>
 <td>10</td>
 <td>from 14 states and 5 countries, including Brazil, India, Spain, and
 Switzerland</td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/GMOD_Malaysia_2014" title="GMOD Malaysia 2014">GMOD
-Malaysia 2014</a></td>
+<td><a href="/wiki/GMOD_Malaysia_2014" title="GMOD Malaysia 2014">GMOD Malaysia 2014</a></td>
 <td>3.0</td>
 <td>Kuala Lumpur, Malaysia</td>
 <td>11</td>
@@ -215,8 +191,7 @@ Malaysia 2014</a></td>
 <td>14</td>
 <td>7</td>
 <td>all over Malaysia, Japan</td>
-</tr>
-</tbody>
+
 </table>
 
 ## Mailing Lists
@@ -274,8 +249,7 @@ Statistics](/wiki/GMOD_Mailing_List_Statistics).
 
 - [Components Section
  summary](/wiki/2008_GMOD_Community_Survey#GMOD_Components)
- and <a href="../extras/2008GMODCommunitySurvey.html#GMOD_Components"
- class="external text" rel="nofollow">details</a> of the [2008 GMOD
+ and <a href="../extras/2008GMODCommunitySurvey.html#GMOD_Components" class="external text" rel="nofollow">details</a> of the [2008 GMOD
  Community
  Survey](/wiki/2008_GMOD_Community_Survey). This
  covers all components.
@@ -306,13 +280,11 @@ higher, because people can choose not to send in registrations.
 ### [Galaxy](/wiki/Galaxy)
 
 See the
-<a href="http://galaxyproject.org/wiki/Galaxy%20Project/Statistics"
-class="external text" rel="nofollow">Galaxy Project Statistics</a> page.
+<a href="http://galaxyproject.org/wiki/Galaxy%20Project/Statistics" class="external text" rel="nofollow">Galaxy Project Statistics</a> page.
 
 ### Community Surveys
 
-- <a href="../answers-1.html" class="external text" rel="nofollow">2013
- GMOD Survey</a> - Survey of the GMOD community, covering a wide range
+- <a href="../answers-1.html" class="external text" rel="nofollow">2013 GMOD Survey</a> - Survey of the GMOD community, covering a wide range
  of topics.
 - [2009 GMOD Community
  Survey](/wiki/2009_GMOD_Community_Survey)

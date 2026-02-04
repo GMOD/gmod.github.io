@@ -10,7 +10,6 @@ data-cellpadding="10">
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td><a href="http://www.intl-pag.org/" rel="nofollow"
 title="PAG 2009">
@@ -31,8 +30,7 @@ of preliminary runs can be used to automatically retrain the gene
 prediction algorithms used by MAKER, producing higher quality
 gene-models on subsequent runs. MAKER's inputs are minimal and its
 outputs can be directly loaded into a
-<a href="/wiki/Chado" class="mw-redirect" title="Chado">GMOD compatible
-database</a>. They can also be viewed in the
+<a href="/wiki/Chado" class="mw-redirect" title="Chado">GMOD compatible database</a>. They can also be viewed in the
 [GBrowse](/wiki/GBrowse) genome viewer, and manually updated using
 the [Apollo](/wiki/Apollo) genome annotation editor.
 
@@ -45,8 +43,6 @@ MAKER on a local machine.
 ## Workshop Instructor
 
 - Carson Holt,
- <a href="http://www.utah.edu" class="external text"
- rel="nofollow">University of Utah</a>
 
 ## Tutorial Level
 
@@ -84,8 +80,7 @@ including
  [workshop](/wiki/GBrowse_syn_PAG_2010_Workshop)
  on [GBrowse_syn](/wiki/GBrowse_syn), a comparative genomics
  viewer built on [GBrowse](/wiki/GBrowse)
-- The <a href="http://www.intl-pag.org/18/18-gramene.html"
- class="external text" rel="nofollow">Gramene Workshop</a> will include
+- The <a href="http://www.intl-pag.org/18/18-gramene.html" class="external text" rel="nofollow">Gramene Workshop</a> will include
  a section on the [CMap](/wiki/CMap) comparative map viewer.
 
 See [PAG 2010](/wiki/PAG_2010) for a more complete list of

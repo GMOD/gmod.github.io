@@ -16,9 +16,5 @@ JDK 1.2 or higher.
 
 ## Contact
 
-<a href="http://www.fruitfly.org" class="external free"
-
 ## Downloads
 
-<a href="http://sourceforge.net/project/showfiles.php?group_id=27707"
-class="external text" rel="nofollow">From SourceForge.</a>

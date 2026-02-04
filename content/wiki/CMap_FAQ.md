@@ -37,8 +37,7 @@ It is the list of about [CMap](/wiki/CMap).
 ### How is it maintained?
 
 It is now maintained as a
-<a href="http://en.wikipedia.org/wiki/Wiki" class="extiw"
-title="wp:Wiki">Wiki</a> on this site. You can help maintain it by
+<a href="http://en.wikipedia.org/wiki/Wiki" class="extiw" title="wp:Wiki">Wiki</a> on this site. You can help maintain it by
 adding questions and answers.
 
 ## Install
@@ -46,7 +45,6 @@ adding questions and answers.
 ### How do I install CMap?
 
 You can download CMap from source forge :
-<a href="http://sourceforge.net/projects/gmod/files/"
 
 ## Configuration
 
@@ -88,9 +86,7 @@ wanted) and the \$url will point to google.
  EOF
  </feature_type>
 
-More information can be found in the <a
-href="http://gmod.svn.sourceforge.net/viewvc/gmod/cmap/trunk/docs/ADMINISTRATION.pod"
-class="external text" rel="nofollow">ADMINISTRATION.pod</a>
+More information can be found in the 
 documentation that comes with the CMap distribution.
 
 ### How do I configure CMap to include an attribute value in the mouse over pop-up for a feature or map?

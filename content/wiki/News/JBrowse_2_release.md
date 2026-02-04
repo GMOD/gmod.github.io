@@ -9,8 +9,6 @@ srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/ima
 width="200" height="67" alt="JBrowse" /></a>
 
 We are pleased to announce the first public release of
-<a href="https://jbrowse.org/jb2/" class="external text"
-
 JBrowse 2 is the successor to JBrowse, but is a completely new
 application written with modern web standards and frameworks.
 
@@ -21,15 +19,10 @@ Some of the features new to JBrowse 2 include:
 - Connections to resources such as UCSC Track Hubs
 
 You can see some demos of JBrowse 2 in action
-<a href="https://jbrowse.org/jb2/demos/" class="external text"
-
-quickstart guide <a href="https://jbrowse.org/jb2/docs/quickstart_web/"
-class="external text" rel="nofollow">here</a>.
+quickstart guide <a href="https://jbrowse.org/jb2/docs/quickstart_web/" class="external text" rel="nofollow">here</a>.
 
 We'd love to hear what you think! You can find information about how to
 contact us
-<a href="https://jbrowse.org/jb2/contact/" class="external text"
-
 The JBrowse Team
 
 *Posted to the [GMOD News](../GMOD_News) on 2020/11/09*

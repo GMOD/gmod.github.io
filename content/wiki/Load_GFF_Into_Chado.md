@@ -26,39 +26,7 @@ An easy way to load data into the database is to use a
 `load/bin/gmod_bulk_load_gff3.pl`. A good set of sample data is the GFF3
 file prepared by the nice folks at the :
 
-<a
-href="http://downloads.yeastgenome.org/curation/chromosomal_feature/saccharomyces_cerevisiae.gff"
-
-This file contains
-<a href="http://geneontology.org" class="external text"
-
-GO when you executed `make ontologies` you will get many warning
-messages about being unable to find entries in the
-[dbxref](/wiki/Chado_Tables#Table:_dbxref) table. If you want
-to load GO you should be able to execute `make ontologies` and select
-**Gene Ontology** for installation.
-
-## Add an Entry for Your Organism
-
-You will need to have an entry for your species in the [Chado organism
-table](/wiki/Chado_Tables#Table:_organism). To add a new
-organism, run the tool that came with Chado, `gmod_add_organism.pl`
-
-This script will ask you what information about your organism:
-
- Both genus and species are required; please provide them below
-
- Organism's genus?
- Organism's species?
- Organism's abbreviation? []
- Comment (can be empty)?
-
-## Load the GFF3
-
-Unless your [GFF3](/wiki/GFF3) is sorted by location with grouped gene
-models (gene, mRNA, CDS/exon/UTR), you must first do this. Use this <a
-href="http://gmod.cvs.sourceforge.net/*checkout*/gmod/schema/chado/bin/gmod_gff3_preprocessor.pl"
-class="external text" rel="nofollow">gmod_gff3_preprocessor.pl</a>.
+<a href="http://downloads.yeastgenome.org/curation/chromosomal_feature/saccharomyces_cerevisiae.gff" This file contains GO when you executed `make ontologies` you will get many warning messages about being unable to find entries in the [dbxref](/wiki/Chado_Tables#Table:_dbxref) table. If you want to load GO you should be able to execute `make ontologies` and select **Gene Ontology** for installation. ## Add an Entry for Your Organism You will need to have an entry for your species in the [Chado organism table](/wiki/Chado_Tables#Table:_organism). To add a new organism, run the tool that came with Chado, `gmod_add_organism.pl` This script will ask you what information about your organism: Both genus and species are required; please provide them below Organism's genus? Organism's species? Organism's abbreviation? [] Comment (can be empty)? ## Load the GFF3 Unless your [GFF3](/wiki/GFF3) is sorted by location with grouped gene models (gene, mRNA, CDS/exon/UTR), you must first do this. Use this <a href="http://gmod.cvs.sourceforge.net/*checkout*/gmod/schema/chado/bin/gmod_gff3_preprocessor.pl" class="external text" rel="nofollow">gmod_gff3_preprocessor.pl</a>.
 
  > gmod_gff3_preprocessor.pl --gfffile saccharomyces_cerevisiae.gff --outfile saccharomyces_cerevisiae.sorted.gff
 
@@ -69,8 +37,6 @@ Then execute `gmod_bulk_load_gff3.pl`:
 This loads the [GFF3](/wiki/GFF3) file. The loading script requires
 [GFF3](/wiki/GFF3) as it has tighter control of the syntax and requires
 the use of a controlled vocabulary (from
-<a href="http://sequenceontology.org" class="external text"
-
 allowing mapping to the relational schema. In addition to supplying the
 location of the file with the `--gfffile` flag, the `--organism` tag
 uses the common name (`common_name` field) from the [Chado organism
@@ -81,12 +47,10 @@ organisms and databases, as well as other available command line flags.
 Note that `gmod_load_gff3.pl` is also available, but is limited in how
 much it has been supported and in how flexible it currently is. It is a
 good example of how to write code using
-<a href="http://search.cpan.org/perldoc?Class::DBI"
-class="external text" rel="nofollow">Class::DBI</a> classes that are
+<a href="http://search.cpan.org/perldoc?Class::DBI" class="external text" rel="nofollow">Class::DBI</a> classes that are
 created at the time of install. For more information on using these
 classes, see [Modware](/wiki/Modware) for a
-<a href="http://search.cpan.org/perldoc?Class::DBI"
-class="external text" rel="nofollow">Class::DBI</a>-based
+<a href="http://search.cpan.org/perldoc?Class::DBI" class="external text" rel="nofollow">Class::DBI</a>-based
 .
 
 ## Creating GFF3 from UniProt/SwissProt Files
@@ -112,12 +76,9 @@ Chado](/wiki/Load_RefSeq_Into_Chado).
 
 Please send questions to the GMOD developers list:
 
-<a href="mailto:gmod-devel@lists.sourceforge.net" class="external text"
-
 Or contact the [GMOD Help Desk](/wiki/GMOD_Help_Desk)
 
 ## Authors
 
 - Scott Cain
-- <a href="http://www.bioperl.org/wiki/Brian_Osborne" class="extiw"
- title="bp:Brian Osborne">Brian Osborne</a>
+- <a href="http://www.bioperl.org/wiki/Brian_Osborne" class="extiw" title="bp:Brian Osborne">Brian Osborne</a>

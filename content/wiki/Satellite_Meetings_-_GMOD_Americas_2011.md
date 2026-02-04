@@ -52,8 +52,7 @@ Previous satellite topics include:
 - *[GMOD REST Hackathon](/wiki/GMOD_REST_Hackathon)* at
  the [January 2010 GMOD
  Meeting](/wiki/January_2010_GMOD_Meeting)
-- *<a href="http://www.bioperl.org/wiki/GMOD_2010_Meeting" class="extiw"
- title="bp:GMOD 2010 Meeting">BioPerl</a>* at the [January 2010 GMOD
+- *<a href="http://www.bioperl.org/wiki/GMOD_2010_Meeting" class="extiw" title="bp:GMOD 2010 Meeting">BioPerl</a>* at the [January 2010 GMOD
  Meeting](/wiki/January_2010_GMOD_Meeting)
 - *[Tripal Working Group](/wiki/Tripal_Working_Group)*
  at the [January 2010 GMOD
@@ -92,24 +91,17 @@ data integration, management, and querying, and
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
-<td data-valign="top">Help spread the word about <a href="/wiki/GMOD_Americas_2011" title="GMOD Americas 2011">GMOD Americas
-2011</a> events by posting and distributing <a
-href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/ac/GMODAmericas2011Flier.pdf"
-title="File:GMODAmericas2011Flier.pdf">this flier</a>, or the <a href="/wiki/News/March_2011_GMOD_Meeting"
-title="News/March 2011 GMOD Meeting">event announcements</a> to your
+<td data-valign="top">Help spread the word about <a href="/wiki/GMOD_Americas_2011" title="GMOD Americas 2011">GMOD Americas 2011</a> events by posting and distributing <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/ac/GMODAmericas2011Flier.pdf" title="File:GMODAmericas2011Flier.pdf">this flier</a>, or the <a href="/wiki/News/March_2011_GMOD_Meeting" title="News/March 2011 GMOD Meeting">event announcements</a> to your
 communities, mailing lists, and organizations.
 <p>There are many organizations out there that are struggling to cope
 with the volume of data that have and will continue to get in the
 future. GMOD is an excellent option for helping these groups get a grip
 on and exploit their data.</p></td>
-<td><a
-href="http://gmod.org/wiki/File:GMODAmericas2011Flier.pdfGMOD_Americas_2011_Flier"
+<td>
 title="File:GMODAmericas2011Flier.pdfGMOD Americas 2011 Flier"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a4/GMODAmericas2011FlierThumb.png"
 width="131" height="170"
 alt="GMODAmericas2011FlierThumb.png" /></a></td>
-</tr>
-</tbody>
+
 </table>

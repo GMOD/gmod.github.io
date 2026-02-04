@@ -3,30 +3,15 @@ title: "JBrowse Configuration Guide"
 ---
 # JBrowse Configuration Guide
 
-**This page has been replaced with this page (<a
-href="https://github.com/GMOD/jbrowse/wiki/JBrowse_Configuration_Guide"
-
-at github. Please don't edit this page as changes will be discarded.**
-
-This page provides a comprehensive reference guide for configuring
-JBrowse. If you find something that is missing or inaccurate, please
-feel very free to edit it!
-
-Note: this is a **reference guide**. It is not meant to be read from
-beginning to end. If this is your first time setting up JBrowse, you
-probably want to read the <a
-href="http://jbrowse.org/code/latest-release/docs/tutorial/index.html"
-class="external text" rel="nofollow">Quick-start tutorial</a> first, and
+**This page has been replaced with this page (<a href="https://github.com/GMOD/jbrowse/wiki/JBrowse_Configuration_Guide" at github. Please don't edit this page as changes will be discarded.** This page provides a comprehensive reference guide for configuring JBrowse. If you find something that is missing or inaccurate, please feel very free to edit it! Note: this is a **reference guide**. It is not meant to be read from beginning to end. If this is your first time setting up JBrowse, you probably want to read the <a href="http://jbrowse.org/code/latest-release/docs/tutorial/index.html" class="external text" rel="nofollow">Quick-start tutorial</a> first, and
 then consult this guide when you need information on specific things you
 want to do with your JBrowse.
 
 Check out the new [JBrowse FAQ](/wiki/JBrowse_FAQ) page for more
 tips on setup and configuration
-<a href="/wiki/JBrowse_FAQ" class="external free"
 
 Also see the [JBrowse Desktop](/wiki/JBrowse_Desktop) guide
-here <a href="/wiki/JBrowse_Desktop" class="external free"
-
+here 
  Installation](#Installation)
  - [Making a
  New JBrowse](#Making_a_New_JBrowse)
@@ -364,9 +349,7 @@ setup.sh is failing includes these
 
 If you need a web server you can add apache2 to the list
 
-1\. <a href="http://jbrowse.org/install/" class="external text"
-
-2\. Unpack JBrowse into a directory that is served by your web browser.
+1\. 2\. Unpack JBrowse into a directory that is served by your web browser.
 On many systems, this defaults to `/var/www` or `/var/www/html` for
 apache2
 
@@ -381,13 +364,10 @@ install all of JBrowse's (modest) prerequisites for you in the
 `jbrowse/` directory itself. Note that `setup.sh` should not be run as
 root or with `sudo`.
 
-4\. Visit <a
-href="http://your.machine.address/jbrowse/index.html?data=sample_data/json/volvox"
-
+4\. Visit 
 If you can see the included Volvox example data, you are ready to
 configure JBrowse to show your own data! The
-<a href="http://jbrowse.org/code/latest-release/docs/tutorial/"
-class="external text" rel="nofollow">Getting Started with JBrowse
+
 Tutorial</a> provides a very basic step-by-step guide to formatting your
 own data, and in-depth configuration reference information can be found
 on this page.
@@ -582,8 +562,6 @@ Sequence" track.
 The exact interpretation of "reference sequence" will depend on how you
 are using JBrowse. For a model organism genome database, each reference
 sequence would typically represent a chromosome or a
-<a href="http://en.wikipedia.org/wiki/Contig" class="external text"
-
 displayed in JBrowse, the reference sequences must be defined using the
 prepare-refseqs.pl formatting tool.
 
@@ -725,8 +703,7 @@ of these tools also adds a track configuration stanza to the
 Each run of this script formats a single track for JBrowse. A *flat
 file* is a data set that exists entirely in a single file. For this
 script, the file must be a [GFF3](/wiki/GFF3),
-<a href="http://www.ensembl.org/info/website/upload/bed.html"
-class="external text" rel="nofollow">BED</a>, or GenBank text file.
+<a href="http://www.ensembl.org/info/website/upload/bed.html" class="external text" rel="nofollow">BED</a>, or GenBank text file.
 
 Basic usage:
 
@@ -776,8 +753,7 @@ FeatureTrack)
 ### biodb-to-json.pl
 
 This script uses a
-<a href="/wiki/JBrowseDev/Current/Usage/ConfigFiles" class="mw-redirect"
-title="JBrowseDev/Current/Usage/ConfigFiles">config file</a> to produce
+<a href="/wiki/JBrowseDev/Current/Usage/ConfigFiles" class="mw-redirect" title="JBrowseDev/Current/Usage/ConfigFiles">config file</a> to produce
 a set of feature tracks in JBrowse. It can be used to obtain information
 from any database with appropriate
 [schema](/wiki/Glossary#Database_Schema), or from flat files.
@@ -797,8 +773,7 @@ with the --help option, like:
 
 This script uses data from a local dump of the UCSC genome annotation
 MySQL database. To reach this data, go to
-<a href="http://hgdownload.cse.ucsc.edu/downloads.html"
-class="external text" rel="nofollow">hgdownload.cse.ucsc.edu</a> and
+<a href="http://hgdownload.cse.ucsc.edu/downloads.html" class="external text" rel="nofollow">hgdownload.cse.ucsc.edu</a> and
 click the link for the genome of interest. Next, click the "Annotation
 Database" link. The data relevant to ucsc-to-json.pl (\*.sql and
 \*.txt.gz files) can be downloaded from either this page or the FTP
@@ -1180,7 +1155,6 @@ PhantomJS
 
 The jbrowse-rasterize tool from cpgJBrowseToolkit provides a tool for
 automating puppeteer
-<a href="https://github.com/cancerit/cgpJBrowseToolkit/"
 
 A stripped down puppeteer example is as follows
 
@@ -1210,7 +1184,6 @@ screenshot.js
  })();
 
 Then you can run "node screenshot.js
-<a href="http://localhost/jbrowse/" class="external free"
 
 needed. The third, fourth, fifth and sixth arguments are optional a)
 output filename b) output width c) output height and d) zoom factor to
@@ -1218,6 +1191,5 @@ make it higher resolution
 
 # External Links
 
-- <a href="http://genome.cshlp.org/content/19/9/1630.full"
- class="external text" rel="nofollow">JBrowse: A Next Generation Genome
+- 
  Browser</a> paper

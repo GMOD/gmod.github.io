@@ -12,8 +12,7 @@ This [Apollo](/wiki/Apollo) tutorial was presented by Ed
 Lee at the [2010 GMOD Summer School -
 Americas](/wiki/2010_GMOD_Summer_School_-_Americas),
 May 2010. The most recent Apollo tutorial can be found at the
-<a href="/wiki/Apollo_Tutorial" class="mw-redirect"
-title="Apollo Tutorial">Apollo Tutorial</a> page.
+<a href="/wiki/Apollo_Tutorial" class="mw-redirect" title="Apollo Tutorial">Apollo Tutorial</a> page.
 
  VMware](#VMware)
 - [Caveats](#Caveats)
@@ -61,9 +60,7 @@ and install the start image (below). See VMware for what
 software you need to use a VMware system image and for directions on how
 to get the image up and running on your machine.
 
-Download the <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Courses/2010/SummerSchoolAmericas/GMODCourse2010Start.vmwarevm.tar.gz"
-class="external text" rel="nofollow">start image</a> and the <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Courses/2010/SummerSchoolAmericas/GMODCourse2010Day1.vmwarevm.tar.gz"
-class="external text" rel="nofollow">end image</a>.
+Download the <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Courses/2010/SummerSchoolAmericas/GMODCourse2010Start.vmwarevm.tar.gz" class="external text" rel="nofollow">start image</a> and the <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Courses/2010/SummerSchoolAmericas/GMODCourse2010Day1.vmwarevm.tar.gz" class="external text" rel="nofollow">end image</a>.
 
 **Logins**:
 
@@ -142,8 +139,7 @@ require building the application.
 ### Pre-built Installers
 
 You can download OS-specific pre-built installer packages from the
-<a href="http://apollo.berkeleybop.org/apollo-1.11.2/install.html"
-class="external text" rel="nofollow">Apollo installer page</a>. We
+<a href="http://apollo.berkeleybop.org/apollo-1.11.2/install.html" class="external text" rel="nofollow">Apollo installer page</a>. We
 provide the following installers:
 
 | Platform | Optionally bundled [JRE](/wiki/Glossary#JRE) |
@@ -187,9 +183,7 @@ If you're using an IDE, chances are that your IDE will have SVN support
 
 ### Getting the Source Tarball
 
-You can also download the source tarball from <a
-href="http://sourceforge.net/project/showfiles.php?group_id=27707&amp;package_id=43774"
-class="external text" rel="nofollow">SourceForge</a>. You can get the
+You can also download the source tarball from <a href="http://sourceforge.net/project/showfiles.php?group_id=27707&amp;package_id=43774" class="external text" rel="nofollow">SourceForge</a>. You can get the
 source code for both the current and previous public releases. You won't
 get the latest development code as in SVN, but you should be getting
 code that is more stable.
@@ -456,8 +450,7 @@ time.
 Unfortunately we don't have the time to go over all the sophisticated
 editing features for [Apollo](/wiki/Apollo), but you can get more
 information on all the powerful editing features from the
-<a href="http://apollo.berkeleybop.org/current/userguide.html"
-class="external text" rel="nofollow">Apollo user's guide</a>.
+<a href="http://apollo.berkeleybop.org/current/userguide.html" class="external text" rel="nofollow">Apollo user's guide</a>.
 
 ## Configuring Apollo
 
@@ -476,9 +469,7 @@ global configuration or just overwrite/append to the global one.
 
 There are 3 sets of general configurations we'll discuss:
 `apollo.cfg, data_source.style, data_source.tiers`. You can check out
-the <a
-href="http://apollo.berkeleybop.org/current/userguide.html#Configuration#Configuration"
-class="external text" rel="nofollow">Apollo configuration</a> section
+the <a href="http://apollo.berkeleybop.org/current/userguide.html#Configuration#Configuration" class="external text" rel="nofollow">Apollo configuration</a> section
 from the user guide for a more detailed description of the supported
 options.
 
@@ -580,9 +571,7 @@ alt="Types wizard" />
 
 If you need to change something not supported by the GUI, you'll have to
 edit the file by hand. You can learn more about the configuration
-wizards in the <a
-href="http://apollo.berkeleybop.org/current/userguide.html#Preferences#Preferences"
-class="external text" rel="nofollow">Preferences</a> section from the
+wizards in the <a href="http://apollo.berkeleybop.org/current/userguide.html#Preferences#Preferences" class="external text" rel="nofollow">Preferences</a> section from the
 Apollo user guide.
 
 ## Setting Up Custom Chado Configurations
@@ -736,8 +725,7 @@ ones). The XML will look something like this:
 
 One of the benefits of having [Apollo](/wiki/Apollo) as a Java
 application is that we can make use of
-<a href="http://en.wikipedia.org/wiki/Java_Web_Start"
-class="external text" rel="nofollow">Java WebStart</a>. This is a great
+<a href="http://en.wikipedia.org/wiki/Java_Web_Start" class="external text" rel="nofollow">Java WebStart</a>. This is a great
 way to deploy Apollo with your custom modifications. If any
 modifications are made (either source code or configuration), it will be
 automatically deployed through WebStart. To setup our own WebStart
@@ -760,8 +748,6 @@ files to the `conf` directory.
  $ cp ~/.apollo/chado-adapter.xml ~/.apollo/gmod_summer_school.* conf
 
 Now we're ready to build our updated Apollo jar. We'll use
-<a href="http://ant.apache.org" class="external text"
-
 `make` but has a lot of native support for Java. Like `make`, we can
 have multiple targets. We're interested in the `jar` target.
 
@@ -935,5 +921,4 @@ adapter. It covers some information on the data adapter API and the data
 model. You'll want to read that if you're interested in creating one.
 It's located in `$APOLLO_ROOT/doc/html/dataadapter_cookbook.html`. You
 can also view the
-<a href="http://apollo.berkeleybop.org/current/javadoc"
-class="external text" rel="nofollow">Apollo Javadoc API</a>.
+<a href="http://apollo.berkeleybop.org/current/javadoc" class="external text" rel="nofollow">Apollo Javadoc API</a>.

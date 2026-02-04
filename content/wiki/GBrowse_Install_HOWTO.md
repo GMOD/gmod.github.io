@@ -77,10 +77,7 @@ See also the following OS-specific instructions:
 # The NetInstaller
 
 One of the easiest ways to install GBrowse is with the network installer
-script, <a
-href="https://github.com/GMOD/GBrowse/raw/master/bin/gbrowse_netinstall.pl"
-
-rel="nofollow"><code>gbrowse_netinstall.pl</code></a>
+script, 
 
 - You will need to have Perl 5.8.6 or higher, and the Apache web server
  installed. See [Prerequisites](#Prerequisites) before running the
@@ -134,14 +131,12 @@ Linux systems will have some of these packages installed already.
 ## Apache
 
 The Apache web server
-<a href="http://www.apache.org" class="external autonumber"
 
 for Unix and Windows systems.
 
 ## MySQL (recommended)
 
 The [MySQL](/wiki/MySQL) database
-<a href="http://www.mysql.com" class="external autonumber"
 
 widely used for web applications. It is required for most real-live
 genome annotation projects. For small projects (a few thousands of
@@ -151,7 +146,6 @@ database instead.
 ## Perl
 
 The Perl language
-<a href="http://www.cpan.org" class="external autonumber"
 
 need version 5.8.6 or higher.
 
@@ -159,7 +153,6 @@ need version 5.8.6 or higher.
 
 The following Perl modules must be installed for GBrowse to work. They
 can be found on the Comprehensive Perl Archive Network (CPAN)
-<a href="http://www.cpan.org" class="external autonumber"
 
 - CGI (2.56 or higher)
 - GD (2.07 or higher)
@@ -173,13 +166,11 @@ can be found on the Comprehensive Perl Archive Network (CPAN)
 ### BioPerl
 
 The [BioPerl](/wiki/BioPerl) project
-<a href="http://www.bioperl.org" class="external autonumber"
 
 bioinformatics applications. GBrowse requires BioPerl version 1.6 or
 greater.
 
 For full details on installing BioPerl, see
-<a href="http://www.bioperl.org" class="external free"
 
 Note that in addition to the above Perl modules required by GBrowse,
 BioPerl has its own set of required Perl modules. The BioPerl install
@@ -220,25 +211,20 @@ Bio::Das
 To display remote annotations using the [Distributed Annotation
 System](/wiki/Distributed_Annotation_System).
 The current version is available at CPAN:
-<a href="http://search.cpan.org/~lds/Bio-Das/" class="external free"
 
 installed from the cpan shell.
 BioMOBY
 Needed by gbrowse_moby to fetch and display data from BioMOBY providers.
 Available from biomoby.org; obtain via anonymous cvs until it is
 released. Directions are at
-<a href="http://www.biomoby.org/GettingTheCode.html"
 
 GD::SVG
 To save images as publication-quality editable images in Scalar Vector
 Graphics format. Available from CPAN.
 Bio::SCF File::Temp io-lib(v1.7+)
 Needed by the sequencing trace glyph to parse SCF files and display the
-trace graph. The io-lib library can be downloaded from <a
-href="https://sourceforge.net/project/showfiles.php?group_id=100316&amp;package_id=108243"
-
+trace graph. The io-lib library can be downloaded from 
 which is part of the Staden Package
-<a href="https://sourceforge.net/projects/staden/" class="external free"
 
 Math::FFT Statistics::Descriptive
 Needed by the Spectrogram plugin to calculate Fast Fourier Transforms.
@@ -247,7 +233,6 @@ Bio::PrimerDesigner, Math::Round, primer3
 Needed by the PrimerDesigner plugin. The perl modules are available from
 CPAN. The linux primer3 binary is packaged with the Bio::PrimerDesigner
 distribution. The binary (or source code) can also be obtained from
-<a href="http://frodo.wi.mit.edu/primer3/primer3_code.html"
 
 you are using this plugin, the primer3 binary must be installed in
 /usr/local/bin and named 'primer3'. If it is installed in another path,
@@ -262,8 +247,7 @@ DBD libraries you install. Joan Pontius reports that you must use the
 32-bit MySQL server and DBD::mysql version 2.9007 in order for the
 preinstalled Perl to work nicely with MySQL. You can get the correct
 DBD::mysql version at
-<a href="http://search.cpan.org/~capttofu/DBD-mysql-2.9007/"
-class="external text" rel="nofollow">CPAN</a>.
+<a href="http://search.cpan.org/~capttofu/DBD-mysql-2.9007/" class="external text" rel="nofollow">CPAN</a>.
 
 # Basic Installation
 
@@ -286,16 +270,10 @@ this, or to install gbrowse into your home directory. The 'UNINST=1'
 will insure that older versions of Perl modules being installed will be
 removed to help prevent conflicts.
 
-To further configure GBrowse, see <a
-href="http://gmod.svn.sourceforge.net/viewvc/gmod/Generic-Genome-Browser/trunk/docs/pod/CONFIGURE_HOWTO.pod"
-class="external text" rel="nofollow">CONFIGURE_HOWTO.pod</a>. To run
+To further configure GBrowse, see <a href="http://gmod.svn.sourceforge.net/viewvc/gmod/Generic-Genome-Browser/trunk/docs/pod/CONFIGURE_HOWTO.pod" class="external text" rel="nofollow">CONFIGURE_HOWTO.pod</a>. To run
 GBrowse on top of Oracle and [PostgreSQL](/wiki/PostgreSQL)
-databases see <a
-href="http://gmod.svn.sourceforge.net/viewvc/gmod/Generic-Genome-Browser/trunk/docs/pod/ORACLE_AND_POSTGRESQL.pod"
-class="external text" rel="nofollow">ORACLE_AND_POSTGRESQL.pod</a>. To
-run on top of a [BioSQL](/wiki/BioSQL) database, see <a
-href="http://gmod.svn.sourceforge.net/viewvc/gmod/Generic-Genome-Browser/trunk/docs/pod/BIOSQL_ADAPTER_HOWTO.pod"
-class="external text" rel="nofollow">BIOSQL_ADAPTER_HOWTO.pod</a>. *Note
+databases see <a href="http://gmod.svn.sourceforge.net/viewvc/gmod/Generic-Genome-Browser/trunk/docs/pod/ORACLE_AND_POSTGRESQL.pod" class="external text" rel="nofollow">ORACLE_AND_POSTGRESQL.pod</a>. To
+run on top of a [BioSQL](/wiki/BioSQL) database, see <a href="http://gmod.svn.sourceforge.net/viewvc/gmod/Generic-Genome-Browser/trunk/docs/pod/BIOSQL_ADAPTER_HOWTO.pod" class="external text" rel="nofollow">BIOSQL_ADAPTER_HOWTO.pod</a>. *Note
 that these are in Perl "POD" format. To get rid of the formatting
 instructions, save to disk and run "perldoc CONFIGURE_HOWTO.pod"*
 
@@ -372,9 +350,7 @@ C subroutine for nucleotide alignments. This will vastly improve the
 performance of the gbrowse_details script when displaying alignments. To
 use this feature, you will need a C compiler.
 
-You can always manually move the files around after install. See <a
-href="http://gmod.svn.sourceforge.net/viewvc/gmod/Generic-Genome-Browser/trunk/docs/pod/CONFIGURE_HOWTO.pod"
-class="external text" rel="nofollow">CONFIGURE_HOWTO.pod</a> for
+You can always manually move the files around after install. See <a href="http://gmod.svn.sourceforge.net/viewvc/gmod/Generic-Genome-Browser/trunk/docs/pod/CONFIGURE_HOWTO.pod" class="external text" rel="nofollow">CONFIGURE_HOWTO.pod</a> for
 details.
 
 When installing the static files, the install script also creates an
@@ -414,7 +390,6 @@ so that Apache will listen for connections to the unprivileged port 8000
 rather than the usual port 80. If you also see a "Port 80" directive,
 change it to read "Port 8000." You'll now be able to talk to Apache
 using URLs like
-<a href="http://your.host.edu:8000/" class="external free"
 
 You may not need to install Apache from scratch if your Unix
 distribution already has Apache installed. What you will do is to create
@@ -475,155 +450,7 @@ Otherwise, it will print an error message. More error messages may be
 found in ~/apache/logs/error_log. To confirm that Apache is running from
 your home directory, create a file named index.html and copy it into
 ~/apache/htdocs. You should then be able to open a browser, connect to
-<a href="http://localhost:8000/" class="external free"
-
-that you just created.
-
-Now you can build and install gbrowse with the following incantation:
-
-  % cd Generic-Genome-Browser-X.XX
-  % perl Makefile.PL APACHE=~/apache LIB=~/lib BIN=~/bin NONROOT=1
-  % make
-  % make install
-
-When you are prompted to load gbrowse using
-<a href="http://localhost/gbrowse" class="external free"
-
-<a href="http://localhost:8000/gbrowse" class="external free"
-
-# Try the Browser Out
-
-The installation procedure will create a small in-memory database of
-yeast chromosome 1 and 2 for you to play with. To try the browser out,
-use your favorite browser to open:
-
- http://localhost/cgi-bin/gbrowse
-
-Try searching for "chrI" (the name of the first chromosome of yeast), or
-a gene such as NUT21 or TEL01L. Then try searching for "membrane
-trafficking."
-
-For your interest, the feature and DNA files for this database is
-located in the web server's document root at
-HTDOCS/GBROWSE_ROOT/databases/yeast_chr1+2. The configuration file is in
-the web server's configuration directory under
-CONF/gbrowse.conf/yeast.conf.
-
-More configuration information and a short tutorial are located at:
-
- http://localhost/gbrowse
-
-# Populating the Database (MySQL)
-
-This step takes you through populating the database with the full yeast
-genome. You can skip this step if you use the in-memory database for
-small projects.
-
-## Synopsis
-
- mysql -uroot -ppassword -e 'create database yeast'
-
- mysql -uroot -ppassword -e 'grant all privileges on yeast.* to me@localhost'
- mysql -uroot -ppassword -e 'grant file on *.* to me@localhost'
- mysql -uroot -ppassword -e 'grant select on yeast.* to nobody@localhost'
-
- bp_bulk_load_gff.pl -d yeast sample_data/yeast_data.gff
-
-## Details
-
-*Note: This section refers to the user account under which Apache runs
-as "nobody" because that is the most common case. However, many systems
-use a different user account. Mac OSX uses "www", Fedora Core uses
-"apache" and Ubuntu uses "www-data." In the instructions that follow,
-replace 'nobody' with the appropriate Apache account name.*
-
-You will need an installation of [MySQL](/wiki/MySQL) for this
-section. Using the mysql command line, create a database (called "yeast"
-in the synopsis above), and ensure that you have update and file
-privileges on it. The example above assumes that you have a username of
-"me" and that you will allow updates from the local machine only. It
-also gives all privileges to "me". You may be comfortable with a more
-restricted set of privileges, but be sure to provide at least SELECT,
-UPDATE and INSERT privileges. You will need to provide the
-administrator's name and correct password for these commands to succeed.
-
-In addition, grant the "nobody" user the SELECT privilege. The web
-server usually runs as nobody, and must be able to make queries on the
-database. Modify this as needed if the web server runs under a different
-account.
-
-The next step is to load the database with data. This is accomplished by
-loading the database from a tab-delimited file containing the genomic
-annotations in [GFF](/wiki/GFF) format. The [BioPerl](/wiki/BioPerl)
-distribution comes with three tools for loading Bio::DB::GFF databases:
-
-bp_load_gff.pl
-This will incrementally load a database, optionally initializing it if
-it does not already exist. This script will work correctly even if the
-[MySQL](/wiki/MySQL) server is located on another host.
-bp_bulk_load_gff.pl
-This Perl script will initialize a new Bio::DB::GFF database with a
-fresh schema, deleting anything that was there before. It will then load
-the file. Only suitable for use the very first time you create a
-database, or when you want to start from scratch! The bulk loader is as
-much as 10x faster than bp_load_gff.pl, but does not work in the
-situation in which the MySQL database is running on a remote host.
-bp_fast_load_gff.pl
-This will incrementally load a database. On UNIX systems, it will
-activate a fast loader that makes the speed almost the same as the bulk
-loader. Be careful, though, because this software relies on features
-that are unevenly implemented across platforms. For example, it does not
-work correctly on Mac OSX.
-
-You will find these scripts in the BioPerl distribution, in the
-subdirectory `scripts/Bio-DB-GFF`. If you requested that BioPerl scripts
-be installed during installation, they will also be found in your
-command path.
-
-For testing purposes, this distribution includes a [GFF](/wiki/GFF) file
-with yeast genome annotations. The file can be found in the `test_data`
-subdirectory. If the load is successful, you should see a message
-indicating that 13298 features were successfully loaded.
-
-Provided that the yeast load was successful, you may now run
-`make test`. This invokes a small test script that tests that the
-database is accessible by the "nobody" user and that the basic feature
-retrieval functions are working.
-
-You may also wish to load the yeast DNA, so that you can test the
-three-frame translation and GC content features of the browser. Because
-of its size, the file containing the complete yeast genome is
-distributed separately and can be downloaded from:
-
-<a
-href="http://prdownloads.sourceforge.net/gmod/yeast.fasta.gz?download"
-
-Load the file with this command:
-
- bp_load_gff.pl -d yeast -fasta yeast.fasta.gz
-
-You should now be able to browse the yeast genome. Type the following
-URL into your favorite browser:
-
-<a href="http://name.of.your.host/cgi-bin/gbrowse/yeast"
-
-This will display the genome browser instructions and a search field.
-Type in "III" to start searching chromosome III, or search for "glucose"
-to find a bunch of genes that are involved in glucose metabolism.
-
-*IF YOU GET AN ERROR* examine the Apache server error log (depending on
-how Apache was installed, it may be located in
-`/usr/local/apache/logs/`, `/var/log/httpd/`, `/var/log/apache`, or
-elsewhere). Usually there will be an informative error message in the
-error log. The most common problem is [MySQL](/wiki/MySQL) password or
-permissions problems.
-
-### GFF3 Loading
-
-An increasing number of model organism databases are distributing genome
-annotation in [GFF3](/wiki/GFF3) format. An example of this format can
-be found at <a href="/wiki/ftp://genome-ftp.stanford.edu/pub/yeast/chromosomal_feature/saccharomyces_verevisiae.gff"
-class="external text" rel="nofollow">SGD</a>. Although these files will
+<a href="http://localhost:8000/" class="external free" that you just created. Now you can build and install gbrowse with the following incantation: % cd Generic-Genome-Browser-X.XX % perl Makefile.PL APACHE=~/apache LIB=~/lib BIN=~/bin NONROOT=1 % make % make install When you are prompted to load gbrowse using <a href="http://localhost/gbrowse" class="external free" <a href="http://localhost:8000/gbrowse" class="external free" # Try the Browser Out The installation procedure will create a small in-memory database of yeast chromosome 1 and 2 for you to play with. To try the browser out, use your favorite browser to open: http://localhost/cgi-bin/gbrowse Try searching for "chrI" (the name of the first chromosome of yeast), or a gene such as NUT21 or TEL01L. Then try searching for "membrane trafficking." For your interest, the feature and DNA files for this database is located in the web server's document root at HTDOCS/GBROWSE_ROOT/databases/yeast_chr1+2. The configuration file is in the web server's configuration directory under CONF/gbrowse.conf/yeast.conf. More configuration information and a short tutorial are located at: http://localhost/gbrowse # Populating the Database (MySQL) This step takes you through populating the database with the full yeast genome. You can skip this step if you use the in-memory database for small projects. ## Synopsis mysql -uroot -ppassword -e 'create database yeast' mysql -uroot -ppassword -e 'grant all privileges on yeast.* to me@localhost' mysql -uroot -ppassword -e 'grant file on *.* to me@localhost' mysql -uroot -ppassword -e 'grant select on yeast.* to nobody@localhost' bp_bulk_load_gff.pl -d yeast sample_data/yeast_data.gff ## Details *Note: This section refers to the user account under which Apache runs as "nobody" because that is the most common case. However, many systems use a different user account. Mac OSX uses "www", Fedora Core uses "apache" and Ubuntu uses "www-data." In the instructions that follow, replace 'nobody' with the appropriate Apache account name.* You will need an installation of [MySQL](/wiki/MySQL) for this section. Using the mysql command line, create a database (called "yeast" in the synopsis above), and ensure that you have update and file privileges on it. The example above assumes that you have a username of "me" and that you will allow updates from the local machine only. It also gives all privileges to "me". You may be comfortable with a more restricted set of privileges, but be sure to provide at least SELECT, UPDATE and INSERT privileges. You will need to provide the administrator's name and correct password for these commands to succeed. In addition, grant the "nobody" user the SELECT privilege. The web server usually runs as nobody, and must be able to make queries on the database. Modify this as needed if the web server runs under a different account. The next step is to load the database with data. This is accomplished by loading the database from a tab-delimited file containing the genomic annotations in [GFF](/wiki/GFF) format. The [BioPerl](/wiki/BioPerl) distribution comes with three tools for loading Bio::DB::GFF databases: bp_load_gff.pl This will incrementally load a database, optionally initializing it if it does not already exist. This script will work correctly even if the [MySQL](/wiki/MySQL) server is located on another host. bp_bulk_load_gff.pl This Perl script will initialize a new Bio::DB::GFF database with a fresh schema, deleting anything that was there before. It will then load the file. Only suitable for use the very first time you create a database, or when you want to start from scratch! The bulk loader is as much as 10x faster than bp_load_gff.pl, but does not work in the situation in which the MySQL database is running on a remote host. bp_fast_load_gff.pl This will incrementally load a database. On UNIX systems, it will activate a fast loader that makes the speed almost the same as the bulk loader. Be careful, though, because this software relies on features that are unevenly implemented across platforms. For example, it does not work correctly on Mac OSX. You will find these scripts in the BioPerl distribution, in the subdirectory `scripts/Bio-DB-GFF`. If you requested that BioPerl scripts be installed during installation, they will also be found in your command path. For testing purposes, this distribution includes a [GFF](/wiki/GFF) file with yeast genome annotations. The file can be found in the `test_data` subdirectory. If the load is successful, you should see a message indicating that 13298 features were successfully loaded. Provided that the yeast load was successful, you may now run `make test`. This invokes a small test script that tests that the database is accessible by the "nobody" user and that the basic feature retrieval functions are working. You may also wish to load the yeast DNA, so that you can test the three-frame translation and GC content features of the browser. Because of its size, the file containing the complete yeast genome is distributed separately and can be downloaded from: <a href="http://prdownloads.sourceforge.net/gmod/yeast.fasta.gz?download" Load the file with this command: bp_load_gff.pl -d yeast -fasta yeast.fasta.gz You should now be able to browse the yeast genome. Type the following URL into your favorite browser: <a href="http://name.of.your.host/cgi-bin/gbrowse/yeast" This will display the genome browser instructions and a search field. Type in "III" to start searching chromosome III, or search for "glucose" to find a bunch of genes that are involved in glucose metabolism. *IF YOU GET AN ERROR* examine the Apache server error log (depending on how Apache was installed, it may be located in `/usr/local/apache/logs/`, `/var/log/httpd/`, `/var/log/apache`, or elsewhere). Usually there will be an informative error message in the error log. The most common problem is [MySQL](/wiki/MySQL) password or permissions problems. ### GFF3 Loading An increasing number of model organism databases are distributing genome annotation in [GFF3](/wiki/GFF3) format. An example of this format can be found at <a href="/wiki/ftp://genome-ftp.stanford.edu/pub/yeast/chromosomal_feature/saccharomyces_verevisiae.gff" class="external text" rel="nofollow">SGD</a>. Although these files will
 load into the standard Bio::DB::GFF database, some of the features of
 [GFF3](/wiki/GFF3), such as the ability to represent multiple
 alternative splice forms as a single gene, will be lost. We suggest
@@ -639,8 +466,7 @@ sites) and save it as `genome.gff3`.
  mysql -uroot -p password -e 'grant select on genomegff3.* to nobody@localhost'
  bp_seqfeature_load.pl -d genomegff3 -f -c genome.gff3
 
-Create a <a href="/wiki/GBrowse_Configuration_HOWTO" class="mw-redirect"
-title="GBrowse Configuration HOWTO">GBrowse config</a> file by copying
+Create a <a href="/wiki/GBrowse_Configuration_HOWTO" class="mw-redirect" title="GBrowse Configuration HOWTO">GBrowse config</a> file by copying
 one of the existing examples, and modify the top lines to read like the
 following:
 
@@ -659,58 +485,7 @@ Go to the individual model organism database's web sites to find the
 few notable sites are:
 
 WormBase (C. elegans and related nematodes)
-<a href="/wiki/ftp://ftp.wormbase.org/pub/wormbase/species/c_elegans/gff/c_elegans.current.annotations.gff2.gz"
-
-SGD (S. cerevisiae)
-<a href="/wiki/ftp://genome-ftp.stanford.edu/pub/yeast/chromosomal_feature/"
-
-FlyBase (D. melanogaster)
-<a href="/wiki/ftp://ftp.flybase.net/genomes/Drosophila_melanogaster/current/gff/"
-
-*Other MODs - please feel free to add your download URLs here*
-
-In addition, the `bin/` subdirectory of the GBrowse distribution
-contains a series of scripts to convert annotation files in various
-formats into GFF3 (or [GFF2](/wiki/GFF2)) format. For example, the
-`ucsc_genes2gff.pl` script will convert gene models in Table Browser
-format files from
-<a href="http://www.genome.ucsc.edu" class="external free"
-
-format. `load_genbank.pl` will download and load sequence annotation
-files in GenBank format from NCBI. The sample configuration file
-`08.genbank.conf` (located in `contrib/conf_files`) is appropriate for
-data loaded with `load_genbank.pl`.
-
-# Loading DNA
-
-To display the DNA sequence and to run sequence-dependent glyphs such as
-the three-frame translation, you will need to load the DNA as well as
-the annotations. The DNA must be formatted as a series of one or more
-FASTA-format files in which each entry in the file corresponds to a
-top-level sequence such as a chromosome pseudomolecule. You can then run
-the bp_load_gff.pl or bp_bulk_load_gff.pl script using the -fasta
-argument. For example, if the yeast genome is contained in a FASTA file
-named yeast.fa, you would run the command:
-
- bp_bulk_load_gff.pl -d yeast -fasta yeast.fa sample/yeast_data.gff
-
-Alternatively, you may put several FASTA files into a directory, and
-provide the directory name as the argument to -fasta. (The yeast DNA is
-too large to be included in this distribution, but you can get a copy of
-it from
-<a href="/wiki/ftp://genome-ftp.stanford.edu/pub/yeast/" class="external free"
-
-Run `bp_bulk_load_gff.pl -h` to see usage instructions.
-
-[GFF3](/wiki/GFF3) allow you to include FASTA sequence at the bottom of
-the file, following the sequence annotations. If you are loading one of
-these GFF files, the DNA will be recognized automatically and loaded by
-any of the loaders.
-
-# Creating your own Genome Database
-
-See the <a href="/wiki/GBrowse_Configuration_HOWTO" class="mw-redirect"
-title="GBrowse Configuration HOWTO">GBrowse Configuration HOWTO</a> for
+<a href="/wiki/ftp://ftp.wormbase.org/pub/wormbase/species/c_elegans/gff/c_elegans.current.annotations.gff2.gz" SGD (S. cerevisiae) <a href="/wiki/ftp://genome-ftp.stanford.edu/pub/yeast/chromosomal_feature/" FlyBase (D. melanogaster) <a href="/wiki/ftp://ftp.flybase.net/genomes/Drosophila_melanogaster/current/gff/" *Other MODs - please feel free to add your download URLs here* In addition, the `bin/` subdirectory of the GBrowse distribution contains a series of scripts to convert annotation files in various formats into GFF3 (or [GFF2](/wiki/GFF2)) format. For example, the `ucsc_genes2gff.pl` script will convert gene models in Table Browser format files from <a href="http://www.genome.ucsc.edu" class="external free" format. `load_genbank.pl` will download and load sequence annotation files in GenBank format from NCBI. The sample configuration file `08.genbank.conf` (located in `contrib/conf_files`) is appropriate for data loaded with `load_genbank.pl`. # Loading DNA To display the DNA sequence and to run sequence-dependent glyphs such as the three-frame translation, you will need to load the DNA as well as the annotations. The DNA must be formatted as a series of one or more FASTA-format files in which each entry in the file corresponds to a top-level sequence such as a chromosome pseudomolecule. You can then run the bp_load_gff.pl or bp_bulk_load_gff.pl script using the -fasta argument. For example, if the yeast genome is contained in a FASTA file named yeast.fa, you would run the command: bp_bulk_load_gff.pl -d yeast -fasta yeast.fa sample/yeast_data.gff Alternatively, you may put several FASTA files into a directory, and provide the directory name as the argument to -fasta. (The yeast DNA is too large to be included in this distribution, but you can get a copy of it from <a href="/wiki/ftp://genome-ftp.stanford.edu/pub/yeast/" class="external free" Run `bp_bulk_load_gff.pl -h` to see usage instructions. [GFF3](/wiki/GFF3) allow you to include FASTA sequence at the bottom of the file, following the sequence annotations. If you are loading one of these GFF files, the DNA will be recognized automatically and loaded by any of the loaders. # Creating your own Genome Database See the <a href="/wiki/GBrowse_Configuration_HOWTO" class="mw-redirect" title="GBrowse Configuration HOWTO">GBrowse Configuration HOWTO</a> for
 information on how to create new databases from scratch, add new browser
 tracks, and how to get the browser to dump the DNA from the region
 currently under display.
@@ -727,8 +502,7 @@ load a gbrowse page:
  objects for rendering.
 
 To improve (1), I recommend that you install the mod_perl module for
-Apache.(<a href="http://perl.apache.org" class="external free"
-
+Apache.(
 Apache::Registry directory and placing gbrowse inside it (rather than in
 the default cgi-bin directory). The overhead for loading Perl and its
 libraries are eliminated, thereby increasing the performance of the
@@ -804,51 +578,7 @@ BLAST hits) on the existing genome features.
 
 If the script is called without CGI arguments, it will generate usage
 instructions. Select
-<a href="http://your.host/cgi-bin/gbrowse_img" class="external free"
-
-internal documentation.
-
-# Plugins
-
-Gbrowse has a plugin architecture which makes it easy for third-party
-developers to expand its functionality. The plugins are Perl .pm files
-located in the directory gbrowse.conf/plugins/. To install plugins,
-simply copy them into this directory. To uninstall, remove them.
-
-If you wish to install your own or third party plugins, it is suggested
-that you create a separate directory outside the gbrowse.conf/ hierarchy
-in which to store them and then to indicate the location of these
-plugins using the plugin_path setting:
-
- plugin_path = /usr/local/gbrowse_plugins
-
-This setting should be somewhere in the \[GENERAL\] section of the
-relevant gbrowse configuration file.
-
-# The Genbank/EMBL Proxy
-
-Sample configuration number 5 ("05.embl.conf") corresponds to a
-pass-through proxy for Genbank. At least in theory, if you enter a
-landmark that isn't recognized, gbrowse will go to EMBL using the
-bioperl BioFetch facility, parse the record, and enter it into the local
-database. This allows you to browse arbitrary Genbank/EMBL/Refseq
-entries.
-
-This functionality is not well supported, nor widely used, but here is a
-recipe for giving it a try:
-
-1. Create a local database named "embl" and initialize it this way:
-2. Set up permissions for this database so that "nobody@localhost" has
- SELECT, INSERT, UPDATE and DELETE privileges
-3. Initialize the database for use with this command:
-  % bp_load_gff.pl -c -d embl
-
-4. If you need to use a proxy to access remote web sites, uncomment the
- -proxy line in the conf file, and adjust the URL of the proxy as
- appropriate.
-5. Go to
- <a href="http://localhost/cgi-bin/gbrowse/embl" class="external free"
- rel="nofollow">http://localhost/cgi-bin/gbrowse/embl</a>. Search for
+<a href="http://your.host/cgi-bin/gbrowse_img" class="external free" internal documentation. # Plugins Gbrowse has a plugin architecture which makes it easy for third-party developers to expand its functionality. The plugins are Perl .pm files located in the directory gbrowse.conf/plugins/. To install plugins, simply copy them into this directory. To uninstall, remove them. If you wish to install your own or third party plugins, it is suggested that you create a separate directory outside the gbrowse.conf/ hierarchy in which to store them and then to indicate the location of these plugins using the plugin_path setting: plugin_path = /usr/local/gbrowse_plugins This setting should be somewhere in the \[GENERAL\] section of the relevant gbrowse configuration file. # The Genbank/EMBL Proxy Sample configuration number 5 ("05.embl.conf") corresponds to a pass-through proxy for Genbank. At least in theory, if you enter a landmark that isn't recognized, gbrowse will go to EMBL using the bioperl BioFetch facility, parse the record, and enter it into the local database. This allows you to browse arbitrary Genbank/EMBL/Refseq entries. This functionality is not well supported, nor widely used, but here is a recipe for giving it a try: 1. Create a local database named "embl" and initialize it this way: 2. Set up permissions for this database so that "nobody@localhost" has SELECT, INSERT, UPDATE and DELETE privileges 3. Initialize the database for use with this command: % bp_load_gff.pl -c -d embl 4. If you need to use a proxy to access remote web sites, uncomment the -proxy line in the conf file, and adjust the URL of the proxy as appropriate. 5. Go to <a href="http://localhost/cgi-bin/gbrowse/embl" class="external free" rel="nofollow">http://localhost/cgi-bin/gbrowse/embl</a>. Search for
  a Genbank or embl accession number, such as CEF58D5
 
 # Removing Out-of-Date Image Files
@@ -872,10 +602,8 @@ install it in root's cron script.
 # Bug Reports and Support Requests
 
 Please report bugs to the
-<a href="http://sourceforge.net/tracker/?group_id=27707&amp;atid=391291"
-class="external text" rel="nofollow">GMOD project bug tracking
+
 system</a>. Email support is available by sending requests for help to
-<a href="mailto:gmod-gbrowse@lists.sourceforge.net"
 
 Have fun!
 

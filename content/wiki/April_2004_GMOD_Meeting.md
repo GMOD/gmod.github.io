@@ -35,34 +35,20 @@ GMOD Meeting April, 2004
 
 ## Presentations
 
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/b8/Cain_040526.ppt" class="internal"
- title="Cain 040526.ppt">Cain_040526.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/9/9b/Crosby_040526.ppt" class="internal"
- title="Crosby 040526.ppt">Crosby_040526.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/bc/Emmert_040526.ppt" class="internal"
- title="Emmert 040526.ppt">Emmert_040526.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/6f/Gelbart_040528.ppt" class="internal"
- title="Gelbart 040528.ppt">Gelbart_040528.ppt</a>, Orthology
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c2/Gilbert_040526.ppt" class="internal"
- title="Gilbert 040526.ppt">Gilbert_040526.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/cb/Harris_040527.ppt" class="internal"
- title="Harris 040527.ppt">Harris_040527.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0b/Kasprzyk_040526.ppt" class="internal"
- title="Kasprzyk 040526.ppt">Kasprzyk_040526.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0e/Kenny_040526.ppt" class="internal"
- title="Kenny 040526.ppt">Kenny_040526.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/ce/Kodira_040526.ppt" class="internal"
- title="Kodira 040526.ppt">Kodira_040526.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/d1/Matthews_040526.ppt" class="internal"
- title="Matthews 040526.ppt">Matthews_040526.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a5/Sabo_040526.ppt" class="internal"
- title="Sabo 040526.ppt">Sabo_040526.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/31/Schlueter_040526.ppt" class="internal"
- title="Schlueter 040526.ppt">Schlueter_040526.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0f/Terry_040526.ppt" class="internal"
- title="Terry 040526.ppt">Terry_040526.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/45/Worley_040526.ppt" class="internal"
- title="Worley 040526.ppt">Worley_040526.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/b8/Cain_040526.ppt" class="internal" title="Cain 040526.ppt">Cain_040526.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/9/9b/Crosby_040526.ppt" class="internal" title="Crosby 040526.ppt">Crosby_040526.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/bc/Emmert_040526.ppt" class="internal" title="Emmert 040526.ppt">Emmert_040526.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/6f/Gelbart_040528.ppt" class="internal" title="Gelbart 040528.ppt">Gelbart_040528.ppt</a>, Orthology
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c2/Gilbert_040526.ppt" class="internal" title="Gilbert 040526.ppt">Gilbert_040526.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/cb/Harris_040527.ppt" class="internal" title="Harris 040527.ppt">Harris_040527.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0b/Kasprzyk_040526.ppt" class="internal" title="Kasprzyk 040526.ppt">Kasprzyk_040526.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0e/Kenny_040526.ppt" class="internal" title="Kenny 040526.ppt">Kenny_040526.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/ce/Kodira_040526.ppt" class="internal" title="Kodira 040526.ppt">Kodira_040526.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/d1/Matthews_040526.ppt" class="internal" title="Matthews 040526.ppt">Matthews_040526.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a5/Sabo_040526.ppt" class="internal" title="Sabo 040526.ppt">Sabo_040526.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/31/Schlueter_040526.ppt" class="internal" title="Schlueter 040526.ppt">Schlueter_040526.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0f/Terry_040526.ppt" class="internal" title="Terry 040526.ppt">Terry_040526.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/45/Worley_040526.ppt" class="internal" title="Worley 040526.ppt">Worley_040526.ppt</a>
 
 ## Agenda
 
@@ -75,36 +61,26 @@ Mount Vernon Room
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td width="15%">9:00am</td>
 <td width="85%">Introductions<br />
 Scott Cain (CSHL)</td>
-</tr>
+
 <tr class="even">
 <td>9:20</td>
 <td><br />
 Don Gilbert (FlyBase, Indiana University)</td>
-</tr>
-<tr class="odd">
-<td>10:30</td>
-<td>Break</td>
-</tr>
+
 <tr class="even">
 <td>10:45</td>
 <td><br />
 Frank Smutniak (FlyBase, Harvard University)</td>
-</tr>
+
 <tr class="odd">
 <td>11:20</td>
 <td><br />
 Stan Letovsky (FlyBase, Harvard University)</td>
-</tr>
-<tr class="even">
-<td>11:45</td>
-<td>Lunch (on your own-many good restaurants-check with a local)</td>
-</tr>
-</tbody>
+
 </table>
 
 ### April 26, Afternoon: Developer section
@@ -116,46 +92,36 @@ Mount Vernon Room
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td width="15%">1:30</td>
 <td width="85%"><br />
 Arek Kasprzyk (EBI)</td>
-</tr>
+
 <tr class="even">
 <td>2:00</td>
 <td>GMOD/Turnkey web demo<br />
 Brian O'Conner (UCLA)</td>
-</tr>
-<tr class="odd">
-<td>2:30</td>
-<td>Break</td>
-</tr>
+
 <tr class="even">
 <td>3:00</td>
 <td><br />
 Eimear Kenny (WormBase, CalTech)</td>
-</tr>
+
 <tr class="odd">
 <td>3:30</td>
 <td><br />
 Toshiaki Katayama (Human Genome Center, University of Tokyo, Japan)</td>
-</tr>
-<tr class="even">
-<td>3:45</td>
-<td>Break</td>
-</tr>
+
 <tr class="odd">
 <td>4:00</td>
 <td><br />
 David Emmert (FlyBase, Harvard University)</td>
-</tr>
+
 <tr class="even">
 <td>4:30</td>
 <td><br />
 Scott Cain</td>
-</tr>
-</tbody>
+
 </table>
 
 ### April 26, Afternoon: Curator section
@@ -200,41 +166,31 @@ Terrace Room
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td width="15%">9:00</td>
 <td width="85%">Apollo Demo<br />
 Sima Misra (FlyBase &amp; Berkeley Drosophila Genome Center)</td>
-</tr>
+
 <tr class="even">
 <td>9:40</td>
 <td><br />
 Nomi Harris (FlyBase &amp; Berkeley Drosophila Genome Center)</td>
-</tr>
+
 <tr class="odd">
 <td>10:00</td>
 <td>Hands-on Apollo workshop for curators<br />
 Breakout session for Apollo developers</td>
-</tr>
-<tr class="even">
-<td>12:00</td>
-<td>Lunch</td>
-</tr>
-<tr class="odd">
-<td>1:30</td>
-<td>Q&amp;A session with curators &amp; Apollo developers</td>
-</tr>
+
 <tr class="even">
 <td>2:30</td>
 <td>Hands-on Apollo workshop for curators<br />
 Breakout session for Apollo developers</td>
-</tr>
+
 <tr class="odd">
 <td>4:30</td>
 <td>Q&amp;A session with curators &amp; Apollo developers<br />
 Group discussion</td>
-</tr>
-</tbody>
+
 </table>
 
 ### April 27, Dinner
@@ -245,14 +201,12 @@ Group discussion</td>
 <col style="width: 33%" />
 <col style="width: 33%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td width="15%">6:00</td>
 <td></td>
 <td width="85%"><br />
 Reservation on us, food paid for by you</td>
-</tr>
-</tbody>
+
 </table>
 
 ### April 28, Combined Developer and Curator section
@@ -264,31 +218,21 @@ Mount Vernon Room
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td width="15%">9:00</td>
 <td>Updates from the previous day<br />
 Scott Cain and Sima Misra</td>
-</tr>
-<tr class="even">
-<td>10:00</td>
-<td>Break</td>
-</tr>
+
 <tr class="odd">
 <td>10:15</td>
 <td><br />
 Bill Gelbart (FlyBase, Harvard University)</td>
-</tr>
-<tr class="even">
-<td>11:15</td>
-<td>Break</td>
-</tr>
+
 <tr class="odd">
 <td>11:30</td>
 <td>Closing remarks, planning for the next meeting<br />
 Scott Cain</td>
-</tr>
-</tbody>
+
 </table>
 
 ## Progress reports

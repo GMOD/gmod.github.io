@@ -109,58 +109,12 @@ Although there are engineering details for implementing this for any
 project, this isn't likely to be a large effort. We were able to use
 simple web-page scraping software to convert existing MOD gene reports
 into a common format (see
-<a href="http://eugenes.org/gmod/gene-report-examples/"
-
-User-interface and web page design aspects can be tuned to each MOD's
-desires. The main thrust is of a common gene page is having common data
-labelled in a similar way. Agreement on an XML notation should follow in
-a straightforward way from common data fields. I (dgg) will be happy to
-work on this with any group of MODs who agree to deploy a common gene
-report. Prior software and example UGP-XML cases can be adapted to help
-with this.
-
-## Notes from the July 2008 GMOD Meeting
-
-See the [Common Gene
-Page](/wiki/July_2008_GMOD_Meeting#Common_Gene_Page)
-section of the [July 2008 GMOD
-Meeting](/wiki/July_2008_GMOD_Meeting) notes. This
-discussion resulted in implementation of the
-[Bio::GMOD::GenericGenePage](/wiki/Bio_GMOD_GenericGenePage)
-Perl abstract class.
-
-# Example uses
-
-## Early documents and samples
-
-See this folder for some discussion, documents and examples for MOD gene
-pages from 2004: <a href="http://eugenes.org/gmod/gene-report-examples/"
-
-## More discussion and samples
-
-See this blog entry on a 2005 meeting discussion,
-<a href="http://blog.gmod.org/common_gene_pages" class="external free"
-
-## Daphnia genome database use case
-
-There is an implementation of how this can be used at
-<a href="http://wfleabase.org/" class="external text"
-
-XML, with a style sheet to display. For example, see this gene page,
-<a href="http://wfleabase.org/lucegene/lookup?id=NCBI_GNO_292134"
-
-(view the page source to see structured gene page XML). Or see these
-screen shots
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e3/Daphnia-genepage.png" class="internal"
-title="Daphnia-genepage.png">daphnia gene page</a> and
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/9/96/Daphnia-genepage-xml.png"
-class="internal" title="Daphnia-genepage-xml.png">gene page xml</a>.
+<a href="http://eugenes.org/gmod/gene-report-examples/" User-interface and web page design aspects can be tuned to each MOD's desires. The main thrust is of a common gene page is having common data labelled in a similar way. Agreement on an XML notation should follow in a straightforward way from common data fields. I (dgg) will be happy to work on this with any group of MODs who agree to deploy a common gene report. Prior software and example UGP-XML cases can be adapted to help with this. ## Notes from the July 2008 GMOD Meeting See the [Common Gene Page](/wiki/July_2008_GMOD_Meeting#Common_Gene_Page) section of the [July 2008 GMOD Meeting](/wiki/July_2008_GMOD_Meeting) notes. This discussion resulted in implementation of the [Bio::GMOD::GenericGenePage](/wiki/Bio_GMOD_GenericGenePage) Perl abstract class. # Example uses ## Early documents and samples See this folder for some discussion, documents and examples for MOD gene pages from 2004: <a href="http://eugenes.org/gmod/gene-report-examples/" ## More discussion and samples See this blog entry on a 2005 meeting discussion, <a href="http://blog.gmod.org/common_gene_pages" class="external free" ## Daphnia genome database use case There is an implementation of how this can be used at XML, with a style sheet to display. For example, see this gene page, <a href="http://wfleabase.org/lucegene/lookup?id=NCBI_GNO_292134" (view the page source to see structured gene page XML). Or see these screen shots <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e3/Daphnia-genepage.png" class="internal" title="Daphnia-genepage.png">daphnia gene page</a> and
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/9/96/Daphnia-genepage-xml.png" class="internal" title="Daphnia-genepage-xml.png">gene page xml</a>.
 
 There is a simple perl tool to turn annotated [GFF](/wiki/GFF) data into
 this gene page XML, suitable for search and display, in
-<a href="http://gmod.svn.sourceforge.net/viewvc/gmod/genepages"
-class="external text" rel="nofollow">GMOD genepages in SVN</a> or
-<a href="http://eugenes.org/gmod/gene-report-examples/"
+<a href="http://gmod.svn.sourceforge.net/viewvc/gmod/genepages" class="external text" rel="nofollow">GMOD genepages in SVN</a> or
 
 `bin/gff2ugpxml.pl`.
 
@@ -171,7 +125,6 @@ Search and display is then provided by the GMOD
 ## Pea aphid genome annotation case
 
 A new Pea aphid genome annotation at
-<a href="http://insects.eugenes.org/aphid/" class="external free"
 
 to computed gene models, putative functions and database accession
 matches.

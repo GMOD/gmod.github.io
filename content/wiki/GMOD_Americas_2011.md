@@ -23,8 +23,6 @@ alt="GMOD Americas 2011, Community and Satellite Meetings, GMOD Course, March 5-
  Also](#See_Also)
 
 ***GMOD Americas 2011*** was an 8 day event held at the
-<a href="http://www.nescent.org/" class="external text"
-
 in Durham, North Carolina. The week long event included:
 
 <table>
@@ -32,7 +30,6 @@ in Durham, North Carolina. The week long event included:
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td data-valign="top">
 
@@ -41,23 +38,16 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/5/51/GMODAmericas2011Reception.jpg/450px-GMODAmericas2011Reception.jpg 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/5/51/GMODAmericas2011Reception.jpg/600px-GMODAmericas2011Reception.jpg 2x"
 width="300" height="121" alt="GMODAmericas2011Reception.jpg" />
 
-</td>
 <td><ul>
-<li><a href="/wiki/March_2011_GMOD_Meeting"
-title="March 2011 GMOD Meeting">March 2011 GMOD Meeting</a>
+<li><a href="/wiki/March_2011_GMOD_Meeting" title="March 2011 GMOD Meeting">March 2011 GMOD Meeting</a>
 <ul>
-<li>For the first time, there will also be a <em><strong><a href="/wiki/March_2011_GMOD_Meeting#Friday:_Introduction_to_GMOD"
-title="March 2011 GMOD Meeting">Introduction to GMOD</a></strong></em>
+<li>For the first time, there will also be a <em><strong><a href="/wiki/March_2011_GMOD_Meeting#Friday:_Introduction_to_GMOD" title="March 2011 GMOD Meeting">Introduction to GMOD</a></strong></em>
 session for GMOD newcomers the night before the meeting.</li>
 </ul></li>
-<li><a href="/wiki/Satellite_Meetings_-_GMOD_Americas_2011"
-title="Satellite Meetings - GMOD Americas 2011">Satellite
-Meetings</a></li>
-<li><a href="/wiki/2011_GMOD_Spring_Training"
-title="2011 GMOD Spring Training">2011 GMOD Spring Training</a></li>
+<li><a href="/wiki/Satellite_Meetings_-_GMOD_Americas_2011" title="Satellite Meetings - GMOD Americas 2011">Satellite Meetings</a></li>
+<li><a href="/wiki/2011_GMOD_Spring_Training" title="2011 GMOD Spring Training">2011 GMOD Spring Training</a></li>
 </ul></td>
-</tr>
-</tbody>
+
 </table>
 
 # About GMOD
@@ -135,91 +125,61 @@ S<br />
 <th width="12%" style="background-color: #99ccff">Date</th>
 <th width="15%" style="background-color: #99ccff">Time</th>
 <th colspan="2" width="68%" style="background-color: #99ccff">Event</th>
-</tr>
+
 </thead>
-<tbody>
-<tr class="odd">
-<td colspan="4"></td>
-<td></td>
-</tr>
 <tr class="even">
 <td style="background-color: #bbffff">Friday<br />
 March 4</td>
 <td style="background-color: #ccffff">7pm-9pm</td>
 <td colspan="2"
-style="text-align: center; background-color: #ddffff;"><strong><a href="/wiki/March_2011_GMOD_Meeting#Introduction_to_GMOD"
-title="March 2011 GMOD Meeting">Introduction to GMOD</a></strong><br />
+style="text-align: center; background-color: #ddffff;"><strong><a href="/wiki/March_2011_GMOD_Meeting#Introduction_to_GMOD" title="March 2011 GMOD Meeting">Introduction to GMOD</a></strong><br />
 An overview of the GMOD project for GMOD newcomers, the night before the
 meeting starts. If you are new to GMOD this will give you the background
 you need to get the most out of the Community Meeting.</td>
 <td></td>
-</tr>
-<tr class="odd">
-<td colspan="4"></td>
-<td></td>
-</tr>
+
 <tr class="even">
 <td style="background-color: #bbffff">Saturday<br />
 March 5</td>
 <td style="background-color: #ccffff">9am-5pm</td>
 <td colspan="2" rowspan="2"
-style="text-align: center; background-color: #ddffff;"><strong><a href="/wiki/March_2011_GMOD_Meeting" title="March 2011 GMOD Meeting">GMOD
-Community Meeting</a></strong><br />
-Talks and discussions on <a href="/wiki/GMOD_Components"
-title="GMOD Components">GMOD Components</a>, project direction and
+style="text-align: center; background-color: #ddffff;"><strong><a href="/wiki/March_2011_GMOD_Meeting" title="March 2011 GMOD Meeting">GMOD Community Meeting</a></strong><br />
+Talks and discussions on <a href="/wiki/GMOD_Components" title="GMOD Components">GMOD Components</a>, project direction and
 planning, best practices, recent developments, extensions, ...</td>
 <td></td>
-</tr>
+
 <tr class="odd">
 <td style="background-color: #bbffff">Sunday<br />
 March 6</td>
 <td style="background-color: #ccffff">9am-5pm</td>
 <td></td>
-</tr>
-<tr class="even">
-<td colspan="4"></td>
-<td></td>
-</tr>
+
 <tr class="odd">
 <td style="background-color: #bbffcc">Monday<br />
 March 7</td>
 <td style="background-color: #ccffdd">8:30am-5pm</td>
-<td style="text-align: center; background-color: #ddffdd;"><strong><a href="/wiki/Satellite_Meetings_-_GMOD_Americas_2011"
-title="Satellite Meetings - GMOD Americas 2011">Satellite
-Meetings</a></strong><br />
+<td style="text-align: center; background-color: #ddffdd;"><strong><a href="/wiki/Satellite_Meetings_-_GMOD_Americas_2011" title="Satellite Meetings - GMOD Americas 2011">Satellite Meetings</a></strong><br />
 GMOD special interest groups and birds-of-a-feather meetings where GMOD
 community members can discuss topics of common interest.</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="even">
-<td colspan="4"></td>
-<td></td>
-</tr>
+
 <tr class="odd">
 <td style="background-color: #ffffaa">Tuesday<br />
 March 8</td>
 <td style="background-color: #ffffbb">8:30am-5:30pm<br />
 7pm-9pm</td>
 <td rowspan="5"
-style="text-align: center; background-color: #ffffcc;"><strong><a href="/wiki/2011_GMOD_Spring_Training" title="2011 GMOD Spring Training">2011
-GMOD Spring Training</a></strong>
+style="text-align: center; background-color: #ffffcc;"><strong><a href="/wiki/2011_GMOD_Spring_Training" title="2011 GMOD Spring Training">2011 GMOD Spring Training</a></strong>
 
 A week long hands-on course on GMOD Component installation,
 configuration, and usage. The course will cover these components in
 detail:
-<p><strong><a href="/wiki/Apollo" title="Apollo">Apollo</a> • <a href="/wiki/MAKER" title="MAKER">MAKER</a> • <a href="/wiki/GBrowse"
-title="GBrowse">GBrowse</a> • <a href="/wiki/Chado" class="mw-redirect"
-title="Chado">Chado</a> • <a href="/wiki/InterMine"
-title="InterMine">InterMine</a> • <a href="/wiki/JBrowse"
-title="JBrowse">JBrowse</a> • <a href="/wiki/GBrowse_syn"
-title="GBrowse syn">GBrowse_syn</a> • <a href="/wiki/Tripal"
-title="Tripal">Tripal</a> • <a href="/wiki/Galaxy"
-title="Galaxy">Galaxy</a></strong></p>
-</td>
+<p><strong><a href="/wiki/Apollo" title="Apollo">Apollo</a> • <a href="/wiki/MAKER" title="MAKER">MAKER</a> • <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a> • <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> • <a href="/wiki/InterMine" title="InterMine">InterMine</a> • <a href="/wiki/JBrowse" title="JBrowse">JBrowse</a> • <a href="/wiki/GBrowse_syn" title="GBrowse syn">GBrowse_syn</a> • <a href="/wiki/Tripal" title="Tripal">Tripal</a> • <a href="/wiki/Galaxy" title="Galaxy">Galaxy</a></strong></p>
+
 <td></td>
 <td></td>
-</tr>
+
 <tr class="even">
 <td style="background-color: #ffffaa">Wednesday<br />
 March 9</td>
@@ -227,7 +187,7 @@ March 9</td>
 7pm-9pm</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="odd">
 <td style="background-color: #ffffaa">Thursday<br />
 March 10</td>
@@ -235,7 +195,7 @@ March 10</td>
 7pm-9pm</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="even">
 <td style="background-color: #ffffaa">Friday<br />
 March 11</td>
@@ -243,7 +203,7 @@ March 11</td>
 7pm-9pm</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="odd">
 <td style="background-color: #ffffaa">Saturday<br />
 March 12</td>
@@ -251,53 +211,32 @@ March 12</td>
 7pm-9pm</td>
 <td></td>
 <td></td>
-</tr>
-</tbody>
+
 </table>
 
 # Logistics
 
 GMOD Americas 2011 was held at
-<a href="http://www.nescent.org/" class="external text"
-
 ## Lodging
 
 We recommend staying at
-<a href="http://duketower.com" class="external text" rel="nofollow">Duke
-Tower</a>, a hotel within walking distance of NESCent (~25 minutes). If
+<a href="http://duketower.com" class="external text" rel="nofollow">Duke Tower</a>, a hotel within walking distance of NESCent (~25 minutes). If
 you book by **Friday February 18**, we have reserved several rooms at
 the reduced rate of \$75/night + tax (about \$85/night total). Mention
 the code **"NESCent GMOD"** when you book the room.
 
 Duke Tower is also within walking distance of
-<a href="http://www.historicbrightleaf.com/" class="external text"
-
 While Duke Tower provides most things, they don't provide shampoo, so
 bring your own.
 
-There are also <a
-href="http://www.hotels.com/search/searchmap.html?viewType=MAP&amp;resolvedLocation=pointLocation%253A2284+W+Main+St%2C+Durham%2C+NC+27705%2C+USA%7C36.0069344%7C-78.9256343%253AGEOCODE%253AHIGH&amp;priceFilterMultiplier=1&amp;destinationName=2024+W+Main+St%2C+Durhm%2C+NC&amp;arrivalDate=03%2F04%2F11&amp;departureDate=03%2F08%2F11&amp;asaReport=SearchResultPage%253A%253ANoSuggest&amp;queryFormState=CLOSED&amp;searchParams.needPossibleResults=true&amp;activeTab=DESTINATION&amp;page=1"
-class="external text" rel="nofollow">several other lodging options</a>
-in the area.
-
-## Transportation
-
-The closest airport is
-<a href="http://www.rdu.com/" class="external text"
-
-minute drive from NESCent. A taxi from the airport to
-<a href="http://duketower.com" class="external text" rel="nofollow">Duke
-Tower</a> is about \$40.
+There are also <a href="http://www.hotels.com/search/searchmap.html?viewType=MAP&amp;resolvedLocation=pointLocation%253A2284+W+Main+St%2C+Durham%2C+NC+27705%2C+USA%7C36.0069344%7C-78.9256343%253AGEOCODE%253AHIGH&amp;priceFilterMultiplier=1&amp;destinationName=2024+W+Main+St%2C+Durhm%2C+NC&amp;arrivalDate=03%2F04%2F11&amp;departureDate=03%2F08%2F11&amp;asaReport=SearchResultPage%253A%253ANoSuggest&amp;queryFormState=CLOSED&amp;searchParams.needPossibleResults=true&amp;activeTab=DESTINATION&amp;page=1" in the area. ## Transportation The closest airport is minute drive from NESCent. A taxi from the airport to <a href="http://duketower.com" class="external text" rel="nofollow">Duke Tower</a> is about \$40.
 
 Duke Tower and NESCent both have free parking.
 
 Getting from Duke Tower to NESCent
 
-Every day a group will walk from <a
-href="http://maps.google.com/?q=807%2BW%2BTrinity%2BAve,%2BDurham,%2BNorth%2BCarolina%2B27701&amp;sll=37.0625,-95.677068&amp;sspn=34.313287,57.65625&amp;hl=en&amp;ie=UTF8&amp;ll=36.006409,-78.90383&amp;spn=0.008558,0.014076&amp;z=16&amp;iwloc=addr&amp;om=1"
-class="external text" rel="nofollow">Duke Tower</a> to
-<a href="http://www.nescent.org/about/directions.php"
-class="external text" rel="nofollow">NESCent</a>. It's about a 25 minute
+Every day a group will walk from <a href="http://maps.google.com/?q=807%2BW%2BTrinity%2BAve,%2BDurham,%2BNorth%2BCarolina%2B27701&amp;sll=37.0625,-95.677068&amp;sspn=34.313287,57.65625&amp;hl=en&amp;ie=UTF8&amp;ll=36.006409,-78.90383&amp;spn=0.008558,0.014076&amp;z=16&amp;iwloc=addr&amp;om=1" class="external text" rel="nofollow">Duke Tower</a> to
+<a href="http://www.nescent.org/about/directions.php" class="external text" rel="nofollow">NESCent</a>. It's about a 25 minute
 walk and it's reasonably pretty. If you want to walk with us, we will
 meet on the north side of Duke Tower, in the parking lot. **We will
 depart at 7:45am sharp each day.** At the end of each day, a group will
@@ -330,9 +269,7 @@ Snacks and drinks will also be provided throughout the two days of the
 meeting. For other meals, NESCent is adjacent to Durham's 9<sup>th</sup>
 Street District, which offers dining options across the budget spectrum.
 If you are staying at Duke Tower, each unit has a full kitchen and there
-is a corner store and a <a
-href="http://www.wholefoodsmarket.com/stores/StoreLocations.php?storeabbr=DRH"
-class="external text" rel="nofollow">Whole Foods</a> nearby.
+is a corner store and a <a href="http://www.wholefoodsmarket.com/stores/StoreLocations.php?storeabbr=DRH" class="external text" rel="nofollow">Whole Foods</a> nearby.
 
 # Sponsors
 
@@ -342,10 +279,7 @@ srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/ima
 width="100" height="93" alt="NESCent" /></a>
 
 **GMOD Americas 2011** is sponsored by the
-<a href="http://www.nescent.org/" class="external text"
-
-NESCent <a href="http://www.nescent.org/science/proposals.php"
-class="external text" rel="nofollow">promotes the synthesis of
+NESCent 
 information, concepts and knowledge</a> to address significant,
 emerging, or novel questions in evolutionary science and its
 applications. NESCent achieves this by supporting research and education
@@ -387,8 +321,7 @@ exploit their data.
 - [2010 GMOD Summer School -
  Americas](/wiki/2010_GMOD_Summer_School_-_Americas) -
  the previous [GMOD School](/wiki/GMOD_Schools).
-- <a href="http://www.nescent.org" class="external text"
- rel="nofollow">NESCent</a> - Meeting sponsor and host.
+-  rel="nofollow">NESCent</a> - Meeting sponsor and host.
 - [October 2011 GMOD
  Meeting](/wiki/October_2011_GMOD_Meeting) - the
  next [GMOD meeting](/wiki/Meetings)

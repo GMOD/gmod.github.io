@@ -193,14 +193,12 @@ data-align="right" width="200px">
 <colgroup>
 <col style="width: 100%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td><span class="small"><strong>Problem/Question</strong></span>:<br />
 &#10;<p>The compositional relationships are a subset of the relationships
 from gene to CDS in SO. How does one decide where to simplify the
 graph?</p></td>
-</tr>
-</tbody>
+
 </table>
 
 The nodes in the graph represent instances of features - the arcs in
@@ -226,13 +224,11 @@ alt="Alt-splicing.png" />
 A dicistronic gene is a gene with a mRNA that codes for two distinct
 non-overlapping CDSs. Dicistronic genes (see for example, the
 \[Drosophila Adh and Adhr genes
-<a href="http://www.flybase.org/reports/FBgn0000056.html"
 
 have totally distinct gene products deriving from the same transcript.
 To confuse matters, the two polypeptides are commonly referred to as
 being derived from two distinct genes (e.g. Adh and Adhr). In a database
-such as \[FlyBase <a href="http://flybase.org/" class="external free"
-
+such as \[FlyBase 
 the database - one for each of the two non-overlapping genes, and one
 for the gene cassette.
 
@@ -316,8 +312,7 @@ genes find all protein coding genes find all tRNA genes find all snRNA
 genes find all snoRNA genes ...etc eek!
 
 **Solution: pre-compute
-<a href="http://en.wikipedia.org/wiki/Transitive_closure"
-class="external text" rel="nofollow"><em>transitive closure</em></a>**
+
 <img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/89/Chado-Go.png" width="625" height="366"
 alt="Chado-Go.png" />
@@ -402,8 +397,6 @@ The **featureloc** table includes the following attributes:
 
 locations have *directional semantics* (like mathematical vectors). this
 is different from the min/max semantics used by e.g.
-<a href="http://bioperl.org" class="external text"
-
 ## Interbase Coordinates
 
 **Chado uses *interbase* coordinates.**
@@ -447,8 +440,6 @@ alt="Bcd-loc.png" />
 Using the principle of minimal storage (do not store anything that does
 not increase the *information content* of the database - i.e. nothing
 redundant), we store only exon and CDS boundary localisations. In the
-<a href="http://www.fruitfly.org/" class="external text"
-
 warehouse instantiation of Chado, we may choose to store locations for
 all features where known - this can vastly simplify some queries, but
 care must be taken to make sure we don't end up with inconsistent data.
@@ -489,8 +480,7 @@ All predictions are handled analagously to standard central dogma cases.
 Compute results have scores, and are attached to tuples in the analysis
 table - this is what distinguishes them from "annotations".
 
-<a href="http://www.bioperl.org/wiki/Genscan" class="extiw"
-title="bp:Genscan">Genscan</a> predicts CDSs and CDS exons (not genes in
+<a href="http://www.bioperl.org/wiki/Genscan" class="extiw" title="bp:Genscan">Genscan</a> predicts CDSs and CDS exons (not genes in
 the Sequence Ontology sense). A typical Genscan prediction may look like
 this:
 
@@ -560,5 +550,4 @@ multiple locations.
 ## About this Page
 
 - This page is a Wikified version of a
- <a href="http://archive.is/ENOJk" class="external text"
- rel="nofollow">presentation by Chris Mungall</a>.
+  rel="nofollow">presentation by Chris Mungall</a>.

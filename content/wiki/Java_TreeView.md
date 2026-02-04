@@ -20,10 +20,8 @@ used to display the results of clustering sequence motifs.
 
 ## Demo & Screenshots
 
-<a href="http://jtreeview.sourceforge.net/docs/overview.html"
-class="external text" rel="nofollow">Overview</a> and
-<a href="http://jtreeview.sourceforge.net/examples/index.html"
-class="external text" rel="nofollow">examples</a>.
+<a href="http://jtreeview.sourceforge.net/docs/overview.html" class="external text" rel="nofollow">Overview</a> and
+<a href="http://jtreeview.sourceforge.net/examples/index.html" class="external text" rel="nofollow">examples</a>.
 
 ## Requirements
 
@@ -31,13 +29,7 @@ class="external text" rel="nofollow">examples</a>.
 
 ## Documentation
 
-<a href="http://jtreeview.sourceforge.net/" class="external text"
-
 ## Contact
-
-<a href="mailto:jtreeview-users@lists.sourceforge.net"
 
 ## Downloads
 
-<a href="http://sourceforge.net/project/showfiles.php?group_id=84593"
-class="external text" rel="nofollow">From Sourceforge</a>

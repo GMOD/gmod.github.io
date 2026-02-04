@@ -24,9 +24,7 @@ easier to find.
 just created, right click on it and select Create Volume from the menu.
 In the resulting image, configure the volume the way you want it to be.
 Volume type should be Standard; adjust the size of the partition if you
-want to (if you do adjust the size, see <a
-href="http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-expand-volume.html#recognize-expanded-volume-linux#recognize-expanded-volume-linux"
-class="external text" rel="nofollow">this guide from Amazon for
+want to (if you do adjust the size, see 
 adjusting the size in the OS</a>, and set the availability zone to be
 the same as the new instance of GitC.
 

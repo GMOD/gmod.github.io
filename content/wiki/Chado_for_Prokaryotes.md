@@ -53,8 +53,7 @@ One solution has been to ignore "gene" as a feature type.
 Sequencing multiple isolates of the same bacterial species leads to the
 identification of new genes in each isolate, with the rate of new gene
 discovery declining as a power law. The "pan genome" is a phrase used by
-<a href="http://dx.doi.org/10.1073/pnas.0506758102"
-class="external text" rel="nofollow">Tettelin et al. 2005</a> to
+<a href="http://dx.doi.org/10.1073/pnas.0506758102" class="external text" rel="nofollow">Tettelin et al. 2005</a> to
 describe the set of genes present in the union of all genomes of a
 bacterial species. How should this be represented this in Chado?
 

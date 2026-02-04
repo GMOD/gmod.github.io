@@ -37,34 +37,26 @@ The following prerequisites are needed to run GBrowse on Linux systems:
 
 ## Applications and Libraries
 
-- The <a href="http://httpd.apache.org" class="external text"
- rel="nofollow">Apache2 web server</a>
-- <a href="http://www.perl.org" class="external text" rel="nofollow">Perl
- 5.8</a> or higher
-- The <a href="http://www.boutell.com/gd/" class="external text"
- rel="nofollow">libgd2 library</a>
+- The  rel="nofollow">Apache2 web server</a>
+- <a href="http://www.perl.org" class="external text" rel="nofollow">Perl 5.8</a> or higher
+- The  rel="nofollow">libgd2 library</a>
 
 Although not required for basic operation, you will probably want at
 least one relational database backend. One or both of:
 
-- <a href="http://www.mysql.org" class="external text"
- rel="nofollow">MySQL</a>
-- <a href="http://www.postgresql.org" class="external text"
- rel="nofollow">PostgreSQL</a>
+-  rel="nofollow">MySQL</a>
+-  rel="nofollow">PostgreSQL</a>
 
 Those who want to obtain the best performance should consider the
 mod_perl, or FastCGI Apache modules:
 
-- <a href="http://perl.apache.org/" class="external text"
- rel="nofollow">mod_perl</a>
-- <a href="http://www.fastcgi.com/drupal/" class="external text"
- rel="nofollow">FastCGI</a>
+-  rel="nofollow">mod_perl</a>
+-  rel="nofollow">FastCGI</a>
 
 Those who wish to generate publication-ready PDFs from GBrowse tracks
 should install the inkscape package:
 
-- <a href="http://www.inkscape.org" class="external text"
- rel="nofollow">Inkscape</a>
+-  rel="nofollow">Inkscape</a>
 
 These applications can be installed from source code or from binary
 packages using one of the binary packaging systems described below.
@@ -182,8 +174,6 @@ follow the installation instructions for your platform.
 
 These instructions apply to Macintosh OSX version 10.5, using the *fink*
 binary installer. First, download and install
-<a href="http://fink.sourceforge.net" class="external text"
-
 following commands as the root user or with *sudo* (as shown):
 
  #Utility to help components distributed in source code
@@ -212,10 +202,8 @@ If it isn't already activated, turn the Apache server on by activating
 ## Mac Ports Way
 
 First, download and install MySQL Community Server form
-<a href="http://dev.mysql.com/downloads/mysql/" class="external free"
 
 You can download and install macports from
-<a href="http://www.macports.org/" class="external free"
 
 Edit your .profile '/Users/youname/.profile'
 

@@ -113,30 +113,16 @@ added.
 To start a GBrowse server within the Amazon Elastic Compute Cloud (EC2),
 you will need to have an Amazon Web Services account and to be familiar
 with the process of configuring and launching Amazon Machine Images
-(AMIs. A good getting started guide can be found <a
-href="http://docs.amazonwebservices.com/AWSEC2/latest/GettingStartedGuide/GetStartedLinux.html"
-class="external text" rel="nofollow">here</a>.
+(AMIs. A good getting started guide can be found <a href="http://docs.amazonwebservices.com/AWSEC2/latest/GettingStartedGuide/GetStartedLinux.html" class="external text" rel="nofollow">here</a>.
 
 GMOD provides GBrowse AMIs in a small number of availability regions;
 this list will grow with time. Choose the region you prefer, and click
 on one of the links below:
 
-**GBrowse 2.54, us-east-1:** <a
-href="https://console.aws.amazon.com/ec2/home?region=us-east-1#launchAmi=ami-93e46cfa#launchAmi=ami-93e46cfa"
-class="external text" rel="nofollow">ami-93e46cfa</a>
-
-**GBrowse 2.54, us-west-2:** <a
-href="https://console.aws.amazon.com/ec2/home?region=us-west-2#launchAmi=ami-c04fc4f0#launchAmi=ami-c04fc4f0"
-class="external text" rel="nofollow">ami-c04fc4f0</a>
-
-**GBrowse 2.50, us-east-1:** <a
-href="https://console.aws.amazon.com/ec2/home?region=us-east-1#launchAmi=ami-4914a220#launchAmi=ami-4914a220"
-class="external text" rel="nofollow">ami-4914a220</a>
-
-**GBrowse 2.50, us-west-2:** <a
-href="https://console.aws.amazon.com/ec2/home?region=us-west-2#launchAmi=ami-449a1474#launchAmi=ami-449a1474"
-class="external text" rel="nofollow">ami-449a1474</a>
-
+**GBrowse 2.54, us-east-1:** 
+**GBrowse 2.54, us-west-2:** 
+**GBrowse 2.50, us-east-1:** 
+**GBrowse 2.50, us-west-2:** 
 Alternatively you may use the Amazon Console to search for public images
 matching the name "GBrowse\*" in order to find images in your preferred
 region (there may not be any).

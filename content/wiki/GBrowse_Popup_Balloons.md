@@ -57,7 +57,6 @@ in the config file, or fetched remotely via a URL. You can use this
 feature to create multiple choice menus when the user clicks on the
 feature, to pop up images on mouse hovers, or even to create little
 embedded query forms. See
-<a href="http://mckay.cshl.edu/balloons2.html" class="external free"
 
 In the config file for the database you wish to modify, set \`\`balloon
 tips

@@ -51,13 +51,8 @@ down.
 ## Amazon Web Services
 
 Amazon has a set of guides for
-<a href="http://aws.amazon.com/documentation/gettingstarted/"
-class="external text" rel="nofollow">getting started with Amazon Web
-Services</a>. At a minimum, we recommend reading <a
-href="http://docs.amazonwebservices.com/gettingstarted/latest/awsgsg-intro"
-class="external text" rel="nofollow">Getting Started with AWS</a> and <a
-href="http://docs.amazonwebservices.com/gettingstarted/latest/awsgsg-freetier/"
-class="external text" rel="nofollow">Getting Started with AWS Free Usage
+
+Services</a>. At a minimum, we recommend reading <a href="http://docs.amazonwebservices.com/gettingstarted/latest/awsgsg-intro" class="external text" rel="nofollow">Getting Started with AWS</a> and 
 Tier</a>.
 
 You will need to create an AWS account, regardless of whether you
@@ -68,9 +63,7 @@ through the registration process step by step.
 
 ## Amazon Web Services: Registration
 
-Start off at <a href="http://aws.amazon.com" class="external text"
-
-<img
+Start off at <img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/9/98/Screen_shot_2012-08-25_at_10.38.41.png/750px-Screen_shot_2012-08-25_at_10.38.41.png"
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/9/98/Screen_shot_2012-08-25_at_10.38.41.png/1125px-Screen_shot_2012-08-25_at_10.38.41.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/9/98/Screen_shot_2012-08-25_at_10.38.41.png 2x"
 width="750" height="482" alt="Amazon Web Services welcome screen" />
@@ -111,7 +104,6 @@ width="750" height="482" alt="AWS login" />
 ## Credit Where Credit's Due
 
 If you have a voucher for free compute credit, you can apply it at
-<a href="http://aws.amazon.com/awscredits" class="external free"
 
 <img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/c/cc/Screen_shot_2012-08-25_at_10.58.30.png/750px-Screen_shot_2012-08-25_at_10.58.30.png"
@@ -166,8 +158,7 @@ until your instance gets created.
 ### Launch an Instance
 
 Return to the
-<a href="http://aws.amazon.com" class="external text" rel="nofollow">AWS
-home page</a> (confusingly, the "sign up" link is still present and
+<a href="http://aws.amazon.com" class="external text" rel="nofollow">AWS home page</a> (confusingly, the "sign up" link is still present and
 there's no indication that you're logged in). Select the **AWS
 Management Console** link under **My Account/Console**.
 
@@ -358,9 +349,7 @@ added to future releases.
 Amazon provides a web-based command line client for interacting with
 your instance, but you may prefer to use a client on your own computer.
 
-The Amazon documentation includes <a
-href="http://docs.amazonwebservices.com/AWSEC2/latest/GettingStartedGuide/ConnectToInstanceLinux.html"
-class="external text" rel="nofollow">instructions on connecting to an
+The Amazon documentation includes 
 EC2 machine</a>; note that rather than "root" or "ec2-user", you need to
 use "ubuntu" as the user name, so an ssh command would typically looks
 something like this:
@@ -449,8 +438,7 @@ width="750" height="482" alt="Logged in!" />
 ### Resizing your data partition
 
 For the moment,
-<a href="http://tomotvos.ca/cloud/how-to-resize-an-aws-volume/"
-class="external text" rel="nofollow">this tutorial</a> is a good guide
+<a href="http://tomotvos.ca/cloud/how-to-resize-an-aws-volume/" class="external text" rel="nofollow">this tutorial</a> is a good guide
 to resizing EBS partitions on EC2 machines.
 
 ## Working with the GMOD Software on the Server

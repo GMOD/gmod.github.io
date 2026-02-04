@@ -10,30 +10,20 @@ data-cellpadding="10">
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td><a href="http://www.intl-pag.org/" rel="nofollow"
 title="PAG 2009"><img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c2/Paglogo.gif"
 width="114" height="107" alt="PAG 2009" /></a></td>
-<td data-valign="center"><strong><a
-href="http://www.intl-pag.org/18/18-gbrowse_syn.html"
-class="external text" rel="nofollow">Comparative Genomics with
-GBrowse_syn: A hands on workshop for visualizing your comparative
+<td data-valign="center"><strong>
 genomics data with GBrowse_syn</a></strong><br />
 <br />
 January 9-13, 2010<br />
-<a href="http://www.intl-pag.org/" class="external text"
-
 San Diego, California, USA</td>
-</tr>
-</tbody>
+
 </table>
 
 This page provides additional information about the
-<a href="http://www.intl-pag.org/18/18-gbrowse_syn.html"
-class="external text" rel="nofollow">GBrowse_syn workshop</a> at the
-<a href="http://www.intl-pag.org/" class="external text"
-
+<a href="http://www.intl-pag.org/18/18-gbrowse_syn.html" class="external text" rel="nofollow">GBrowse_syn workshop</a> at the
 2010](/wiki/PAG_2010)) held in San Diego on January 9-13, 2009.
 
  Overview](#Overview)
@@ -73,12 +63,7 @@ scientists working with multiple sequence alignment data.
 ## Workshop Instructor
 
 Sheldon McKay,
-<a href="http://modencode.org" class="external text"
-
-<a href="http://www.iplantcollaborative.org/" class="external text"
-
-<a href="http://www.cshl.edu/" class="external text" rel="nofollow">Cold
-Spring Harbor Laboratory</a>
+<a href="http://www.cshl.edu/" class="external text" rel="nofollow">Cold Spring Harbor Laboratory</a>
 
 ## Syllabus
 
@@ -113,8 +98,7 @@ including
  [GBrowse_syn](/wiki/GBrowse_syn) is built on.
 - A [workshop](/wiki/MAKER_PAG_2010_Workshop) on
  [MAKER](/wiki/MAKER), a genome annotation pipeline.
-- The <a href="http://www.intl-pag.org/18/18-gramene.html"
- class="external text" rel="nofollow">Gramene Workshop</a> will include
+- The <a href="http://www.intl-pag.org/18/18-gramene.html" class="external text" rel="nofollow">Gramene Workshop</a> will include
  a section on the [CMap](/wiki/CMap) comparative map viewer.
 
 See [PAG 2010](/wiki/PAG_2010) for a more complete list of
@@ -122,9 +106,7 @@ GMOD-related presentations at PAG XVIII.
 
 ## Workshop Evaluation
 
-Please take a few minutes to to send us feedback on this workshop by <a
-href="http://survey.oit.duke.edu/ViewsFlash/servlet/viewsflash?cmd=showform&amp;pollid=NESCent!GBrowse_synPAG2010"
-class="external text" rel="nofollow">filling out this online form</a>.
+Please take a few minutes to to send us feedback on this workshop by <a href="http://survey.oit.duke.edu/ViewsFlash/servlet/viewsflash?cmd=showform&amp;pollid=NESCent!GBrowse_synPAG2010" class="external text" rel="nofollow">filling out this online form</a>.
 
 The online form asks the same questions as the one handed out at the
 workshop.

@@ -3,13 +3,10 @@ title: "Precompiled Chado Databases"
 ---
 # Precompiled Chado Databases
 
-<a href="https://cpt.tamu.edu/chado-prebuilt-schema/"
-class="external text" rel="nofollow">Chado database dumps of precompiled
 ontologies are publicly available</a> to save Chado users the time and
 hassle of downloading and compiling the ontologies themselves.
 
-Go to the <a href="https://cpt.tamu.edu/chado-prebuilt-schema/"
-class="external text" rel="nofollow">download site</a>.
+Go to the <a href="https://cpt.tamu.edu/chado-prebuilt-schema/" class="external text" rel="nofollow">download site</a>.
 
 The ontologies currently available are:
 
@@ -33,10 +30,7 @@ Artemis), and tools that do not make use of GMOD_ROOT locally, this is
 not a problem.
 
 These database dumps are provided by Eric Rasche and the
-<a href="https://cpt.tamu.edu/" class="external text"
-
-<a href="https://github.com/erasche/chado-schema-builder/issues/new"
-class="external text" rel="nofollow">open an issue</a> if you are
+<a href="https://github.com/erasche/chado-schema-builder/issues/new" class="external text" rel="nofollow">open an issue</a> if you are
 interested in having:
 
 - other ontologies added to the dumps

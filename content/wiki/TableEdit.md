@@ -34,18 +34,12 @@ title: "TableEdit"
 
 ## Genome community annotation with a MediaWiki wiki
 
-<a href="http://ecoliwiki.net/colipedia/" class="external text"
-
 community editable form. One goal for this with GMOD is to integrate
 annotations made in
 <a href="http://mediawiki.org" class="external text">MediaWiki</a> with
 a <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> database
 for better comprehensive genome data management. MediaWiki is a widely
 used wiki package and the one that backs the GMOD site,
-<a href="http://ecoliwiki.net/colipedia/" class="external text"
-
-<a href="http://wikipedia.org" class="external text"
-
 [Community Annotation
 System](/wiki/Community_Annotation_System).
 
@@ -60,29 +54,13 @@ tables in
 TableEdit tables show up in a page with their own Edit link. Users who
 have editing privileges can add rows and columns, rename headings, and
 change the style of the headings row using a GUI, rather than
-<a href="http://www.mediawiki.org/wiki/Help:Tables"
-class="external text">MediaWiki's table markup</a>, which can be a
+<a href="http://www.mediawiki.org/wiki/Help:Tables" class="external text">MediaWiki's table markup</a>, which can be a
 challenge to read and update.
 
 ### Source code
 
 The TableEdit code is at
-<a href="http://www.mediawiki.org/wiki/Extension:TableEdit"
-class="external free">http://www.mediawiki.org/wiki/Extension:TableEdit</a>
-
-The basic infrastructure is based on two PHP object classes, `wikiBox`
-and `TableEdit`. The `wikiBox` object class is defined by
-`class.wikiBox.php `in the TableEdit distribution.
-
-### Object classes
-
-#### `wikiBox`
-
-A `wikiBox` object consists of a series of attributes that control the
-behavior and appearance of the table and a collection of row objects
-that hold the actual data. The `wikiBox` also has methods to manipulate
-rows, <a href="http://en.wikipedia.org/wiki/Serialization" class="extiw"
-title="wp:Serialization">serialize and unserialize</a> its contents, and
+<a href="http://www.mediawiki.org/wiki/Extension:TableEdit" The basic infrastructure is based on two PHP object classes, `wikiBox` and `TableEdit`. The `wikiBox` object class is defined by `class.wikiBox.php `in the TableEdit distribution. ### Object classes #### `wikiBox` A `wikiBox` object consists of a series of attributes that control the behavior and appearance of the table and a collection of row objects that hold the actual data. The `wikiBox` also has methods to manipulate rows, <a href="http://en.wikipedia.org/wiki/Serialization" class="extiw" title="wp:Serialization">serialize and unserialize</a> its contents, and
 for interacting with the [MySQL](/wiki/MySQL) database that controls
 the tables.
 
@@ -96,8 +74,7 @@ etc.
 
 class `TableEdit` is defined in `SpecialTableEdit.body.php` and is an
 extension of the
-<a href="http://svn.wikimedia.org/doc/classSpecialPage.html"
-class="external text" rel="nofollow">MediaWiki <code>SpecialPage</code>
+
 class</a>. However, it can be invoked without generating a special page
 to handle interactions between `wikiBox`es and Article objects in
 MediaWiki.
@@ -105,15 +82,11 @@ MediaWiki.
 ## Table Edit at EcoliWiki
 
 In constructing the first release of
-<a href="http://ecoliwiki.net/colipedia/" class="external text"
-
 tables. This involved writing functions that find the `box_uid` of
 tables of specific types on specific pages, looking for the rows that
 needed updating, creating them if they did not already exist, and either
 incorporating the table markup into an [XML](/wiki/Glossary#XML)
-load file for the wiki, or directly editing the page via <a
-href="http://www.mediawiki.org/wiki/Manual:Maintenance_scripts#List_of_maintenance_scripts#List_of_maintenance_scripts"
-class="external text">MediaWiki's command line utilities</a>.
+load file for the wiki, or directly editing the page via <a href="http://www.mediawiki.org/wiki/Manual:Maintenance_scripts#List_of_maintenance_scripts#List_of_maintenance_scripts" class="external text">MediaWiki's command line utilities</a>.
 
 Here is a code snippet from a wrapper script
 
@@ -190,8 +163,7 @@ This would involve:
  <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> query that
  would generate a view or join with sufficient information to determine
  the desired page, table (box) and row to be added or updated.
-- Creating an <a href="/wiki/TableEdit/IFALT" class="mw-redirect"
- title="TableEdit/IFALT">IFALT</a> file for loading into the wiki via
+- Creating an <a href="/wiki/TableEdit/IFALT" class="mw-redirect" title="TableEdit/IFALT">IFALT</a> file for loading into the wiki via
  the TableEdit loader system.
 - Instantiating a box and TableEdit as in the EcoliWiki example above,
  and saving the table back to the page.

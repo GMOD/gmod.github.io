@@ -68,18 +68,16 @@ they have IDs, type, organism, description and may have a genotype.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>stock_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_dbxref"
-title="Chado Tables">dbxref</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_dbxref" title="Chado Tables">dbxref</a></p></td>
 <td>dbxref_id</td>
 <td>integer</td>
 <td><em></em><br />
@@ -87,17 +85,16 @@ title="Chado Tables">dbxref</a></p></td>
 The dbxref_id is an optional primary stable identifier for this stock.
 Secondary identifiers and external dbxrefs go in table:
 stock_dbxref.</td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_organism"
-title="Chado Tables">organism</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_organism" title="Chado Tables">organism</a></p></td>
 <td>organism_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
 <br />
 The organism_id is the organism to which the stock belongs. This column
 is mandatory.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>name</td>
@@ -105,13 +102,13 @@ is mandatory.</td>
 <td><em></em><br />
 <br />
 The name is a human-readable local name for a stock.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>uniquename</td>
 <td>text</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>description</td>
@@ -120,10 +117,9 @@ The name is a human-readable local name for a stock.</td>
 <br />
 The description is the genetic description provided in the stock
 list.</td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>type_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
@@ -131,14 +127,13 @@ title="Chado Tables">cvterm</a></p></td>
 The type_id foreign key links to a controlled vocabulary of stock types.
 The would include living stock, genomic DNA, preserved specimen.
 Secondary cvterms for stocks would go in stock_cvterm.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>is_obsolete</td>
 <td>boolean</td>
 <td><em>NOT NULL DEFAULT false</em></td>
-</tr>
-</tbody>
+
 </table>
 
 stock Structure
@@ -190,29 +185,26 @@ identifiers; primary identifiers should use stock.dbxref_id.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>stock_dbxref_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_stock"
-title="Chado Tables">stock</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_stock" title="Chado Tables">stock</a></p></td>
 <td>stock_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_dbxref"
-title="Chado Tables">dbxref</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_dbxref" title="Chado Tables">dbxref</a></p></td>
 <td>dbxref_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>is_current</td>
@@ -221,8 +213,7 @@ title="Chado Tables">dbxref</a></p></td>
 <br />
 The is_current boolean indicates whether the linked dbxref is the
 current -official- dbxref for the linked stock.</td>
-</tr>
-</tbody>
+
 </table>
 
 stock_dbxref Structure
@@ -312,33 +303,30 @@ The lab or stock center distributing the stocks in their collection.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>stockcollection_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>type_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
 <br />
 type_id is the collection type cv.</td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_contact"
-title="Chado Tables">contact</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_contact" title="Chado Tables">contact</a></p></td>
 <td>contact_id</td>
 <td>integer</td>
 <td><em></em><br />
 <br />
 contact_id links to the contact information for the collection.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>name</td>
@@ -346,7 +334,7 @@ contact_id links to the contact information for the collection.</td>
 <td><em></em><br />
 <br />
 name is the collection.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>uniquename</td>
@@ -354,8 +342,7 @@ name is the collection.</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
 <br />
 uniqename is the value of the collection cv.</td>
-</tr>
-</tbody>
+
 </table>
 
 stockcollection Structure

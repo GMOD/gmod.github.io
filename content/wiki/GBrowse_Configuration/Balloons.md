@@ -8,24 +8,18 @@ This article describes **popup balloons** and how to configure them in
 
 For the main GBrowse configuration article, see:
 
-- <a href="../GBrowse_Configuration" class="mw-redirect"
- title="GBrowse Configuration">GBrowse Configuration</a> or
+- <a href="../GBrowse_Configuration" class="mw-redirect" title="GBrowse Configuration">GBrowse Configuration</a> or
 - [GBrowse 2.0 HOWTO](../GBrowse_2.0_HOWTO).
 
 See also:
 
-- <a href="../Popup_balloons" class="mw-redirect"
- title="Popup balloons">popup balloons</a>!
+- <a href="../Popup_balloons" class="mw-redirect" title="Popup balloons">popup balloons</a>!
 - [GBrowse Popup
  Balloons](../GBrowse_Popup_Balloons)!!
 
 See also:
 
-- See the <a
- href="http://gmod.svn.sourceforge.net/viewvc/gmod/Generic-Genome-Browser/trunk/htdocs/tutorial/tutorial.html#balloon#balloon"
- class="external text" rel="nofollow">Balloons section</a> of the <a
- href="http://gmod.svn.sourceforge.net/viewvc/gmod/Generic-Genome-Browser/trunk/htdocs/tutorial/tutorial.html"
- class="external text" rel="nofollow">Administrators Tutorial</a>.
+- See the <a href="http://gmod.svn.sourceforge.net/viewvc/gmod/Generic-Genome-Browser/trunk/htdocs/tutorial/tutorial.html#balloon#balloon" class="external text" rel="nofollow">Balloons section</a> of the <a href="http://gmod.svn.sourceforge.net/viewvc/gmod/Generic-Genome-Browser/trunk/htdocs/tutorial/tutorial.html" class="external text" rel="nofollow">Administrators Tutorial</a>.
 
 ## Configuring Balloon Tooltips
 
@@ -35,7 +29,6 @@ in the config file, or fetched remotely via a URL. You can use this
 feature to create multiple choice menus when the user clicks on the
 feature, to pop up images on mouse hovers, or even to create little
 embedded query forms. See
-<a href="http://mckay.cshl.edu/balloons.html" class="external free"
 
 In the config file for the database you wish to modify, set "balloon
 tips" to a true value:

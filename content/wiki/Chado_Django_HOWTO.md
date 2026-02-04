@@ -61,8 +61,6 @@ title: "Chado Django HOWTO"
 ## Abstract
 
 This describes how to use the
-<a href="http://www.djangoproject.com/" class="external text"
-
 <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> database.
 The Django framework can be used to create web interfaces and command
 line tools using the Python language.
@@ -85,47 +83,11 @@ those tools.
 ## Why Django?
 
 Some reasons why to use
-<a href="http://www.djangoproject.com/" class="external text"
-
 ### High Performance
 
 Django is a high-level
-<a href="http://www.python.org/" class="external text"
-
-development and clean, pragmatic design and adheres the <a
-href="http://docs.djangoproject.com/en/dev/misc/design-philosophies/#dry#dry"
-class="external text" rel="nofollow">DRY (Don't Repeat Yourself)</a>
-principle. Developed and used over two years by a fast-moving
-online-news operation, Django was designed to handle two challenges: the
-intensive deadlines of a newsroom and the stringent requirements of the
-experienced Web developers who wrote it. Although most genome annotation
-databases probably won't have to endure a million hits per hour they
-will be able to benefit from a lot of optimization strategies applied to
-high traffic sites like query caching and lazy querying methods.
-
-### Structure
-
-Django lets you structure the design of a site to a high degree without
-giving up any flexibility or portability. Django certainly does not give
-you an out of the box website, but gives you a flexible and highly
-documented framework that is well maintained by a large community.
-
-This makes Django a nice choice for data disclosure projects like a
-website on top of a Chado database. There are other such frameworks like
-<a href="http://turbogears.org/" class="external text"
-
-<a href="http://www.hibernate.org/" class="external text"
-
-<a href="http://www.rubyonrails.org/" class="external text"
-
-<a href="http://www.catalystframework.org/" class="external text"
-
-HOWTO as well. Python is the most used language in
-<a href="http://www2.cmbi.ru.nl/groups/bacterial-genomics/research/"
-class="external text" rel="nofollow">our lab</a> and thus an obvious
+development and clean, pragmatic design and adheres the <a href="http://docs.djangoproject.com/en/dev/misc/design-philosophies/#dry#dry" principle. Developed and used over two years by a fast-moving online-news operation, Django was designed to handle two challenges: the intensive deadlines of a newsroom and the stringent requirements of the experienced Web developers who wrote it. Although most genome annotation databases probably won't have to endure a million hits per hour they will be able to benefit from a lot of optimization strategies applied to high traffic sites like query caching and lazy querying methods. ### Structure Django lets you structure the design of a site to a high degree without giving up any flexibility or portability. Django certainly does not give you an out of the box website, but gives you a flexible and highly documented framework that is well maintained by a large community. This makes Django a nice choice for data disclosure projects like a website on top of a Chado database. There are other such frameworks like HOWTO as well. Python is the most used language in <a href="http://www2.cmbi.ru.nl/groups/bacterial-genomics/research/" class="external text" rel="nofollow">our lab</a> and thus an obvious
 first choice. (and the inventor is Dutch,
-<a href="http://www.python.org/~guido/" class="external text"
-
 In an ideal world one would be able to upgrade the Django framework code
 without breaking anything (a practice I have been doing for almost a
 year with some other sites under development, only the last major
@@ -145,63 +107,21 @@ disclosing our microbial genome database.
 ## Prerequisites
 
 - If you are not familiar with Django, start reading the tutorial at
- <a href="http://docs.djangoproject.com" class="external free"
- rel="nofollow">http://docs.djangoproject.com</a> (stable) or
- <a href="http://www.djangoproject.com/documentation/"
- class="external free"
- rel="nofollow">http://www.djangoproject.com/documentation/</a>
- (development)
-- A working Chado database. It should work with most recent versions.
- This howto was created using version 1.01 of the schema.
-- Python, at least 2.4, but preferably version 2.5, this is probably
- already installed during your Linux setup.
-- Apache 2 with mod_python installed. alternatively you may setup a
- mod_wsgi server as described in <a
- href="http://ericholscher.com/blog/2008/jul/8/setting-django-and-mod_wsgi/"
- class="external text" rel="nofollow">Django and mod-wsgi</a>
-- psycopg2, the python postgres interface, which should be found in your
- Linux distribution or can be snatched from
- <a href="http://www.initd.org/" class="external free"
- rel="nofollow">http://www.initd.org/</a>
-- Django of course. This howto is written with the Django version 1.0
- beta 2, actually revision 8791 from the Django SVN repository which
- should be virtually identical to version 1.0.
-- Please make sure mod_python works as described in
- <a href="http://www.djangoproject.com/documentation/modpython/"
- class="external free"
- rel="nofollow">http://www.djangoproject.com/documentation/modpython/</a>
-- Try to get the Django welcome screen before continuing the project
- creation step.
-
-### Important Django Urls
-
-- <a href="http://www.djangoproject.com/" class="external free"
- rel="nofollow">http://www.djangoproject.com/</a> (the projects home)
-- <a href="http://docs.djangoproject.com/en/dev/contents/"
- class="external free"
- rel="nofollow">http://docs.djangoproject.com/en/dev/contents/</a> (a
+ <a href="http://docs.djangoproject.com" class="external free" rel="nofollow">http://docs.djangoproject.com</a> (stable) or
+ <a href="http://www.djangoproject.com/documentation/" - psycopg2, the python postgres interface, which should be found in your Linux distribution or can be snatched from <a href="http://www.initd.org/" class="external free" - Django of course. This howto is written with the Django version 1.0 beta 2, actually revision 8791 from the Django SVN repository which should be virtually identical to version 1.0. - Please make sure mod_python works as described in <a href="http://www.djangoproject.com/documentation/modpython/" rel="nofollow">http://www.djangoproject.com/</a> (the projects home)
+- <a href="http://docs.djangoproject.com/en/dev/contents/" rel="nofollow">http://docs.djangoproject.com/en/dev/contents/</a> (a
  MUST READ if you are not familiar with the Django framework, try the
  tutorial)
-- <a
- href="http://code.djangoproject.com/wiki/BackwardsIncompatibleChanges"
- class="external free"
- rel="nofollow">http://code.djangoproject.com/wiki/BackwardsIncompatibleChanges</a>
- (have this at hand when you are following the SVN developer version of
- Django trunk)
-- <a href="http://www.djangoproject.com/community/" class="external free"
- rel="nofollow">http://www.djangoproject.com/community/</a> (a lot of
+- <a href="http://code.djangoproject.com/wiki/BackwardsIncompatibleChanges" rel="nofollow">http://www.djangoproject.com/community/</a> (a lot of
  talk, tips and code links)
-- <a href="http://www.djangosnippets.org/" class="external free"
- rel="nofollow">http://www.djangosnippets.org/</a> (all kinds of handy
+- <a href="http://www.djangosnippets.org/" class="external free" rel="nofollow">http://www.djangosnippets.org/</a> (all kinds of handy
  code snippets)
-- <a href="http://www.python.org" class="external free"
- rel="nofollow">http://www.python.org</a> (python documentation)
+- <a href="http://www.python.org" class="external free" rel="nofollow">http://www.python.org</a> (python documentation)
 
 ## Preparations
 
 From this point on it is assumed you have read the
-<a href="http://www.djangoproject.com/documentation/"
-class="external text" rel="nofollow">Django introduction and
+
 tutorial</a> on the Django project website.
 
 ### Create a Django project
@@ -281,9 +201,7 @@ in the specified
 database. We will need to edit this file a bit with a Perl script.
 
 Each foreign key relation should have a unique name in Django to support
-<a
-href="http://www.djangoproject.com/documentation/db-api/#backward#backward"
-class="external text" rel="nofollow">reverse relationships</a>. The
+<a href="http://www.djangoproject.com/documentation/db-api/#backward#backward" class="external text" rel="nofollow">reverse relationships</a>. The
 following Perl code will create these unique names. The code rewrites
 the models in such a way that these reverse relations are supported
 using a model method with the following name:
@@ -308,7 +226,6 @@ the admin site (handy for smaller size tables like the
 [cv](/wiki/Chado_CV_Module#Table:_cv) tables).
 
 Perl code is available at
-<a href="http://www.cmbi.ru.nl/~vdejager/gmod/sortmodel.pl.gz"
 
 Feel free to change and republish since my Perl is a bit rusty.
 
@@ -353,8 +270,7 @@ We could create this model definition by editing the classes in
 We create a new file called `modeldefs.py`. Inside this file we will
 create all our model methods and link them together inside the special
 `__init__.py` file that is used to initialize the
-<a href="http://docs.python.org/tut/node8.html#packages#packages"
-class="external text" rel="nofollow">package</a> in Python
+<a href="http://docs.python.org/tut/node8.html#packages#packages" class="external text" rel="nofollow">package</a> in Python
 
 `modeldefs.py`:
 
@@ -430,15 +346,7 @@ and see the models described in the `@adminmodels` array in the
 `sortmodels.pl` script
 
 *example:
-<a href="http://localhost/microgear/admin/" class="external free"
-
-depends on *how* you install your Django sites.
-
-## Using Django From the Command Line
-
-(You may want to install <a
-href="http://code.google.com/p/django-command-extensions/wiki/InstallationInstructions"
-class="external text" rel="nofollow">Django commandline extensions</a>.)
+<a href="http://localhost/microgear/admin/" class="external free" depends on *how* you install your Django sites. ## Using Django From the Command Line (You may want to install <a href="http://code.google.com/p/django-command-extensions/wiki/InstallationInstructions" class="external text" rel="nofollow">Django commandline extensions</a>.)
 
 ### Starting an Interactive Python Shell
 
@@ -449,8 +357,7 @@ Inside your project dir
 
 ### Querying the Database
 
-See the <a href="http://www.djangoproject.com/documentation/db-api/"
-class="external text" rel="nofollow">Django database API
+See the 
 documentation</a> for an explanation of all database api methods.
 
 Show all Organisms in the database:

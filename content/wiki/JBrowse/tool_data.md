@@ -11,15 +11,9 @@ rbuels@gmail.com \| status = mature \| dev = active \| support = active
 \| type = Genome visualization \| platform = web \| logo =
 JBrowseLogo.png \| input = [GFF3](../GFF3), BED, FASTA, Wiggle,
 BigWig, BAM \| output = \| licence =
-<a href="http://www.gnu.org/licenses/lgpl.txt" class="external text"
-
-<a href="http://www.perlfoundation.org/artistic_license_2_0"
-class="external text" rel="nofollow">Artistic license</a> \| open source
+<a href="http://www.perlfoundation.org/artistic_license_2_0" class="external text" rel="nofollow">Artistic license</a> \| open source
 = yes \| language = Javascript, Perl \| release date = 2008 \| home =
-<a href="http://jbrowse.org" class="external free"
-
-href="http://jbrowse.org/code/JBrowse-1.5.0-full/index.html?loc=ctgA%253A5947..26686&amp;tracks=DNA%2CCDS%2CTranscript%2Cvolvox_microarray.wig%2Cvolvox_microarray.bw&amp;data=sample_data%2Fjson%2Fvolvox"
-class="external text" rel="nofollow">Volvox example data</a> \|
+<a href="http://jbrowse.org" class="external free" href="http://jbrowse.org/code/JBrowse-1.5.0-full/index.html?loc=ctgA%253A5947..26686&amp;tracks=DNA%2CCDS%2CTranscript%2Cvolvox_microarray.wig%2Cvolvox_microarray.bw&amp;data=sample_data%2Fjson%2Fvolvox" class="external text" rel="nofollow">Volvox example data</a> \|
 wild_urls = \| about = JBrowse is a genome browser with a fully dynamic
 HTML5 user interface, being developed as the successor to GBrowse. It is
 very fast and scales well to large datasets. JBrowse does almost all of
@@ -43,13 +37,10 @@ srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/ima
 width="600" height="373" alt="JBrowse alignment and coverage.png" /></a>
 
 \| public_server = \| dl = \| dl_url =
-<a href="http://jbrowse.org/install/" class="external free"
 
-= <a href="http://github.com/GMOD/jbrowse" class="external free"
-
+= 
 getting_started_preamble = The
-<a href="http://jbrowse.org/code/latest-release/docs/tutorial/"
-class="external text" rel="nofollow">JBrowse Quick-Start Tutorial</a>
+
 provides a basic step-by-step recipe for quickly getting up and running
 with JBrowse. \| req = JBrowse requires libpng, Zlib, and GD development
 libraries, plus make and a C compiler. On Ubuntu, you can install these
@@ -61,14 +52,11 @@ For tips on installing these baseline libraries, see [JBrowse
 Troubleshooting](../JBrowse_Troubleshooting).
 
 \| install = The
-<a href="http://jbrowse.org/code/latest-release/docs/tutorial/"
-class="external text" rel="nofollow">JBrowse Quick-Start Tutorial</a>
+
 provides a basic step-by-step recipe for quickly getting up and running
 with JBrowse.
 
-1\. <a href="http://jbrowse.org/install/" class="external text"
-
-2\. Unpack JBrowse into a directory that is served by your web browser.
+1\. 2\. Unpack JBrowse into a directory that is served by your web browser.
 On many systems, this defaults to `/var/www`.
 
  cd /var/www

@@ -19,27 +19,7 @@ interface driven by the Seqfeature database. It accepts both Sanger and
 mining of EST data.
 
 It is available from
-<a href="http://est2assembly.googlecode.com" class="external free"
-
-# Dependencies
-
-The platform makes use of a number of BioPerl and other tools such as
-prot4EST. Depending on what you want to use it for, not all of these
-need to be installed. Please see the manual.
-
-# Features
-
-- Currently makes use of MIRA and Newbler cDNA assemblers (the only NGS
- assemblers currently designed for ESTs)
-- Standardized methods for judging transcriptome quality
-- In active development for more packages for transcriptome analysis
- (e.g. digital transcriptomics with edgeR, curation and others)
-
-# Demos and Screenshots
-
-Screenshots are available from the
-<a href="http://code.google.com/p/est2assembly/wiki/Demonstration"
-class="external text" rel="nofollow">project website</a>.
+<a href="http://est2assembly.googlecode.com" class="external free" # Dependencies The platform makes use of a number of BioPerl and other tools such as prot4EST. Depending on what you want to use it for, not all of these need to be installed. Please see the manual. # Features - Currently makes use of MIRA and Newbler cDNA assemblers (the only NGS assemblers currently designed for ESTs) - Standardized methods for judging transcriptome quality - In active development for more packages for transcriptome analysis (e.g. digital transcriptomics with edgeR, curation and others) # Demos and Screenshots Screenshots are available from the <a href="http://code.google.com/p/est2assembly/wiki/Demonstration" class="external text" rel="nofollow">project website</a>.
 
 # License
 
@@ -47,4 +27,4 @@ This software is GPLv2+ licensed as part of the Drupal package. It is
 currently supported by Alexie
 Papanicolaou while at CSIRO, the
 Australian Commonwealth Scientific and Research Organization
-(<a href="http://www.csiro.au" class="external free"
+(

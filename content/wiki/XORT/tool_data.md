@@ -6,14 +6,7 @@ title: "XORT/tool data"
 \| name = XORT \| full_name = \| status = mature \|
 dev = maintenance \| support = active \| type = Database tools,
 Middleware \| os = linux, unix \| logo = \| home =
-<a href="../XORT.1" class="external free"
-
-utility written in Perl that can be used to read to and write from a
-[relational](../Glossary#Relational)
-[schema](../Glossary#Schema) using
-[XML](../Glossary#XML) as an interchange format. In GMOD XORT
-is frequently used to transfer data to and from
-<a href="../Chado" class="mw-redirect" title="Chado">Chado</a>.
+<a href="../XORT.1" class="external free" utility written in Perl that can be used to read to and write from a [relational](../Glossary#Relational) [schema](../Glossary#Schema) using [XML](../Glossary#XML) as an interchange format. In GMOD XORT is frequently used to transfer data to and from <a href="../Chado" class="mw-redirect" title="Chado">Chado</a>.
 
 XORT’s three major elements are an XML-database schema mapping
 specification, an XORT language for both data retrieval and data
@@ -27,42 +20,8 @@ from the <a href="../Chado" class="mw-redirect" title="Chado">Chado</a>
 database, we denote the corresponding XML "Chado XML."
 
 \| screenshot = \| public_server = \| dl = \| dl_url =
-<a href="http://sourceforge.net/projects/gmod/files/OldFiles/"
-
-\| dl_src = \| dl_src_url = \| dl_dev = \| dl_dev_url = \|
-getting_started_preamble = \| req =
-
-- <a href="http://search.cpan.org/perldoc?XML::DOM" class="external text"
- rel="nofollow">XML::DOM</a>
-- <a href="http://search.cpan.org/perldoc?XML::Parser::PerlSAX"
- class="external text" rel="nofollow">XML::Parser::PerlSAX</a>
-
-\| install = \| config = \| doc =
-
-- <a
- href="http://gmod.svn.sourceforge.net/viewvc/gmod/XML-XORT/trunk/README"
- class="external text" rel="nofollow">README</a>
-- <a href="http://iubio.bio.indiana.edu:8081/docs/chadopg-oct03-notes.txt"
- class="external text" rel="nofollow">Loading Chado Using XORT and
- Chado-XML</a>
-- [File:XORTSpecification
- 0.pdf](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/12/XORTSpecification_0.pdf)
-
-\| papers = \| presentations =
-
-- [Presentation on XORT by Pinglei
- Zhou](../XORT_Presentation)
-- [Comparison of XORT and Hibernate for Chado
- reporting](../Comparison_of_XORT_and_Hibernate_for_Chado_reporting)
-
-\| tutorials = \| wild_urls = \| mail = There is no mailing list for
-XORT; please direct queries to the
-<a href="mailto:help@gmod.org" class="external text" rel="nofollow">GMOD
-helpdesk</a> or to the XORT developer
-<a href="mailto:zhou@morgan.harvard.edu" class="external text"
-
-<a href="http://flybase.org" class="external text"
-
+<a href="http://sourceforge.net/projects/gmod/files/OldFiles/" \| dl_src = \| dl_src_url = \| dl_dev = \| dl_dev_url = \| getting_started_preamble = \| req = -  rel="nofollow">XML::DOM</a>
+- <a href="http://search.cpan.org/perldoc?XML::Parser::PerlSAX" \| install = \| config = \| doc = - <a href="http://gmod.svn.sourceforge.net/viewvc/gmod/XML-XORT/trunk/README" - <a href="http://iubio.bio.indiana.edu:8081/docs/chadopg-oct03-notes.txt" - [File:XORTSpecification 0.pdf](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/12/XORTSpecification_0.pdf) \| papers = \| presentations = - [Presentation on XORT by Pinglei Zhou](../XORT_Presentation) - [Comparison of XORT and Hibernate for Chado reporting](../Comparison_of_XORT_and_Hibernate_for_Chado_reporting) \| tutorials = \| wild_urls = \| mail = There is no mailing list for XORT; please direct queries to the <a href="mailto:help@gmod.org" class="external text" rel="nofollow">GMOD helpdesk</a> or to the XORT developer
 zhou@morgan.harvard.edu \| formats = \| see_also =
 
 Note that [GMODTools](../GMODTools) offers an alternative
@@ -93,33 +52,25 @@ relational schema into XML.
 #### go2chadoxml
 
 Distributed as part of
-<a href="http://search.cpan.org/~cmungall/go-perl/"
-class="external text" rel="nofollow">go-perl</a>. Takes any obo file and
+<a href="http://search.cpan.org/~cmungall/go-perl/" class="external text" rel="nofollow">go-perl</a>. Takes any obo file and
 exports as Chado-XML. Can be loaded using XML::Xort or
 [DBStag](../DBStag)
 
 Status: Stable
 
 The
-<a href="http://www.berkeleybop.org/ontologies/" class="external text"
-
 nightly basis.
 
 #### BioPerl
 
-- <a
- href="http://search.cpan.org/~cjfields/BioPerl-1.6.901/Bio/SeqIO/chadoxml.pm"
- class="external text" rel="nofollow">Bio::SeqIO::chadoxml</a>
-
+- 
 writes chadoXML
 
 Status: ?
 
 #### Bio-Chaos
 
-The <a href="http://www.fruitfly.org/chaos-xml/" class="external text"
-
-can be converted to and from chado
+The can be converted to and from chado
 
 Status: no longer supported
 

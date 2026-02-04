@@ -21,8 +21,3 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/6/66/Osi_symbol.png/60px-Osi_symbol.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/6/66/Osi_symbol.png/80px-Osi_symbol.png 2x"
 width="40" height="39" alt="} is open source" /></a>
 
-<a href="http://opensource.org/licenses/LGPL-3.0" class="external text"
-
-<a href="http://opensource.org/licenses/Artistic-2.0"
-class="external text" rel="nofollow">Artistic License 2.0</a>
-

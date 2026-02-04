@@ -21,7 +21,6 @@ To install GBrowse on a recent Ubuntu distribution, just do this:
  sudo service apache2 restart
 
 And then point your browser at
-<a href="http://localhost/gbrowse2" class="external free"
 
 The content below will be left in place for older distributions.
 
@@ -137,9 +136,7 @@ Install installer prereqs
 
 # Installing GBrowse with the Net Installer
 
-Get the netinstaller script from <a
-href="http://gmod.svn.sourceforge.net/viewvc/gmod/Generic-Genome-Browser/trunk/bin/gbrowse_netinstall.pl"
-class="external text" rel="nofollow">SourceForge</a> and save it to disk
+Get the netinstaller script from <a href="http://gmod.svn.sourceforge.net/viewvc/gmod/Generic-Genome-Browser/trunk/bin/gbrowse_netinstall.pl" class="external text" rel="nofollow">SourceForge</a> and save it to disk
 as "gbrowse_netinstall.pl". Then run:
 
  sudo perl gbrowse_netinstall.pl
@@ -155,7 +152,6 @@ you change your mind later, you can simply run the script again.
 
 When the installer is finished, you can browse the documentation and
 example database at
-<a href="http://localhost/gbrowse" class="external free"
 
 # Author
 

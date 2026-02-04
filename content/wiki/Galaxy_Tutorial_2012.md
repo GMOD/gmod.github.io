@@ -53,8 +53,6 @@ how to get this AMI.
  - [6. Get
  Exon Info back](#6._Get_Exon_Info_back)
 
-<a href="http://galaxyproject.org/" class="external text"
-
 for biomedical research. Galaxy allows nearly any tool that can be run
 from the command line to be integrated into it.
 
@@ -68,178 +66,12 @@ publishing, and more.
 Before we get started, let's highlight some Galaxy resources that may be
 useful to us along the way.
 
-<a href="http://galaxyproject.org" class="external free"
-
-The Galaxy Project home page
-<a href="https://wiki.galaxyproject.org/" class="external text"
-
-All things Galaxy.
-<a href="http://usegalaxy.org/" class="external free"
-
-The Galaxy project's free public server.
-<a href="http://galaxyproject.org/search/" class="external text"
-
-Integrated searches of all online Galaxy resources. Available searches:
-<a href="http://galaxyproject.org/search/web" class="external text"
-
-Search everything
-<a href="http://galaxyproject.org/search/mailinglists"
-class="external text" rel="nofollow">Galaxy Mailing Lists Search</a>
-Search the (Nabble-powered) mailing list archives
-<a href="http://galaxyproject.org/search/usegalaxy"
-class="external text" rel="nofollow">Using Galaxy Search</a>
-Search online resources related to *using* Galaxy
-<a href="http://galaxyproject.org/search/getgalaxy"
-class="external text" rel="nofollow">Galaxy Admin and Development
-Search</a>
-Search online resources related to *deploying and developing* Galaxy
-
-Results from searches are often further broken down into categories
-
-- **All**: give me everything
-- **Tools**: show me doc on tools related to my search.
-- **Email**: show email threads related to my search.
-- **Source code**: show Galaxy source code related to my search
-- **Shared**: Show published Galaxy objects related to my search
-- **Documentation**: Show documentation (e.g. wiki pages, tool doc, ...)
- related to my search.
-- **Abstracts**: Show papers related to my search.
-- **Requests**: Should feature requests related to my search.
-
-This is all implemented using Google Custom Search.
-
-<a href="https://wiki.galaxyproject.org/PublicGalaxyServers"
-class="external text" rel="nofollow">Public Galaxy Servers</a>
-Current list of know publicly accessible Galaxy servers.
-<a href="https://wiki.galaxyproject.org/Mailing%20Lists"
-class="external text" rel="nofollow">Mailing Lists</a> and <a href="http://galaxyproject.org/search/mailinglists"
-class="external text" rel="nofollow">Mailing Lists Search</a>
-Galaxy has several mailing lists, some of which are
-<a href="https://wiki.galaxyproject.org/Statistics"
-class="external text" rel="nofollow">very active</a>
-<a href="https://wiki.galaxyproject.org/Learn/Screencasts"
-class="external text" rel="nofollow">Screencasts</a>, lots of them.
+<a href="http://galaxyproject.org" class="external free" The Galaxy Project home page All things Galaxy. <a href="http://usegalaxy.org/" class="external free" The Galaxy project's free public server. Integrated searches of all online Galaxy resources. Available searches: Search everything <a href="http://galaxyproject.org/search/mailinglists" Search the (Nabble-powered) mailing list archives <a href="http://galaxyproject.org/search/usegalaxy" Search online resources related to *using* Galaxy <a href="http://galaxyproject.org/search/getgalaxy" Search online resources related to *deploying and developing* Galaxy Results from searches are often further broken down into categories - **All**: give me everything - **Tools**: show me doc on tools related to my search. - **Email**: show email threads related to my search. - **Source code**: show Galaxy source code related to my search - **Shared**: Show published Galaxy objects related to my search - **Documentation**: Show documentation (e.g. wiki pages, tool doc, ...) related to my search. - **Abstracts**: Show papers related to my search. - **Requests**: Should feature requests related to my search. This is all implemented using Google Custom Search. <a href="https://wiki.galaxyproject.org/PublicGalaxyServers" Current list of know publicly accessible Galaxy servers. <a href="https://wiki.galaxyproject.org/Mailing%20Lists" class="external text" rel="nofollow">Mailing Lists</a> and <a href="http://galaxyproject.org/search/mailinglists" Galaxy has several mailing lists, some of which are <a href="https://wiki.galaxyproject.org/Statistics" <a href="https://wiki.galaxyproject.org/Learn/Screencasts" class="external text" rel="nofollow">Screencasts</a>, lots of them.
 Slides, and sometimes videos, from past
-<a href="https://wiki.galaxyproject.org/Events" class="external text"
-
-<a href="https://wiki.galaxyproject.org/CiteULike" class="external text"
-
-class="external text" rel="nofollow">@ CiteULike</a>) and <a href="http://www.mendeley.com/groups/1710745/" class="external text"
-
-Eight different <a href="http://www.citeulike.org/group/16008/tags"
-class="external text" rel="nofollow">tags/categories</a>.
 
 ## Create a Galaxy instance
 
-See <a href="http://getgalaxy.org" class="external free"
-
-### Prerequisites
-
-The only prerequisite to run your own Galaxy is a Python interpreter,
-version 2.5 or greater. Python 3 is a different language and is
-currently not supported. The [GMOD Amazon Machine Image
-(AMI)](/wiki/Cloud) used for this course includes version 2.6.5 of
-the interpreter.
-
- $ python --version
- Python 2.6.5
-
-Galaxy is distributed (and developed) using a distributed version
-control system called
-<a href="http://mercurial.selenic.com/" class="external text"
-
-1.4.3:
-
- $ hg --version
- Mercurial Distributed SCM (version 1.4.3)
- ...
-
-### Clone the Galaxy repository
-
-The development and release repositories are available through the
-<a href="http://bitbucket.org" class="external text"
-
-**DO NOT DO THIS NOW** as it has already been done on your image:
-
-To create a local clone of the release repository run the following:
-
-``` dont
- $ cd ~/Galaxy
- $ hg clone http://bitbucket.org/galaxy/galaxy-dist
-```
-
-### Take Advantage of the GMOD in the Cloud Directory Structure
-
-All of the Galaxy files are currently in the `~ubuntu` home directory
-under `Galaxy`. Let's start by moving this to the non-volatile disk, so
-to speak, on the *GMOD in the Cloud*-based AWS image we are using.
-
- $ cd
- $ mv Galaxy /data/dataHome/
- $ ln -s /data/dataHome/Galaxy Galaxy
-
-### Update Galaxy Configuration File
-
-Often you can just fire up Galaxy at this point. However, we want a few
-things to be different from the default installation. Galaxy's main
-configuration file is `universe_wsgi.ini`. By default, that file is
-created at initialization time by copying `universe_wsgi.ini.sample`.
-However, if the file already exists it is not copied over. Copy the file
-and update it:
-
- $ cd ~/Galaxy/galaxy-dist
- $ cp universe_wsgi.ini.sample universe_wsgi.ini
- $ pico universe_wsgi.ini
-
-Change the port from
-
- #port = 8080
-
-to this:
-
- port = 8081
-
-Galaxy, like [WebApollo](/wiki/WebApollo) and several other
-components that were also covered at the course, will listen to port
-8080 by default; for simplicity, we will configure Galaxy to listen to a
-different port.
-
-Change the host from
-
- #host = 127.0.0.1
-
-to:
-
- host = 0.0.0.0
-
-This makes Galaxy visible to remote hosts, such as your laptop
-
-Set the *brand* to make it obvious that you are working on your Galaxy
-instance
-
-Change this:
-
- #brand = None
-
-to this:
-
- brand = My Super Cool Brand
-
-### Use a more robust database
-
-See <a
-href="https://wiki.galaxyproject.org/Admin/Config/Performance/Production%20Server"
-class="external text" rel="nofollow">Production Server</a>
-
-Out of the box Galaxy includes the embedded SQLite database. This allows
-Galaxy to run with zero-configuration and provides an excellent solution
-for single-user Galaxy installations being used for tool development.
-However, for any multi-user scenario a more robust database will be
-needed for Galaxy to be reliable. We **highly** recommend
-[Postgres](/wiki/PostgreSQL), although other databases are known
-to work. Postgres is already installed on our AMI (it's the default
-[DBMS](/wiki/Glossary#DBMS) for
-<a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>)
+See <a href="http://getgalaxy.org" class="external free" ### Prerequisites The only prerequisite to run your own Galaxy is a Python interpreter, version 2.5 or greater. Python 3 is a different language and is currently not supported. The [GMOD Amazon Machine Image (AMI)](/wiki/Cloud) used for this course includes version 2.6.5 of the interpreter. $ python --version Python 2.6.5 Galaxy is distributed (and developed) using a distributed version control system called 1.4.3: $ hg --version Mercurial Distributed SCM (version 1.4.3) ... ### Clone the Galaxy repository The development and release repositories are available through the **DO NOT DO THIS NOW** as it has already been done on your image: To create a local clone of the release repository run the following: ``` dont $ cd ~/Galaxy $ hg clone http://bitbucket.org/galaxy/galaxy-dist ``` ### Take Advantage of the GMOD in the Cloud Directory Structure All of the Galaxy files are currently in the `~ubuntu` home directory under `Galaxy`. Let's start by moving this to the non-volatile disk, so to speak, on the *GMOD in the Cloud*-based AWS image we are using. $ cd $ mv Galaxy /data/dataHome/ $ ln -s /data/dataHome/Galaxy Galaxy ### Update Galaxy Configuration File Often you can just fire up Galaxy at this point. However, we want a few things to be different from the default installation. Galaxy's main configuration file is `universe_wsgi.ini`. By default, that file is created at initialization time by copying `universe_wsgi.ini.sample`. However, if the file already exists it is not copied over. Copy the file and update it: $ cd ~/Galaxy/galaxy-dist $ cp universe_wsgi.ini.sample universe_wsgi.ini $ pico universe_wsgi.ini Change the port from #port = 8080 to this: port = 8081 Galaxy, like [WebApollo](/wiki/WebApollo) and several other components that were also covered at the course, will listen to port 8080 by default; for simplicity, we will configure Galaxy to listen to a different port. Change the host from #host = 127.0.0.1 to: host = 0.0.0.0 This makes Galaxy visible to remote hosts, such as your laptop Set the *brand* to make it obvious that you are working on your Galaxy instance Change this: #brand = None to this: brand = My Super Cool Brand ### Use a more robust database See <a href="https://wiki.galaxyproject.org/Admin/Config/Performance/Production%20Server" Out of the box Galaxy includes the embedded SQLite database. This allows Galaxy to run with zero-configuration and provides an excellent solution for single-user Galaxy installations being used for tool development. However, for any multi-user scenario a more robust database will be needed for Galaxy to be reliable. We **highly** recommend [Postgres](/wiki/PostgreSQL), although other databases are known to work. Postgres is already installed on our AMI (it's the default [DBMS](/wiki/Glossary#DBMS) for <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>)
 
 Update `universe_wsgi.ini` file to use Postgres. Update the `Database`
 section of your Galaxy config file to look like:
@@ -307,8 +139,7 @@ run:
 - Creates initial configuration files, including the main file
  `universe_wsgi.ini`, and empty directories for storing data files
 - Fetches all of the Galaxy framework's
- <a href="https://wiki.galaxyproject.org/Admin/Config/Eggs"
- class="external text" rel="nofollow">dependencies</a>, packaged as
+ <a href="https://wiki.galaxyproject.org/Admin/Config/Eggs" class="external text" rel="nofollow">dependencies</a>, packaged as
  Python eggs, for the current platform.
 - Initializes its database. Galaxy uses a database migration system to
  automatically handle any changes to the database schema. On first load
@@ -322,13 +153,9 @@ your Galaxy at http://ec2-##-##-##-##.compute-1.amazonaws.com:8081.
 
 ## Running analyses with Galaxy
 
-See also <a href="http://usegalaxy.org/galaxy101" class="external text"
-
-Without any additional configuration, there is already a lot we can do
+See also Without any additional configuration, there is already a lot we can do
 with our first Galaxy instance. As an example, let's work through an
 analysis that is based on, but distinct from the
-<a href="http://usegalaxy.org/galaxy101" class="external text"
-
 #### 1. Access your new Galaxy instance
 
 Start a web browser and access

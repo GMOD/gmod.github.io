@@ -8,31 +8,10 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 height="70" alt="ParameciumDBLogo.png" />
 
 ParameciumDB
-(<a href="http://paramecium.cgm.cnrs-gif.fr" class="external free"
-
-organism database for the unicellular eukaryote *Paramecium
-tetraurelia*. ParameciumDB contains genome sequence and annotations,
-alleles and RNAi knockdowns, mutant phenotypes, and stocks all in a
-tightly integrated package. ParameciumDB is a good example of an online
-biological resource built mainly with [GMOD
-Components](/wiki/GMOD_Components).
-
-This article provides an overview of Paramecium followed by a
-description of how ParameciumDB was implemented using GMOD components.
-
-The intent of this page is to give you a feeling for how ParameciumDB
-uses GMOD, and what challenges they faced.
-
-**See also:**
-
-- <a href="http://paramecium.cgm.cnrs-gif.fr/" class="external text"
- rel="nofollow">ParameciumDB website</a>:
-- <a href="http://nar.oxfordjournals.org/cgi/content/full/35/suppl_1/D439"
- class="external text" rel="nofollow">ParameciumDB: a community resource
- that integrates the Paramecium tetraurelia genome sequence with genetic
+(<a href="http://paramecium.cgm.cnrs-gif.fr" class="external free" organism database for the unicellular eukaryote *Paramecium tetraurelia*. ParameciumDB contains genome sequence and annotations, alleles and RNAi knockdowns, mutant phenotypes, and stocks all in a tightly integrated package. ParameciumDB is a good example of an online biological resource built mainly with [GMOD Components](/wiki/GMOD_Components). This article provides an overview of Paramecium followed by a description of how ParameciumDB was implemented using GMOD components. The intent of this page is to give you a feeling for how ParameciumDB uses GMOD, and what challenges they faced. **See also:** -  rel="nofollow">ParameciumDB website</a>:
+- 
  data</a>, in the January 2007 Database Issue of
- <a href="http://nar.oxfordjournals.org/" class="external text"
- rel="nofollow"><em>Nucleic Acids Research</em></a>.
+  rel="nofollow"><em>Nucleic Acids Research</em></a>.
 
  Biology</span>](#Paramecium_Biology)
  - [*Paramecium tetraurelia*
@@ -99,8 +78,6 @@ Paramecium is a model for studying
 ## *Paramecium tetraurelia* Genome
 
 The somatic genome has been sequenced by
-<a href="http://www.genoscope.cns.fr/" class="external text"
-
 assembly and subsequent analysis have resulted in:
 
 - 72 Mb assembly
@@ -111,11 +88,8 @@ assembly and subsequent analysis have resulted in:
 
 ParameciumDB is maintained by two people, Linda
 Sperling and Olivier Arnaiz at the
-<a href="http://www.cgm.cnrs-gif.fr/version_gb/index_gb.html"
-class="external text" rel="nofollow">Centre de Genetique Moleculaire</a>,
+<a href="http://www.cgm.cnrs-gif.fr/version_gb/index_gb.html" class="external text" rel="nofollow">Centre de Genetique Moleculaire</a>,
 a part of the
-<a href="http://www.cnrs.fr/index.html" class="external text"
-
 ParameciumDB is mainly implemented with [GMOD
 Components](/wiki/GMOD_Components).
 
@@ -129,12 +103,10 @@ implemented, but also touches on toher technologies as well.
 
 **See also:**
 
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/1b/Cain-050516.ppt" class="internal"
- title="Cain-050516.ppt">Setting up ParameciumDB</a> in Scott Cain's
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/1b/Cain-050516.ppt" class="internal" title="Cain-050516.ppt">Setting up ParameciumDB</a> in Scott Cain's
  presentation at the [May 2005 GMOD
  Meeting](/wiki/May_2005_GMOD_Meeting).
-- <a href="http://paramecium.cgm.cnrs-gif.fr/parawiki/ParameciumDB"
- class="external text" rel="nofollow">About ParameciumDB</a> on the
+- <a href="http://paramecium.cgm.cnrs-gif.fr/parawiki/ParameciumDB" class="external text" rel="nofollow">About ParameciumDB</a> on the
  ParameciumDB web site.
 
 ## Database
@@ -182,24 +154,17 @@ represented in the sequence module using the `feature, featureloc`, and
 
 **See also:**
 
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/20/ParameciumDB_synteny.pdf"
- class="internal" title="ParameciumDB synteny.pdf">Synteny data in
- ParameciumDB</a> working document
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/20/ParameciumDB_synteny.pdf" class="internal" title="ParameciumDB synteny.pdf">Synteny data in ParameciumDB</a> working document
 
 #### Controlled Vocabulary Module
 
 The core [Chado CV Module](/wiki/Chado_CV_Module) is used to
 store these ontologies:
 
-- <a href="http://www.sequenceontology.org/" class="external text"
- rel="nofollow">Sequence Ontology (SO)</a>
-- <a href="http://www.geneontology.org/" class="external text"
- rel="nofollow">Gene Ontology (GO)</a>
-- <a href="http://www.obofoundry.org/ro/" class="external text"
- rel="nofollow">Relation Ontology (RO)</a>
-- <a href="http://obofoundry.org/cgi-bin/detail.cgi?quality"
- class="external text" rel="nofollow">Phenotype and Trait Ontology
- (PATO)</a>
+-  rel="nofollow">Sequence Ontology (SO)</a>
+-  rel="nofollow">Gene Ontology (GO)</a>
+-  rel="nofollow">Relation Ontology (RO)</a>
+- 
 - Paramecium Anatomy Ontology
 - Paramecium Assay Ontology
 
@@ -265,13 +230,7 @@ community for annotation of the gene models. They use
 
 **See also:**
 
-- <a
- href="http://paramecium.cgm.cnrs-gif.fr/parawiki/Community_Annotation_Project"
- class="external text" rel="nofollow">Community Annotation Project</a>
- from ParameciumDB web site
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/ac/CommunityAnnotationNov2007.pdf"
- class="internal" title="CommunityAnnotationNov2007.pdf">Community
- Annotation at ParameciumDB</a> - Linda
+- <a href="http://paramecium.cgm.cnrs-gif.fr/parawiki/Community_Annotation_Project" from ParameciumDB web site - <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/ac/CommunityAnnotationNov2007.pdf" class="internal" title="CommunityAnnotationNov2007.pdf">Community Annotation at ParameciumDB</a> - Linda
  Sperling's presentation at the
  [November 2007 GMOD
  Meeting](/wiki/November_2007_GMOD_Meeting).
@@ -280,8 +239,7 @@ community for annotation of the gene models. They use
 
 ### Bio::Chado API
 
-The <a href="http://paramecium.cgm.cnrs-gif.fr/chadoapi/"
-class="external text" rel="nofollow">Bio::Chado API</a> is Perl
+The <a href="http://paramecium.cgm.cnrs-gif.fr/chadoapi/" class="external text" rel="nofollow">Bio::Chado API</a> is Perl
  module
 for working with
 <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> databases.
@@ -302,8 +260,7 @@ opposed to an EnsEMBL database) and for ParameciumDB.
 - Logical Chado issues
  - Making all features part-of chromosome
  - Making results children of genes
-- <a href="/wiki/GBrowse_adaptors" class="mw-redirect"
- title="GBrowse adaptors">GBrowse Chado adapter</a> bugs
+- <a href="/wiki/GBrowse_adaptors" class="mw-redirect" title="GBrowse adaptors">GBrowse Chado adapter</a> bugs
 - Getting parsers and loaders bug free.
 - Making [Apollo and Chado](/wiki/Apollo-Chado) data models
  compatible
@@ -326,29 +283,17 @@ opposed to an EnsEMBL database) and for ParameciumDB.
 
 # Related Reading
 
-- <a href="http://paramecium.cgm.cnrs-gif.fr/" class="external text"
- rel="nofollow">ParameciumDB website</a>:
- - <a href="http://paramecium.cgm.cnrs-gif.fr/parawiki/ParameciumDB"
- class="external text" rel="nofollow">About ParameciumDB</a>
- - <a
- href="http://paramecium.cgm.cnrs-gif.fr/parawiki/Community_Annotation_Project"
- class="external text" rel="nofollow">Community Annotation</a>
-- <a href="http://nar.oxfordjournals.org/cgi/content/full/35/suppl_1/D439"
- class="external text" rel="nofollow">ParameciumDB: a community resource
- that integrates the Paramecium tetraurelia genome sequence with genetic
+-  rel="nofollow">ParameciumDB website</a>:
+ - 
+ - 
+- 
  data</a>, in the January 2007 Database Issue of
- <a href="http://nar.oxfordjournals.org/" class="external text"
- rel="nofollow"><em>Nucleic Acids Research</em></a>.
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/1b/Cain-050516.ppt" class="internal"
- title="Cain-050516.ppt">Scott Cain's presentation</a> (the "Setting up
+  rel="nofollow"><em>Nucleic Acids Research</em></a>.
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/1b/Cain-050516.ppt" class="internal" title="Cain-050516.ppt">Scott Cain's presentation</a> (the "Setting up
  ParameciumDB" section) from the [May 2005 GMOD
  Meeting](/wiki/May_2005_GMOD_Meeting).
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/ac/CommunityAnnotationNov2007.pdf"
- class="internal" title="CommunityAnnotationNov2007.pdf">Community
- Annotation at ParameciumDB</a> - Linda
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/ac/CommunityAnnotationNov2007.pdf" class="internal" title="CommunityAnnotationNov2007.pdf">Community Annotation at ParameciumDB</a> - Linda
  Sperling's presentation at the
  [November 2007 GMOD
  Meeting](/wiki/November_2007_GMOD_Meeting).
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/20/ParameciumDB_synteny.pdf"
- class="internal" title="ParameciumDB synteny.pdf">Synteny data in
- ParameciumDB</a> working document.
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/20/ParameciumDB_synteny.pdf" class="internal" title="ParameciumDB synteny.pdf">Synteny data in ParameciumDB</a> working document.

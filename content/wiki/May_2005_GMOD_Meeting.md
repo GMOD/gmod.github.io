@@ -24,41 +24,25 @@ May 16-17, 2005 SRI, Menlo Park, CA
 
 ## Presentations
 
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/4c/Apollo.ppt" class="internal"
- title="Apollo.ppt">Apollo.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/1b/Cain-050516.ppt" class="internal"
- title="Cain-050516.ppt">Cain-050516.ppt</a> - GMOD business and
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/4c/Apollo.ppt" class="internal" title="Apollo.ppt">Apollo.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/1b/Cain-050516.ppt" class="internal" title="Cain-050516.ppt">Cain-050516.ppt</a> - GMOD business and
  setting up [ParameciumDB](/wiki/ParameciumDB)
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/16/Cmap-050516.pdf" class="internal"
- title="Cmap-050516.pdf">Cmap-050516.pdf</a>‎
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/74/Das.ppt" class="internal"
- title="Das.ppt">Das.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/27/Day-050517.ppt" class="internal"
- title="Day-050517.ppt">Day-050517.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/5a/Faga_050517.pdf" class="internal"
- title="Faga 050517.pdf">Faga_050517.pdf</a>‎
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/78/Gbrowse-050516.ppt" class="internal"
- title="Gbrowse-050516.ppt">Gbrowse-050516.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e7/Just-050516.ppt" class="internal"
- title="Just-050516.ppt">Just-050516.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3c/Kasprzyk-050516.ppt" class="internal"
- title="Kasprzyk-050516.ppt">Kasprzyk-050516.ppt</a> -
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/16/Cmap-050516.pdf" class="internal" title="Cmap-050516.pdf">Cmap-050516.pdf</a>‎
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/74/Das.ppt" class="internal" title="Das.ppt">Das.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/27/Day-050517.ppt" class="internal" title="Day-050517.ppt">Day-050517.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/5a/Faga_050517.pdf" class="internal" title="Faga 050517.pdf">Faga_050517.pdf</a>‎
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/78/Gbrowse-050516.ppt" class="internal" title="Gbrowse-050516.ppt">Gbrowse-050516.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e7/Just-050516.ppt" class="internal" title="Just-050516.ppt">Just-050516.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3c/Kasprzyk-050516.ppt" class="internal" title="Kasprzyk-050516.ppt">Kasprzyk-050516.ppt</a> -
  [BioMart](/wiki/BioMart) and
  <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/19/Karp-050516.ppt" class="internal"
- title="Karp-050516.ppt">Karp-050516.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/f0/Mungall-050516.ppt" class="internal"
- title="Mungall-050516.ppt">Mungall-050516.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/cd/Oconnor-050516.ppt" class="internal"
- title="Oconnor-050516.ppt">Oconnor-050516.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/87/Sgd-050516.ppt" class="internal"
- title="Sgd-050516.ppt">Sgd-050516.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e9/Smutniak-050516.ppt" class="internal"
- title="Smutniak-050516.ppt">Smutniak-050516.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/bf/What_next.ppt" class="internal"
- title="What next.ppt">What_next.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/84/Zhang-050517.ppt" class="internal"
- title="Zhang-050517.ppt">Zhang-050517.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/19/Karp-050516.ppt" class="internal" title="Karp-050516.ppt">Karp-050516.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/f0/Mungall-050516.ppt" class="internal" title="Mungall-050516.ppt">Mungall-050516.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/cd/Oconnor-050516.ppt" class="internal" title="Oconnor-050516.ppt">Oconnor-050516.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/87/Sgd-050516.ppt" class="internal" title="Sgd-050516.ppt">Sgd-050516.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e9/Smutniak-050516.ppt" class="internal" title="Smutniak-050516.ppt">Smutniak-050516.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/bf/What_next.ppt" class="internal" title="What next.ppt">What_next.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/84/Zhang-050517.ppt" class="internal" title="Zhang-050517.ppt">Zhang-050517.ppt</a>
 
 ## Agenda
 
@@ -67,12 +51,11 @@ May 16-17, 2005 SRI, Menlo Park, CA
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td data-valign="top" width="15%">9:00am</td>
 <td width="85%">Introductions<br />
 Scott Cain, GMOD coordinator</td>
-</tr>
+
 <tr class="even">
 <td data-valign="top" width="15%">9:15</td>
 <td width="85%">Project updates (short!)<br />
@@ -81,65 +64,61 @@ Scott Cain, GMOD coordinator</td>
 <li>gbrowse-050516.ppt GBrowse</li>
 <li>sgd-050516.ppt SGD</li>
 </ul></td>
-</tr>
+
 <tr class="odd">
 <td data-valign="top" width="15%">10:00</td>
 <td width="85%">Break<br />
-</td>
-</tr>
+
 <tr class="even">
 <td data-valign="top" width="15%">10:15</td>
 <td width="85%">cain-050516.ppt My trip to France (setting up
 ParameciumDB)<br />
 Scott Cain</td>
-</tr>
+
 <tr class="odd">
 <td data-valign="top" width="15%">10:45</td>
 <td width="85%">kenny-050516.ppt Textpresso update<br />
 Eimear Kenney</td>
-</tr>
+
 <tr class="even">
 <td data-valign="top" width="15%">11:15</td>
 <td width="85%">karp-050516.ppt Pathway Tools<br />
 Peter Karp</td>
-</tr>
+
 <tr class="odd">
 <td data-valign="top" width="15%">12:00</td>
 <td width="85%">Lunch<br />
-</td>
-</tr>
+
 <tr class="even">
 <td data-valign="top" width="15%">1:15</td>
 <td width="85%">just-050516.ppt Porting CHADO and GMOD Tools to Oracle
 and Integration with dictyBase<br />
 Eric Just</td>
-</tr>
+
 <tr class="odd">
 <td data-valign="top" width="15%">2:00</td>
 <td width="85%">mungall-050516.ppt chado design, XSL, XML, XORT<br />
 Pinglei Zhou and Chris Mungall</td>
-</tr>
+
 <tr class="even">
 <td data-valign="top" width="15%">2:45</td>
 <td width="85%">Break<br />
-</td>
-</tr>
+
 <tr class="odd">
 <td data-valign="top" width="15%">3:00</td>
 <td width="85%">kasprzyk-050516.ppt BioMart and chado<br />
 Arek Kasprzyk</td>
-</tr>
+
 <tr class="even">
 <td data-valign="top" width="15%">3:45</td>
 <td width="85%">oconnor-050516.ppt Turnkey<br />
 Brian O'Connor</td>
-</tr>
+
 <tr class="odd">
 <td data-valign="top" width="15%">4:30</td>
 <td width="85%">Wrap up for the day--items to discuss over dinner<br />
 Scott Cain</td>
-</tr>
-</tbody>
+
 </table>
 
 #### Tuesday, May 17
@@ -149,7 +128,6 @@ Scott Cain</td>
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td data-valign="top" width="15%">9:00</td>
 <td width="85%">zhang-050517.ppt Comparative genome annotation of D.
@@ -157,67 +135,63 @@ pseudoobscura and its
 <p>implementation in chado<br />
 </p>
 Peili Zhang</td>
-</tr>
+
 <tr class="even">
 <td data-valign="top" width="15%">9:45</td>
 <td width="85%">sybil for comparative genomics<br />
 Samuel Angiuoli</td>
-</tr>
+
 <tr class="odd">
 <td data-valign="top" width="15%">10:30</td>
 <td width="85%">Break<br />
-</td>
-</tr>
+
 <tr class="even">
 <td data-valign="top" width="15%">10:45</td>
 <td width="85%">apollo.ppt Apollo Update<br />
 Nomi Harris and Mark Gibson</td>
-</tr>
+
 <tr class="odd">
 <td data-valign="top" width="15%">10:45</td>
 <td width="85%">smutniak-050516.ppt Transposon Insertions and Transposon
 Constructs editor<br />
 Frank Smutniak</td>
-</tr>
+
 <tr class="even">
 <td data-valign="top" width="15%">12:00</td>
 <td width="85%">Lunch<br />
-</td>
-</tr>
+
 <tr class="odd">
 <td data-valign="top" width="15%">1:15</td>
 <td width="85%">harris-050517.ppt Bio%253A%253AGMOD and standard URLs<br />
 Todd Harris</td>
-</tr>
+
 <tr class="even">
 <td data-valign="top" width="15%">2:15</td>
 <td width="85%">faga_050517.pdf Interaction Browsers (a presentation
 prepared at the meeting because the topic came up)<br />
 Ben Faga</td>
-</tr>
+
 <tr class="odd">
 <td data-valign="top" width="15%">2:30</td>
 <td width="85%">Break<br />
-</td>
-</tr>
+
 <tr class="even">
 <td data-valign="top" width="15%">3:00</td>
 <td width="85%">das.ppt Das2<br />
 Lincoln Stein</td>
-</tr>
+
 <tr class="odd">
 <td data-valign="top" width="15%">3:45</td>
 <td width="85%">day-050517.ppt Package Management for Bioinformatics
 Libraries, Applications and Data<br />
 Allen Day</td>
-</tr>
+
 <tr class="even">
 <td data-valign="top" width="15%">4:30</td>
 <td width="85%">what_next.ppt Wrap up; next meeting, etc (with notes in
 the presentation from items discussed)<br />
 Lincoln Stein and Scott Cain</td>
-</tr>
-</tbody>
+
 </table>
 
 ## GMOD Architecture Working Group

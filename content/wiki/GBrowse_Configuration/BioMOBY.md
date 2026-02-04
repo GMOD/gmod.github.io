@@ -7,8 +7,7 @@ This article describes **BioMOBY and Bio::MOBY Browse** and how to
 configure it for use in GBrowse.
 
 *For the main GBrowse configuration article, see:
-<a href="../GBrowse_Configuration" class="mw-redirect"
-title="GBrowse Configuration">GBrowse Configuration</a>.*
+<a href="../GBrowse_Configuration" class="mw-redirect" title="GBrowse Configuration">GBrowse Configuration</a>.*
 
 # The Bio::MOBY Browse
 
@@ -208,7 +207,6 @@ generally your domain (e.g. flybase.org) c. contactEmail: You are
 required to provide a contact email address to which people can contact
 you v.v. the services you are providing. d. CGI_URL: This is simply the
 URL to the folder from which you are serving your gbrowse scripts. e.g.
-<a href="http://flybase.org/cgi-bin/gbrowse/" class="external free"
 
 the script name in this parameter! It is the folder only!! e.
 \[Namespace_Class_Mappings\]: This section is just a list of tuples

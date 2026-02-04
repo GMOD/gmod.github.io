@@ -74,15 +74,12 @@ width="200" height="55" alt="WebApollo logo" />](/wiki/WebApollo)
 ## Where to find GMOD in a Box
 
 GMOD in a Box can be downloaded from the
-<a href="/wiki/ftp://ftp.gmod.org//pub/gmod/GMODinaBox" class="external text"
-
 Filename: `GMOD_in_a_Box-2.05.ova.bz2` (approx. 2.1GB).
 
 md5sum: `e359f690cc373f5e78dac4c0d34849f1`
 
 You will also need to install
-<a href="https://www.virtualbox.org/wiki/Downloads"
-class="external text" rel="nofollow">VirtualBox</a> if you do not
+<a href="https://www.virtualbox.org/wiki/Downloads" class="external text" rel="nofollow">VirtualBox</a> if you do not
 already have it.
 
 *Important note:* GMOD in a Box includes a small script that sends an
@@ -96,9 +93,7 @@ section](/wiki/GMOD_in_a_Box#Phoning_home) below.
 
 Scott has fairly extensive notes on the
 configuration file edits and the commands used when building GMOD in a
-Box. See his <a
-href="https://github.com/scottcain/GMODintheCloud/blob/master/GitC2_build"
-class="external text" rel="nofollow">github repository</a> for more
+Box. See his <a href="https://github.com/scottcain/GMODintheCloud/blob/master/GitC2_build" class="external text" rel="nofollow">github repository</a> for more
 information.
 
 ## Getting Started
@@ -108,8 +103,7 @@ split into two partitions, `root` and `data`. All user information
 should be kept in the `data` partition to make backup and updates easy.
 
 To run GMOD in a Box, you will need to download
-<a href="https://www.virtualbox.org/wiki/Downloads"
-class="external text" rel="nofollow">VirtualBox</a> and set it up to use
+<a href="https://www.virtualbox.org/wiki/Downloads" class="external text" rel="nofollow">VirtualBox</a> and set it up to use
 GMOD in a Box (full instructions coming).
 
 When you first log in to GMOD in a Box, you will need to do so with
@@ -129,8 +123,7 @@ be kept in the `data` partition. There is a link to the `data` partition
 called `dataHome`, so you can easily change directories by running
 `cd /home/ubuntu/dataHome` or `cd ~/dataHome`. The `dataHome` directory
 contains a `bashrc`
-(<a href="http://en.wikipedia.org/wiki/Bash_(Unix_shell)‎"
-class="external text" rel="nofollow">bash shell</a> configuration file)
+(<a href="http://en.wikipedia.org/wiki/Bash_(Unix_shell)‎" class="external text" rel="nofollow">bash shell</a> configuration file)
 that is automatically executed when you log in, and any shell
 environment changes you want to make should be added to this file.
 
@@ -139,8 +132,6 @@ the `data` partition. In all cases, the original files have been
 replaced by symlinks, so changes made to the files noted below are
 picked up as if the files were in their original locations. If you need
 other files moved to the `data` partition, please
-<a href="mailto:gmod-devel@lists.sourceforge.net" class="external text"
-
 incorporate the changes into future iterations of GMOD in a Box.
 
 |----|----|
@@ -202,84 +193,14 @@ command line tools from GMOD).
 Version: 6.28
 
 Source:
-<a href="http://drupal.org" class="external text" rel="nofollow">Drupal
-website</a>
+<a href="http://drupal.org" class="external text" rel="nofollow">Drupal website</a>
 
 Installation dir: `/var/www`
 
 Web URL: http://your-ip-address/
 
 When navigating with a web browser to the Apache document root (i.e.,
-<a href="http://127.0.0.1/" class="external free"
-
-you will get the Drupal home page.
-
-New modules can be added at `/data/var/www/sites/default/modules` and
-new themes can be added at `/data/var/www/sites/default/themes`.
-
-### Tripal
-
-Version: 1.1
-
-Source: [Tripal](/wiki/Tripal) svn
-
-Installation dir: `/var/www/sites/all/modules/tripal`
-
-### Chado
-
-Version: 1.23
-
-Tripal was used to install the Chado 1.23 database schema and load
-ontologies and a GFF file containing yeast genome annotations from SGD
-(source: <a
-href="http://downloads.yeastgenome.org/curation/chromosomal_feature/saccharomyces_cerevisiae.gff"
-
-as well as a sample GFF contig file output from [MAKER](/wiki/MAKER)
-for the *Pythium ultimum* (source:
-<a href="http://icebox.lbl.gov/webapollo/data/pyu_data.tgz"
-
-The Chado software package is in the home directory, ~/sources/chado,
-and was used to install many utility scripts via the standard
-installation method for Perl modules
-(`perl Makefile.PL; make; sudo make install`). This checkout can be
-updated with "svn update" like the Tripal svn checkout.
-
-### GBrowse2
-
-Version: 2.55
-
-The configuration file for the Chado database is /data/etc/gbrowse2;
-config files for the demo data: yeast: `07.chado.conf`; *P. ultimum*:
-`pythium.conf`.
-
-GBrowse is configured to use
-<a href="https://httpd.apache.org/mod_fcgid/" class="external text"
-
-GBrowse. To use it, your GBrowse URLs should look like this:
-
- http://your-ip-address/fgb2/gbrowse/yeast
-
-If there are problems with fcgid, you can still use the non-accelerated
-GBrowse at
-
- http://your-ip-address/cgi-bin/gb2/gbrowse/yeast
-
-### JBrowse
-
-Version: 1.10.12
-
-Source: <a href="http://jbrowse.org" class="external text"
-
-Installation dir: `/var/www/jbrowse`
-
-Web URL: http://your-ip-address/jbrowse
-
-Configuration file (defines database connection parameters, tracks):
-`~/jbrowse.conf`.
-
-The Pythium dataset was created in a way similar to the
-<a href="/wiki/JBrowse_Tutorial_2012" class="mw-redirect"
-title="JBrowse Tutorial 2012">JBrowse tutorial</a> and using the
+<a href="http://127.0.0.1/" class="external free" you will get the Drupal home page. New modules can be added at `/data/var/www/sites/default/modules` and new themes can be added at `/data/var/www/sites/default/themes`. ### Tripal Version: 1.1 Source: [Tripal](/wiki/Tripal) svn Installation dir: `/var/www/sites/all/modules/tripal` ### Chado Version: 1.23 Tripal was used to install the Chado 1.23 database schema and load ontologies and a GFF file containing yeast genome annotations from SGD (source: <a href="http://downloads.yeastgenome.org/curation/chromosomal_feature/saccharomyces_cerevisiae.gff" as well as a sample GFF contig file output from [MAKER](/wiki/MAKER) for the *Pythium ultimum* (source: <a href="http://icebox.lbl.gov/webapollo/data/pyu_data.tgz" The Chado software package is in the home directory, ~/sources/chado, and was used to install many utility scripts via the standard installation method for Perl modules (`perl Makefile.PL; make; sudo make install`). This checkout can be updated with "svn update" like the Tripal svn checkout. ### GBrowse2 Version: 2.55 The configuration file for the Chado database is /data/etc/gbrowse2; config files for the demo data: yeast: `07.chado.conf`; *P. ultimum*: `pythium.conf`. GBrowse is configured to use GBrowse. To use it, your GBrowse URLs should look like this: http://your-ip-address/fgb2/gbrowse/yeast If there are problems with fcgid, you can still use the non-accelerated GBrowse at http://your-ip-address/cgi-bin/gb2/gbrowse/yeast ### JBrowse Version: 1.10.12 Source: Installation dir: `/var/www/jbrowse` Web URL: http://your-ip-address/jbrowse Configuration file (defines database connection parameters, tracks): `~/jbrowse.conf`. The Pythium dataset was created in a way similar to the <a href="/wiki/JBrowse_Tutorial_2012" class="mw-redirect" title="JBrowse Tutorial 2012">JBrowse tutorial</a> and using the
 configuration file `~/pythium-1.conf`.
 
 JBrowse was configured to have multiple datasets using the

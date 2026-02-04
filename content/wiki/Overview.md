@@ -88,8 +88,7 @@ and the feel of most GMOD documentation reflects this. What we will
 attempt to do is discuss GMOD from the researchers' perspective. This
 does not simply mean describe what the software does. If you look, for
 example, at a typical [GBrowse](/wiki/GBrowse) page (e.g.
-<a href="http://www.chr7.org/cgi-bin/gbrowse/gbrowse/chr7_v2/"
-class="external text" rel="nofollow">GBrowse view of human chromosome
+
 7</a>), you'll understand immediately what GBrowse is built to do, and a
 few more minutes of clicking and scrolling will reveal all sorts of
 useful ways to display and query the data. A modern biologist knows a
@@ -111,9 +110,7 @@ questions.
 By the way, the word _we_ used here refers to the [GMOD Help
 Desk](/wiki/GMOD_Help_Desk). The Help Desk is a good resource
 for biologists who want to learn more about GMOD. Feel free to email us
-at <a href="mailto:help@gmod.org" class="external text"
-
-## What is a GMOD?
+at ## What is a GMOD?
 
 GMOD is a collection of interconnected applications and databases that
 biologists use as repositories and as tools. That connectivity is really
@@ -153,8 +150,7 @@ predicament is not addressed, or is only partially addressed, by what's
 available in GMOD, your first step should be to contact the [GMOD Help
 Desk](/wiki/GMOD_Help_Desk) or one of the main mailing lists
 like
-<a href="https://lists.sourceforge.net/lists/subscribe/gmod-announce"
-class="external text" rel="nofollow">gmod-announce</a> to make sure that
+<a href="https://lists.sourceforge.net/lists/subscribe/gmod-announce" class="external text" rel="nofollow">gmod-announce</a> to make sure that
 your understanding of the available GMOD resources is correct. When
 you're in touch with some knowledgable person, try to get a sense of
 what the solution might be, or its degree of difficulty. It may be that
@@ -177,15 +173,12 @@ standing for _Myriad_ or _My_.
 Any organism with any kind of sequence associated with it is a good
 candidate as a subject for a GMOD database. There are GMOD databases
 with just protein sequence in them like the
-<a href="http://browse.yeastgenome.org/fgb2/gbrowse/scproteome/"
-class="external text" rel="nofollow"><em>S. cerevisiae</em> Proteome
+
 Browser</a>. There are GMOD databases with EST sequence only, such as
-the <a href="http://128.206.12.216/cgi-bin/gbrowse/cattle_est_cluster/"
-class="external text" rel="nofollow">Cattle EST Gene Family Database</a>.
+the <a href="http://128.206.12.216/cgi-bin/gbrowse/cattle_est_cluster/" class="external text" rel="nofollow">Cattle EST Gene Family Database</a>.
 There are GMOD databases that are concerned primarily with gene
 expression, such as the
-<a href="http://forest.mbl.edu/cgi-bin/site/emiliania04"
-class="external text" rel="nofollow"><em>Emiliania huxleyi</em> Serial
+
 Analysis of Gene Expression</a> database. We even find GMOD databases
 dedicated to collections of RNA sequence like the _Leishmania
 tarentolae_ RNA Editing database. We have also heard of GMOD databases
@@ -202,18 +195,12 @@ any kind.
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
-<tr class="odd">
-<td></td>
-<td></td>
-</tr>
 <tr class="even">
 <td><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/5c/Mini-arch-diagram.png" width="97"
 height="237" alt="Mini-arch-diagram.png" /></td>
 <td>Most GMOD installations have a general architecture in common. There
-is a data source: the <a href="/wiki/Glossary#Database"
-title="Glossary">database</a>. This does not have to be a relational
+is a data source: the <a href="/wiki/Glossary#Database" title="Glossary">database</a>. This does not have to be a relational
 database; it could be a file or a set of files with or without some kind
 of index. There's a lot of flexibility at the data level. Choosing this
 database and loading it will be tasks you'll give a lot of thought to.
@@ -228,15 +215,13 @@ complex data representations or whether you want to expend less effort
 and offer something simpler.</p>
 <p><br />
 There will also be software mediating the flow of information between
-the application and the database. Typically this is going to be a <a
-href="#Apache:_The_Web_Server">Web server</a>: the Web server receives
+the application and the database. Typically this is going to be a <a href="#Apache:_The_Web_Server">Web server</a>: the Web server receives
 <em>requests</em> from the application and translates them to database
 queries, then receives data, formats it, and sends it back to the
 application. This piece of software can be thought as performing routine
 or mechanical tasks. It's important but you'll install it and typically
 pay little attention to it.</p></td>
-</tr>
-</tbody>
+
 </table>
 
 ## The Components of GMOD
@@ -252,12 +237,10 @@ _Generic Genome Browser_. GBrowse is probably GMOD's most popular
 component and almost all of the databases listed in [GMOD
 Users](/wiki/GMOD_Users) use GBrowse. It is fairly easy to
 install, requiring only basic
-<a href="http://en.wikipedia.org/wiki/Command_line" class="extiw"
-title="wp:Command line">command-line</a> familiarity. GBrowse is popular
+<a href="http://en.wikipedia.org/wiki/Command_line" class="extiw" title="wp:Command line">command-line</a> familiarity. GBrowse is popular
 is because it is a supremely capable browser. The picture below is a
 partial screenshot of a GBrowse page taken from the
-<a href="http://www.chr7.org/cgi-bin/gbrowse/gbrowse/chr7_v2"
-class="external text" rel="nofollow">Human chromosome 7 database at
+
 TCAG</a>. A bit of jargon: the rows, each depicting one sort of data,
 are called _tracks_ and tracks are populated by one or more images
 called _glyphs_, plus text.
@@ -275,8 +258,7 @@ choice, you can _internationalize_ the application to display different
 languages, you can connect and retrieve data from any database, and
 more. This sort of work generally requires either modifying GBrowse's
 configuration files or adding your own code. GBrowse is written in
-<a href="http://en.wikipedia.org/wiki/Perl" class="extiw"
-title="wp:Perl">Perl</a>; as GBrowse is designed to be customized,
+<a href="http://en.wikipedia.org/wiki/Perl" class="extiw" title="wp:Perl">Perl</a>; as GBrowse is designed to be customized,
 extending its functionality with your own code should not require expert
 coding skill.
 
@@ -311,8 +293,7 @@ For those unfamiliar with databases, the [brief guide to
 databases](/wiki/A_Brief_Guide_to_Databases)
 provides a gentle introduction.
 
-<a href="http://www.databasejournal.com/sqletc/article.php/1469521"
-class="external text" rel="nofollow">Relational databases</a> are
+<a href="http://www.databasejournal.com/sqletc/article.php/1469521" class="external text" rel="nofollow">Relational databases</a> are
 today's tool of choice when faced with the problem of storing complex or
 multifaceted data, assuming that the data is, or can be, broken down
 into ever smaller bits of data. All atomized data will end up in one
@@ -348,8 +329,7 @@ but one can say that the designer may think about some of these general
 concerns:
 
 - The degree of data abstraction, which is related to a database concept
- called <a href="http://en.wikipedia.org/wiki/Database_normalization"
- class="extiw" title="wp:Database normalization">normalization</a> and
+ called <a href="http://en.wikipedia.org/wiki/Database_normalization" class="extiw" title="wp:Database normalization">normalization</a> and
  to the flexibility of the schema
 - The legibility of the schema, which has to do with the ease of using
  it
@@ -367,14 +347,10 @@ schema, not to the actual programming languages used.
 
 All of today's relational databases are created and loaded and queried
 using one language,
-<a href="http://en.wikipedia.org/wiki/SQL" class="extiw"
-title="wp:SQL">SQL</a>; programmers use their chosen language
-(<a href="http://en.wikipedia.org/wiki/Perl" class="extiw"
-title="wp:Perl">Perl</a>,
-<a href="http://en.wikipedia.org/wiki/Java" class="extiw"
-title="wp:Java">Java</a>,
-<a href="http://en.wikipedia.org/wiki/Python" class="extiw"
-title="wp:Python">Python</a>, etc.) to execute SQL queries and process
+<a href="http://en.wikipedia.org/wiki/SQL" class="extiw" title="wp:SQL">SQL</a>; programmers use their chosen language
+(<a href="http://en.wikipedia.org/wiki/Perl" class="extiw" title="wp:Perl">Perl</a>,
+<a href="http://en.wikipedia.org/wiki/Java" class="extiw" title="wp:Java">Java</a>,
+<a href="http://en.wikipedia.org/wiki/Python" class="extiw" title="wp:Python">Python</a>, etc.) to execute SQL queries and process
 the results.
 
 See also:
@@ -388,24 +364,15 @@ See also:
 So when you choose to use a relational schema it will all really come
 down to you and your data, not technical details.
 <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> is one of
-the <a href="http://www.databasejournal.com/sqletc/article.php/1469521"
-class="external text" rel="nofollow">relational databases</a> that are
+the <a href="http://www.databasejournal.com/sqletc/article.php/1469521" class="external text" rel="nofollow">relational databases</a> that are
 used in GMOD, the other being
-<a href="http://biosql.org" class="external text"
-
 The differences are clear.
-<a href="http://biosql.org" class="external text"
-
 - Sequence
 - Sequence annotation
 - Phylogeny
 - Publications
 
 It is also a thoroughly modern schema in that it uses
-<a href="http://obofoundry.org" class="external text"
-
-<a href="http://geneontology.org" class="external text"
-
 ubiquity of ontologies and their ability to describe and organize data.
 
 Chado's focus is broader. Its tables are broken down into groups called
@@ -461,22 +428,14 @@ Chado is also ontology-aware. One could state this even more forcefully:
 Chado depends on ontologies. For example, in [Chado's Sequence
 module](/wiki/Chado_Sequence_Module) it is expected
 that all stored sequences are identified by one or more terms from the
-<a href="http://sequenceontology.org" class="external text"
-
 Chado](/wiki/Chado_Tables), more than 100, shows that about
 half of the tables contain the field, foreign key, _cvterm_, referring
 to an ontology term. The ontology used as source for a term could be one
 of many but people in the field tend to rely on
-<a href="http://obofoundry.org" class="external text"
-
 general one like GO, the
-<a href="http://geneontology.org" class="external text"
-
 group of organisms like the
-<a href="http://obo.sourceforge.net/cgi-bin/detail.cgi?fly_anatomy"
-class="external text" rel="nofollow">Drosophila Anatomy ontology</a> or
-the <a href="http://www.informatics.jax.org/searches/MP_form.shtml"
-class="external text" rel="nofollow">Mammalian Phenotype ontology</a>.
+<a href="http://obo.sourceforge.net/cgi-bin/detail.cgi?fly_anatomy" class="external text" rel="nofollow">Drosophila Anatomy ontology</a> or
+the <a href="http://www.informatics.jax.org/searches/MP_form.shtml" class="external text" rel="nofollow">Mammalian Phenotype ontology</a>.
 In conjunction with Chado, these ontologies give you a database that is
 extremely flexible, and as your ontologies expand, so does the
 expressive capability of the system.
@@ -498,63 +457,7 @@ In addition to relational database schemas like
 [BioSQL](/wiki/BioSQL) you will also encounter _GFF databases_.
 [GFF](/wiki/GFF) is a compact format for describing sequence and
 sequence annotations. GMOD installations like the
-<a href="http://www.chr7.org/cgi-bin/gbrowse/gbrowse/chr7_v2"
-class="external text" rel="nofollow">Human Chromosome 1 database</a>
-described above are concerned solely with sequence and annotation and
-the entire contents of such a database can be represented as GFF. For
-small installations the entire database can be just a set of GFF text
-files (in fact, you can install [GBrowse](/wiki/GBrowse) on your
-personal computer and then browse _Saccharomyces_ and _Volvox_ genomic
-sequence, reading directly from GFF files installed along with GBrowse -
-_try it!_). But when the amount of GFF gets too large to be read into
-memory all at once you have to store the GFF in some form that's indexed
-for fast retrieval. The solution is to load the GFF into
-[MySQL](/wiki/MySQL) or some other sort of database management system,
-this assures good performance even if you have very large amounts of
-data in GFF format. This is accomplished by using the Bio::DB::GFF or
-Bio::DB::SeqFeature [GBrowse
-Adaptors](/wiki/GBrowse_Adaptors).
-
-### What are WebApollo and Apollo?
-
-Unlike [JBrowse](/wiki/JBrowse) and
-[GBrowse](/wiki/GBrowse), which only function as a sequence
-browser, [WebApollo](/wiki/WebApollo) and its standalone
-predecessor [Apollo](/wiki/Apollo), are for both viewing and
-manually annotating genomes. WebApollo is a plugin for
-[JBrowse](/wiki/JBrowse) that allows multiple users to annotate
-genomes concurrently. Changes made by others are automatically and
-immediately updated in the user's browser window, ensuring that there is
-no duplication of effort, and allowing several users to annotate parts
-of the same sequence at the same time. A full history of all edits is
-kept, and the changes made in editing sessions can be approved or
-rejected by an administrator before being saved. WebApollo shares
-JBrowse's fast, flexible browsing interface, and users require only a
-web browser to use it.
-
-[Apollo](/wiki/Apollo) is a standalone for manual sequence
-annotation, and is the predecessor of WebApollo. Apollo can read and
-write to Chado databases, but lacks the instant updates that WebApollo
-features. We recommend using [WebApollo](/wiki/WebApollo) as it
-is under active development and has a more full feature set than Apollo.
-
-### What are MAKER and DIYA?
-
-[GBrowse](/wiki/GBrowse) and [Apollo](/wiki/Apollo) both deal
-with ,
-but where do these annotations come from? Frequently they come from a
-_genome annotation pipeline_, a software package or series of software
-packages that take an assembly (and other things) as input and produces
-an annotated genome, often with gene models, ESTs, proteins, and almost
-anything else that can be tied back to a genomic sequence.
-
-[MAKER](/wiki/MAKER) is a genome annotation pipeline that produces
-annotated eukaryotic genomes, and [DIYA](/wiki/DIYA) is a genome
-annotation pipeline for prokaryotic genomes (and both do more than that
-too). They both produce gene models in [GFF](/wiki/GFF), a file format
-that can be directly loaded into [GBrowse](/wiki/GBrowse),
-[Apollo](/wiki/Apollo), and
-<a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>.
+<a href="http://www.chr7.org/cgi-bin/gbrowse/gbrowse/chr7_v2" described above are concerned solely with sequence and annotation and the entire contents of such a database can be represented as GFF. For small installations the entire database can be just a set of GFF text files (in fact, you can install [GBrowse](/wiki/GBrowse) on your personal computer and then browse _Saccharomyces_ and _Volvox_ genomic sequence, reading directly from GFF files installed along with GBrowse - _try it!_). But when the amount of GFF gets too large to be read into memory all at once you have to store the GFF in some form that's indexed for fast retrieval. The solution is to load the GFF into [MySQL](/wiki/MySQL) or some other sort of database management system, this assures good performance even if you have very large amounts of data in GFF format. This is accomplished by using the Bio::DB::GFF or Bio::DB::SeqFeature [GBrowse Adaptors](/wiki/GBrowse_Adaptors). ### What are WebApollo and Apollo? Unlike [JBrowse](/wiki/JBrowse) and [GBrowse](/wiki/GBrowse), which only function as a sequence browser, [WebApollo](/wiki/WebApollo) and its standalone predecessor [Apollo](/wiki/Apollo), are for both viewing and manually annotating genomes. WebApollo is a plugin for [JBrowse](/wiki/JBrowse) that allows multiple users to annotate genomes concurrently. Changes made by others are automatically and immediately updated in the user's browser window, ensuring that there is no duplication of effort, and allowing several users to annotate parts of the same sequence at the same time. A full history of all edits is kept, and the changes made in editing sessions can be approved or rejected by an administrator before being saved. WebApollo shares JBrowse's fast, flexible browsing interface, and users require only a web browser to use it. [Apollo](/wiki/Apollo) is a standalone for manual sequence annotation, and is the predecessor of WebApollo. Apollo can read and write to Chado databases, but lacks the instant updates that WebApollo features. We recommend using [WebApollo](/wiki/WebApollo) as it is under active development and has a more full feature set than Apollo. ### What are MAKER and DIYA? [GBrowse](/wiki/GBrowse) and [Apollo](/wiki/Apollo) both deal with , but where do these annotations come from? Frequently they come from a _genome annotation pipeline_, a software package or series of software packages that take an assembly (and other things) as input and produces an annotated genome, often with gene models, ESTs, proteins, and almost anything else that can be tied back to a genomic sequence. [MAKER](/wiki/MAKER) is a genome annotation pipeline that produces annotated eukaryotic genomes, and [DIYA](/wiki/DIYA) is a genome annotation pipeline for prokaryotic genomes (and both do more than that too). They both produce gene models in [GFF](/wiki/GFF), a file format that can be directly loaded into [GBrowse](/wiki/GBrowse), [Apollo](/wiki/Apollo), and <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>.
 
 ### What is Pathway Tools?
 
@@ -569,15 +472,10 @@ viewer, as well as a large number of interactive annotation tools.
 [CMap](/wiki/CMap) is a popular
 
 map viewer. It was initially created for use at
-<a href="http://gramene.org" class="external text"
-
 organism or set of organisms. It can display genetic maps or physical
 maps and draw the relations between the two. It will also show synteny.
 It is written in
-<a href="http://en.wikipedia.org/wiki/Perl" class="extiw"
-title="wp:Perl">Perl</a> and requires an underlying RDBMS such as
-<a href="http://www.mysql.com" class="external text"
-
+<a href="http://en.wikipedia.org/wiki/Perl" class="extiw" title="wp:Perl">Perl</a> and requires an underlying RDBMS such as
 relationships, you may need more than [GBrowse](/wiki/GBrowse).
 
 #### And SynView? or Sybil? or GBrowse_Syn?
@@ -588,8 +486,6 @@ viewers. The alternatives to [CMap](/wiki/CMap) are
 [SynView](/wiki/SynView). [Sybil](/wiki/Sybil) stores its data in
 <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> and
 accommodates a variety of different analyses; go to the
-<a href="http://sybil.sourceforge.net/" class="external text"
-
 [GBrowse_syn](/wiki/GBrowse_syn) and
 [SynView](/wiki/SynView) build upon [GBrowse](/wiki/GBrowse),
 and they can be considered a bit simpler than [Sybil](/wiki/Sybil) and
@@ -602,9 +498,7 @@ to help you determine which is most suitable for you.
 provides both an attractive, slick website for accessing and
 disseminating Chado data, and an interface for local users to upload and
 edit data in the database. Tripal is based on the popular content
-management system <a href="http://drupal.org" class="external text"
-
-Chado database. Tripal includes a number of analysis modules that allow
+management system Chado database. Tripal includes a number of analysis modules that allow
 the incorporation of external data (for example, Gene Ontology
 annotations), and tools such as [GBrowse](/wiki/GBrowse),
 [Galaxy](/wiki/Galaxy), and [CMap](/wiki/CMap) can be integrated
@@ -617,23 +511,17 @@ display and dissemination, Tripal offers a simple, stylish solution.
 ### What is Modware?
 
 [Modware](/wiki/Modware) is a middleware package used in GMOD,
-written in <a href="http://en.wikipedia.org/wiki/Perl" class="extiw"
-title="wp:Perl">Perl</a>. Middleware is software that mediates the
+written in <a href="http://en.wikipedia.org/wiki/Perl" class="extiw" title="wp:Perl">Perl</a>. Middleware is software that mediates the
 exchange of information between applications, e.g. between web pages and
 databases; please see the [GMOD
 Middleware](/wiki/GMOD_Middleware) page for technical
 details. GMOD developers have evaluated a number of Perl middleware
 packages and decided that Modware is best suited to GMOD Perl
-development. Like <a href="http://bioperl.org" class="external text"
-
-to install but won't need to understand in any detail.
+development. Like to install but won't need to understand in any detail.
 
 ### What is BioPerl?
 
-<a href="http://bioperl.org" class="external text"
-
-in <a href="http://en.wikipedia.org/wiki/Perl" class="extiw"
-title="wp:Perl">Perl</a>. The reason we mention it here is because many
+in <a href="http://en.wikipedia.org/wiki/Perl" class="extiw" title="wp:Perl">Perl</a>. The reason we mention it here is because many
 of the [GMOD Components](/wiki/GMOD_Components) use parts of
 it. You will **not** have to learn BioPerl in order to use GMOD but you
 may have to install it.
@@ -651,13 +539,9 @@ Installing these pieces, schema plus RDBMS, is not necessarily
 difficult, but if you only have sequence and sequence annotation, you
 can set up a sequence or genome browser using BioPerl,
 [GBrowse](/wiki/GBrowse), and an
-<a href="http://apache.org" class="external text"
-
-<a href="http://search.cpan.org/perldoc?Bio::DB::GFF"
-class="external text" rel="nofollow">Bio::DB::GFF</a> module from
+<a href="http://search.cpan.org/perldoc?Bio::DB::GFF" class="external text" rel="nofollow">Bio::DB::GFF</a> module from
 BioPerl or the
-<a href="http://search.cpan.org/perldoc?Bio::DB::SeqFeature"
-class="external text" rel="nofollow">Bio::DB::SeqFeature</a> module. See
+<a href="http://search.cpan.org/perldoc?Bio::DB::SeqFeature" class="external text" rel="nofollow">Bio::DB::SeqFeature</a> module. See
 [A Simple Sequence Browser](#A_Simple_Sequence_Browser) below.
 
 ### And What Else is in GMOD?
@@ -671,8 +555,7 @@ of the more core components described above; an application might use
 its own methods to store data and not use
 <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>. Or, a
 component may be written in
-<a href="http://en.wikipedia.org/wiki/Java" class="extiw"
-title="wp:Java">Java</a> and not Perl, so it would not be able to
+<a href="http://en.wikipedia.org/wiki/Java" class="extiw" title="wp:Java">Java</a> and not Perl, so it would not be able to
 communicate with a Perl application. For something to be considered a
 GMOD component it does not, at this time, have to connect to some other
 component.
@@ -683,7 +566,6 @@ component.
 <col style="width: 33%" />
 <col style="width: 33%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td data-valign="top"><p><strong>Community Annotation</strong></p>
 <p><a href="/wiki/Apollo" title="Apollo">Apollo</a></p>
@@ -743,34 +625,28 @@ Visualization</strong></p>
 <p><a href="/wiki/Pathway_Tools" title="Pathway Tools">Pathway Tools</a></p>
 <p><br />
 <strong>Ontology Visualization</strong></p>
-<p><a href="/wiki/GO_Graphic_Viewer" title="GO Graphic Viewer">Go Graphic
-Viewer</a></p>
+<p><a href="/wiki/GO_Graphic_Viewer" title="GO Graphic Viewer">Go Graphic Viewer</a></p>
 <p><br />
 <strong>Workflow Management</strong></p>
 <p><a href="/wiki/Galaxy" title="Galaxy">Galaxy</a></p>
-<p><a href="/wiki/TIGR-Workflow_/_Ergatis"
-title="TIGR-Workflow / Ergatis">Ergatis</a></p>
+<p><a href="/wiki/TIGR-Workflow_/_Ergatis" title="TIGR-Workflow / Ergatis">Ergatis</a></p>
 <p><a href="/wiki/DIYA" title="DIYA">DIYA</a></p>
 <p><a href="/wiki/ISGA" title="ISGA">ISGA</a></p>
 <p><br />
 <strong>Middleware</strong></p>
 <p><a href="/wiki/Modware" title="Modware">Modware</a></p>
-<p><a href="/wiki/Chado%253A%253AAutoDBI"
-title="Chado%253A%253AAutoDBI">Chado%253A%253AAutoDBI</a></p>
-<p><a href="/wiki/Bio%253A%253AChado%253A%253ASchema"
-title="Bio%253A%253AChado%253A%253ASchema">Bio%253A%253AChado%253A%253ASchema</a></p>
+<p><a href="/wiki/Chado%253A%253AAutoDBI" title="Chado%253A%253AAutoDBI">Chado%253A%253AAutoDBI</a></p>
+<p><a href="/wiki/Bio%253A%253AChado%253A%253ASchema" title="Bio%253A%253AChado%253A%253ASchema">Bio%253A%253AChado%253A%253ASchema</a></p>
 <p><br />
 <strong>Tool Integration</strong></p>
 <p><a href="/wiki/Galaxy" title="Galaxy">Galaxy</a></p>
 <p><br />
 <strong>Sequence Alignment</strong></p>
-<p><a href="/wiki/BLAST_Graphic_Viewer" title="BLAST Graphic Viewer">Blast
-Graphic</a></p>
+<p><a href="/wiki/BLAST_Graphic_Viewer" title="BLAST Graphic Viewer">Blast Graphic</a></p>
 <p><br />
 <strong>Website front end for Chado DB</strong></p>
 <p><a href="/wiki/Tripal" title="Tripal">Tripal</a></p></td>
-</tr>
-</tbody>
+
 </table>
 
 ## Case Studies
@@ -790,8 +666,7 @@ the required work.
 - The goal: create a browser to query and view sequence and sequence
  annotations
 - The core software: [GBrowse](/wiki/GBrowse), Apache Web server,
- and <a href="http://bioperl.org" class="external text"
- rel="nofollow">Bioperl</a>
+ and  rel="nofollow">Bioperl</a>
 - The hardware: a server running Unix (Linux or Mac) or Windows
 
 1. Figure out what the annotations should be (i.e. gene coordinates,
@@ -1015,15 +890,11 @@ The programming language most used in the bioinformatics realm. Also the
 language most used by GMOD developers. It is well-suited to text and
 data processing and is also characterized by an extensive open source
 library, so it's highly functional. Many of GMOD components use
-<a href="http://bioperl.org" class="external text"
-
 Some pieces of GMOD, like [GBrowse](/wiki/GBrowse), _can_ be
 extended or customized using Perl but beginners' skills in Perl would be
 sufficient for this work. Just installing and using
 [GBrowse](/wiki/GBrowse) in a conventional way does not require
-knowledge of Perl or <a href="http://bioperl.org" class="external text"
-
-##### Java
+knowledge of Perl or ##### Java
 
 Java is arguably the world's most popular programming language but it is
 not as popular for command-line work on Unix as Perl. It's encountered
@@ -1035,8 +906,7 @@ in GMOD primarily as a language to construct user interfaces (e.g.
 If you want to set up an application that displays web pages, you will
 need a web server on your computer. If you don't already have one
 installed, you will want to use the
-<a href="http://apache.org" class="external text" rel="nofollow">Apache
-Web server</a> (also known as the _Apache HTTP Server_), which is free,
+<a href="http://apache.org" class="external text" rel="nofollow">Apache Web server</a> (also known as the _Apache HTTP Server_), which is free,
 fast, secure, and reasonably simple to install on Unix or Windows.
 
 ### Glossary

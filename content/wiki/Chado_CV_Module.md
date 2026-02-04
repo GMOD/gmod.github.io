@@ -70,24 +70,17 @@ ontologies, depending on which terminology you prefer.
 
 It is intended to be rich enough to encapsulate anything in the Gene
 Ontology (GO) or OBO family of ontologies (see the
-<a href="http://www.geneontology.org" class="external text"
-
-<a href="http://obo.sourceforge.net" class="external text"
-
 OBO and of the
-<a href="http://oboedit.org/" class="external text" rel="nofollow">OBO
-Edit</a> tool currently used by these projects.
+<a href="http://oboedit.org/" class="external text" rel="nofollow">OBO Edit</a> tool currently used by these projects.
 
 This module is also intended to be extensible to richer formalisms such
-as <a href="http://en.wikipedia.org/wiki/Web_Ontology_Language"
-class="external text" rel="nofollow">OWL (Ontology Web Language)</a>,
+as <a href="http://en.wikipedia.org/wiki/Web_Ontology_Language" class="external text" rel="nofollow">OWL (Ontology Web Language)</a>,
 but this is outside the current requirements.
 
 ## Similarities to the GO Database schema
 
 The schema is similar to the
-<a href="http://geneontology.org/GO.database.shtml"
-class="external text" rel="nofollow">GO database schema</a>, which was
+<a href="http://geneontology.org/GO.database.shtml" class="external text" rel="nofollow">GO database schema</a>, which was
 also developed by one of the Chado designers.
 
 There is a _bridge_ layer in the directory `modules/cv/bridges/`, which
@@ -114,16 +107,13 @@ but the type _is a_ (subtyping relationship) is assumed to be present;
 many OBO ontologies use the _part of_ relationship, and GO also uses the
 _regulates_ relation. Relationship types also come from a controlled
 vocabulary, the
-<a href="http://obofoundry.org/ro/" class="external text"
-
 The [cvterm_relationship](#Table:_cvterm_relationship) can be thought of
 as specifying sentences about the cvterms. These sentences have 3
 parts - a subject term, an object term, and a verb or type. For example
 in the phrase "an exon is part of a transcript" the subject of the
 sentence is "exon" and the object is "transcript". If you prefer to
 think of it as a
-<a href="http://en.wikipedia.org/wiki/Directed_graph" class="extiw"
-title="wp:Directed graph">directed graph)</a>, then you can think of the
+<a href="http://en.wikipedia.org/wiki/Directed_graph" class="extiw" title="wp:Directed graph">directed graph)</a>, then you can think of the
 subject as the child node, and the object as the parent node.
 
 ## Associating features to cvterms
@@ -160,18 +150,11 @@ have
  foo | GO:002
  foo | GO:003
 
-**The text above was taken from <a
-href="http://gmod.svn.sourceforge.net/viewvc/gmod/schema/trunk/chado/modules/cv/"
-
-rel="nofollow"><code>modules/cv/cv-intro.txt</code></a> , which was
+**The text above was taken from 
 incomplete** (and no longer exists).
 
 The [sequence module](/wiki/Chado_Sequence_Module)
 makes extensive use of terms taken from various ontologies such as
-<a href="http://song.sourceforge.net/" class="external text"
-
-<a href="http://obofoundry.org" class="external text"
-
 key column. In addition, features can be annotated using ontologies such
 as GO using the
 [feature_cvterm](/wiki/Chado_Tables#Table:_feature_cvterm)
@@ -184,8 +167,7 @@ types, categories or kinds in the ontology literature in a particular
 domain of interest. Examples include "gene" (from SO), "transcription
 factor activity" (from GO molecular function) and "lymphocyte" (from
 OBO-Cell). The chado cv module is based on the
-<a href="http://www.godatabase.org/dev/sql/doc/godb-sql-doc.html"
-class="external text" rel="nofollow">GO Database schema</a>. Terms are
+<a href="http://www.godatabase.org/dev/sql/doc/godb-sql-doc.html" class="external text" rel="nofollow">GO Database schema</a>. Terms are
 stored in the [cvterm](#Table:_cvterm) table, and relationships between
 terms are stored in the
 [cvterm_relationship](#Table:_cvterm_relationship) table. This table
@@ -196,8 +178,7 @@ Here, all three of these foreign keys refer to rows in the
 [cvterm](#Table:_cvterm) table.
 
 A brief treatment of relationship types in biological ontologies can be
-<a href="http://www.geneontology.org/GO.ontology.relations.shtml"
-class="external text" rel="nofollow">found here</a>. Of particular
+<a href="http://www.geneontology.org/GO.ontology.relations.shtml" class="external text" rel="nofollow">found here</a>. Of particular
 interest to Chado is the _is_a_ relation, which specifies a sub-typing
 relationship between two terms or classes. Recall that tables in the
 sequence module frequently (such as the [feature
@@ -216,9 +197,6 @@ certain relationship types are allowed to form cycles.
 | SO Term | SO id | ------- | ----- | exon | <a |
 
 href="http://www.sequenceontology.org/miso/current_release/term/SO:0000147"
-class="external text" rel="nofollow">SO:0000147</a> | intron | <a
-href="http://www.sequenceontology.org/miso/current_release/term/SO:0000188"
-class="external text" rel="nofollow">SO:0000188</a> | mRNA | ... | miRNA | ... | regulatory_element | ... | transcription_factor_binding_site | ... |
 
 Sequence Ontology Examples
 
@@ -227,11 +205,8 @@ Sequence Ontology Examples
 This section concerns relations between ontology terms and how defined
 terms and relations can be used to reason, either by humans or
 computers. A specialized ontology concerning these relations has been
-developed, the <a href="http://obofoundry.org/ro/" class="external text"
-
-Often it is useful to know the
-<a href="http://en.wikipedia.org/wiki/Transitive_closure" class="extiw"
-title="wp:Transitive closure">transitive closure</a> over a relationship
+developed, the Often it is useful to know the
+<a href="http://en.wikipedia.org/wiki/Transitive_closure" class="extiw" title="wp:Transitive closure">transitive closure</a> over a relationship
 type, or a collection of relationship types. The closure is the result
 of recursively applying the relationship. For example, if A _is_a_ B, _B
 is_a C_, then the closure of _is_a_ includes A _is_a_ C.
@@ -383,8 +358,7 @@ These rules should be used for populating
 [cvtermpath](#Table:_cvtermpath). Attempting to calculate a more general
 closure where all relations are treated equally or ignored will produce
 combinatorial explosions over certain ontologies (e.g.
-<a href="http://www.geneontology.org/gobo/anatomy.ontology/anatomy.fb"
-class="external text" rel="nofollow">Flybase anatomy ontology</a>). What
+<a href="http://www.geneontology.org/gobo/anatomy.ontology/anatomy.fb" class="external text" rel="nofollow">Flybase anatomy ontology</a>). What
 does this mean in practice?
 
 For a typical database, which may only have relations _isa_, _part_of_
@@ -411,8 +385,6 @@ combinatorial explosion in many cases. Besides, there is no use for such
 a cvtermpath; it is meaningless.
 
 Note that for
-<a href="http://amigo.geneontology.org/" class="external text"
-
 query [cvtermpath](#Table:_cvtermpath), ignoring cvtermpath.type_id
 (these are obtained by querying
 [cvterm_relationship](#Table:_cvterm_relationship)).
@@ -430,18 +402,7 @@ Note that this section is liable to change; in particular the scheme
 below may be replaced with a simpler one. For details of the simpler
 scheme, along the lines of the transform used in the GO Database. See:
 
-- <a
- href="http://geneontology.cvs.sourceforge.net/geneontology/go-dev/xml/xsl/oboxml_to_godb_prestore.xsl?view=markup"
- class="external free"
- rel="nofollow">http://geneontology.cvs.sourceforge.net/geneontology/go-dev/xml/xsl/oboxml_to_godb_prestore.xsl?view=markup</a>
-
-(search for intersection_of)
-
-### Background
-
-See the document on
-<a href="http://www.fruitfly.org/~cjm/obol/doc/mapping-obo-to-owl.html"
-class="external text" rel="nofollow">Converting OBO to OWL</a>.
+- <a href="http://geneontology.cvs.sourceforge.net/geneontology/go-dev/xml/xsl/oboxml_to_godb_prestore.xsl?view=markup" class="external text" rel="nofollow">Converting OBO to OWL</a>.
 
 ### Logical definitions
 
@@ -563,9 +524,7 @@ terms of the number of triples we use:
 ```
 
 Note that in the above, we are creating **anonymous** terms. We give
-them fake names and fake dbxrefs. In the <a
-href="http://gmod.svn.sourceforge.net/viewvc/gmod/schema/branches/bbop-experimental/"
-class="external text" rel="nofollow">bbop-experimental SVN branch</a> of
+them fake names and fake dbxrefs. In the <a href="http://gmod.svn.sourceforge.net/viewvc/gmod/schema/branches/bbop-experimental/" class="external text" rel="nofollow">bbop-experimental SVN branch</a> of
 chado, names and dbxrefs are nullable, so these can be omitted. With the
 current schema, you must provide fake dbxrefs and names that are unique,
 such as the above (if you are not familiar with how [Chado
@@ -574,8 +533,7 @@ explanation below).
 
 If you wish to convert OBO-specified logical definitions to [Chado
 XML](/wiki/Chado_XML) you will need
-<a href="http://www.godatabase.org/dev/pod/go-perl.html"
-class="external text" rel="nofollow">go-perl</a>, v0.05 or higher (if
+<a href="http://www.godatabase.org/dev/pod/go-perl.html" class="external text" rel="nofollow">go-perl</a>, v0.05 or higher (if
 you have a lower version, the _intersection_of_ tags will simply be
 ignored).
 
@@ -597,8 +555,7 @@ have:
  LLB is_a LarvalBehavior
 
 If we load a logical definition for this term (see /t/data/llm/obo in
-the <a href="http://www.godatabase.org/dev/pod/go-perl.html"
-class="external text" rel="nofollow">go-perl</a> package), like this:
+the <a href="http://www.godatabase.org/dev/pod/go-perl.html" class="external text" rel="nofollow">go-perl</a> package), like this:
 
  [Term]
  id: GO:0008345
@@ -636,41 +593,16 @@ definition of syndactyly in the database).
 ### Example Use Case: Feature Types
 
 The Sequence Ontology has some logical definitions - you will need to
-load the file <a
-href="http://song.cvs.sourceforge.net/song/ontology/so-xp.obo?view=log"
-class="external text" rel="nofollow">so-xp.obo</a>.
+load the file <a href="http://song.cvs.sourceforge.net/song/ontology/so-xp.obo?view=log" class="external text" rel="nofollow">so-xp.obo</a>.
 
 #### Example use case: GO
 
-See <a href="http://wiki.geneontology.org/index.php/Obol"
-class="external text" rel="nofollow">Obol</a>.
+See <a href="http://wiki.geneontology.org/index.php/Obol" class="external text" rel="nofollow">Obol</a>.
 
 #### Example use case: Drawing DAGs
 
 Currently the DAGs of many OBO ontologies are highly tangled; see
-<a href="http://www.fruitfly.org/~cjm/obol/doc/go-complexity.html"
-
-If all terms have logical definitions, then there is only one **true**
-(genus) or _isa_ parent. This enables us to disentangle the DAGs and
-draw distinct hierarchies. For example, the GO term **cysteine
-biosynthesis** could be drawn as two distinct hierarchies - one process
-and one chemical.
-
-#### Loading OWL into Chado
-
-Not all OWL-DL features are supported. Only *intersection_of*s
-corresponding to genus-differentiae are loaded.
-
-First you must convert OWL into OBO 1.2 format. There will soon be a way
-to do this in <a href="http://www.oboedit.org/" class="external text"
-
-<a href="http://www.blipkit.org" class="external text"
-
- blip io-convert my.owl -to obo -o my.obo
-
-Once you have an OBO file you can run <a
-href="http://search.cpan.org/src/CMUNGALL/go-perl-0.06/scripts/go2chadoxml"
-class="external text" rel="nofollow">go2chadoxml</a>, as above.
+<a href="http://www.fruitfly.org/~cjm/obol/doc/go-complexity.html" If all terms have logical definitions, then there is only one **true** (genus) or _isa_ parent. This enables us to disentangle the DAGs and draw distinct hierarchies. For example, the GO term **cysteine biosynthesis** could be drawn as two distinct hierarchies - one process and one chemical. #### Loading OWL into Chado Not all OWL-DL features are supported. Only *intersection_of*s corresponding to genus-differentiae are loaded. First you must convert OWL into OBO 1.2 format. There will soon be a way to do this in  blip io-convert my.owl -to obo -o my.obo Once you have an OBO file you can run <a href="http://search.cpan.org/src/CMUNGALL/go-perl-0.06/scripts/go2chadoxml" class="external text" rel="nofollow">go2chadoxml</a>, as above.
 
 #### Post-coordinating Terms
 
@@ -756,15 +688,14 @@ stored in cvterm) and the relationships between them.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>cv_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>name</td>
@@ -774,7 +705,7 @@ stored in cvterm) and the relationships between them.
 The name of the ontology. This corresponds to the obo-format
 -namespace-. cv names uniquely identify the cv. In OBO file format, the
 cv.name is known as the namespace.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>definition</td>
@@ -782,8 +713,7 @@ cv.name is known as the namespace.</td>
 <td><em></em><br />
 <br />
 A text description of the criteria for membership of this ontology.</td>
-</tr>
-</tbody>
+
 </table>
 
 cv Structure
@@ -816,24 +746,22 @@ cvterms and cvterm_relationships.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>cvterm_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_cv"
-title="Chado Tables">cv</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cv" title="Chado Tables">cv</a></p></td>
 <td>cv_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
 <br />
 The cv or ontology or namespace to which this cvterm belongs.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>name</td>
@@ -842,7 +770,7 @@ The cv or ontology or namespace to which this cvterm belongs.</td>
 <br />
 A concise human-readable name or label for the cvterm. Uniquely
 identifies a cvterm within a cv.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>definition</td>
@@ -850,10 +778,9 @@ identifies a cvterm within a cv.</td>
 <td><em></em><br />
 <br />
 A human-readable text definition.</td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_dbxref"
-title="Chado Tables">dbxref</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_dbxref" title="Chado Tables">dbxref</a></p></td>
 <td>dbxref_id</td>
 <td>integer</td>
 <td><em>UNIQUE NOT NULL</em><br />
@@ -861,7 +788,7 @@ title="Chado Tables">dbxref</a></p></td>
 Primary identifier dbxref - The unique global OBO identifier for this
 cvterm. Note that a cvterm may have multiple secondary dbxrefs - see
 also table: cvterm_dbxref.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>is_obsolete</td>
@@ -871,7 +798,7 @@ also table: cvterm_dbxref.</td>
 Boolean 0=false,1=true; see GO documentation for details of obsoletion.
 Note that two terms with different primary dbxrefs may exist if one is
 obsolete.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>is_relationshiptype</td>
@@ -884,8 +811,7 @@ themselves. We use this flag to indicate whether this cvterm is an
 actual term/class/universal or a relation. Relations may be drawn from
 the OBO Relations ontology, but are not exclusively drawn from
 there.</td>
-</tr>
-</tbody>
+
 </table>
 
 cvterm Structure
@@ -990,29 +916,26 @@ relation.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>cvterm_dbxref_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>cvterm_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_dbxref"
-title="Chado Tables">dbxref</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_dbxref" title="Chado Tables">dbxref</a></p></td>
 <td>dbxref_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>is_for_definition</td>
@@ -1023,8 +946,7 @@ A cvterm.definition should be supported by one or more references. If
 this column is true, the dbxref is not for a term in an external
 database - it is a dbxref for provenance information for the
 definition.</td>
-</tr>
-</tbody>
+
 </table>
 
 cvterm_dbxref Structure
@@ -1055,18 +977,16 @@ not the object. For example "insect wing part_of thorax".
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>cvterm_relationship_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>type_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
@@ -1075,10 +995,9 @@ The nature of the relationship between subject and object. Note that
 relations are also housed in the cvterm table, typically from the OBO
 relationship ontology, although other relationship types are
 allowed.</td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>subject_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
@@ -1086,10 +1005,9 @@ title="Chado Tables">cvterm</a></p></td>
 The subject of the subj-predicate-obj sentence. The cvterm_relationship
 is about the subject. In a graph, this typically corresponds to the
 child node.</td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>object_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
@@ -1097,8 +1015,7 @@ title="Chado Tables">cvterm</a></p></td>
 The object of the subj-predicate-obj sentence. The cvterm_relationship
 refers to the object. In a graph, this typically corresponds to the
 parent node.</td>
-</tr>
-</tbody>
+
 </table>
 
 cvterm_relationship Structure
@@ -1123,18 +1040,16 @@ The reflexive transitive closure of the cvterm_relationship relation.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>cvtermpath_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>type_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
@@ -1143,31 +1058,28 @@ The relationship type that this is a closure over. If null, then this is
 a closure over ALL relationship types. If non-null, then this references
 a relationship cvterm - note that the closure will apply to both this
 relationship AND the OBO_REL:is_a (subclass) relationship.</td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>subject_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>object_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_cv"
-title="Chado Tables">cv</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cv" title="Chado Tables">cv</a></p></td>
 <td>cv_id</td>
 <td>integer</td>
 <td><em>NOT NULL</em><br />
 <br />
 Closures will mostly be within one cv. If the closure of a relationship
 traverses a cv, then this refers to the cv of the object_id cvterm.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>pathdistance</td>
@@ -1176,8 +1088,7 @@ traverses a cv, then this refers to the cv of the object_id cvterm.</td>
 <br />
 The number of steps required to get from the subject cvterm to the
 object cvterm, counting from zero (reflexive relationship).</td>
-</tr>
-</tbody>
+
 </table>
 
 cvtermpath Structure
@@ -1203,32 +1114,29 @@ table. Corresponds to -AnnotationProperty- in W3C OWL format.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>cvtermprop_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>cvterm_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>type_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
 <br />
 The name of the property or slot is a cvterm. The meaning of the
 property is defined in that cvterm.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>value</td>
@@ -1237,7 +1145,7 @@ property is defined in that cvterm.</td>
 <br />
 The value of the property, represented as text. Numeric values are
 converted to their text representation.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>rank</td>
@@ -1248,8 +1156,7 @@ Property-Value ordering. Any cvterm can have multiple values for any
 particular property type - these are ordered in a list using rank,
 counting from zero. For properties that are single-valued rather than
 multi-valued, the default 0 value should be used.</td>
-</tr>
-</tbody>
+
 </table>
 
 cvtermprop Structure
@@ -1277,38 +1184,34 @@ synonyms. For example, "T cell" as a synonym for "T lymphocyte".
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>cvtermsynonym_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>cvterm_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>synonym</td>
 <td>character varying(1024)</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>type_id</td>
 <td>integer</td>
 <td><em></em><br />
 <br />
 A synonym can be exact, narrower, or broader than.</td>
-</tr>
-</tbody>
+
 </table>
 
 cvtermsynonym Structure

@@ -63,8 +63,7 @@ field would read:
  group_on = display_name
 
 For very dense quantitative data, you should use
-<a href="http://genome.ucsc.edu/goldenPath/help/wiggle.html"
-class="external text" rel="nofollow">wiggle format</a>. Please see
+<a href="http://genome.ucsc.edu/goldenPath/help/wiggle.html" class="external text" rel="nofollow">wiggle format</a>. Please see
 [GBrowse/Uploading Wiggle
 Tracks](/wiki/GBrowse/Uploading_Wiggle_Tracks)
 for instructions.

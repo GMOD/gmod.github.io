@@ -15,8 +15,6 @@ presentations given by the groups represented.
 
 NOTE: the presentations listed here have been archived to conserve disk
 space. If you would like a copy of a presentation, please contact
-<a href="mailto:cain@cshl.edu" class="external text"
-
 - [GBrowse](/wiki/GBrowse) update
 - [CMap](/wiki/CMap) update
 - update

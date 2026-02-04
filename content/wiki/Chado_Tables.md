@@ -317,21 +317,20 @@ dbxref is generally written as \<DB\>:\<ACCESSION\> or as
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>dbxref_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_db">db</a></p></td>
 <td>db_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>accession</td>
@@ -340,20 +339,19 @@ dbxref is generally written as \<DB\>:\<ACCESSION\> or as
 <br />
 The local part of the identifier. Guaranteed by the db authority to be
 unique for that db.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>version</td>
 <td>character varying(255)</td>
 <td><em>UNIQUE#1 NOT NULL DEFAULT ''::character varying</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>description</td>
 <td>text</td>
 <td><em></em></td>
-</tr>
-</tbody>
+
 </table>
 
 dbxref Structure
@@ -440,15 +438,14 @@ stored in cvterm) and the relationships between them.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>cv_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>name</td>
@@ -458,7 +455,7 @@ stored in cvterm) and the relationships between them.
 The name of the ontology. This corresponds to the obo-format
 -namespace-. cv names uniquely identify the cv. In OBO file format, the
 cv.name is known as the namespace.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>definition</td>
@@ -466,8 +463,7 @@ cv.name is known as the namespace.</td>
 <td><em></em><br />
 <br />
 A text description of the criteria for membership of this ontology.</td>
-</tr>
-</tbody>
+
 </table>
 
 cv Structure
@@ -500,15 +496,14 @@ cvterms and cvterm_relationships.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>cvterm_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_cv">cv</a></p></td>
 <td>cv_id</td>
@@ -516,7 +511,7 @@ cvterms and cvterm_relationships.
 <td><em>UNIQUE#1 NOT NULL</em><br />
 <br />
 The cv or ontology or namespace to which this cvterm belongs.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>name</td>
@@ -525,7 +520,7 @@ The cv or ontology or namespace to which this cvterm belongs.</td>
 <br />
 A concise human-readable name or label for the cvterm. Uniquely
 identifies a cvterm within a cv.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>definition</td>
@@ -533,7 +528,7 @@ identifies a cvterm within a cv.</td>
 <td><em></em><br />
 <br />
 A human-readable text definition.</td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_dbxref">dbxref</a></p></td>
 <td>dbxref_id</td>
@@ -543,7 +538,7 @@ A human-readable text definition.</td>
 Primary identifier dbxref - The unique global OBO identifier for this
 cvterm. Note that a cvterm may have multiple secondary dbxrefs - see
 also table: cvterm_dbxref.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>is_obsolete</td>
@@ -555,7 +550,7 @@ Note that two terms with different primary dbxrefs may exist if one is
 obsolete. Duplicate names when obsoletes are included: Note that
 is_obsolete is an integer and can be incremented to fake
 uniqueness.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>is_relationshiptype</td>
@@ -568,8 +563,7 @@ themselves. We use this flag to indicate whether this cvterm is an
 actual term/class/universal or a relation. Relations may be drawn from
 the OBO Relations ontology, but are not exclusively drawn from
 there.</td>
-</tr>
-</tbody>
+
 </table>
 
 cvterm Structure
@@ -676,27 +670,26 @@ relation.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>cvterm_dbxref_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>cvterm_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_dbxref">dbxref</a></p></td>
 <td>dbxref_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>is_for_definition</td>
@@ -707,8 +700,7 @@ A cvterm.definition should be supported by one or more references. If
 this column is true, the dbxref is not for a term in an external
 database - it is a dbxref for provenance information for the
 definition.</td>
-</tr>
-</tbody>
+
 </table>
 
 cvterm_dbxref Structure
@@ -739,15 +731,14 @@ not the object. For example "insect wing part_of thorax".
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>cvterm_relationship_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>type_id</td>
@@ -758,7 +749,7 @@ The nature of the relationship between subject and object. Note that
 relations are also housed in the cvterm table, typically from the OBO
 relationship ontology, although other relationship types are
 allowed.</td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>subject_id</td>
@@ -768,7 +759,7 @@ allowed.</td>
 The subject of the subj-predicate-obj sentence. The cvterm_relationship
 is about the subject. In a graph, this typically corresponds to the
 child node.</td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>object_id</td>
@@ -778,8 +769,7 @@ child node.</td>
 The object of the subj-predicate-obj sentence. The cvterm_relationship
 refers to the object. In a graph, this typically corresponds to the
 parent node.</td>
-</tr>
-</tbody>
+
 </table>
 
 cvterm_relationship Structure
@@ -804,15 +794,14 @@ The reflexive transitive closure of the cvterm_relationship relation.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>cvtermpath_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>type_id</td>
@@ -823,19 +812,19 @@ The relationship type that this is a closure over. If null, then this is
 a closure over ALL relationship types. If non-null, then this references
 a relationship cvterm - note that the closure will apply to both this
 relationship AND the OBO_REL:is_a (subclass) relationship.</td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>subject_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>object_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_cv">cv</a></p></td>
 <td>cv_id</td>
@@ -844,7 +833,7 @@ relationship AND the OBO_REL:is_a (subclass) relationship.</td>
 <br />
 Closures will mostly be within one cv. If the closure of a relationship
 traverses a cv, then this refers to the cv of the object_id cvterm.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>pathdistance</td>
@@ -853,8 +842,7 @@ traverses a cv, then this refers to the cv of the object_id cvterm.</td>
 <br />
 The number of steps required to get from the subject cvterm to the
 object cvterm, counting from zero (reflexive relationship).</td>
-</tr>
-</tbody>
+
 </table>
 
 cvtermpath Structure
@@ -880,21 +868,20 @@ table. Corresponds to -AnnotationProperty- in W3C OWL format.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>cvtermprop_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>cvterm_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>type_id</td>
@@ -903,7 +890,7 @@ table. Corresponds to -AnnotationProperty- in W3C OWL format.
 <br />
 The name of the property or slot is a cvterm. The meaning of the
 property is defined in that cvterm.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>value</td>
@@ -912,7 +899,7 @@ property is defined in that cvterm.</td>
 <br />
 The value of the property, represented as text. Numeric values are
 converted to their text representation.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>rank</td>
@@ -923,8 +910,7 @@ Property-Value ordering. Any cvterm can have multiple values for any
 particular property type - these are ordered in a list using rank,
 counting from zero. For properties that are single-valued rather than
 multi-valued, the default 0 value should be used.</td>
-</tr>
-</tbody>
+
 </table>
 
 cvtermprop Structure
@@ -952,27 +938,26 @@ synonyms. For example, "T cell" as a synonym for "T lymphocyte".
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>cvtermsynonym_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>cvterm_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>synonym</td>
 <td>character varying(1024)</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>type_id</td>
@@ -980,8 +965,7 @@ synonyms. For example, "T cell" as a synonym for "T lymphocyte".
 <td><em></em><br />
 <br />
 A synonym can be exact, narrower, or broader than.</td>
-</tr>
-</tbody>
+
 </table>
 
 cvtermsynonym Structure
@@ -1166,11 +1150,7 @@ Track wwwuser interest in other wwwusers.
 
 wwwuserrelationship Structure
 
-Generated by <a href="http://www.rbt.ca/autodoc/" class="external text"
-
-<a href="http://validator.w3.org/check/referer" class="external text"
-
-## Table: feature
+Generated by ## Table: feature
 
 A feature is a biological sequence or a section of a biological
 sequence, or a collection of such sections. Examples include genes,
@@ -1192,15 +1172,14 @@ such as hits and HSPs and so on; see the Sequence Ontology for more.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>feature_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_dbxref">dbxref</a></p></td>
 <td>dbxref_id</td>
@@ -1209,7 +1188,7 @@ such as hits and HSPs and so on; see the Sequence Ontology for more.
 <br />
 An optional primary public stable identifier for this feature. Secondary
 identifiers and external dbxrefs go in the table feature_dbxref.</td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_organism">organism</a></p></td>
 <td>organism_id</td>
@@ -1218,7 +1197,7 @@ identifiers and external dbxrefs go in the table feature_dbxref.</td>
 <br />
 The organism to which this feature belongs. This column is
 mandatory.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>name</td>
@@ -1227,7 +1206,7 @@ mandatory.</td>
 <br />
 The optional human-readable common name for a feature, for display
 purposes.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>uniquename</td>
@@ -1237,7 +1216,7 @@ purposes.</td>
 The unique name for a feature; may not be necessarily be particularly
 human-readable, although this is preferred. This name must be unique for
 this type of feature within this organism.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>residues</td>
@@ -1252,7 +1231,7 @@ value for this column be manifested for features which may may
 non-contiguous sublocations (e.g. transcripts), since derivation at
 query time is non-trivial. For expressed sequence, the DNA sequence
 should be used rather than the RNA sequence.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>seqlen</td>
@@ -1265,7 +1244,7 @@ This column is required because the location may be unknown and the
 residue sequence may not be manifested, yet it may be desirable to store
 and query the length of the feature. The seqlen should always be
 manifested where the length of the sequence is known.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>md5checksum</td>
@@ -1276,7 +1255,7 @@ The 32-character checksum of the sequence, calculated using the MD5
 algorithm. This is practically guaranteed to be unique for any feature.
 This column thus acts as a unique identifier on the mathematical
 sequence.</td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>type_id</td>
@@ -1286,7 +1265,7 @@ sequence.</td>
 A required reference to a table:cvterm giving the feature type. This
 will typically be a Sequence Ontology identifier. This column is thus
 used to subclass the feature table.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>is_analysis</td>
@@ -1300,7 +1279,7 @@ fuzzy, this should be determined on a per-project basis in a consistent
 manner. One requirement is that there should only be one non-analysis
 version of each wild-type gene feature in a genome, whereas the same
 gene feature can be predicted multiple times in different analyses.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>is_obsolete</td>
@@ -1310,7 +1289,7 @@ gene feature can be predicted multiple times in different analyses.</td>
 Boolean indicating whether this feature has been obsoleted. Some chado
 instances may choose to simply remove the feature altogether, others may
 choose to keep an obsolete row in the table.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>timeaccessioned</td>
@@ -1321,7 +1300,7 @@ zone</em><br />
 For handling object accession or modification timestamps (as opposed to
 database auditing data, handled elsewhere). The expectation is that
 these fields would be available to software interacting with chado.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>timelastmodified</td>
@@ -1332,8 +1311,7 @@ zone</em><br />
 For handling object accession or modification timestamps (as opposed to
 database auditing data, handled elsewhere). The expectation is that
 these fields would be available to software interacting with chado.</td>
-</tr>
-</tbody>
+
 </table>
 
 feature Structure
@@ -1378,27 +1356,26 @@ Associate a term from a cv with a feature, for example, GO annotation.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>feature_cvterm_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_feature">feature</a></p></td>
 <td>feature_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>cvterm_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_pub">pub</a></p></td>
 <td>pub_id</td>
@@ -1409,7 +1386,7 @@ Provenance for the annotation. Each annotation should have a single
 primary publication (which may be of the appropriate type for
 computational analyses) where more details can be found. Additional
 provenance dbxrefs can be attached using feature_cvterm_dbxref.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>is_not</td>
@@ -1420,8 +1397,7 @@ If this is set to true, then this annotation is interpreted as a
 NEGATIVE annotation - i.e. the feature does NOT have the specified
 function, process, component, part, etc. See GO docs for more
 details.</td>
-</tr>
-</tbody>
+
 </table>
 
 feature_cvterm Structure
@@ -1442,7 +1418,6 @@ that was inferred via a protein-protein interaction may be backed by by
 referring to the dbxref for the alternate protein. Corresponds to the
 WITH column in a GO gene association file (but can also be used for
 other analogous associations). See
-<a href="http://www.geneontology.org/doc/GO.annotation.shtml#file#file"
 
 for more details.
 
@@ -1495,21 +1470,20 @@ for meanings of type_id, value and rank.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>feature_cvtermprop_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_feature_cvterm">feature_cvterm</a></p></td>
 <td>feature_cvterm_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>type_id</td>
@@ -1519,7 +1493,7 @@ for meanings of type_id, value and rank.
 The name of the property/slot is a cvterm. The meaning of the property
 is defined in that cvterm. cvterms may come from the OBO evidence code
 cv.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>value</td>
@@ -1529,7 +1503,7 @@ cv.</td>
 The value of the property, represented as text. Numeric values are
 converted to their text representation. This is less efficient than
 using native database types, but is easier to query.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>rank</td>
@@ -1540,8 +1514,7 @@ Property-Value ordering. Any feature_cvterm can have multiple values for
 any particular property type - these are ordered in a list using rank,
 counting from zero. For properties that are single-valued rather than
 multi-valued, the default 0 value should be used.</td>
-</tr>
-</tbody>
+
 </table>
 
 feature_cvtermprop Structure
@@ -1567,27 +1540,26 @@ identifiers should use feature.dbxref_id.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>feature_dbxref_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_feature">feature</a></p></td>
 <td>feature_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_dbxref">dbxref</a></p></td>
 <td>dbxref_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>is_current</td>
@@ -1596,8 +1568,7 @@ identifiers should use feature.dbxref_id.
 <br />
 The is_current boolean indicates whether the linked dbxref is the
 current -official- dbxref for the linked feature.</td>
-</tr>
-</tbody>
+
 </table>
 
 feature_dbxref Structure
@@ -1665,15 +1636,14 @@ introns.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>feature_relationship_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_feature">feature</a></p></td>
 <td>subject_id</td>
@@ -1682,7 +1652,7 @@ introns.
 <br />
 The subject of the subj-predicate-obj sentence. This is typically the
 subfeature.</td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_feature">feature</a></p></td>
 <td>object_id</td>
@@ -1691,7 +1661,7 @@ subfeature.</td>
 <br />
 The object of the subj-predicate-obj sentence. This is typically the
 container feature.</td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>type_id</td>
@@ -1703,7 +1673,7 @@ typically from the OBO relationship ontology, although other
 relationship types are allowed. The most common relationship type is
 OBO_REL:part_of. Valid relationship types are constrained by the
 Sequence Ontology.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>value</td>
@@ -1711,7 +1681,7 @@ Sequence Ontology.</td>
 <td><em></em><br />
 <br />
 Additional notes or comments.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>rank</td>
@@ -1722,8 +1692,7 @@ The ordering of subject features with respect to the object feature may
 be important (for example, exon ordering on a transcript - not always
 derivable if you take trans spliced genes into consideration). Rank is
 used to order these; starts from zero.</td>
-</tr>
-</tbody>
+
 </table>
 
 feature_relationship Structure
@@ -1772,22 +1741,20 @@ feature_relationship is only true in certain contexts.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>feature_relationshipprop_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a
-href="#Table:_feature_relationship">feature_relationship</a></p></td>
+<td><p><a href="#Table:_feature_relationship">feature_relationship</a></p></td>
 <td>feature_relationship_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>type_id</td>
@@ -1797,7 +1764,7 @@ href="#Table:_feature_relationship">feature_relationship</a></p></td>
 The name of the property/slot is a cvterm. The meaning of the property
 is defined in that cvterm. Currently there is no standard ontology for
 feature_relationship property types.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>value</td>
@@ -1807,7 +1774,7 @@ feature_relationship property types.</td>
 The value of the property, represented as text. Numeric values are
 converted to their text representation. This is less efficient than
 using native database types, but is easier to query.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>rank</td>
@@ -1818,8 +1785,7 @@ Property-Value ordering. Any feature_relationship can have multiple
 values for any particular property type - these are ordered in a list
 using rank, counting from zero. For properties that are single-valued
 rather than multi-valued, the default 0 value should be used.</td>
-</tr>
-</tbody>
+
 </table>
 
 feature_relationshipprop Structure
@@ -1862,27 +1828,26 @@ Linking table between feature and synonym.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>feature_synonym_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_synonym">synonym</a></p></td>
 <td>synonym_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_feature">feature</a></p></td>
 <td>feature_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_pub">pub</a></p></td>
 <td>pub_id</td>
@@ -1891,7 +1856,7 @@ Linking table between feature and synonym.
 <br />
 The pub_id link is for relating the usage of a given synonym to the
 publication in which it was used.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>is_current</td>
@@ -1900,7 +1865,7 @@ publication in which it was used.</td>
 <br />
 The is_current boolean indicates whether the linked synonym is the
 current -official- symbol for the linked feature.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>is_internal</td>
@@ -1915,8 +1880,7 @@ was not used deliberately (e.g. there was a typo which went public),
 then the is_internal boolean may be set to -true- so that it is known
 that the synonym is -internal- and should be queryable but should not be
 listed in reports as a valid synonym.</td>
-</tr>
-</tbody>
+
 </table>
 
 feature_synonym Structure
@@ -1959,15 +1923,14 @@ nothing should be located relative to itself.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>featureloc_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_feature">feature</a></p></td>
 <td>feature_id</td>
@@ -1976,7 +1939,7 @@ nothing should be located relative to itself.
 <br />
 The feature that is being located. Any feature can have zero or more
 featurelocs.</td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_feature">feature</a></p></td>
 <td>srcfeature_id</td>
@@ -1988,7 +1951,7 @@ relative to another feature (however, this column is nullable, because
 the srcfeature may not be known). All locations are -proper- that is,
 nothing should be located relative to itself. No cycles are allowed in
 the featureloc graph.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>fmin</td>
@@ -2001,7 +1964,7 @@ this is confusing because it does not necessarily represent the 5-prime
 coordinate. Important: This is space-based (interbase) coordinates,
 counting from zero. To convert this to the leftmost position in a
 base-oriented system (eg GFF, Bioperl), add 1 to fmin.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>is_fmin_partial</td>
@@ -2010,7 +1973,7 @@ base-oriented system (eg GFF, Bioperl), add 1 to fmin.</td>
 <br />
 This is typically false, but may be true if the value for column:fmin is
 inaccurate or the leftmost part of the range is unknown/unbounded.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>fmax</td>
@@ -2024,7 +1987,7 @@ coordinate. Important: This is space-based (interbase) coordinates,
 counting from zero. No conversion is required to go from fmax to the
 rightmost coordinate in a base-oriented system that counts from 1 (e.g.
 GFF, Bioperl).</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>is_fmax_partial</td>
@@ -2033,7 +1996,7 @@ GFF, Bioperl).</td>
 <br />
 This is typically false, but may be true if the value for column:fmax is
 inaccurate or the rightmost part of the range is unknown/unbounded.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>strand</td>
@@ -2042,7 +2005,7 @@ inaccurate or the rightmost part of the range is unknown/unbounded.</td>
 <br />
 The orientation/directionality of the location. Should be 0, -1 or
 +1.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>phase</td>
@@ -2054,7 +2017,7 @@ It may not be possible to manifest this column for some features such as
 exons, because the phase is dependant on the spliceform (the same exon
 can appear in multiple spliceforms). This column is mostly useful for
 predicted exons and CDSs.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>residue_info</td>
@@ -2069,7 +2032,7 @@ format). Note on variation features; even if we do not want to
 instantiate a mutant chromosome/contig feature, we can still represent a
 SNP etc with 2 locations, one (rank 0) on the genome, the other (rank 1)
 would have most fields null, except for alternative residues.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>locgroup</td>
@@ -2096,7 +2059,7 @@ keep redundant locations on both contigs and chromosomes. We would thus
 have 4 locations for the single conserved region feature - two distinct
 locgroups (contig level and chromosome level) and two distinct ranks
 (for the two species).</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>rank</td>
@@ -2111,8 +2074,7 @@ multiple alignments, assignment of rank is arbitrary. Rank is also used
 for sequence_variant features, such as SNPs. Rank=0 indicates the
 wildtype (or baseline) feature, Rank=1 indicates the mutant (or
 compared) feature.</td>
-</tr>
-</tbody>
+
 </table>
 
 featureloc Structure
@@ -2164,21 +2126,20 @@ relational schema, and is completely extensible.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>featureprop_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_feature">feature</a></p></td>
 <td>feature_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>type_id</td>
@@ -2190,7 +2151,7 @@ is defined in that cvterm. Certain property types will only apply to
 certain feature types (e.g. the anticodon property will only apply to
 tRNA features) ; the types here come from the sequence feature property
 ontology.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>value</td>
@@ -2200,7 +2161,7 @@ ontology.</td>
 The value of the property, represented as text. Numeric values are
 converted to their text representation. This is less efficient than
 using native database types, but is easier to query.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>rank</td>
@@ -2211,8 +2172,7 @@ Property-Value ordering. Any feature can have multiple values for any
 particular property type - these are ordered in a list using rank,
 counting from zero. For properties that are single-valued rather than
 multi-valued, the default 0 value should be used</td>
-</tr>
-</tbody>
+
 </table>
 
 featureprop Structure
@@ -2257,15 +2217,14 @@ same synonym can apply to multiple features.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>synonym_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>name</td>
@@ -2274,7 +2233,7 @@ same synonym can apply to multiple features.
 <br />
 The synonym itself. Should be human-readable machine-searchable ascii
 text.</td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>type_id</td>
@@ -2282,7 +2241,7 @@ text.</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
 <br />
 Types would be symbol and fullname for now.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>synonym_sgml</td>
@@ -2291,8 +2250,7 @@ Types would be symbol and fullname for now.</td>
 <br />
 The fully specified synonym, with any non-ascii characters encoded in
 SGML.</td>
-</tr>
-</tbody>
+
 </table>
 
 synonym Structure
@@ -2326,21 +2284,20 @@ left and right indexes.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>phylonode_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_phylotree">phylotree</a></p></td>
 <td>phylotree_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 UNIQUE#2 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_phylonode">phylonode</a></p></td>
 <td>parent_phylonode_id</td>
@@ -2348,19 +2305,19 @@ left and right indexes.
 <td><em></em><br />
 <br />
 Root phylonode can have null parent_phylonode_id value.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>left_idx</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>right_idx</td>
 <td>integer</td>
 <td><em>UNIQUE#2 NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>type_id</td>
@@ -2368,7 +2325,7 @@ Root phylonode can have null parent_phylonode_id value.</td>
 <td><em></em><br />
 <br />
 Type: e.g. root, interior, leaf.</td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_feature">feature</a></p></td>
 <td>feature_id</td>
@@ -2380,20 +2337,19 @@ nucleotide sequence usually attached to a leaf of the phylotree for
 non-leaf nodes, the feature may be a feature that is an instance of
 SO:match; this feature is the alignment of all leaf features beneath
 it.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>label</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>distance</td>
 <td>double precision</td>
 <td><em></em></td>
-</tr>
-</tbody>
+
 </table>
 
 phylonode Structure
@@ -2447,15 +2403,14 @@ taxonomy tree).
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>phylonode_organism_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_phylonode">phylonode</a></p></td>
 <td>phylonode_id</td>
@@ -2463,14 +2418,13 @@ taxonomy tree).
 <td><em>UNIQUE NOT NULL</em><br />
 <br />
 One phylonode cannot refer to &gt;1 organism.</td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_organism">organism</a></p></td>
 <td>organism_id</td>
 <td>integer</td>
 <td><em>NOT NULL</em></td>
-</tr>
-</tbody>
+
 </table>
 
 phylonode_organism Structure
@@ -2524,21 +2478,20 @@ phylonode_relationship Structure
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>phylonodeprop_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_phylonode">phylonode</a></p></td>
 <td>phylonode_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>type_id</td>
@@ -2548,20 +2501,19 @@ phylonode_relationship Structure
 type_id could designate phylonode hierarchy relationships, for example:
 species taxonomy (kingdom, order, family, genus, species),
 "ortholog/paralog", "fold/superfold", etc.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>value</td>
 <td>text</td>
 <td><em>UNIQUE#1 NOT NULL DEFAULT ''::text</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>rank</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
-</tbody>
+
 </table>
 
 phylonodeprop Structure
@@ -2586,27 +2538,26 @@ Global anchor for phylogenetic tree.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>phylotree_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_dbxref">dbxref</a></p></td>
 <td>dbxref_id</td>
 <td>integer</td>
 <td><em>NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>name</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>type_id</td>
@@ -2615,20 +2566,19 @@ Global anchor for phylogenetic tree.
 <br />
 Type: protein, nucleotide, taxonomy, for example. The type should be any
 SO type, or "taxonomy".</td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_analysis">analysis</a></p></td>
 <td>analysis_id</td>
 <td>integer</td>
 <td><em></em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>comment</td>
 <td>text</td>
 <td><em></em></td>
-</tr>
-</tbody>
+
 </table>
 
 phylotree Structure
@@ -2672,33 +2622,32 @@ phylotree_pub Structure
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>library_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_organism">organism</a></p></td>
 <td>organism_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>name</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>uniquename</td>
 <td>text</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>type_id</td>
@@ -2708,8 +2657,7 @@ phylotree_pub Structure
 The type_id foreign key links to a controlled vocabulary of library
 types. Examples of this would be: "cDNA_library" or
 "genomic_library"</td>
-</tr>
-</tbody>
+
 </table>
 
 library Structure
@@ -2785,27 +2733,26 @@ library_pub Structure
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>library_synonym_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_synonym">synonym</a></p></td>
 <td>synonym_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_library">library</a></p></td>
 <td>library_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_pub">pub</a></p></td>
 <td>pub_id</td>
@@ -2814,7 +2761,7 @@ library_pub Structure
 <br />
 The pub_id link is for relating the usage of a given synonym to the
 publication in which it was used.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>is_current</td>
@@ -2823,7 +2770,7 @@ publication in which it was used.</td>
 <br />
 The is_current bit indicates whether the linked synonym is the current
 -official- symbol for the linked library.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>is_internal</td>
@@ -2838,8 +2785,7 @@ synonym was not used deliberately (e.g., there was a typo which went
 public), then the is_internal bit may be set to "true" so that it is
 known that the synonym is "internal" and should be queryable but should
 not be listed in reports as a valid synonym.</td>
-</tr>
-</tbody>
+
 </table>
 
 library_synonym Structure
@@ -2878,15 +2824,14 @@ Model persons, institutes, groups, organizations, etc.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>contact_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>type_id</td>
@@ -2894,20 +2839,19 @@ Model persons, institutes, groups, organizations, etc.
 <td><em></em><br />
 <br />
 What type of contact is this? E.g. "person", "lab".</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>name</td>
 <td>character varying(255)</td>
 <td><em>UNIQUE NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>description</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
-</tbody>
+
 </table>
 
 contact Structure
@@ -2942,15 +2886,14 @@ Model relationships between contacts
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>contact_relationship_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>type_id</td>
@@ -2960,7 +2903,7 @@ Model relationships between contacts
 Relationship type between subject and object. This is a cvterm,
 typically from the OBO relationship ontology, although other
 relationship types are allowed.</td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_contact">contact</a></p></td>
 <td>subject_id</td>
@@ -2969,7 +2912,7 @@ relationship types are allowed.</td>
 <br />
 The subject of the subj-predicate-obj sentence. In a DAG, this
 corresponds to the child node.</td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_contact">contact</a></p></td>
 <td>object_id</td>
@@ -2978,8 +2921,7 @@ corresponds to the child node.</td>
 <br />
 The object of the subj-predicate-obj sentence. In a DAG, this
 corresponds to the parent node.</td>
-</tr>
-</tbody>
+
 </table>
 
 contact_relationship Structure
@@ -3007,15 +2949,14 @@ they have IDs, type, organism, description and may have a genotype.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>stock_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_dbxref">dbxref</a></p></td>
 <td>dbxref_id</td>
@@ -3025,7 +2966,7 @@ they have IDs, type, organism, description and may have a genotype.
 The dbxref_id is an optional primary stable identifier for this stock.
 Secondary identifiers and external dbxrefs go in table:
 stock_dbxref.</td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_organism">organism</a></p></td>
 <td>organism_id</td>
@@ -3034,7 +2975,7 @@ stock_dbxref.</td>
 <br />
 The organism_id is the organism to which the stock belongs. This column
 is mandatory.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>name</td>
@@ -3042,13 +2983,13 @@ is mandatory.</td>
 <td><em></em><br />
 <br />
 The name is a human-readable local name for a stock.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>uniquename</td>
 <td>text</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>description</td>
@@ -3057,7 +2998,7 @@ The name is a human-readable local name for a stock.</td>
 <br />
 The description is the genetic description provided in the stock
 list.</td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>type_id</td>
@@ -3067,14 +3008,13 @@ list.</td>
 The type_id foreign key links to a controlled vocabulary of stock types.
 The would include living stock, genomic DNA, preserved specimen.
 Secondary cvterms for stocks would go in stock_cvterm.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>is_obsolete</td>
 <td>boolean</td>
 <td><em>NOT NULL DEFAULT false</em></td>
-</tr>
-</tbody>
+
 </table>
 
 stock Structure
@@ -3126,27 +3066,26 @@ identifiers; primary identifiers should use stock.dbxref_id.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>stock_dbxref_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_stock">stock</a></p></td>
 <td>stock_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_dbxref">dbxref</a></p></td>
 <td>dbxref_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>is_current</td>
@@ -3155,8 +3094,7 @@ identifiers; primary identifiers should use stock.dbxref_id.
 <br />
 The is_current boolean indicates whether the linked dbxref is the
 current -official- dbxref for the linked stock.</td>
-</tr>
-</tbody>
+
 </table>
 
 stock_dbxref Structure
@@ -3210,15 +3148,14 @@ stock_pub Structure
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>stock_relationship_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_stock">stock</a></p></td>
 <td>subject_id</td>
@@ -3227,7 +3164,7 @@ stock_pub Structure
 <br />
 stock_relationship.subject_id is the subject of the subj-predicate-obj
 sentence. This is typically the substock.</td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_stock">stock</a></p></td>
 <td>object_id</td>
@@ -3236,7 +3173,7 @@ sentence. This is typically the substock.</td>
 <br />
 stock_relationship.object_id is the object of the subj-predicate-obj
 sentence. This is typically the container stock.</td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>type_id</td>
@@ -3246,7 +3183,7 @@ sentence. This is typically the container stock.</td>
 stock_relationship.type_id is relationship type between subject and
 object. This is a cvterm, typically from the OBO relationship ontology,
 although other relationship types are allowed.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>value</td>
@@ -3254,7 +3191,7 @@ although other relationship types are allowed.</td>
 <td><em></em><br />
 <br />
 stock_relationship.value is for additional notes or comments.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>rank</td>
@@ -3264,8 +3201,7 @@ stock_relationship.value is for additional notes or comments.</td>
 stock_relationship.rank is the ordering of subject stocks with respect
 to the object stock may be important where rank is used to order these;
 starts from zero.</td>
-</tr>
-</tbody>
+
 </table>
 
 stock_relationship Structure
@@ -3309,15 +3245,14 @@ The lab or stock center distributing the stocks in their collection.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>stockcollection_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>type_id</td>
@@ -3325,7 +3260,7 @@ The lab or stock center distributing the stocks in their collection.
 <td><em>UNIQUE#1 NOT NULL</em><br />
 <br />
 type_id is the collection type cv.</td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_contact">contact</a></p></td>
 <td>contact_id</td>
@@ -3333,7 +3268,7 @@ type_id is the collection type cv.</td>
 <td><em></em><br />
 <br />
 contact_id links to the contact information for the collection.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>name</td>
@@ -3341,7 +3276,7 @@ contact_id links to the contact information for the collection.</td>
 <td><em></em><br />
 <br />
 name is the collection.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>uniquename</td>
@@ -3349,8 +3284,7 @@ name is the collection.</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
 <br />
 uniqename is the value of the collection cv.</td>
-</tr>
-</tbody>
+
 </table>
 
 stockcollection Structure
@@ -3397,21 +3331,20 @@ URLs.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>stockcollectionprop_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_stockcollection">stockcollection</a></p></td>
 <td>stockcollection_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>type_id</td>
@@ -3419,20 +3352,19 @@ URLs.
 <td><em>UNIQUE#1 NOT NULL</em><br />
 <br />
 The cv for the type_id is "stockcollection property type".</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>value</td>
 <td>text</td>
 <td><em></em></td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>rank</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
-</tbody>
+
 </table>
 
 stockcollectionprop Structure
@@ -3525,27 +3457,26 @@ environment_cvterm Structure
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>feature_genotype_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_feature">feature</a></p></td>
 <td>feature_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_genotype">genotype</a></p></td>
 <td>genotype_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_feature">feature</a></p></td>
 <td>chromosome_id</td>
@@ -3553,7 +3484,7 @@ environment_cvterm Structure
 <td><em>UNIQUE#1</em><br />
 <br />
 A feature of SO type "chromosome".</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>rank</td>
@@ -3561,7 +3492,7 @@ A feature of SO type "chromosome".</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
 <br />
 rank can be used for n-ploid organisms or to preserve order.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>cgroup</td>
@@ -3572,14 +3503,13 @@ Spatially distinguishable group. group can be used for distinguishing
 the chromosomal groups, for example (RNAi products and so on can be
 treated as different groups, as they do not fall on a particular
 chromosome).</td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>cvterm_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
-</tbody>
+
 </table>
 
 feature_genotype Structure
@@ -3606,15 +3536,14 @@ constructs.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>genotype_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>name</td>
@@ -3622,7 +3551,7 @@ constructs.
 <td><em></em><br />
 <br />
 Optional alternative name for a genotype, for display purposes.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>uniquename</td>
@@ -3631,14 +3560,13 @@ Optional alternative name for a genotype, for display purposes.</td>
 <br />
 The unique name for a genotype; typically derived from the features
 making up the genotype.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>description</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
-</tbody>
+
 </table>
 
 genotype Structure
@@ -4384,27 +4312,26 @@ featuremap_pub Structure
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>featurepos_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_featuremap">featuremap</a></p></td>
 <td>featuremap_id</td>
 <td>serial</td>
 <td><em>NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_feature">feature</a></p></td>
 <td>feature_id</td>
 <td>integer</td>
 <td><em>NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_feature">feature</a></p></td>
 <td>map_feature_id</td>
@@ -4413,14 +4340,13 @@ featuremap_pub Structure
 <br />
 map_feature_id links to the feature (map) upon which the feature is
 being localized.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>mappos</td>
 <td>double precision</td>
 <td><em>NOT NULL</em></td>
-</tr>
-</tbody>
+
 </table>
 
 featurepos Structure
@@ -4448,15 +4374,14 @@ which the feature is being mapped. These may be cytological bands.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>featurerange_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_featuremap">featuremap</a></p></td>
 <td>featuremap_id</td>
@@ -4464,44 +4389,43 @@ which the feature is being mapped. These may be cytological bands.
 <td><em>NOT NULL</em><br />
 <br />
 featuremap_id is the id of the feature being mapped.</td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_feature">feature</a></p></td>
 <td>feature_id</td>
 <td>integer</td>
 <td><em>NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_feature">feature</a></p></td>
 <td>leftstartf_id</td>
 <td>integer</td>
 <td><em>NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_feature">feature</a></p></td>
 <td>leftendf_id</td>
 <td>integer</td>
 <td><em></em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_feature">feature</a></p></td>
 <td>rightstartf_id</td>
 <td>integer</td>
 <td><em></em></td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_feature">feature</a></p></td>
 <td>rightendf_id</td>
 <td>integer</td>
 <td><em>NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>rangestr</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
-</tbody>
+
 </table>
 
 featurerange Structure
@@ -4529,15 +4453,14 @@ computation.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>analysis_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>name</td>
@@ -4549,13 +4472,13 @@ can help people find an analysis they want. For instance "tRNAscan",
 "cDNA", "FlyPep", "SwissProt", and it should not be assumed to be
 unique. For instance, there may be lots of separate analyses done
 against a cDNA database.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>description</td>
 <td>text</td>
 <td><em></em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>program</td>
@@ -4563,7 +4486,7 @@ against a cDNA database.</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
 <br />
 Program name, e.g. blastx, blastp, sim4, genscan.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>programversion</td>
@@ -4571,7 +4494,7 @@ Program name, e.g. blastx, blastp, sim4, genscan.</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
 <br />
 Version description, e.g. TBLASTX 2.0MP-WashU [09-Nov-2000].</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>algorithm</td>
@@ -4579,7 +4502,7 @@ Version description, e.g. TBLASTX 2.0MP-WashU [09-Nov-2000].</td>
 <td><em></em><br />
 <br />
 Algorithm name, e.g. blast.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>sourcename</td>
@@ -4587,13 +4510,13 @@ Algorithm name, e.g. blast.</td>
 <td><em>UNIQUE#1</em><br />
 <br />
 Source name, e.g. cDNA, SwissProt.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>sourceversion</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>sourceuri</td>
@@ -4604,15 +4527,14 @@ This is an optional, permanent URL or URI for the source of the
 analysis. The idea is that someone could recreate the analysis directly
 by going to this URI and fetching the source data (e.g. the blast
 database, or the training model).</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>timeexecuted</td>
 <td>timestamp without time zone</td>
 <td><em>NOT NULL DEFAULT ('now'::text)::timestamp(6) with time
 zone</em></td>
-</tr>
-</tbody>
+
 </table>
 
 analysis Structure
@@ -4651,27 +4573,26 @@ entries, with rank indicating query/subject
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>analysisfeature_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_feature">feature</a></p></td>
 <td>feature_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_analysis">analysis</a></p></td>
 <td>analysis_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>rawscore</td>
@@ -4681,7 +4602,7 @@ entries, with rank indicating query/subject
 This is the native score generated by the program; for example, the
 bitscore generated by blast, sim4 or genscan scores. One should not
 assume that high is necessarily better than low.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>normscore</td>
@@ -4695,7 +4616,7 @@ enforce the following semantics: * normscores are floating point numbers
 &gt;= 0, * high normscores are better than low one. For most programs,
 it would be sufficient to make the normscore the same as this rawscore,
 providing these semantics are satisfied.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>significance</td>
@@ -4708,7 +4629,7 @@ such, any program or person querying this table can assume the following
 semantics: * 0 &lt;= significance &lt;= n, where n is a positive number,
 theoretically unbounded but unlikely to be more than 10 * low numbers
 are better than high numbers.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>identity</td>
@@ -4720,8 +4641,7 @@ metrics do not cover the full range of scores possible; it would be
 undesirable to list every score possible, as this should be kept
 extensible. instead, for non-standard scores, use the analysisprop
 table.</td>
-</tr>
-</tbody>
+
 </table>
 
 analysisfeature Structure
@@ -4757,15 +4677,14 @@ analysisprop Structure
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>eimage_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>eimage_data</td>
@@ -4773,7 +4692,7 @@ analysisprop Structure
 <td><em></em><br />
 <br />
 We expect images in eimage_data (e.g. JPEGs) to be uuencoded.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>eimage_type</td>
@@ -4781,14 +4700,13 @@ We expect images in eimage_data (e.g. JPEGs) to be uuencoded.</td>
 <td><em>NOT NULL</em><br />
 <br />
 Describes the type of data in eimage_data.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>image_uri</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
-</tbody>
+
 </table>
 
 eimage Structure
@@ -4912,21 +4830,20 @@ function. E.g. Obs=eye, attribute=color, cvalue=red.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>phenotype_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>uniquename</td>
 <td>text</td>
 <td><em>UNIQUE NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>observable_id</td>
@@ -4934,7 +4851,7 @@ function. E.g. Obs=eye, attribute=color, cvalue=red.
 <td><em></em><br />
 <br />
 The entity: e.g. anatomy_part, biological_process.</td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>attr_id</td>
@@ -4943,7 +4860,7 @@ The entity: e.g. anatomy_part, biological_process.</td>
 <br />
 Phenotypic attribute (quality, property, attribute, character) - drawn
 from PATO.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>value</td>
@@ -4952,7 +4869,7 @@ from PATO.</td>
 <br />
 Value of attribute - unconstrained free text. Used only if cvalue_id is
 not appropriate.</td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>cvalue_id</td>
@@ -4960,7 +4877,7 @@ not appropriate.</td>
 <td><em></em><br />
 <br />
 Phenotype attribute value (state).</td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>assay_id</td>
@@ -4968,8 +4885,7 @@ Phenotype attribute value (state).</td>
 <td><em></em><br />
 <br />
 Evidence type.</td>
-</tr>
-</tbody>
+
 </table>
 
 phenotype Structure
@@ -5015,15 +4931,14 @@ communication.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>pub_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>title</td>
@@ -5031,7 +4946,7 @@ communication.
 <td><em></em><br />
 <br />
 Descriptive general heading.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>volumetitle</td>
@@ -5039,13 +4954,13 @@ Descriptive general heading.</td>
 <td><em></em><br />
 <br />
 Title of part if one of a series.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>volume</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>series_name</td>
@@ -5053,19 +4968,19 @@ Title of part if one of a series.</td>
 <td><em></em><br />
 <br />
 Full name of (journal) series.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>issue</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>pyear</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>pages</td>
@@ -5073,19 +4988,19 @@ Full name of (journal) series.</td>
 <td><em></em><br />
 <br />
 Page number range[s], e.g. 457--459, viii + 664pp, lv--lvii.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>miniref</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>uniquename</td>
 <td>text</td>
 <td><em>UNIQUE NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_cvterm">cvterm</a></p></td>
 <td>type_id</td>
@@ -5094,26 +5009,25 @@ Page number range[s], e.g. 457--459, viii + 664pp, lv--lvii.</td>
 <br />
 The type of the publication (book, journal, poem, graffiti, etc). Uses
 pub cv.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>is_obsolete</td>
 <td>boolean</td>
 <td><em>DEFAULT false</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>publisher</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>pubplace</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
-</tbody>
+
 </table>
 
 pub Structure
@@ -5207,21 +5121,20 @@ assign IDs to authors.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>pubauthor_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td><p><a href="#Table:_pub">pub</a></p></td>
 <td>pub_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>rank</td>
@@ -5229,7 +5142,7 @@ assign IDs to authors.
 <td><em>UNIQUE#1 NOT NULL</em><br />
 <br />
 Order of author in author list for this pub - order is important.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>editor</td>
@@ -5239,13 +5152,13 @@ Order of author in author list for this pub - order is important.</td>
 Indicates whether the author is an editor for linked publication. Note:
 this is a boolean field but does not follow the normal chado convention
 for naming booleans.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>surname</td>
 <td>character varying(100)</td>
 <td><em>NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>givennames</td>
@@ -5253,7 +5166,7 @@ for naming booleans.</td>
 <td><em></em><br />
 <br />
 First name, initials</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>suffix</td>
@@ -5261,8 +5174,7 @@ First name, initials</td>
 <td><em></em><br />
 <br />
 Jr., Sr., etc</td>
-</tr>
-</tbody>
+
 </table>
 
 pubauthor Structure
@@ -5305,27 +5217,26 @@ represented using the cvterm module or the phylogeny module.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>organism_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>abbreviation</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>genus</td>
 <td>character varying(255)</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>species</td>
@@ -5338,20 +5249,19 @@ used where it is present, as the common_name column is not always unique
 (e.g. environmental samples). If a particular strain or subspecies is to
 be represented, this is appended onto the species name. Follows standard
 NCBI taxonomy pattern.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>common_name</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>comment</td>
 <td>text</td>
 <td><em></em></td>
-</tr>
-</tbody>
+
 </table>
 
 organism Structure

@@ -11,8 +11,7 @@ width="250" height="75" alt="Tripal" />
 This [Tripal](/wiki/Tripal) tutorial was presented by Stephen
 Ficklin at the [2011 GMOD Spring
 Training](/wiki/2011_GMOD_Spring_Training), March 2011. The most recent Tripal tutorial can be found at the
-<a href="/wiki/Tripal_Tutorial" class="mw-redirect"
-title="Tripal Tutorial">Tripal Tutorial</a> page.
+<a href="/wiki/Tripal_Tutorial" class="mw-redirect" title="Tripal Tutorial">Tripal Tutorial</a> page.
 
  to Tripal</span>](#Introduction_to_Tripal)
  - [What is
@@ -212,18 +211,7 @@ and existing sites. Features of Drupal
  edit content.
 - Easy to install and maintain
 
-Drupal website: <a href="http://www.drupal.org" class="external free"
-
-Drupal modules:
-<a href="http://www.drupal.org/project/modules" class="external free"
-
-Drupal themes:
-<a href="http://www.drupal.org/project/themes" class="external free"
-
-### Chado
-
-The session for Chado was presented yesterday
-<a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>, so no need
+Drupal website: <a href="http://www.drupal.org" class="external free" Drupal modules: <a href="http://www.drupal.org/project/modules" class="external free" Drupal themes: <a href="http://www.drupal.org/project/themes" class="external free" ### Chado The session for Chado was presented yesterday <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>, so no need
 for introductions. However, one thing to remember is that Chado has a
 modular structure:
 
@@ -313,13 +301,10 @@ Applications:
 ### Resources
 
 The Tripal Sourceforge home site where you can find everything about
-Tripal: <a href="http://tripal.sourceforge.net" class="external free"
-
+Tripal: 
 GMOD Tripal mailing lists:
-<a href="/wiki/GMOD_Mailing_Lists" class="external free"
 
 GMOD Tutorials from previous GMOD schools:
-<a href="/wiki/Tripal" class="external free"
 
 ### Contributing Organizations
 
@@ -601,7 +586,6 @@ exit
 ### Software Installation
 
 Drupal can be freely downloaded from the
-<a href="http://www.drupal.org" class="external free"
 
 the file has been pre-downloaded onto the VMWare image. You can find the
 compressed package file here:
@@ -737,7 +721,6 @@ Locate the line `DirectoryIndex` and change it to mach the following:
 ### Web-based Steps
 
 Navigate to the installation page of our new web site
-<a href="http://localhost/install.php" class="external free"
 
 ![Install1](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e6/800px-Install1.png)
 
@@ -1006,43 +989,7 @@ can be found under the **User Interface** category.
 For reference, the modules installed above can be found here:
 
 - CTools:
- <a href="http://drupal.org/project/ctools" class="external free"
- rel="nofollow">http://drupal.org/project/ctools</a>
-- Views: <a href="http://drupal.org/project/views" class="external free"
- rel="nofollow">http://drupal.org/project/views</a>
-- Panels:
- <a href="http://drupal.org/project/panels" class="external free"
- rel="nofollow">http://drupal.org/project/panels</a>
-- JQuery-ui:
- <a href="http://drupal.org/project/jquery_ui" class="external free"
- rel="nofollow">http://drupal.org/project/jquery_ui</a>
-- CCK: <a href="http://drupal.org/project/cck" class="external free"
- rel="nofollow">http://drupal.org/project/cck</a>
-
-##### Themes
-
-Next, click the **Themes** link under **Administer** → **Site Building**
-on the left sidebar.
-
-![DrupalThemes](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/1a/800px-DrupalThemes.png)
-
-Here, you'll see a list of themes that come with Drupal by default. If
-you scroll down you'll see that one theme named **Garland** is enabled
-and set as default. The current look of the site is using the Garland
-them. Change the them by checking the **Enable** checkbox and the
-**default** radio button for the **Pushbutton** theme and then clicking
-**Save configuration**. Now you'll see that the theme has changed.
-
-![DrupalThemes2](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/8d/800px-DrupalThemes2.png)
-
-###### Theme Installation
-
-Drupal allows us to install new themes. Installation of themes involves
-these steps:
-
-1. Locate and download a theme from the Drupal website
- (<a href="http://www.drupal.org/themes" class="external free"
- rel="nofollow">http://www.drupal.org/themes</a>)
+ <a href="http://drupal.org/project/ctools" class="external free" - Views: <a href="http://drupal.org/project/views" class="external free" - Panels: <a href="http://drupal.org/project/panels" class="external free" - JQuery-ui: <a href="http://drupal.org/project/jquery_ui" class="external free" - CCK: <a href="http://drupal.org/project/cck" class="external free" ##### Themes Next, click the **Themes** link under **Administer** → **Site Building** on the left sidebar. ![DrupalThemes](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/1a/800px-DrupalThemes.png) Here, you'll see a list of themes that come with Drupal by default. If you scroll down you'll see that one theme named **Garland** is enabled and set as default. The current look of the site is using the Garland them. Change the them by checking the **Enable** checkbox and the **default** radio button for the **Pushbutton** theme and then clicking **Save configuration**. Now you'll see that the theme has changed. ![DrupalThemes2](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/8d/800px-DrupalThemes2.png) ###### Theme Installation Drupal allows us to install new themes. Installation of themes involves these steps: 1. Locate and download a theme from the Drupal website (<a href="http://www.drupal.org/themes" class="external free" rel="nofollow">http://www.drupal.org/themes</a>)
 2. Unpack the theme in the /var/www/sites/all/themes directory
 3. Return to the Drupal **Administer** → **Site Building** → **Themes**
  page and enable the theme
@@ -1061,7 +1008,6 @@ This should unpack the theme for us. Now, navigate to **Administer** →
 ![DrupalThemes3](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/2e/800px-DrupalThemes3.png)
 
 The sky theme was obtained at this address:
-<a href="http://drupal.org/project/sky" class="external free"
 
 ##### Blocks
 
@@ -1117,9 +1063,6 @@ The first field is the path. We need to find the path for our home page.
 The path for a page can be found in the address bar for the page. In
 Drupal pages of content are generally referred to as **nodes**. So, in
 the address bar for our home page you'll see the address is
-<a href="http://localhost/node/1" class="external free"
-
-<a href="http://localhost/node/2" class="external free"
 
 pages we created).
 
@@ -1162,13 +1105,9 @@ this section.
 ![DrupalAboutEdit](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e5/800px-DrupalAboutEdit.png)
 
 Since this is our about page, we simply want the URL to be
-<a href="http://localhost/about" class="external free"
 
 **about** in the text box. You will now notice that the URL for this
 page is no longer
-<a href="http://localhost/node/2" class="external free"
-
-<a href="http://localhost/about" class="external free"
 
 still get you to our About page.
 
@@ -1230,8 +1169,7 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 alt="Drosophila.png" />
 
 This image was taken from Wikimedia Commons
-(<a href="http://commons.wikimedia.org/wiki/File:Drosophila.png"
-
+(
 Right-click on this image and download it somewhere on your machine.
 Next, return to our Drupal theme configuration page and use the Logo
 file upload interface on the page to upload this file as our logo.
@@ -1408,7 +1346,6 @@ management page:
 A nice database management tool is freely available for managing a
 PostgreSQL database. It is currently installed on the VMWare image and
 is accessible at this URL:
-<a href="http://localhost/phppgadmin/" class="external free"
 
 Let's look at our Chado and Drupal databases using phpPgAdmin by first
 logging in with the username **gmod** and password **gmodamericas2011**.
@@ -1640,7 +1577,6 @@ are missing content: the description and the organism image
 ![TripalOrganism4](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/b1/800px-TripalOrganism4.png)
 
 For the description add the following text (taken from wikipedia:
-<a href="http://en.wikipedia.org/wiki/Drosophila_melanogaster"
 
 "The genome of D. melanogaster (sequenced in 2000, and curated at the
 FlyBase database) contains four pairs of chromosomes: an X/Y pair, and

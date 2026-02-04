@@ -91,7 +91,6 @@ Point your browser to
 (e.g.,
 `http://ec2-184-73-92-243.compute-1.amazonaws.com/WebApolloDemo`).
 
-<a href="../File:Web_apollo_demo_login_page_with_credentials_2014.jpg"
 class="image" title="WebApollo login page"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/17/Web_apollo_demo_login_page_with_credentials_2014.jpg"
 class="thumbborder" width="200" height="104"
@@ -99,7 +98,6 @@ alt="WebApollo login page" /></a>
 
 The user name and password are both `demo`.
 
-<a href="../File:Web_apollo_select_refseq_2014.jpg" class="image"
 title="WebApollo reference sequence selection"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/dd/Web_apollo_select_refseq_2014.jpg"
 class="thumbborder" width="760" height="57"
@@ -168,26 +166,16 @@ Any Unix like system (e.g., Unix, Linux, Mac OS X)
  information on its prerequisites)
  - Perl modules
  - [BioPerl 1.6](../BioPerl)
- - <a href="http://search.cpan.org/perldoc?JSON" class="external text"
- rel="nofollow">JSON</a>
- - <a href="http://search.cpan.org/perldoc?JSON::XS" class="external text"
- rel="nofollow">JSON::XS</a> (optional, for speed)
- - <a href="http://search.cpan.org/perldoc?PerlIO::gzip"
- class="external text" rel="nofollow">PerlIO::gzip</a>
- - <a href="http://search.cpan.org/perldoc?Heap::Simple"
- class="external text" rel="nofollow">Heap::Simple</a>
- - <a href="http://search.cpan.org/perldoc?Heap::Simple::XS"
- class="external text" rel="nofollow">Heap::Simple::XS</a>
- - <a href="http://search.cpan.org/perldoc?Devel::Size"
- class="external text" rel="nofollow">Devel::Size</a>
- - <a href="http://search.cpan.org/perldoc?Hash::Merge"
- class="external text" rel="nofollow">Hash::Merge</a>
- - <a href="http://search.cpan.org/perldoc?Bio::GFF3::LowLevel::Parser"
- class="external text" rel="nofollow">Bio::GFF3::LowLevel::Parser</a>
- - <a href="http://search.cpan.org/perldoc?Digest::Crc32"
- class="external text" rel="nofollow">Digest::Crc32</a>
- - <a href="http://search.cpan.org/perldoc?Cache::Ref::FIFO"
- class="external text" rel="nofollow">Cache::Ref::FIFO</a>
+ -  rel="nofollow">JSON</a>
+ -  rel="nofollow">JSON::XS</a> (optional, for speed)
+ - 
+ - 
+ - 
+ - 
+ - 
+ - 
+ - 
+ - 
  - System packages
  - libpng12-0
  - libpng12-dev
@@ -836,8 +824,7 @@ like (e.g., LDAP). Currently available options are:
  information, meaning it stores user passwords in the database
 - `org.bbop.apollo.web.user.browserid.BrowserIdUserAuthentication`
  - Uses Mozilla’s
- <a href="https://https://login.persona.org" class="external text"
- rel="nofollow">Persona</a> service for authentication. This has the
+  rel="nofollow">Persona</a> service for authentication. This has the
  benefits of offloading all authentication security to Mozilla and
  allows one account to have access to multiple resources (as long as
  they have Persona support). Being that the service is provided
@@ -1467,11 +1454,9 @@ currently supported tool is command line Blat.
 You’ll need to have Blat installed and a search database with your
 genomic sequences available to make use of this feature. You can get
 documentation on the Blat command line suite of tools at
-<a href="http://genome.ucsc.edu/goldenPath/help/blatSpec.html"
-class="external text" rel="nofollow">BLAT Suite Program Specifications
+
 and User Guide</a> and get information on setting up the tool in the
-official <a href="http://genome.ucsc.edu/FAQ/FAQblat.html#blat3#blat3"
-class="external text" rel="nofollow">BLAT FAQ</a>. The configuration is
+official <a href="http://genome.ucsc.edu/FAQ/FAQblat.html#blat3#blat3" class="external text" rel="nofollow">BLAT FAQ</a>. The configuration is
 stored in `/var/lib/tomcat7/webapps/WebApollo/config/blat_config.xml`.
 Let’s take a look at the configuration file:
 
@@ -1553,8 +1538,7 @@ for debugging why your search may have failed or returned no results.
 
 The GFF3 data adapter will allow exporting the current annotations as a
 GFF3 file. You can get more information about the GFF3 format at
-<a href="http://www.sequenceontology.org/gff3.shtml"
-class="external text" rel="nofollow">The Sequence Ontology GFF3 page</a>.
+<a href="http://www.sequenceontology.org/gff3.shtml" class="external text" rel="nofollow">The Sequence Ontology GFF3 page</a>.
 The configuration is stored in
 `/var/lib/tomcat7/webapps/WebApollo/config/gff3_config.xml`. Let’s take
 a look at the configuration file:
@@ -1678,8 +1662,7 @@ users to download those files). The script is in
 
 The Chado data adapter will allow writing the current annotations to a
 Chado database. You can get more information about the Chado at
-<a href="../Chado" class="external text" rel="nofollow">GMOD Chado
-page</a>. The configuration is stored in
+<a href="../Chado" class="external text" rel="nofollow">GMOD Chado page</a>. The configuration is stored in
 `/var/lib/tomcat7/webapps/WebApollo/config/chado_config.xml`. Let’s take
 a look at the configuration file:
 
@@ -2218,7 +2201,6 @@ Let's test out our installation. Point your browser to
 `http://ec2-##-##-##-##.compute-1.amazonaws.com/WebApollo`
 (e.g., `http://ec2-184-73-92-243.compute-1.amazonaws.com/WebApollo`).
 
-<a href="../File:Web_apollo_login_page_with_credentials.jpg"
 class="image" title="WebApollo login page"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/04/Web_apollo_login_page_with_credentials.jpg"
 class="thumbborder" width="320" height="85"
@@ -2227,7 +2209,6 @@ alt="WebApollo login page" /></a>
 The user name and password are both `web_apollo_admin` as we configured
 earlier.
 
-<a href="../File:Web_apollo_select_refseq_2014.jpg" class="image"
 title="WebApollo reference sequence selection"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/dd/Web_apollo_select_refseq_2014.jpg"
 class="thumbborder" width="760" height="57"

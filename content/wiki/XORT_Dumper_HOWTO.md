@@ -54,9 +54,7 @@ schema.
 
 2\. Install PostgreSQL. Please note that PostgreSQL 8.3 is the default
 in 8.04 and should work, but at the time of this writing there were some
-<a
-href="http://www.nabble.com/Re%253A--Gmod-help--gmod-bulk-upload-td17135725.html#a17137953#a17137953"
-class="external text" rel="nofollow">concerns</a> about GMOD
+<a href="http://www.nabble.com/Re%253A--Gmod-help--gmod-bulk-upload-td17135725.html#a17137953#a17137953" class="external text" rel="nofollow">concerns</a> about GMOD
 compatibility with 8.3.
 
  $ sudo apt-get install postgresql-8.2 postgresql-client-8.2
@@ -296,7 +294,5 @@ to the feature table to fetch the CDS.
 See the [XORT](/wiki/XORT) page.
 
 Please send questions to the GMOD developers list:
-
-<a href="mailto:gmod-devel@lists.sourceforge.net" class="external text"
 
 Or contact the [GMOD Help Desk](/wiki/GMOD_Help_Desk)

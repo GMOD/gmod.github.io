@@ -9,9 +9,8 @@ data-cellpadding="10">
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
-<td><a href="/wiki/September_2010_GMOD_Meeting"
+<td>
 title="September 2010 GMOD Meeting"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/4/40/Sept2010MtgLogo300.png/220px-Sept2010MtgLogo300.png"
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/40/Sept2010MtgLogo300.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/40/Sept2010MtgLogo300.png 2x"
@@ -27,20 +26,13 @@ width="300" height="38" alt="InterMine" /></a><br />
 
 15 September 2010<br />
 Cambridge UK<br />
-Part of <a href="/wiki/GMOD_Europe_2010" title="GMOD Europe 2010">GMOD Europe
-2010</a>
-</td>
-</tr>
-</tbody>
+Part of <a href="/wiki/GMOD_Europe_2010" title="GMOD Europe 2010">GMOD Europe 2010</a>
+
 </table>
 
 [InterMine](/wiki/InterMine) is an open source system for building
 biological data warehouses with a powerful web interface and query
 [API](/wiki/Glossary#API). See
-<a href="http://www.flymine.org" class="external text"
-
-<a href="http://www.modmine.org" class="external text"
-
 It can integrate data from many common biological formats and is easy to
 extend to include your own data. Parsers are included to load data from
 <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>, Ensembl,

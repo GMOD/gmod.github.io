@@ -10,12 +10,8 @@ browser designed to display multiple genomes, with a central reference
 species compared to two or more additional species.  It is included with
 the standard GBrowse package (version 1.69 and later).
 
-- Working examples of GBrowse_syn can be seen at <span class="pops"><a
- href="http://www.arabidopsis.org/cgi-bin/gbrowse_syn/arabidopsis/?name=Chr1%253A8367000..8370501;search_src=thaliana"
- class="external text" rel="nofollow">TAIR</a></span> and
- <span class="pops"><a
- href="http://dev.wormbase.org/db/seq/gbrowse_syn/compara?search_src=Cele;name=X:1050001..1150000"
- class="external text" rel="nofollow">WormBase</a></span>.
+- Working examples of GBrowse_syn can be seen at <span class="pops"><a href="http://www.arabidopsis.org/cgi-bin/gbrowse_syn/arabidopsis/?name=Chr1%253A8367000..8370501;search_src=thaliana" class="external text" rel="nofollow">TAIR</a></span> and
+ <span class="pops"><a href="http://dev.wormbase.org/db/seq/gbrowse_syn/compara?search_src=Cele;name=X:1050001..1150000" class="external text" rel="nofollow">WormBase</a></span>.
 
  GBrowse_syn</span>](#Installing_GBrowse_syn)
 - [Setting up the
@@ -45,13 +41,7 @@ installation](/wiki/GBrowse_2.0_HOWTO).
 **Update:** We will need to update the GBrowse source to include
 features and bug patches not included in the CPAN distribution:
 
-- First, update <a href="http://search.cpan.org/perldoc?Bio::Graphics"
- class="external text" rel="nofollow">Bio::Graphics</a>
-
- $ sudo cpan -i Bio::Graphics
-
-- Then check out a fresh copy of the current GBrowse 2 source code via
- <a href="/wiki/SVN" class="mw-redirect" title="SVN">subversion (svn)</a>.
+- First, update <a href="http://search.cpan.org/perldoc?Bio::Graphics" $ sudo cpan -i Bio::Graphics - Then check out a fresh copy of the current GBrowse 2 source code via <a href="/wiki/SVN" class="mw-redirect" title="SVN">subversion (svn)</a>.
 
  $ cd /home/gmod/Downloads/sources
  $ svn co https://gmod.svn.sourceforge.net/svnroot/gmod/Generic-Genome-Browser/trunk Generic-Genome-Browser
@@ -62,7 +52,6 @@ features and bug patches not included in the CPAN distribution:
 NOTE: use the default options when prompted.
 
 Now point your browser to
-<a href="http://localhost/cgi-bin/gb2/gbrowse_syn" class="external free"
 
 # Further Reading
 
@@ -74,15 +63,10 @@ However, how to generate whole genome alignments, identify orthologous
 regions, etc, are the subject of considerable interest, so some
 background reading is listed below:
 
-- <span class="pops"><a
- href="http://www.eecs.berkeley.edu/Pubs/TechRpts/2006/EECS-2006-104.html"
- class="external text" rel="nofollow">Primer on Hierarchical Genome
+- <span class="pops">
  Alignment Strategies</a></span>
-- <span class="pops"><a
- href="http://www.pubmedcentral.nih.gov/articlerender.fcgi?artid=2577869"
- class="external text" rel="nofollow">article on PECAN and ENREDO</a></span>
-- <span class="pops"><a href="http://www.ebi.ac.uk/~bjp/pecan/" class="external text"
- rel="nofollow">all about PECAN</a></span>
+- <span class="pops"><a href="http://www.pubmedcentral.nih.gov/articlerender.fcgi?artid=2577869" class="external text" rel="nofollow">article on PECAN and ENREDO</a></span>
+- <span class="pops"> rel="nofollow">all about PECAN</a></span>
 - The gene annotations for each species are in [GFF](/wiki/GFF) files.
 - The alignment data are in a <span class="pops">[constrained CLUSTALW
  format](/wiki/GBrowse_syn_Database#Clustal_alignment_format)</span>

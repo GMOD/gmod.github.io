@@ -14,9 +14,7 @@ srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/ima
 width="300" height="153" alt="March2011GMODMeeting.jpg" />
 
 This [GMOD community meeting](/wiki/Meetings) was held March 5-6
-2011, at <a href="http://www.nescent.org/" class="external text"
-
-Americas 2011](/wiki/GMOD_Americas_2011), which also
+2011, at Americas 2011](/wiki/GMOD_Americas_2011), which also
 included [Satellite
 Meetings](/wiki/Satellite_Meetings_-_GMOD_Americas_2011),
 and a [GMOD
@@ -29,8 +27,6 @@ most out of the meeting that follows.
 
 This meeting was [hosted and
 sponsored](/wiki/GMOD_Americas_2011#Sponsor) by
-<a href="http://www.nescent.org" class="external text"
-
 [GMOD Meetings](/wiki/Meetings) are a mix of
 [user](/wiki/GMOD_Membership#Users) and
 [developer](/wiki/GMOD_Membership#Developers) presentations,
@@ -39,8 +35,6 @@ what's coming up, and what others are doing.
 
 The next meeting will be held in [October
 2011](/wiki/October_2011_GMOD_Meeting) at the
-<a href="http://oicr.on.ca/" class="external text"
-
 Toronto, Canada. OICR is the current home of both
 [GBrowse](/wiki/GBrowse) and [BioMart](/wiki/BioMart).
 
@@ -134,29 +128,19 @@ S<br />
 <th width="12%" style="background-color: #99ccff">Date</th>
 <th width="15%" style="background-color: #99ccff">Time</th>
 <th colspan="2" width="68%" style="background-color: #99ccff">Event</th>
-</tr>
+
 </thead>
-<tbody>
-<tr class="odd">
-<td colspan="4"></td>
-<td></td>
-</tr>
 <tr class="even">
 <td style="background-color: #bbffff">Friday<br />
 March 4</td>
 <td style="background-color: #ccffff">7pm-9pm</td>
 <td colspan="2"
-style="text-align: center; background-color: #ddffff;"><strong><a href="/wiki/March_2011_GMOD_Meeting#Friday:_Introduction_to_GMOD"
-title="March 2011 GMOD Meeting">Introduction to GMOD</a></strong><br />
+style="text-align: center; background-color: #ddffff;"><strong><a href="/wiki/March_2011_GMOD_Meeting#Friday:_Introduction_to_GMOD" title="March 2011 GMOD Meeting">Introduction to GMOD</a></strong><br />
 An overview of the GMOD project for GMOD newcomers, the night before the
 meeting starts. If you are new to GMOD this will give you the background
 you need to get the most out of the Community Meeting.</td>
 <td></td>
-</tr>
-<tr class="odd">
-<td colspan="4"></td>
-<td></td>
-</tr>
+
 <tr class="even">
 <td style="background-color: #bbffff">Saturday<br />
 March 5</td>
@@ -164,67 +148,45 @@ March 5</td>
 <td colspan="2" rowspan="2"
 style="text-align: center; background-color: #ddffff;"><strong><strong>GMOD
 Community Meeting</strong></strong><br />
-Talks and discussions on <a href="/wiki/GMOD_Components"
-title="GMOD Components">GMOD Components</a>, project direction and
+Talks and discussions on <a href="/wiki/GMOD_Components" title="GMOD Components">GMOD Components</a>, project direction and
 planning, best practices, recent developments, extensions, ...<br />
-&#10;<p><strong>See <a href="#Agenda">Agenda</a> and <a
-href="#Agenda_Proposals">Agenda Proposals</a> for
+&#10;<p><strong>See <a href="#Agenda">Agenda</a> and <a href="#Agenda_Proposals">Agenda Proposals</a> for
 details.</strong></p></td>
 <td></td>
-</tr>
+
 <tr class="odd">
 <td style="background-color: #bbffff">Sunday<br />
 March 6</td>
 <td style="background-color: #ccffff">9am-5pm</td>
 <td></td>
-</tr>
-<tr class="even">
-<td colspan="4"></td>
-<td></td>
-</tr>
+
 <tr class="odd">
 <td style="background-color: #bbffcc">Monday<br />
 March 7</td>
 <td style="background-color: #ccffdd">8:30am-5pm</td>
-<td style="text-align: center; background-color: #ddffdd;"><strong><a href="/wiki/Satellite_Meetings_-_GMOD_Americas_2011"
-title="Satellite Meetings - GMOD Americas 2011">Satellite
-Meetings</a></strong><br />
+<td style="text-align: center; background-color: #ddffdd;"><strong><a href="/wiki/Satellite_Meetings_-_GMOD_Americas_2011" title="Satellite Meetings - GMOD Americas 2011">Satellite Meetings</a></strong><br />
 GMOD special interest groups and birds-of-a-feather meetings where GMOD
 community members can discuss topics of common interest.<br />
 &#10;<p>If you are attending the Community Meeting, you are strongly
-encouraged to also attend a <a href="/wiki/Satellite_Meetings_-_GMOD_Americas_2011"
-title="Satellite Meetings - GMOD Americas 2011">Satellite Meeting</a> as
+encouraged to also attend a <a href="/wiki/Satellite_Meetings_-_GMOD_Americas_2011" title="Satellite Meetings - GMOD Americas 2011">Satellite Meeting</a> as
 well.</p></td>
 <td></td>
 <td></td>
-</tr>
-<tr class="even">
-<td colspan="4"></td>
-<td></td>
-</tr>
+
 <tr class="odd">
 <td style="background-color: #ffffaa">Tue-Sat<br />
 March 8-12</td>
 <td style="background-color: #ffffbb">All Day</td>
-<td style="text-align: center; background-color: #ffffcc;"><strong><a href="/wiki/2011_GMOD_Spring_Training" title="2011 GMOD Spring Training">2011
-GMOD Spring Training</a></strong>
+<td style="text-align: center; background-color: #ffffcc;"><strong><a href="/wiki/2011_GMOD_Spring_Training" title="2011 GMOD Spring Training">2011 GMOD Spring Training</a></strong>
 
 A week long hands-on course on GMOD Component installation,
 configuration, and usage. The course will cover these components in
 detail:
-<p><strong><a href="/wiki/Apollo" title="Apollo">Apollo</a> • <a href="/wiki/MAKER" title="MAKER">MAKER</a> • <a href="/wiki/GBrowse"
-title="GBrowse">GBrowse</a> • <a href="/wiki/Chado" class="mw-redirect"
-title="Chado">Chado</a> • <a href="/wiki/InterMine"
-title="InterMine">InterMine</a> • <a href="/wiki/JBrowse"
-title="JBrowse">JBrowse</a> • <a href="/wiki/GBrowse_syn"
-title="GBrowse syn">GBrowse_syn</a> • <a href="/wiki/Tripal"
-title="Tripal">Tripal</a> • <a href="/wiki/Galaxy"
-title="Galaxy">Galaxy</a></strong></p>
-</td>
+<p><strong><a href="/wiki/Apollo" title="Apollo">Apollo</a> • <a href="/wiki/MAKER" title="MAKER">MAKER</a> • <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a> • <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> • <a href="/wiki/InterMine" title="InterMine">InterMine</a> • <a href="/wiki/JBrowse" title="JBrowse">JBrowse</a> • <a href="/wiki/GBrowse_syn" title="GBrowse syn">GBrowse_syn</a> • <a href="/wiki/Tripal" title="Tripal">Tripal</a> • <a href="/wiki/Galaxy" title="Galaxy">Galaxy</a></strong></p>
+
 <td></td>
 <td></td>
-</tr>
-</tbody>
+
 </table>
 
 # Agenda
@@ -234,23 +196,10 @@ title="Eric Stone"><img src="https://raw.githubusercontent.com/GMOD/gmod.github.
 width="140" height="140" alt="Eric Stone" /></a>
 
 Guest Speaker:
-<a href="http://www4.ncsu.edu/~eastone2/" class="external text"
-
 Assistant Professor of
-<a href="http://www4.ncsu.edu/~eastone2/" class="external text"
-
-<a href="http://www.stat.ncsu.edu/people/stone/" class="external text"
-
-<a href="http://statgen.ncsu.edu/brcwebsite/home.php"
-class="external text" rel="nofollow">Bioinformatics Research Center</a>
-<a href="http://www.ncsu.edu/" class="external text"
 
 Our guest speaker was
-<a href="http://www4.ncsu.edu/~eastone2/" class="external text"
-
-Eric will speak on his experience with the <a
-href="http://service004.hpc.ncsu.edu/mackay/Good_Mackay_site/DBRP.html"
-class="external text" rel="nofollow"><em>Drosophila</em> Genetic
+Eric will speak on his experience with the 
 Reference Panel (DGRP)</a>, a project using 192 inbred lines to detect
 "polymorphisms (SNPs and indels) with a minor allele frequency of 0.02
 or greater." A project with the scope of the DGRP poses unique
@@ -275,13 +224,7 @@ clearer picture of the project in advance of the meeting.
 | Time | Topic | Presenter(s) | Links |
 |----|----|----|----|
 | 9:15 | Introductions | Scott Cain | 9:35 |
-| Welcome to NESCent, & opportunities at the center | Todd Vision | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c8/Tjv.gmod11.pdf" class="internal" | |
-title="Tjv.gmod11.pdf">slides</a> | 9:50 | The State of GMOD | Scott Cain | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a5/State_of_gmod.ppt" class="internal"
-title="State of gmod.ppt">PPT</a> | 10:35 | Coffee | 10:50 | [GMOD Help Desk](/wiki/GMOD_Help_Desk) Update | Dave Clements | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/69/March2011GMODHelpDesk.ppt"
-class="internal" title="March2011GMODHelpDesk.ppt">PPT</a> | 11:55 | Lunch | 1:15 | *Drosophila* Genetic Reference Panel (DGRP) | Eric Stone | 2:00 | GSA and GMOD | Elizabeth Ruedi | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/fd/March2011GSAandGMOD.pptx"
-class="internal" title="March2011GSAandGMOD.pptx">PPT</a> | 2:30 | Coffee | 3:00 | Mashing up InterMine: An introduction to the new InterMine webservice features | Alex Kalderimis | Slides? | 3:45 | Mimosa: Miniature Model Organism Sequence Aligner | Jonathan "Duke" Leto | <a
-href="https://github.com/leto/presentations/raw/master/2011/GMOD/pres.pdf"
-class="external text" rel="nofollow">Slides</a> | 4:30 | Head out for dinner | ## Sunday: Day 2
+| Welcome to NESCent, & opportunities at the center | Todd Vision | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c8/Tjv.gmod11.pdf" class="internal" | | title="Tjv.gmod11.pdf">slides</a> | 9:50 | The State of GMOD | Scott Cain | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a5/State_of_gmod.ppt" class="internal" title="State of gmod.ppt">PPT</a> | 10:35 | Coffee | 10:50 | [GMOD Help Desk](/wiki/GMOD_Help_Desk) Update | Dave Clements | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/69/March2011GMODHelpDesk.ppt" class="internal" title="March2011GMODHelpDesk.ppt">PPT</a> | 11:55 | Lunch | 1:15 | *Drosophila* Genetic Reference Panel (DGRP) | Eric Stone | 2:00 | GSA and GMOD | Elizabeth Ruedi | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/fd/March2011GSAandGMOD.pptx" class="internal" title="March2011GSAandGMOD.pptx">PPT</a> | 2:30 | Coffee | 3:00 | Mashing up InterMine: An introduction to the new InterMine webservice features | Alex Kalderimis | Slides? | 3:45 | Mimosa: Miniature Model Organism Sequence Aligner | Jonathan "Duke" Leto | <a href="https://github.com/leto/presentations/raw/master/2011/GMOD/pres.pdf" class="external text" rel="nofollow">Slides</a> | 4:30 | Head out for dinner | ## Sunday: Day 2
 
 This agenda will be finalized prior to the meeting. In the meantime,
 please see the [confirmed speakers list](#Confirmed_Speakers).
@@ -290,18 +233,6 @@ please see the [confirmed speakers list](#Confirmed_Speakers).
 |----|----|----|----|
 | 9:15 | [JBrowse](/wiki/JBrowse) Project Update | Mitch Skinner | <a |
 href="http://jbrowse.org/info/GMOD_Mar_2011/JBrowse_GMOD_Meeting_2011.pdf"
-class="external text" rel="nofollow">Slides</a> | 10:00 | [Tripal](/wiki/Tripal) Project Update | Lacey Sanderson | <a
-href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/ef/LaceySanderson_Tripal_GMODAmericas2011.pptx"
-
-title="LaceySanderson Tripal GMODAmericas2011.pptx">Slides</a> | 10:45 | Break | 11:10 | [Galaxy](/wiki/Galaxy) for high-throughput sequence data analysis | Dave Clements | 12:00 | Lunch | 1:00 | Implementation of RNA-Seq data in <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> at FlyBase | Dave Emmert | <a
-href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/52/DaveEmmert_RNAseq_Tripal_GMODAmericas2011.pdf"
-
-title="DaveEmmert RNAseq Tripal GMODAmericas2011.pdf">Slides</a> | 2:00 | Lightning talks: | | <a href="/wiki/Ergatis" class="mw-redirect" title="Ergatis">Ergatis</a> | Chris Hemmerich | [ISGA](/wiki/ISGA) | Chris Hemmerich | Coffee break | | [Modware](/wiki/Modware): Its latest development using Moose and [Bio::Chado::Schema](/wiki/Bio_Chado_Schema) | Siddhartha Basu | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/6e/March2011Modware.ppt" class="internal"
-title="March2011Modware.ppt">PPT</a>, <a href="http://slidesha.re/i3WYZ1" class="external text"
-
-class="internal" title="March20111TomWalk.pptx">PPT</a> | | <a href="http://cas-bioinfo.cas.unt.edu/gsv" class="external text"
-
-## Monday: [Satellite Meetings](/wiki/Satellite_Meetings_-_GMOD_Americas_2011)
 
 [GMOD Americas 2011](/wiki/GMOD_Americas_2011) continued
 on Monday with partial and full day [Satellite
@@ -314,22 +245,15 @@ Meetings](/wiki/Satellite_Meetings_-_GMOD_Americas_2011).
 | Siddhartha | Basu | Northwestern university |
 | Robert | Buels | <a href="http://solgenomics.net" class="external text" |
 
-University</a>, [Galaxy](/wiki/Galaxy) | James | Collett | Pacific Northwest National Laboratory | David | Emmert | FlyBase - Harvard University | Madhavan | Ganesh | University of California, Berkeley | Eric | Ganko | Syngenta Biotech | Steve | Graham | Syngenta | Christopher | Hemmerich | Center for Genomics and Bioinformatics | Joe | Horton | GSK | Alex | Kalderimis | <a href="http://www.cam.ac.uk" class="external text"
-
-# Help Get the Word Out
+University</a>, [Galaxy](/wiki/Galaxy) | James | Collett | Pacific Northwest National Laboratory | David | Emmert | FlyBase - Harvard University | Madhavan | Ganesh | University of California, Berkeley | Eric | Ganko | Syngenta Biotech | Steve | Graham | Syngenta | Christopher | Hemmerich | Center for Genomics and Bioinformatics | Joe | Horton | GSK | Alex | Kalderimis | # Help Get the Word Out
 
 <table>
 <colgroup>
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
-<td data-valign="top">Help spread the word about <a href="/wiki/GMOD_Americas_2011" title="GMOD Americas 2011">GMOD Americas
-2011</a> events by posting and distributing <a
-href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/ac/GMODAmericas2011Flier.pdf"
-title="File:GMODAmericas2011Flier.pdf">this flier</a>, or the <a href="/wiki/News/March_2011_GMOD_Meeting"
-title="News/March 2011 GMOD Meeting">event announcements</a> to your
+<td data-valign="top">Help spread the word about <a href="/wiki/GMOD_Americas_2011" title="GMOD Americas 2011">GMOD Americas 2011</a> events by posting and distributing <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/ac/GMODAmericas2011Flier.pdf" title="File:GMODAmericas2011Flier.pdf">this flier</a>, or the <a href="/wiki/News/March_2011_GMOD_Meeting" title="News/March 2011 GMOD Meeting">event announcements</a> to your
 communities, mailing lists, and organizations.
 <p>There are many organizations out there that are struggling to cope
 with the volume of data that they have and will continue to get in the
@@ -338,8 +262,7 @@ grip on and exploit their data.</p></td>
 <td><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a4/GMODAmericas2011FlierThumb.png"
 width="131" height="170" alt="GMOD Americas 2011 Flier" /></td>
-</tr>
-</tbody>
+
 </table>
 
 # Logistics

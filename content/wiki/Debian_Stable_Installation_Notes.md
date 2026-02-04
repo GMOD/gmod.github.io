@@ -50,9 +50,7 @@ note: this is NOT the home of my gmod user.
 
 ### download
 
-got the source from <a
-href="http://sourceforge.net/project/showfiles.php?group_id=27707&amp;package_id=19511"
-class="external text" rel="nofollow">sourceforge</a> and unpacked in
+got the source from <a href="http://sourceforge.net/project/showfiles.php?group_id=27707&amp;package_id=19511" class="external text" rel="nofollow">sourceforge</a> and unpacked in
 /usr/local/gmod (maybe I should use the cvs version??)
 
  === postgresql setup ===
@@ -129,8 +127,7 @@ su postgres dropuser root
 
 ### BioPerl
 
-I installed <a href="http://www.bioperl.org/wiki/Using_Subversion"
-class="external text" rel="nofollow">BioPerl-live</a> using subversion
+I installed <a href="http://www.bioperl.org/wiki/Using_Subversion" class="external text" rel="nofollow">BioPerl-live</a> using subversion
 into /usr/local/bioperl/bioperl-live (as root)
 
  svn co svn://code.open-bio.org/bioperl/bioperl-live/trunk bioperl-live
@@ -186,8 +183,7 @@ unique constraint "cvterm_c1" error as well.
 ### Data loading
 
 We have a local mirror of
-<a href="/wiki/ftp://ftp.ncbi.nlm.nih.gov/genomes/Bacteria"
-class="external autonumber" rel="nofollow">[1]</a> mounted at
+<a href="/wiki/ftp://ftp.ncbi.nlm.nih.gov/genomes/Bacteria" class="external autonumber" rel="nofollow">[1]</a> mounted at
 /data/genomes As described in the Chado manual I inserted an organism in
 the database, our pet organism of course:
 

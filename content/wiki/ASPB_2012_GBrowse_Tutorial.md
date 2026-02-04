@@ -30,14 +30,12 @@ registered attendees.
 
 For this workshop, we will be using a VirtualBox appliance (or virtual
 machine) that is running Ubuntu 12.04.
-<a href="https://www.virtualbox.org/wiki/Downloads"
-class="external text" rel="nofollow">VirtualBox</a> is a free, open
+<a href="https://www.virtualbox.org/wiki/Downloads" class="external text" rel="nofollow">VirtualBox</a> is a free, open
 source application available for Windows, MacOS X and Linux that is
 similar to Parallels or VMware. Please download and install the version
 appropriate for your laptop.
 
-The appliance should also be downloaded from the <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Courses/2012/ASPB/GBrowse_tutorial.tar.gz"
-class="external text" rel="nofollow">GMOD ftp</a> site before the start
+The appliance should also be downloaded from the <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Courses/2012/ASPB/GBrowse_tutorial.tar.gz" class="external text" rel="nofollow">GMOD ftp</a> site before the start
 of the workshop. The appliance is 1.3 GB as a compressed tar file (which
 can be uncompressed by 7zip on Windows or built in compression tools on
 Linux or MacOS X systems) and is 3.5 GB when uncompressed. After
@@ -56,7 +54,6 @@ GBrowse 2.49 and all of its prerequisites are already installed on the
 appliance. For the bulk of the tutorial, we will be following the
 tutorial that comes with GBrowse and can be found via this URL when you
 launch Firefox inside the virtual machine:
-<a href="http://localhost/gbrowse2/tutorial/tutorial.html"
 
 (note that if you click this link from somewhere other than inside the
 virtual machine, Firefox will try to contact a web server on your own

@@ -5,19 +5,11 @@ title: "JBrowse Tutorial PAG 2020"
 
 This [JBrowse](/wiki/JBrowse) tutorial was presented by Scott
 Cain at the
-<a href="http://www.intlpag.org" class="external text"
-
 1.16.6.
 
 This tutorial assumes a
-<a href="https://www.virtualbox.org" class="external text"
-
-tutorial bundle zip file, also available on Amazon S3: <a
-href="https://s3.amazonaws.com/jbrowse-tutorials/JBrowse+PAG+2020.ova"
-class="external text" rel="nofollow">JBrowse PAG 2020.ova</a> (about
-4GB) or <a
-href="https://jbrowse-tutorials.s3.amazonaws.com/PAG_2020_JBrowse.zip"
-class="external text" rel="nofollow">PAG_2020_JBrowse.zip</a> (about
+tutorial bundle zip file, also available on Amazon S3: <a href="https://s3.amazonaws.com/jbrowse-tutorials/JBrowse+PAG+2020.ova" class="external text" rel="nofollow">JBrowse PAG 2020.ova</a> (about
+4GB) or <a href="https://jbrowse-tutorials.s3.amazonaws.com/PAG_2020_JBrowse.zip" class="external text" rel="nofollow">PAG_2020_JBrowse.zip</a> (about
 36MB) for just the JBrowse source and data files for this tutorial.
 
  Prerequisites](#Prerequisites)
@@ -116,11 +108,7 @@ but would be necessary if you wanted to add plugins (git and NodeJS):
 How and why [JBrowse](/wiki/JBrowse) is different from most other
 web-based genome browsers, including [GBrowse](/wiki/GBrowse).
 
-More detail: <a href="http://genome.cshlp.org/content/19/9/1630.full"
-class="external text" rel="nofollow">paper</a>
-
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e2/JBrowse_PAG_2017.pdf" class="internal"
-title="JBrowse PAG 2017.pdf">JBrowse presentation</a>
+More detail: <a href="http://genome.cshlp.org/content/19/9/1630.full" <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e2/JBrowse_PAG_2017.pdf" class="internal" title="JBrowse PAG 2017.pdf">JBrowse presentation</a>
 
 ## Setting up JBrowse
 
@@ -181,13 +169,8 @@ to [that page](/wiki/GFF) to talk about it a bit.
 ### Features from a directory of files
 
 Here, we'll use the
-<a href="http://search.cpan.org/perldoc?Bio::DB::SeqFeature::Store"
-class="external text" rel="nofollow">Bio::DB::SeqFeature::Store</a>
-adaptor in "memory" mode to read a directory of files. There are
-adaptors available for use with many other databases, such as
-<a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> and
-<a href="http://search.cpan.org/perldoc?Bio::DB::GFF"
-class="external text" rel="nofollow">Bio::DB::GFF</a>.
+<a href="http://search.cpan.org/perldoc?Bio::DB::SeqFeature::Store" adaptor in "memory" mode to read a directory of files. There are adaptors available for use with many other databases, such as <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> and
+<a href="http://search.cpan.org/perldoc?Bio::DB::GFF" class="external text" rel="nofollow">Bio::DB::GFF</a>.
 
 Config file: `pythium-1.conf`
 
@@ -621,13 +604,9 @@ configuration file should now look something like this:
 JBrowse is built with a very flexible and powerful plugin system. The
 JBrowse developers are working on a plugin registry website, but for the
 time being, you can look at the source code for what will drive the
-website in the <a
-href="https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=1&amp;ved=0ahUKEwjyssGCz7fPAhUK2IMKHfcODEkQFggeMAA&amp;url=https%253A%2F%2Fgithub.com%2FGMOD%2Fjbrowse-registry&amp;usg=AFQjCNEZ9oH5eRRhbZtDcN-W78HcFuAxZw&amp;sig2=J5pff9m409Qv0eQ5Hnli8g"
-class="external text" rel="nofollow">jbrowse-registry github repo</a>,
+website in the <a href="https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=1&amp;ved=0ahUKEwjyssGCz7fPAhUK2IMKHfcODEkQFggeMAA&amp;url=https%253A%2F%2Fgithub.com%2FGMOD%2Fjbrowse-registry&amp;usg=AFQjCNEZ9oH5eRRhbZtDcN-W78HcFuAxZw&amp;sig2=J5pff9m409Qv0eQ5Hnli8g" class="external text" rel="nofollow">jbrowse-registry github repo</a>,
 and in particular, the file that contains the info about the available
-plugins, <a
-href="https://github.com/GMOD/jbrowse-registry/blob/master/plugins.yaml"
-class="external text" rel="nofollow">plugins.yaml</a>.
+plugins, <a href="https://github.com/GMOD/jbrowse-registry/blob/master/plugins.yaml" class="external text" rel="nofollow">plugins.yaml</a>.
 
 For this tutorial, we'll look at a plugin that is shipped with JBrowse
 but isn't turned on by default. JBrowse plugins are typically stored in
@@ -713,6 +692,4 @@ running the `setup.sh` script.
 
 - Config file ref: [JBrowse Configuration
  Guide](/wiki/JBrowse_Configuration_Guide)
-- DIV test: <a href="http://jbrowse.org/test/boatdiv/boat.html"
- class="external free"
- rel="nofollow">http://jbrowse.org/test/boatdiv/boat.html</a>
+- DIV test: 

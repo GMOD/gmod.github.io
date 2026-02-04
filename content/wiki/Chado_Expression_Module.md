@@ -31,11 +31,8 @@ assume that we'll **always** have a controlled vocabulary for expression
 data.
 
 Here is an example of a simple case of the sort of data that
-<a href="http://flybase.org" class="external text"
-
 embryonic stage 13-15 in the cephalic segment as reported in a
-<a href="http://flybase.bio.indiana.edu/reports/FBrf0053806.html"
-class="external text" rel="nofollow">paper by Blackman <em>et al.</em>
+
 in 1991</a>. This would be implemented in the expression module by
 linking the *dpp* transcript feature to expression via
 [feature_expression](/wiki/Chado_Tables#Table:_feature_expression)
@@ -60,8 +57,6 @@ following cvterms to the expression using
 Note that we would change the *cvterm_type* column to *cvterm_type_id*
 and use a *cvterm_id* for a particular expression slot (i.e. stage,
 anatomy, assay, 'subcellular location' and that cvterms from different
-<a href="http://www.obofoundry.org" class="external text"
-
 ### Mage and Expression
 
 The [Mage module](/wiki/Chado_Mage_Module) and the
@@ -92,15 +87,14 @@ with expression to sequence features.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>eimage_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>eimage_data</td>
@@ -108,7 +102,7 @@ with expression to sequence features.
 <td><em></em><br />
 <br />
 We expect images in eimage_data (e.g. JPEGs) to be uuencoded.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>eimage_type</td>
@@ -116,14 +110,13 @@ We expect images in eimage_data (e.g. JPEGs) to be uuencoded.</td>
 <td><em>NOT NULL</em><br />
 <br />
 Describes the type of data in eimage_data.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>image_uri</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
-</tbody>
+
 </table>
 
 eimage Structure

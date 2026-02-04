@@ -18,8 +18,6 @@ title: "Using AWS S3 For JBrowse"
 
 ## Why use S3 for JBbrowse?
 
-<a href="https://aws.amazon.com/s3/" class="external text"
-
 configured to store [JBrowse](/wiki/JBrowse) data or to serve a
 full [JBrowse](/wiki/JBrowse) instance. It’s possible, depending
 on usage patterns, that operating a JBrowse instance from an S3 store
@@ -43,16 +41,12 @@ careful planning and tracking of billing to make sure costs don’t get
 out of hand.
 
 For the commands here to work, you must install the
-<a href="https://aws.amazon.com/cli/" class="external text"
-
 configured with keys that will allow the movement of data into S3.
 
 ## Setting it up with management scripts
 
 We wrote two management scripts to make setting up JBrowse on S3 easier
-for a related project. The scripts are in <a
-href="https://github.com/alliance-genome/jbrowse-config/tree/master/scripts"
-class="external text" rel="nofollow">GitHub for the Alliance of Genome
+for a related project. The scripts are in 
 Resources project</a>. There are two scripts:
 
 ### upload_to_S3.pl

@@ -167,8 +167,6 @@ for clarification* Scott 19:18, 21 November
 
 Please send questions to the GMOD developers list:
 
-<a href="mailto:gmod-devel@lists.sourceforge.net" class="external text"
-
 # Authors
 
 - Dongilbert 23:24, 3 April 2007

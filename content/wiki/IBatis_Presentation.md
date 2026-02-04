@@ -5,8 +5,7 @@ title: "IBatis Presentation"
 
 Jeff Bowes, Xenbase, University of Calgary. This Wiki section is an
 edited version of
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/2e/IBatis.pdf" class="internal"
-title="IBatis.pdf">Jeff's presentation</a>.
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/2e/IBatis.pdf" class="internal" title="IBatis.pdf">Jeff's presentation</a>.
 
  ibatis](#ibatis)
 - [Abator](#Abator)

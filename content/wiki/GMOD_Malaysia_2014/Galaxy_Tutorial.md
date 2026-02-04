@@ -8,8 +8,7 @@ Clements](../User:Clements) at [GMOD Malaysia
 2014](../GMOD_Malaysia_2014.1), February 2014.
 
 The most recent Galaxy tutorial can be found at the
-<a href="../Galaxy_Tutorial" class="mw-redirect"
-title="Galaxy Tutorial">Galaxy Tutorial</a> page.
+<a href="../Galaxy_Tutorial" class="mw-redirect" title="Galaxy Tutorial">Galaxy Tutorial</a> page.
 
 This tutorial uses the AWS AMI ' ***named '*** in the '
 

@@ -4,9 +4,7 @@ title: "CMap API"
 # CMap API
 
 Note: This document was generated from a POD formatted document checked
-in at <a
-href="http://gmod.svn.sourceforge.net/viewvc/gmod/cmap/trunk/docs/CMAP_API.pod"
-class="external text" rel="nofollow">SourceForge</a>. Editing will not
+in at <a href="http://gmod.svn.sourceforge.net/viewvc/gmod/cmap/trunk/docs/CMAP_API.pod" class="external text" rel="nofollow">SourceForge</a>. Editing will not
 result in long term changes.
 
  API</span>](#CMap_API)
@@ -1060,7 +1058,6 @@ questions or comments.
 
 You can also leave a bug report for CMap at the SourceForge site for
 GMOD,
-<a href="http://sourceforge.net/projects/gmod/" class="external free"
 
 ## AUTHOR
 

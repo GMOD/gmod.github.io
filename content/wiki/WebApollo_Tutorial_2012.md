@@ -45,10 +45,6 @@ the tool.**
 
 ## Introduction
 
-<a
-href="https://docs.google.com/presentation/pub?id=17jkEV0jJ3gl_B-cRK5lrG8jbQPULPAnEcPo9Acu7CCU&amp;start=false&amp;loop=false&amp;delayms=3000"
-class="external text" rel="nofollow">WebApollo Presentation</a>
-
 ## Using WebApollo
 
 WebApollo is a web-based application, so the only requirement to use it
@@ -157,20 +153,13 @@ Any Unix like system (e.g., Unix, Linux, Mac OS X)
  on its prerequisites)
  - Perl modules
  - [BioPerl 1.6](/wiki/BioPerl)
- - <a href="http://search.cpan.org/perldoc?JSON" class="external text"
- rel="nofollow">JSON</a>
- - <a href="http://search.cpan.org/perldoc?JSON::XS" class="external text"
- rel="nofollow">JSON::XS</a> (optional, for speed)
- - <a href="http://search.cpan.org/perldoc?PerlIO::gzip"
- class="external text" rel="nofollow">PerlIO::gzip</a>
- - <a href="http://search.cpan.org/perldoc?Heap::Simple"
- class="external text" rel="nofollow">Heap::Simple</a>
- - <a href="http://search.cpan.org/perldoc?Heap::Simple::XS"
- class="external text" rel="nofollow">Heap::Simple::XS</a>
- - <a href="http://search.cpan.org/perldoc?Devel::Size"
- class="external text" rel="nofollow">Devel::Size</a>
- - <a href="http://search.cpan.org/perldoc?Bio::GFF3::LowLevel::Parser"
- class="external text" rel="nofollow">Bio::GFF3::LowLevel::Parser</a>
+ -  rel="nofollow">JSON</a>
+ -  rel="nofollow">JSON::XS</a> (optional, for speed)
+ - 
+ - 
+ - 
+ - 
+ - 
  - System packages
  - libpng12-0
  - libpng12-dev
@@ -545,8 +534,7 @@ like (e.g., LDAP). Currently available options are:
  - Uses the user permission database to also store authentication
  information, meaning it stores user passwords in the database
 - org.bbop.apollo.web.user.browserid.BrowserIdUserAuthentication
- - Uses Mozilla’s <a href="https://browserid.org" class="external text"
- rel="nofollow">BrowserID</a> service for authentication. This has
+ - Uses Mozilla’s  rel="nofollow">BrowserID</a> service for authentication. This has
  the benefits of offloading all authentication security to Mozilla
  and allows one account to have access to multiple resources (as long
  as they have BrowserID support). Being that the service is provided
@@ -1165,10 +1153,7 @@ You should now have a `simulated BAM` track now available.
 You can download the updated `trackList.json` file here (you'll need to
 put the file in your virtual machine and unzip it in
 `/usr/local/tomcat/tomcat7/webapps/WebApollo/jbrowse/data`):
-<a
-href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/83/Web_apollo_2012_tutorial_track_list_json.zip"
-
-title="Web apollo 2012 tutorial track list json.zip">web_apollo_track_list_json.zip</a>
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/83/Web_apollo_2012_tutorial_track_list_json.zip" title="Web apollo 2012 tutorial track list json.zip">web_apollo_track_list_json.zip</a>
 
 Alternatively, you can just copy the WebApolloDemo `trackList.json` into
 WebApollo (since they're both using the same dataset).

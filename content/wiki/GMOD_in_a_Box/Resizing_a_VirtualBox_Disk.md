@@ -31,9 +31,7 @@ where the "10000" is the number of megabytes of the resized disk (so
 this is approximately 10GB). Now you can continue with adding this disk
 to the GMOD in a Box instance. Now the disk is bigger, but the file
 system doesn't know about it yet. By far, the easiest way to resize the
-file system is to reboot the instance using the <a
-href="https://sourceforge.net/projects/gparted/files/gparted-live-stable/0.16.2-11/%7CGParted"
-class="external text" rel="nofollow">live disk, which can be downloaded
+file system is to reboot the instance using the 
 from SourceForge</a>. You need the iso for amd64 (GMOD in a Box is a 64
 bit machine).
 

@@ -43,16 +43,9 @@ a database management system such as MySQL.
 releases of ActiveState Perl versions 5.12 and 5.14 because (as far as I
 know), DB_File can't be installed in those releases. It may be possible
 to install BioPerl and GBrowse using
-<a href="http://strawberryperl.com/" class="external text"
-
-Go to <a href="http://www.activestate.com" class="external text"
-
-"ActivePerl." This is a little confusing because web site tries to point
+Go to "ActivePerl." This is a little confusing because web site tries to point
 you to the commercial product, ASPN Perl. At the current time, the full
 download URL for ActivePerl is:
-
-<a
-href="http://www.activestate.com/Products/Download/Download.plex?id=ActivePerl"
 
 Choose the "MSI" package for Windows for Perl version 5.8. (**Version
 5.10 does not currently work due to modules that have not yet been made
@@ -60,18 +53,13 @@ available by ActiveState!**) Once downloaded, launch the package, and it
 will install automatically. Unfortunately, the missing module is
 DB_File, and is still missing from all post-5.8 releases of ActiveState
 Perl. I believe it can be installed in ActiveState Perl 5.10 using the
-<a href="http://trouchelle.com/perl/ppmrepview.pl" class="external text"
-
 ActiveState Perl 5.12 or 5.14. It might be possible to install GBrowse
-with <a href="http://strawberryperl.com/" class="external text"
-
-*Please accept the default location for ActiveState Perl; this will make
+with *Please accept the default location for ActiveState Perl; this will make
 it easier to install GBrowse.*
 
 ### Install the Apache web server
 
 Go to
-<a href="http://httpd.apache.org/download.cgi" class="external free"
 
 recent version of Apache, and choose the download marked "Win32 Binary
 (MSI Installer)." Once downloaded, launch the package and it will
@@ -87,7 +75,6 @@ flat-file based implementation a bit and decide you need better
 performance.
 
 Go to
-<a href="http://dev.mysql.com/downloads/mysql" class="external free"
 
 download the most recent version of the Windows package. Once the
 package is downloaded, you will need to unpack it with the WinZip
@@ -98,15 +85,8 @@ is via the ActiveState ppm utility.
 
 ### Install GBrowse and its Perl Dependencies
 
-Download the <a
-href="https://raw.github.com/GMOD/GBrowse/master/bin/gbrowse_netinstall.pl"
-
-rel="nofollow"><code>gbrowse_netinstall.pl</code></a> script. The script
-works best when <a href="http://apache.org" class="external text"
-
-<a href="http://www.activestate.com" class="external text"
-
-default locations. Execute the command in the DOS command shell:
+Download the 
+works best when default locations. Execute the command in the DOS command shell:
 
  perl gbrowse_netinstall.pl
 
@@ -123,14 +103,9 @@ ActiveState and/or Apache!). A few notes:
  GBrowse from git.* If you want to use the `-d`, `--bioperl_dev`, or
  `--gbrowse_dev` options (to install from
  <a href="/wiki/SVN" class="mw-redirect" title="SVN">SVN</a>), you must have
- a <a href="/wiki/Subversion" class="mw-redirect"
- title="Subversion">Subversion</a> client installed, such as
- <a href="http://tortoisesvn.tigris.org/" class="external text"
- rel="nofollow">TortoiseSVN</a> or
- <a href="http://rapidsvn.tigris.org/" class="external text"
- rel="nofollow">RapidSVN</a> or
- <a href="http://www.xptweaks.net/" class="external text"
- rel="nofollow">xp tweaks</a>
+ a <a href="/wiki/Subversion" class="mw-redirect" title="Subversion">Subversion</a> client installed, such as
+  rel="nofollow">TortoiseSVN</a> or
+  rel="nofollow">RapidSVN</a> or
 
 ## Authors
 

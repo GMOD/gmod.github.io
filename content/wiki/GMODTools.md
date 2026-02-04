@@ -92,8 +92,6 @@ Here are some reasons we take this approach:
 # Downloads
 
 Here is a candidate release package for
-<a href="http://eugenes.org/gmod/GMODTools/" class="external text"
-
  curl -O http://eugenes.org/gmod/GMODTools/GMODTools-1.2.zip
  unzip GMODTools*.zip
 
@@ -224,12 +222,10 @@ GenBank submission file set.
 
 Bulkfiles is mostly a self-contained Perl package. It uses a few
 [BioPerl](/wiki/BioPerl) parts plus
-<a href="http://search.cpan.org/perldoc?XML::Simple"
-class="external text" rel="nofollow">XML::Simple</a> for configuration
+<a href="http://search.cpan.org/perldoc?XML::Simple" class="external text" rel="nofollow">XML::Simple</a> for configuration
 files.
 
-- <a href="http://www.postgresql.org/" class="external text"
- rel="nofollow">Postgres</a> and GMOD Chado database.
+-  rel="nofollow">Postgres</a> and GMOD Chado database.
 - Basic Perl tool set used for other GMOD packages.
 
 # Updates
@@ -244,23 +240,14 @@ databases to Genbank Submit format that it likely will save effort for
 those who need to do this job. This is open source and collaborators are
 welcome to add code here
 
-<a href="http://gmod.cvs.sourceforge.net/gmod/schema/GMODTools/"
-
 esp. lib/Bio/GMOD/Bulkfiles/GenbankSubmitWriter.pm and
 conf/bulkfiles/genbanksubmit.xml
 
 The above code is packaged at
-<a href="http://eugenes.org/gmod/GMODTools/" class="external free"
 
 GMODTools-1.2.zip
 
 Here are sample Bulkfiles outputs from DrosMel CHR_4 and AnoGam CHR_X
-
-<a
-href="http://insects.eugenes.org/genome/Drosophila_melanogaster/dromel_20080512/"
-
-<a
-href="http://insects.eugenes.org/genome/Anopheles_gambiae_str._PEST/anogam_20080511/"
 
 Version 1.1 (2007 October) adds these features and corrections:
 

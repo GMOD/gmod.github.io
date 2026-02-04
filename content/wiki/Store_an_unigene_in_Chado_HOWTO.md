@@ -19,10 +19,7 @@ title: "Store an unigene in Chado HOWTO"
 We have an EST set. We have done a clustering and an assembly, so we
 have now a set of contigs (assemblies composed by more than one EST) and
 singletons (composed by just one EST). In the
-<a href="http://www.sequenceontology.org/" class="external text"
-
 href="http://www.sequenceontology.org/miso/current_cvs/term/SO:0000345"
-class="external text" rel="nofollow">EST</a> (SO:0000345) ('A tag
 produced from a single sequencing read from a cDNA clone or PCR product;
 typically a few hundred base pairs long.').
 
@@ -31,10 +28,8 @@ account the assembly. So an unigene would indicate just that the EST1
 and EST2 are related, so they belong to the same unigene. But an unigene
 does not have any information about how these ESTs are aligned and
 assembled. In the
-<a href="http://www.sequenceontology.org/" class="external text"
-
 href="http://www.sequenceontology.org/miso/current_cvs/term/SO:0001457"
-class="external text" rel="nofollow">transcribed_cluster</a>
+
 (SO:0001457) ('A region defined by a set of transcribed sequences from
 the same gene or expressed pseudogene.').
 
@@ -124,19 +119,7 @@ The feature relationships (feature graph).
 
 A unigene_cluster is a subtype of transcribed_cluster and represents a
 specific clustering methodology used by the NCBI to produce UniGenes
-(<a href="http://www.ncbi.nlm.nih.gov/unigene" class="external free"
-
-clustering algorithm used was not Unigene you would use
-transcribed_cluster.
-
-### ESTs and assembly alignments
-
-The ESTs are all aligned with the assembly consensus. For each EST there
-is an alignment. For each alignment there is:
-
-- a feature (type <a
- href="http://www.sequenceontology.org/miso/current_cvs/term/SO:0000668"
- class="external text" rel="nofollow">EST_match</a> (SO:0000668))
+(<a href="http://www.ncbi.nlm.nih.gov/unigene" class="external free" clustering algorithm used was not Unigene you would use transcribed_cluster. ### ESTs and assembly alignments The ESTs are all aligned with the assembly consensus. For each EST there is an alignment. For each alignment there is: - a feature (type <a href="http://www.sequenceontology.org/miso/current_cvs/term/SO:0000668" class="external text" rel="nofollow">EST_match</a> (SO:0000668))
 - an entry in the analysis feature table.
 - two feature_locs, one for the consensus assembly and another for the
  EST.

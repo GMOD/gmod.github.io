@@ -117,7 +117,5 @@ how to generate the .gff3 files for subsequent uploading:
 
 ## Email Threads
 
-- <a
- href="http://gmod.827538.n3.nabble.com/wiggle-xyplot-smoothing-td839973.html"
- class="external text" rel="nofollow">wiggle_xyplot smoothing</a>,
+- <a href="http://gmod.827538.n3.nabble.com/wiggle-xyplot-smoothing-td839973.html" class="external text" rel="nofollow">wiggle_xyplot smoothing</a>,
  2010/06

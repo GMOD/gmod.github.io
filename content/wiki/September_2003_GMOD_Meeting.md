@@ -22,33 +22,17 @@ National Laboratory on September 15th and 16th. Below are the
 presentations given by the groups represented, and below that is the
 text of progress reports they submitted.
 
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/71/Chado_pub.ppt" class="internal"
- title="Chado pub.ppt">Chado_pub.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/be/Cmap_update_sept_03.ppt"
- class="internal"
- title="Cmap update sept 03.ppt">Cmap_update_sept_03.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/ed/Apollo.GMOD.ppt" class="internal"
- title="Apollo.GMOD.ppt">Apollo.GMOD.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e3/Argos_Lucegene_GDS.ppt"
- class="internal"
- title="Argos Lucegene GDS.ppt">Argos_Lucegene_GDS.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e6/Gbrowse_update_sept_12_2003.ppt"
- class="internal"
- title="Gbrowse update sept 12 2003.ppt">Gbrowse_update_sept_12_2003.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/f3/Mgi.ppt" class="internal"
- title="Mgi.ppt">Mgi.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/63/Pathways.ppt" class="internal"
- title="Pathways.ppt">Pathways.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/f8/PubFetch_Vijay.ppt" class="internal"
- title="PubFetch Vijay.ppt">PubFetch_Vijay.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0e/PubSearch_09062003.ppt"
- class="internal"
- title="PubSearch 09062003.ppt">PubSearch_09062003.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/b7/Textpresso_GMOD_0903.ppt"
- class="internal"
- title="Textpresso GMOD 0903.ppt">Textpresso_GMOD_0903.ppt</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e8/Turnkey_sept_2003.ppt"
- class="internal" title="Turnkey sept 2003.ppt">Turnkey_sept_2003.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/71/Chado_pub.ppt" class="internal" title="Chado pub.ppt">Chado_pub.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/be/Cmap_update_sept_03.ppt" class="internal" title="Cmap update sept 03.ppt">Cmap_update_sept_03.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/ed/Apollo.GMOD.ppt" class="internal" title="Apollo.GMOD.ppt">Apollo.GMOD.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e3/Argos_Lucegene_GDS.ppt" class="internal" title="Argos Lucegene GDS.ppt">Argos_Lucegene_GDS.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e6/Gbrowse_update_sept_12_2003.ppt" class="internal" title="Gbrowse update sept 12 2003.ppt">Gbrowse_update_sept_12_2003.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/f3/Mgi.ppt" class="internal" title="Mgi.ppt">Mgi.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/63/Pathways.ppt" class="internal" title="Pathways.ppt">Pathways.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/f8/PubFetch_Vijay.ppt" class="internal" title="PubFetch Vijay.ppt">PubFetch_Vijay.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0e/PubSearch_09062003.ppt" class="internal" title="PubSearch 09062003.ppt">PubSearch_09062003.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/b7/Textpresso_GMOD_0903.ppt" class="internal" title="Textpresso GMOD 0903.ppt">Textpresso_GMOD_0903.ppt</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e8/Turnkey_sept_2003.ppt" class="internal" title="Turnkey sept 2003.ppt">Turnkey_sept_2003.ppt</a>
 
 ## Progress Report
 
@@ -95,62 +79,12 @@ Karp, September 1, 2003
 Please note that the full history of updates to Pathway Tools can be
 found at URL
 
-<a href="http://bioinformatics.ai.sri.com/ptools/release-notes.html"
-
-Significant updates funded under this grant since the last report are as
-follows.
-
-- A new release of Pathway Tools occurred on August 29, 2003.
-- A general import/export facility for frames (DB objects) has been
- added. Sets of frames can be exported to and imported from
- character-delimited files, which can be imported into a spreadsheet
- program, edited, and re-imported. Frames can also be exported to an
- attribute-value format similar to MEDLINE format, and re-imported into
- a different DB.
-- An ontology of evidence codes has been added to the Pathway Tools
- schema, in order to capture the evidence (computational, experimental,
- type of experiment, etc.) for the existence of various entities
- (pathways, protein functions, transcription units, etc.) in an
- organism. Pathway Tools has been extended so that the pathway and
- operon predictors within PathoLogic decorate the pathway and operon
- PGDB objects that they create with evidence-code information,
- indicating computationally predicted objects as such. The Editors have
- been extended to include functionality that allows users to
- interactively enter and modify evidence codes within PGDB objects. The
- Navigator has also been extended to display evidence information.
-- Changes to the Pathway/Genome Navigator
- - Desktop mode (not Web mode): Several new types of queries have been
- added:
- - Query pathways by reactants and products.
- - Query proteins by molecular weight and pI.
- - Query compounds by conjunctions of name, molecular weight,
- chemical formula, and substructure properties.
-- Displays of the parent classes of an instance have been reworked to be
- more intuitive; they now show the complete class inheritance path back
- to the roots of the class hierarchy.
-- It is now possible to install Pathway Tools with any of the buttons on
- the main query page (help, pathway tools home, etc.) redirected to a
- custom user-specified URL.
-- The list of reactions in the compound display is sorted according to
- the role that the compound plays in each reaction.
-- Changes to the Pathway/Genome Editors
- - There is now an editor for RNAs, which also allows the creation of
- RNAs for genes.
- - The compound structure editor now allows charges to be entered along
- with each atom.
-- 37 groups have licensed Pathway Tools to date.
-- Pathway/Genome Databases available through the web include:
- - *<a href="http://pathway.yeastgenome.org/biocyc/" class="external text"
- rel="nofollow">Saccharomyces cerevisiae</a>*, Stanford University
- - *<a href="http://plasmocyc.stanford.edu" class="external text"
- rel="nofollow">Plasmodium falciparum</a>*, Stanford University
- - *<a href="http://biocyc.org" class="external text"
- rel="nofollow">Mycobacterium tuberculosis</a>*, Stanford University
- - *<a href="http://arabidopsis.org:1555" class="external text"
- rel="nofollow">Arabidopsis thaliana and Synechosistis</a>*, Carnegie
+<a href="http://bioinformatics.ai.sri.com/ptools/release-notes.html" Significant updates funded under this grant since the last report are as follows. - A new release of Pathway Tools occurred on August 29, 2003. - A general import/export facility for frames (DB objects) has been added. Sets of frames can be exported to and imported from character-delimited files, which can be imported into a spreadsheet program, edited, and re-imported. Frames can also be exported to an attribute-value format similar to MEDLINE format, and re-imported into a different DB. - An ontology of evidence codes has been added to the Pathway Tools schema, in order to capture the evidence (computational, experimental, type of experiment, etc.) for the existence of various entities (pathways, protein functions, transcription units, etc.) in an organism. Pathway Tools has been extended so that the pathway and operon predictors within PathoLogic decorate the pathway and operon PGDB objects that they create with evidence-code information, indicating computationally predicted objects as such. The Editors have been extended to include functionality that allows users to interactively enter and modify evidence codes within PGDB objects. The Navigator has also been extended to display evidence information. - Changes to the Pathway/Genome Navigator - Desktop mode (not Web mode): Several new types of queries have been added: - Query pathways by reactants and products. - Query proteins by molecular weight and pI. - Query compounds by conjunctions of name, molecular weight, chemical formula, and substructure properties. - Displays of the parent classes of an instance have been reworked to be more intuitive; they now show the complete class inheritance path back to the roots of the class hierarchy. - It is now possible to install Pathway Tools with any of the buttons on the main query page (help, pathway tools home, etc.) redirected to a custom user-specified URL. - The list of reactions in the compound display is sorted according to the role that the compound plays in each reaction. - Changes to the Pathway/Genome Editors - There is now an editor for RNAs, which also allows the creation of RNAs for genes. - The compound structure editor now allows charges to be entered along with each atom. - 37 groups have licensed Pathway Tools to date. - Pathway/Genome Databases available through the web include: - * rel="nofollow">Saccharomyces cerevisiae</a>*, Stanford University
+ - * rel="nofollow">Plasmodium falciparum</a>*, Stanford University
+ - * rel="nofollow">Mycobacterium tuberculosis</a>*, Stanford University
+ - * rel="nofollow">Arabidopsis thaliana and Synechosistis</a>*, Carnegie
  Institution of Washington
- - *<a href="http://maine.ebi.ac.uk:1555" class="external text"
- rel="nofollow">Methanococcus janaschii</a>*, EBI (availability
+ - * rel="nofollow">Methanococcus janaschii</a>*, EBI (availability
  intermittent)
  Chado progress report
 

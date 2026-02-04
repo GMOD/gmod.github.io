@@ -26,8 +26,7 @@ page
 for notes on what we've talked about and where we are heading. Once the
 discussion settle, a summary of decisions will appear here.
 
-- See <a href="http://www.ncbi.nlm.nih.gov/pubmed/22120662"
- class="external text" rel="nofollow">the publication</a>.
+- See <a href="http://www.ncbi.nlm.nih.gov/pubmed/22120662" class="external text" rel="nofollow">the publication</a>.
 
 # History
 
@@ -37,24 +36,16 @@ below.
 
 ## 2007
 
-The <a href="http://sourceforge.net/projects/heliconiusdb/develop"
-class="external text" rel="nofollow">initial version</a> of the Natural
+The <a href="http://sourceforge.net/projects/heliconiusdb/develop" class="external text" rel="nofollow">initial version</a> of the Natural
 Diversity Module was developed by several people associated with
-<a href="http://nescent.org" class="external text"
-
 research. This first version was directly inspired by the
-<a href="http://www.maizegenetics.net/gdpdm/" class="external text"
-
 which comes out of Cornell. The GDPDM has great documentation and is
 also described in [this
 presentation](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3f/GDPDM_GMOD_presentation20060630.ppt).
 
 ### Links
 
-- The <a href="http://sourceforge.net/projects/heliconiusdb/develop"
- class="external text" rel="nofollow">beta natural diversity module</a>
- is in <a href="http://sourceforge.net/projects/heliconiusdb/develop"
- class="external text" rel="nofollow">Soureforge</a>.
+- The <a href="http://sourceforge.net/projects/heliconiusdb/develop" is in <a href="http://sourceforge.net/projects/heliconiusdb/develop" class="external text" rel="nofollow">Soureforge</a>.
 
 # Stock Relationship Ontology
 

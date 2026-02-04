@@ -35,18 +35,14 @@ Desk. The Help Desk will either answer your question, find someone who
 can, or redirect it to the appropriate mailing list.
 
 You can contact the Help Desk by writing to
-**<a href="mailto:help@gmod.org" class="external text"
-
-## Help Desk Services
+**## Help Desk Services
 
 The GMOD Help Desk provides several services to the GMOD community.
 
 ### User Help
 
 The Help Desk responds to any e-mails sent to
-**<a href="mailto:help@gmod.org" class="external text"
-
-[GMOD Mailing Lists](/wiki/GMOD_Mailing_Lists) for
+**[GMOD Mailing Lists](/wiki/GMOD_Mailing_Lists) for
 recurring issues and addresses those in the GMOD documentation.
 
 ### GMOD Web Site and Documentation
@@ -69,6 +65,4 @@ See the [GMOD Community
 Support](/wiki/GMOD_Community_Support), of which the
 Help Desk is a part, for history and funding. The Help Desk is a
 collaboration between GMOD and the
-<a href="http://www.nescent.org" class="external text"
-
 is managed by NESCent.

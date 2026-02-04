@@ -4,8 +4,7 @@ title: "GBrowse (DasI) Presentation"
 # GBrowse (DasI) Presentation
 
 This Wiki page is an edited version of
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/d8/DasI_middleware.pdf" class="internal"
-title="DasI middleware.pdf">Scott's presentation</a>.
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/d8/DasI_middleware.pdf" class="internal" title="DasI middleware.pdf">Scott's presentation</a>.
 
  database</span>](#Create_the_database)
 - [Problem 1 -

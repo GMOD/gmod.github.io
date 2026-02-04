@@ -34,13 +34,10 @@ usernames? -ponder- DAS integration? -ponder-
  --Jhannah 10:30, 11 November 2007
  (EST)
  - I'm
- <a href="http://scratchpad.wikia.com/wiki/2007_Hannah_Walkabout"
- class="external text" rel="nofollow">in Australia for 3 weeks</a>.
+ <a href="http://scratchpad.wikia.com/wiki/2007_Hannah_Walkabout" class="external text" rel="nofollow">in Australia for 3 weeks</a>.
  When I return I'll try to noodle through a design and post it
  here. --Jhannah 10:57, 1 June 2007
  (EDT)
  - I opened ticket \# 5 (-laugh-) for this project in our
- ultra-brand-new <a
- href="http://klab.ist.unomaha.edu/CLAB/index.php/Request_Tracker_%28RT%29"
- class="external text" rel="nofollow">RT database</a>, which will
+ ultra-brand-new <a href="http://klab.ist.unomaha.edu/CLAB/index.php/Request_Tracker_%28RT%29" class="external text" rel="nofollow">RT database</a>, which will
  drive my workload upon my return.

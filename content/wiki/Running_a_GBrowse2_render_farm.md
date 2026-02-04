@@ -57,15 +57,6 @@ offloaded to render slaves.
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
-<tr class="odd">
-<td>
-
-Figure 4:Multiple servers with private databases
-
-</td>
-</tr>
-</tbody>
 </table>
 
 Figures 1 through 4 illustrate common render slave configurations. In

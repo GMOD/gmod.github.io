@@ -43,7 +43,6 @@ field.
 ## FlyBase Gene Report
 
 **Example report:**
-<a href="http://flybase.org/reports/FBgn0259750.html"
 
 <table class="wikitable">
 <colgroup>
@@ -53,9 +52,8 @@ field.
 <thead>
 <tr class="header">
 <th colspan="2">General information</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td>Symbol</td>
 <td>
@@ -68,8 +66,6 @@ field.
  s.type_id = cvt2.cvterm_id AND cvt2.name = &#39;symbol&#39; AND
  f.is_obsolete = &#39;f&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Species</td>
 <td>
@@ -80,8 +76,6 @@ field.
  f.is_obsolete = &#39;f&#39; AND f.uniquename LIKE &#39;FBgn%&#39; AND
  f.organism_id = o.organism_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Name</td>
 <td>
@@ -94,8 +88,6 @@ field.
  s.type_id = cvt2.cvterm_id AND cvt2.name = &#39;fullname&#39; AND
  f.is_obsolete = &#39;f&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Annotation symbol</td>
 <td>
@@ -106,8 +98,6 @@ field.
  fd.is_current = &#39;t&#39; AND d.db_id = db.db_id AND
  db.name = &#39;FlyBase Annotation IDs&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Feature type</td>
 <td>
@@ -117,8 +107,6 @@ field.
  WHERE f.feature_id = fp.feature_id AND fp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;promoted_gene_type&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>FlyBase ID</td>
 <td>
@@ -128,8 +116,6 @@ field.
  WHERE f.type_id = cvt.cvterm_id AND cvt.name = &#39;gene&#39; AND
  f.name = &#39;ab&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Created/Updated</td>
 <td>
@@ -138,8 +124,6 @@ field.
  FROM feature f
  WHERE uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Gene Model Status</td>
 <td>
@@ -149,8 +133,6 @@ field.
  WHERE f.feature_id = fp.feature_id AND fp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;derived_gene_model_status&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Genetic Status</td>
 <td>
@@ -160,11 +142,6 @@ field.
  WHERE f.feature_id = fp.feature_id AND fp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;derived_genetic_status&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">GENOMIC LOCATION</td>
-</tr>
 <tr class="odd">
 <td>Chromosome arm</td>
 <td>
@@ -174,8 +151,6 @@ field.
  WHERE f.feature_id = fl.feature_id AND fl.srcfeature_id = a.feature_id AND
  f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Recombination map</td>
 <td>
@@ -185,8 +160,6 @@ field.
  WHERE f.feature_id = fp.feature_id AND fp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;promoted_genetic_location&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Cytogenetic map</td>
 <td>
@@ -196,8 +169,6 @@ field.
  WHERE f.feature_id = fp.feature_id AND fp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;derived_computed_cyto&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Sequence location</td>
 <td>
@@ -207,14 +178,6 @@ field.
  WHERE f.feature_id = fl.feature_id AND fl.srcfeature_id = s.feature_id AND
  f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">DETAILED MAPPING DATA</td>
-</tr>
-<tr class="even">
-<td colspan="2">FlyBase computed cytological location</td>
-</tr>
 <tr class="odd">
 <td>Cytogenetic map</td>
 <td>
@@ -224,8 +187,6 @@ field.
  WHERE f.feature_id = fp.feature_id AND fp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;derived_computed_cyto&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Evidence for location</td>
 <td>
@@ -235,11 +196,6 @@ field.
  WHERE f.feature_id = fp.feature_id AND fp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;derived_computed_cyto&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">Experimentally determined cytological location</td>
-</tr>
 <tr class="even">
 <td>Cytogenetic map</td>
 <td>
@@ -249,8 +205,6 @@ field.
  WHERE f.feature_id = fp.feature_id AND fp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;derived_experimental_cyto&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Notes</td>
 <td>
@@ -260,8 +214,6 @@ field.
  WHERE f.feature_id = fp.feature_id AND fp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;cyto_loc_comment&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Reference</td>
 <td>
@@ -272,11 +224,6 @@ field.
  cvt.name = &#39;cyto_loc_comment&#39; AND fp.featureprop_id = fpp.featureprop_id AND
  fpp.pub_id = p.pub_id AND f.uniquename = &#39;FBgn0000060&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">Experimentally determined recombination data</td>
-</tr>
 <tr class="even">
 <td>Location</td>
 <td>
@@ -286,8 +233,6 @@ field.
  WHERE f.feature_id = fp.feature_id AND fp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;genetic_location&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Left of (cM)</td>
 <td>
@@ -300,8 +245,6 @@ field.
  fr.type_id = cvt.cvterm_id AND cvt.name = &#39;recom_right_end&#39; AND
  f.uniquename = &#39;FBgn0000051&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Right of (cM)</td>
 <td>
@@ -314,8 +257,6 @@ field.
  fr.type_id = cvt.cvterm_id AND cvt.name = &#39;recom_left_end&#39; AND
  f.uniquename = &#39;FBgn0000051&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Notes</td>
 <td>
@@ -326,15 +267,6 @@ field.
  cvt.name = &#39;cyto_loc_comment&#39; AND fp.featureprop_id = fpp.featureprop_id AND
  fpp.pub_id = p.pub_id AND f.uniquename = &#39;FBgn0000060&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td>Reference</td>
-<td>See above</td>
-</tr>
-<tr class="odd">
-<td colspan="2">Molecular map data</td>
-</tr>
 <tr class="even">
 <td>Gene Order<br />
 (in direction of increasing cytology)</td>
@@ -347,12 +279,6 @@ field.
  cvt.name = &#39;gene_order&#39; AND fp.VALUE LIKE &#39;Gene order: In direction%&#39; AND
  f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td>Reference</td>
-<td>See above</td>
-</tr>
 <tr class="even">
 <td>Gene Order<br />
 (overall orientation not stated)</td>
@@ -365,18 +291,6 @@ field.
  cvt.name = &#39;gene_order&#39; AND fp.VALUE LIKE &#39;Gene order: In direction%&#39; AND
  f.uniquename = &#39;FBgn0000053&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td>Reference</td>
-<td>See above</td>
-</tr>
-<tr class="even">
-<td colspan="2">SYNONYMS AND SECONDARY IDs</td>
-</tr>
-<tr class="odd">
-<td colspan="2">REPORTED AS</td>
-</tr>
 <tr class="even">
 <td>Symbol Synonym</td>
 <td>
@@ -388,8 +302,6 @@ field.
  cvt.name = &#39;symbol&#39; AND fs.is_current = &#39;f&#39; AND
  f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Name Synonym</td>
 <td>
@@ -401,8 +313,6 @@ field.
  cvt.name = &#39;fullname&#39; AND fs.is_current = &#39;f&#39; AND
  f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>SECONDARY FLYBASE IDs</td>
 <td>
@@ -413,14 +323,6 @@ field.
  fd.is_current = &#39;f&#39; AND d.db_id = db.db_id AND
  db.name = &#39;FlyBase&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">GENE PRODUCTS &amp; EXPRESSION</td>
-</tr>
-<tr class="even">
-<td colspan="2">GENE MODEL &amp; FEATURES</td>
-</tr>
 <tr class="odd">
 <td>COMMENTS ON GENE MODEL</td>
 <td>
@@ -433,11 +335,6 @@ field.
  cvt.cv_id = cv.cv_id AND cv.name = &#39;annotation property type&#39; AND
  cvt.name = &#39;comment&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">SEQUENCES SUPPORTING THE GENE MODEL</td>
-</tr>
 <tr class="odd">
 <td>DNA sequence</td>
 <td>
@@ -447,16 +344,6 @@ field.
  WHERE f.feature_id = fp.feature_id AND fp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;derived_supporting_accessions&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td>Protein sequence</td>
-<td>See above</td>
-</tr>
-<tr class="odd">
-<td>Name</td>
-<td></td>
-</tr>
 <tr class="even">
 <td>UniProtKB/Swiss-Prot</td>
 <td>
@@ -469,8 +356,6 @@ field.
  dbx.db_id = db.db_id AND db.name = &#39;UniProt/Swiss-Prot&#39; AND
  g.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>UniProtKB/TrEMBL</td>
 <td>
@@ -483,8 +368,6 @@ field.
  dbx.db_id = db.db_id AND db.name = &#39;UniProt/TrEMBL&#39; AND
  g.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Maps to</td>
 <td>
@@ -495,8 +378,6 @@ field.
  fr.type_id = cvt.cvterm_id AND cvt.name = &#39;maps_to_clone&#39; AND
  f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Does NOT map to</td>
 <td>
@@ -507,8 +388,6 @@ field.
  fr.type_id = cvt.cvterm_id AND cvt.name = &#39;nomaps_to_clone&#39; AND
  f.uniquename = &#39;FBgn0003308&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Identified with</td>
 <td>
@@ -519,11 +398,6 @@ field.
  fr.type_id = cvt.cvterm_id AND cvt.name = &#39;identified_with&#39; AND
  f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">MAPPED FEATURES AND MUTATIONS</td>
-</tr>
 <tr class="even">
 <td>Type</td>
 <td>
@@ -539,8 +413,6 @@ field.
  &#39;rescue_fragment&#39;,&#39;sequence_variant&#39;,
  &#39;transposable_element_target_site_duplication&#39;,&#39;uncharacterized_change_in_nucleotide_sequence&#39;) AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Symbol &amp; Location</td>
 <td>
@@ -558,8 +430,6 @@ field.
  &#39;transposable_element_target_site_duplication&#39;,&#39;uncharacterized_change_in_nucleotide_sequence&#39;) AND m.feature_id = fl.feature_id AND
  fl.srcfeature_id = s.feature_id AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Additional Notes</td>
 <td>
@@ -578,15 +448,6 @@ field.
  mp.pub_id = p.pub_id AND m.feature_id = fp.feature_id AND
  fp.type_id = cvt2.cvterm_id AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td>References</td>
-<td>See above</td>
-</tr>
-<tr class="even">
-<td colspan="2">EXTERNAL DATA</td>
-</tr>
 <tr class="odd">
 <td>DEDB (LinkOut)</td>
 <td>
@@ -599,8 +460,6 @@ field.
  dxp.type_id = cvt.cvterm_id AND cvt.name = &#39;linkout&#39; AND
  db.name = &#39;dedb&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>EPD</td>
 <td>
@@ -611,14 +470,6 @@ field.
  fd.is_current = &#39;t&#39; AND d.db_id = db.db_id AND
  db.name = &#39;EPD&#39; AND f.uniquename = &#39;FBgn0000042&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">TRANSCRIPT DATA</td>
-</tr>
-<tr class="even">
-<td colspan="2">ANNOTATED TRANSCRIPTS</td>
-</tr>
 <tr class="odd">
 <td>Name</td>
 <td>
@@ -635,16 +486,6 @@ field.
  p.feature_id = fl.feature_id AND fl.srcfeature_id = a.feature_id AND
  f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td>FlyBase ID</td>
-<td>See above</td>
-</tr>
-<tr class="odd">
-<td>Length (nt)</td>
-<td>See above</td>
-</tr>
 <tr class="even">
 <td>Associated CDS (aa)</td>
 <td>
@@ -664,11 +505,6 @@ field.
  p.seqlen IS NOT NULL AND
  g.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">ADDITIONAL TRANSCRIPT DATA AND COMMENTS</td>
-</tr>
 <tr class="even">
 <td>Reported<br />
 transcript sizes</td>
@@ -679,8 +515,6 @@ transcript sizes</td>
  WHERE f.feature_id = fp.feature_id AND fp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;derived_transcript_reported_sizes&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Comments</td>
 <td>
@@ -690,11 +524,6 @@ transcript sizes</td>
  WHERE f.feature_id = fp.feature_id AND fp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;derived_transcript_comment&#39; AND f.uniquename = &#39;FBgn0000038&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">EXTERNAL DATA</td>
-</tr>
 <tr class="odd">
 <td>MIR</td>
 <td>
@@ -705,8 +534,6 @@ transcript sizes</td>
  fd.is_current = &#39;t&#39; AND d.db_id = db.db_id AND
  db.name = &#39;MIR&#39; AND f.uniquename = &#39;FBgn0064191&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Rfam</td>
 <td>
@@ -717,14 +544,6 @@ transcript sizes</td>
  fd.is_current = &#39;t&#39; AND d.db_id = db.db_id AND
  db.name = &#39;Rfam&#39; AND f.uniquename = &#39;FBgn0000810&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">POLYPEPTIDE DATA</td>
-</tr>
-<tr class="even">
-<td colspan="2">ANNOTATED POLYPEPTIDES</td>
-</tr>
 <tr class="odd">
 <td>Name</td>
 <td>
@@ -747,24 +566,6 @@ transcript sizes</td>
  p.feature_id = fp.feature_id AND fp.type_id = cvt5.cvterm_id AND
  g.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td>FlyBase ID</td>
-<td>See above</td>
-</tr>
-<tr class="odd">
-<td>Predicted MW (kD)</td>
-<td>See above</td>
-</tr>
-<tr class="even">
-<td>Length (aa)</td>
-<td>See above</td>
-</tr>
-<tr class="odd">
-<td>Theoretical pI</td>
-<td>See above</td>
-</tr>
 <tr class="even">
 <td>Genbank protein</td>
 <td>
@@ -788,23 +589,11 @@ transcript sizes</td>
  d.db_id = db.db_id AND db.name = &#39;GB_protein&#39; AND
  g.uniquename = &#39;FBgn0051371&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">ADDITIONAL POLYPEPTIDE DATA AND COMMENTS</td>
-</tr>
 <tr class="even">
 <td>Reported<br />
 protein sizes</td>
 <td>See first polypeptide query above</td>
-</tr>
-<tr class="odd">
-<td>Comments</td>
-<td>See first polypeptide query above</td>
-</tr>
-<tr class="even">
-<td colspan="2">EXTERNAL DATA</td>
-</tr>
+
 <tr class="odd">
 <td>GCR</td>
 <td>
@@ -815,8 +604,6 @@ protein sizes</td>
  fd.is_current = &#39;t&#39; AND d.db_id = db.db_id AND
  db.name = &#39;GCR&#39; AND f.uniquename = &#39;FBgn0004168&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>InterPro domains</td>
 <td>
@@ -827,8 +614,6 @@ protein sizes</td>
  fd.is_current = &#39;t&#39; AND d.db_id = db.db_id AND
  db.name = &#39;INTERPRO&#39; AND f.uniquename = &#39;FBgn0015570&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>MEROPS</td>
 <td>
@@ -839,8 +624,6 @@ protein sizes</td>
  fd.is_current = &#39;t&#39; AND d.db_id = db.db_id AND
  db.name = &#39;MEROPS&#39; AND f.uniquename = &#39;FBgn0004648&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>MITODROME</td>
 <td>
@@ -851,8 +634,6 @@ protein sizes</td>
  fd.is_current = &#39;t&#39; AND d.db_id = db.db_id AND
  db.name = &#39;MITODROME&#39; AND f.uniquename = &#39;FBgn0027085&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>NRL_3D</td>
 <td>
@@ -863,8 +644,6 @@ protein sizes</td>
  fd.is_current = &#39;t&#39; AND d.db_id = db.db_id AND
  db.name = &#39;NRL_3D&#39; AND f.uniquename = &#39;FBgn0003470&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>PANTHER (LinkOut)</td>
 <td>
@@ -877,8 +656,6 @@ protein sizes</td>
  dxp.type_id = cvt.cvterm_id AND cvt.name = &#39;linkout&#39; AND
  db.name = &#39;panther&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>PDB</td>
 <td>
@@ -889,8 +666,6 @@ protein sizes</td>
  fd.is_current = &#39;t&#39; AND d.db_id = db.db_id AND
  db.name = &#39;PDB&#39; AND f.uniquename = &#39;FBgn0003659&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>TransFac</td>
 <td>
@@ -901,11 +676,6 @@ protein sizes</td>
  fd.is_current = &#39;t&#39; AND d.db_id = db.db_id AND
  db.name = &#39;TF&#39; AND f.uniquename = &#39;FBgn0000014&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">EXPRESSION DATA</td>
-</tr>
 <tr class="even">
 <td>BDGP in situ (LinkOut)</td>
 <td>
@@ -918,8 +688,6 @@ protein sizes</td>
  dxp.type_id = cvt.cvterm_id AND cvt.name = &#39;linkout&#39; AND
  db.name = &#39;bdgpinsituexpr&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Yale Dev. Expression (LinkOut)</td>
 <td>
@@ -932,11 +700,6 @@ protein sizes</td>
  dxp.type_id = cvt.cvterm_id AND cvt.name = &#39;linkout&#39; AND
  db.name = &#39;kwexpression&#39; AND f.uniquename = &#39;FBgn0000014&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">RELATED COMMENTS</td>
-</tr>
 <tr class="odd">
 <td> </td>
 <td>
@@ -946,14 +709,6 @@ protein sizes</td>
  WHERE f.feature_id = fp.feature_id AND fp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;molecular_info&#39; AND f.uniquename = &#39;FBgn0000014&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">ALLELES</td>
-</tr>
-<tr class="odd">
-<td colspan="2">CLASSICAL ALLELES</td>
-</tr>
 <tr class="even">
 <td>Allele of (gene name)</td>
 <td>
@@ -969,8 +724,6 @@ protein sizes</td>
  t.type_id = cvt3.cvterm_id AND cvt3.name = &#39;transgenic_transposon&#39;) AND
  g.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Class</td>
 <td>
@@ -988,8 +741,6 @@ protein sizes</td>
  a.feature_id = fp.feature_id AND fp.type_id = cvt3.cvterm_id AND
  cvt3.name = &#39;promoted_allele_class&#39; AND g.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Mutagen</td>
 <td>
@@ -1008,8 +759,6 @@ protein sizes</td>
  cvt4.cvterm_id = cvtp.cvterm_id AND cvtp.VALUE = &#39;origin_of_mutation&#39; AND
  g.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Stocks</td>
 <td>
@@ -1027,8 +776,6 @@ protein sizes</td>
  a.feature_id = fp.feature_id AND fp.type_id = cvt3.cvterm_id AND
  cvt3.name LIKE &#39;derived_stock_%&#39; AND g.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Known lesion</td>
 <td>
@@ -1047,11 +794,6 @@ protein sizes</td>
  cvt3.name IN (&#39;molecular_info&#39;,&#39;aminoacid_rep&#39;,
  &#39;nucleotide_rep&#39;) AND g.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">ALLELES CARRIED ON TRANSGENIC CONSTRUCTS</td>
-</tr>
 <tr class="even">
 <td>Allele of (gene name)</td>
 <td>
@@ -1067,8 +809,6 @@ protein sizes</td>
  t.type_id = cvt3.cvterm_id AND cvt3.name = &#39;transgenic_transposon&#39;) AND
  g.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Class</td>
 <td>
@@ -1086,8 +826,6 @@ protein sizes</td>
  a.feature_id = fp.feature_id AND fp.type_id = cvt3.cvterm_id AND
  cvt3.name = &#39;promoted_allele_class&#39; AND g.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Mutagen</td>
 <td>
@@ -1106,8 +844,6 @@ protein sizes</td>
  cvt4.cvterm_id = cvtp.cvterm_id AND cvtp.VALUE = &#39;origin_of_mutation&#39; AND
  g.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Stocks</td>
 <td>
@@ -1125,8 +861,6 @@ protein sizes</td>
  a.feature_id = fp.feature_id AND fp.type_id = cvt3.cvterm_id AND
  cvt3.name LIKE &#39;derived_stock_%&#39; AND g.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Known lesion</td>
 <td>
@@ -1145,11 +879,6 @@ protein sizes</td>
  cvt3.name IN (&#39;molecular_info&#39;,&#39;aminoacid_rep&#39;,
  &#39;nucleotide_rep&#39;) AND g.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">SUMMARY OF ALLELE PHENOTYPES</td>
-</tr>
 <tr class="even">
 <td>Lethality</td>
 <td>
@@ -1170,12 +899,6 @@ SELECT g.uniquename, g.name, a.uniquename, a.name, cvt4.name, fp.VALUE
  cvt4.name = &#39;derived_pheno_class&#39; AND fp.VALUE LIKE &#39;%viable%&#39; AND
  g.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td>Allele</td>
-<td>See above</td>
-</tr>
 <tr class="even">
 <td>Sterility</td>
 <td>
@@ -1196,12 +919,6 @@ SELECT g.uniquename, g.name, a.uniquename, a.name, cvt4.name, fp.VALUE
  cvt4.name = &#39;derived_pheno_class&#39; AND fp.VALUE LIKE &#39;%sterile%&#39; AND
  g.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td>Allele</td>
-<td>See above</td>
-</tr>
 <tr class="even">
 <td>Other Phenotypes</td>
 <td>
@@ -1239,12 +956,6 @@ SELECT g.uniquename, g.name, a.uniquename, a.name, cvt4.name, fp.VALUE
  cvt4.name = &#39;derived_pheno_class&#39; AND fp.VALUE NOT
  LIKE &#39;%sterile%&#39; AND g.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td>Allele</td>
-<td>See above</td>
-</tr>
 <tr class="even">
 <td>Phenotype manifest in</td>
 <td>
@@ -1257,15 +968,6 @@ SELECT g.uniquename, g.name, a.uniquename, a.name, cvt4.name, fp.VALUE
  a.feature_id = fp.feature_id AND fp.type_id = cvt4.cvterm_id AND
  cvt4.name = &#39;derived_pheno_manifest&#39; AND g.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td>Allele</td>
-<td>See above</td>
-</tr>
-<tr class="even">
-<td colspan="2">ANEUPLOID ABERRATIONS</td>
-</tr>
 <tr class="odd">
 <td>(Useful Duplication)</td>
 <td>
@@ -1276,12 +978,6 @@ SELECT g.uniquename, g.name, a.uniquename, a.name, cvt4.name, fp.VALUE
  fr.type_id = cvt.cvterm_id AND cvt.name IN (&#39;useful_Dp_direct&#39;, &#39;useful_Dp_from_cyto&#39;) AND
  g.uniquename = &#39;FBgn0000022&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td>(Useful Deficiency)</td>
-<td>See above</td>
-</tr>
 <tr class="odd">
 <td>(Disrupted in)</td>
 <td>
@@ -1292,8 +988,6 @@ SELECT g.uniquename, g.name, a.uniquename, a.name, cvt4.name, fp.VALUE
  fr.type_id = cvt.cvterm_id AND cvt.name IN (&#39;deletes&#39;, &#39;molec_deletes&#39;) AND
  g.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>(Partially disrupted in)</td>
 <td>
@@ -1304,8 +998,6 @@ SELECT g.uniquename, g.name, a.uniquename, a.name, cvt4.name, fp.VALUE
  fr.type_id = cvt.cvterm_id AND cvt.name IN (&#39;part_deletes&#39;, &#39;molec_partdeletes&#39;) AND
  g.uniquename = &#39;FBgn0000014&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>(Not Disrupted in)</td>
 <td>
@@ -1316,8 +1008,6 @@ SELECT g.uniquename, g.name, a.uniquename, a.name, cvt4.name, fp.VALUE
  fr.type_id = cvt.cvterm_id AND cvt.name IN (&#39;nondeletes&#39;, &#39;molec_nondeletes&#39;) AND
  g.uniquename = &#39;FBgn0000014&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>(Duplicated in)</td>
 <td>
@@ -1328,8 +1018,6 @@ SELECT g.uniquename, g.name, a.uniquename, a.name, cvt4.name, fp.VALUE
  fr.type_id = cvt.cvterm_id AND cvt.name IN (&#39;duplicates&#39;, &#39;molec_dups&#39;) AND
  g.uniquename = &#39;FBgn0000014&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>(Partially duplicated in)</td>
 <td>
@@ -1340,8 +1028,6 @@ SELECT g.uniquename, g.name, a.uniquename, a.name, cvt4.name, fp.VALUE
  fr.type_id = cvt.cvterm_id AND cvt.name IN (&#39;part_duplicates&#39;, &#39;molec_partdups&#39;) AND
  g.uniquename = &#39;FBgn0000014&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>(Not duplicated in)</td>
 <td>
@@ -1352,18 +1038,6 @@ SELECT g.uniquename, g.name, a.uniquename, a.name, cvt4.name, fp.VALUE
  fr.type_id = cvt.cvterm_id AND cvt.name IN (&#39;nonduplicates&#39;, &#39;molec_nondups&#39;) AND
  g.uniquename = &#39;FBgn0000022&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">TRANSGENIC CONSTRUCTS AND INSERTIONS</td>
-</tr>
-<tr class="even">
-<td colspan="2">Transgenic constructs</td>
-</tr>
-<tr class="odd">
-<td>Type of construct</td>
-<td></td>
-</tr>
 <tr class="even">
 <td>heat-shock construct</td>
 <td>
@@ -1380,8 +1054,6 @@ SELECT g.uniquename, g.name, a.uniquename, a.name, cvt4.name, fp.VALUE
  frp.type_id = frpt.cvterm_id AND frpt.name = &#39;has_expression_data&#39; AND
  g.uniquename = &#39;FBgn0000015&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>UAS construct</td>
 <td>
@@ -1398,8 +1070,6 @@ SELECT g.uniquename, g.name, a.uniquename, a.name, cvt4.name, fp.VALUE
  frp.type_id = frpt.cvterm_id AND frpt.name = &#39;has_expression_data&#39; AND
  g.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>characterization construct</td>
 <td>
@@ -1416,8 +1086,6 @@ SELECT g.uniquename, g.name, a.uniquename, a.name, cvt4.name, fp.VALUE
  frp.type_id = frpt.cvterm_id AND frpt.name = &#39;has_expression_data&#39; AND
  g.uniquename = &#39;FBgn0000009&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>vital-reporter construct</td>
 <td>
@@ -1434,8 +1102,6 @@ SELECT g.uniquename, g.name, a.uniquename, a.name, cvt4.name, fp.VALUE
  frp.type_id = frpt.cvterm_id AND frpt.name = &#39;has_expression_data&#39; AND
  g.uniquename = &#39;FBgn0000042&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>reporter construct</td>
 <td>
@@ -1452,11 +1118,6 @@ SELECT g.uniquename, g.name, a.uniquename, a.name, cvt4.name, fp.VALUE
  frp.type_id = frpt.cvterm_id AND frpt.name = &#39;has_expression_data&#39; AND
  g.uniquename = &#39;FBgn0000014&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">Insertions</td>
-</tr>
 <tr class="even">
 <td>insertion of mobile activating element</td>
 <td>
@@ -1473,8 +1134,6 @@ SELECT g.uniquename, g.name, a.uniquename, a.name, cvt4.name, fp.VALUE
  frp.type_id = frcvt.cvterm_id AND frcvt.name = &#39;has_expression_data&#39; AND
  s.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>insertion_of_enhancer_trap</td>
 <td>
@@ -1491,8 +1150,6 @@ SELECT g.uniquename, g.name, a.uniquename, a.name, cvt4.name, fp.VALUE
  frp.type_id = frcvt.cvterm_id AND frcvt.name = &#39;has_expression_data&#39; AND
  s.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>insertion_of_enhancer_trap_binary_system</td>
 <td>
@@ -1509,8 +1166,6 @@ SELECT g.uniquename, g.name, a.uniquename, a.name, cvt4.name, fp.VALUE
  frp.type_id = frcvt.cvterm_id AND frcvt.name = &#39;has_expression_data&#39; AND
  s.uniquename = &#39;FBgn0000157&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>miscellaneous insertions</td>
 <td>
@@ -1527,11 +1182,6 @@ SELECT g.uniquename, g.name, a.uniquename, a.name, cvt4.name, fp.VALUE
  frp.type_id = frcvt.cvterm_id AND frcvt.name = &#39;has_expression_data&#39; AND
  s.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">RELATED COMMENTS</td>
-</tr>
 <tr class="odd">
 <td> </td>
 <td>
@@ -1541,11 +1191,6 @@ SELECT g.uniquename, g.name, a.uniquename, a.name, cvt4.name, fp.VALUE
  WHERE f.feature_id = fp.feature_id AND fp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;gene_phenotypes&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">SEQUENCE ONTOLOGY: Class of gene</td>
-</tr>
 <tr class="odd">
 <td> </td>
 <td>
@@ -1559,18 +1204,6 @@ SELECT g.uniquename, g.name, a.uniquename, a.name, cvt4.name, fp.VALUE
  fc.pub_id = p.pub_id AND f.type_id = gft.cvterm_id AND
  gft.name = &#39;gene&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">GENE ONTOLOGY: Function, Process, and Cellular
-Component</td>
-</tr>
-<tr class="odd">
-<td colspan="2">MOLECULAR FUNCTION</td>
-</tr>
-<tr class="even">
-<td colspan="2">Terms based on experimental evidence</td>
-</tr>
 <tr class="odd">
 <td>CV term<br />
 (Includes qualifier)</td>
@@ -1585,40 +1218,21 @@ Component</td>
  cv.name = &#39;molecular_function&#39; AND fcpt.name = &#39;evidence_code&#39; AND
  f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Evidence code<br />
 (Includes identifier)</td>
 <td>See above</td>
-</tr>
-<tr class="odd">
-<td>Reference</td>
-<td>See above</td>
-</tr>
-<tr class="even">
-<td colspan="2">Terms based on predictions</td>
-</tr>
+
 <tr class="odd">
 <td>CV term<br />
 (Includes qualifier)</td>
 <td>See above</td>
-</tr>
+
 <tr class="even">
 <td>Evidence code<br />
 (Includes identifier)</td>
 <td>See above</td>
-</tr>
-<tr class="odd">
-<td>Reference</td>
-<td>See above</td>
-</tr>
-<tr class="even">
-<td colspan="2">BIOLOGICAL PROCESS</td>
-</tr>
-<tr class="odd">
-<td colspan="2">Terms based on experimental evidence</td>
-</tr>
+
 <tr class="even">
 <td>CV term<br />
 (Includes qualifier)</td>
@@ -1633,40 +1247,21 @@ Component</td>
  cvt.cv_id = cv.cv_id AND cv.name = &#39;biological_process&#39; AND
  f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Evidence code<br />
 (Includes identifier)</td>
 <td>See above</td>
-</tr>
-<tr class="even">
-<td>Reference</td>
-<td>See above</td>
-</tr>
-<tr class="odd">
-<td colspan="2">Terms based on predictions</td>
-</tr>
+
 <tr class="even">
 <td>CV term<br />
 (Includes qualifier)</td>
 <td>See above</td>
-</tr>
+
 <tr class="odd">
 <td>Evidence code<br />
 (Includes identifier)</td>
 <td>See above</td>
-</tr>
-<tr class="even">
-<td>Reference</td>
-<td>See above</td>
-</tr>
-<tr class="odd">
-<td colspan="2">CELLULAR COMPONENT</td>
-</tr>
-<tr class="even">
-<td colspan="2">Terms based on experimental evidence</td>
-</tr>
+
 <tr class="odd">
 <td>CV term<br />
 (Includes qualifier)</td>
@@ -1681,37 +1276,21 @@ Component</td>
  cvt.cv_id = cv.cv_id AND cv.name = &#39;cellular_component&#39; AND
  f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Evidence code<br />
 (Includes identifier)</td>
 <td>See above</td>
-</tr>
-<tr class="odd">
-<td>Reference</td>
-<td>See above</td>
-</tr>
-<tr class="even">
-<td colspan="2">Terms based on predictions</td>
-</tr>
+
 <tr class="odd">
 <td>CV term<br />
 (Includes qualifier)</td>
 <td>See above</td>
-</tr>
+
 <tr class="even">
 <td>Evidence code<br />
 (Includes identifier)</td>
 <td>See above</td>
-</tr>
-<tr class="odd">
-<td>Reference</td>
-<td>See above</td>
-</tr>
-<tr class="even">
-<td colspan="2">RELATED COMMENTS</td>
-</tr>
+
 <tr class="odd">
 <td> </td>
 <td>
@@ -1721,14 +1300,6 @@ Component</td>
  WHERE f.feature_id = fp.feature_id AND fp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;wild_type_role&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">INTERACTIONS AND PATHWAYS</td>
-</tr>
-<tr class="odd">
-<td colspan="2">SUMMARY OF GENETIC INTERACTIONS</td>
-</tr>
 <tr class="even">
 <td>Interacting Gene</td>
 <td>
@@ -1741,19 +1312,6 @@ Component</td>
  fr.feature_relationship_id = frpb.feature_relationship_id AND frpb.pub_id = p.pub_id AND
  g.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td>Allele of this gene</td>
-<td>See above</td>
-</tr>
-<tr class="even">
-<td>Reference</td>
-<td>See above</td>
-</tr>
-<tr class="odd">
-<td colspan="2">EXTERNAL DATA</td>
-</tr>
 <tr class="even">
 <td>BioGRID (LinkOut)</td>
 <td>
@@ -1766,8 +1324,6 @@ Component</td>
  dxp.type_id = cvt.cvterm_id AND cvt.name = &#39;linkout&#39; AND
  db.name = &#39;flygrid&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Dros. PIMRider (LinkOut)</td>
 <td>
@@ -1780,11 +1336,6 @@ Component</td>
  dxp.type_id = cvt.cvterm_id AND cvt.name = &#39;linkout&#39; AND
  db.name = &#39;hybrigenics&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">ORTHOLOGS</td>
-</tr>
 <tr class="odd">
 <td>Genome-wide drosophilid orthologs</td>
 <td>
@@ -1795,8 +1346,6 @@ Component</td>
  fr.type_id = cvt.cvterm_id AND cvt.name = &#39;putative_ortholog_of&#39; AND
  f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Curated drosophilid orthologs</td>
 <td>
@@ -1809,8 +1358,6 @@ Component</td>
  fr.type_id = cvt.cvterm_id AND cvt.name = &#39;homologue&#39; AND
  f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>InParanoid orthologs (LinkOut)</td>
 <td>
@@ -1823,11 +1370,6 @@ Component</td>
  dxp.type_id = cvt.cvterm_id AND cvt.name = &#39;linkout&#39; AND
  db.name = &#39;orthologs&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">FUNCTIONAL COMPLEMENTATION BETWEEN SPECIES</td>
-</tr>
 <tr class="odd">
 <td>Functionally complements</td>
 <td>
@@ -1841,16 +1383,6 @@ Component</td>
  &#39;fnally_partcomps&#39;) AND
  f.uniquename = &#39;FBgn0010602&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td>Partially functionally complements</td>
-<td>See above</td>
-</tr>
-<tr class="odd">
-<td>Does NOT functionally complement</td>
-<td>See above</td>
-</tr>
 <tr class="even">
 <td>Functionally complemented by</td>
 <td>
@@ -1864,19 +1396,6 @@ Component</td>
  &#39;fnally_partcomps&#39;) AND
  f.uniquename = &#39;FBgn0000099&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td>Partially functionally complemented by</td>
-<td>See above</td>
-</tr>
-<tr class="even">
-<td>NOT functionally complemented by</td>
-<td>See above</td>
-</tr>
-<tr class="odd">
-<td colspan="2">INTER-SPECIES MISEXPRESSION DATA</td>
-</tr>
 <tr class="even">
 <td>Produces phenotype in</td>
 <td>
@@ -1888,8 +1407,6 @@ Component</td>
  fpp.pub_id = p.pub_id AND fp.VALUE LIKE &#39;Gain of function effect%&#39; AND
  f.uniquename = &#39;FBgn0000490&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Produces NO phenotype in</td>
 <td>
@@ -1901,14 +1418,6 @@ Component</td>
  fpp.pub_id = p.pub_id AND fp.VALUE LIKE &#39;No gain of function effect%&#39; AND
  f.uniquename = &#39;FBgn0013263&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">STOCKS AND REAGENTS</td>
-</tr>
-<tr class="odd">
-<td colspan="2">STOCKS LISTED IN FLYBASE</td>
-</tr>
 <tr class="even">
 <td>Bloomington</td>
 <td>
@@ -1918,40 +1427,6 @@ Component</td>
  WHERE f.feature_id = fp.feature_id AND fp.type_id = cvt.cvterm_id AND
  cvt.name LIKE &#39;derived_stock_%&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td>Kyoto</td>
-<td>See above</td>
-</tr>
-<tr class="even">
-<td>Szeged</td>
-<td>See above</td>
-</tr>
-<tr class="odd">
-<td>Tucson</td>
-<td>See above</td>
-</tr>
-<tr class="even">
-<td>Carpenter</td>
-<td>See above</td>
-</tr>
-<tr class="odd">
-<td>Garcia-Bellido</td>
-<td>See above</td>
-</tr>
-<tr class="even">
-<td>Harvard</td>
-<td>See above</td>
-</tr>
-<tr class="odd">
-<td>Nusslein-Volhard</td>
-<td>See above</td>
-</tr>
-<tr class="even">
-<td>Saxton</td>
-<td>See above</td>
-</tr>
 <tr class="odd">
 <td>Notes on availability</td>
 <td>
@@ -1962,11 +1437,6 @@ Component</td>
  cvt.name = &#39;availability&#39; AND fp.featureprop_id = fpp.featureprop_id AND
  fpp.pub_id = p.pub_id AND f.uniquename = &#39;FBgn0003200&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">GENOMIC CLONES</td>
-</tr>
 <tr class="odd">
 <td> </td>
 <td>
@@ -1977,40 +1447,6 @@ Component</td>
  fr.type_id = cvt.cvterm_id AND cvt.name = &#39;derived_assoc_BAC&#39; AND
  f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">cDNA CLONES</td>
-</tr>
-<tr class="odd">
-<td colspan="2">cDNA clones, fully sequenced</td>
-</tr>
-<tr class="even">
-<td>BDGP DGC clones</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Other clones</td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">cDNA clones, end sequenced (ESTs)</td>
-</tr>
-<tr class="odd">
-<td>BDGP DGC clones</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Other clones</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">RNAi &amp; ARRAY INFORMATION</td>
-</tr>
-<tr class="even">
-<td>Affy Oligo</td>
-<td></td>
-</tr>
 <tr class="odd">
 <td>NCBI GEO (LinkOut)</td>
 <td>
@@ -2023,8 +1459,6 @@ Component</td>
  dxp.type_id = cvt.cvterm_id AND cvt.name = &#39;linkout&#39; AND
  db.name = &#39;geo&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Heidelberg RNAi (LinkOut)</td>
 <td>
@@ -2037,8 +1471,6 @@ Component</td>
  dxp.type_id = cvt.cvterm_id AND cvt.name = &#39;linkout&#39; AND
  db.name = &#39;hdri&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>DRSC (LinkOut)</td>
 <td>
@@ -2051,11 +1483,6 @@ Component</td>
  dxp.type_id = cvt.cvterm_id AND cvt.name = &#39;linkout&#39; AND
  db.name = &#39;drsc&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">ANTIBODY INFORMATION</td>
-</tr>
 <tr class="odd">
 <td> </td>
 <td>
@@ -2066,14 +1493,6 @@ Component</td>
  cvt.name = &#39;reported_antibod_gen&#39; AND fp.featureprop_id = fpp.featureprop_id AND
  fpp.pub_id = p.pub_id AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">OTHER INFORMATION</td>
-</tr>
-<tr class="odd">
-<td colspan="2">DISCOVERER</td>
-</tr>
 <tr class="even">
 <td> </td>
 <td>
@@ -2084,11 +1503,6 @@ Component</td>
  cvt.name = &#39;discoverer&#39; AND fp.featureprop_id = fpp.featureprop_id AND
  fpp.pub_id = p.pub_id AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">ETYMOLOGY</td>
-</tr>
 <tr class="even">
 <td> </td>
 <td>
@@ -2099,11 +1513,6 @@ Component</td>
  cvt.name = &#39;etymology&#39; AND fp.featureprop_id = fpp.featureprop_id AND
  fpp.pub_id = p.pub_id AND f.uniquename = &#39;FBgn0000953&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">IDENTIFICATION</td>
-</tr>
 <tr class="even">
 <td> </td>
 <td>
@@ -2114,11 +1523,6 @@ Component</td>
  cvt.name = &#39;identified_by&#39; AND fp.featureprop_id = fpp.featureprop_id AND
  fpp.pub_id = p.pub_id AND f.uniquename = &#39;FBgn0011737&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">POSITION EFFECT VARIEGATION DATA</td>
-</tr>
 <tr class="even">
 <td>No PEV in</td>
 <td>
@@ -2132,19 +1536,6 @@ Component</td>
  &#39;rec_position_effect&#39;) AND
  f.uniquename = &#39;FBgn0000012&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td>Dominant PEV in</td>
-<td>See above</td>
-</tr>
-<tr class="even">
-<td>Recessive PEV in</td>
-<td>See above</td>
-</tr>
-<tr class="odd">
-<td colspan="2">RELATIONSHIP TO OTHER GENES</td>
-</tr>
 <tr class="even">
 <td>Source for database identity of</td>
 <td>
@@ -2155,8 +1546,6 @@ Component</td>
  cvt.name = &#39;identity_source&#39; AND fp.featureprop_id = fpp.featureprop_id AND
  fpp.pub_id = p.pub_id AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Source for database merge of</td>
 <td>
@@ -2167,8 +1556,6 @@ Component</td>
  cvt.name = &#39;merge_source&#39; AND fp.featureprop_id = fpp.featureprop_id AND
  fpp.pub_id = p.pub_id AND f.uniquename = &#39;FBgn0000008&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>(Member gene of)</td>
 <td>
@@ -2181,8 +1568,6 @@ Component</td>
  fr.type_id = cvt.cvterm_id AND cvt.name = &#39;member_gene_of&#39; AND
  o.uniquename = &#39;FBgn0053354&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>(Component gene(s))</td>
 <td>
@@ -2195,8 +1580,6 @@ Component</td>
  fr.type_id = cvt.cvterm_id AND cvt.name = &#39;member_gene_of&#39; AND
  f.uniquename = &#39;FBgn0000002&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>(Encoded by)</td>
 <td>
@@ -2207,8 +1590,6 @@ Component</td>
  fr.type_id = cvt.cvterm_id AND cvt.name IN (&#39;encoded_by&#39;,&#39;has_component_gene&#39;) AND
  f.uniquename = &#39;FBgn0061475&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>(Tags)</td>
 <td>
@@ -2219,8 +1600,6 @@ Component</td>
  fr.type_id = cvt.cvterm_id AND cvt.name = &#39;included_in&#39; AND
  f.uniquename = &#39;FBgn0015015&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Additional Comments</td>
 <td>
@@ -2231,11 +1610,6 @@ Component</td>
  cvt.name = &#39;gene_relationships&#39; AND fp.featureprop_id = fpp.featureprop_id AND
  fpp.pub_id = p.pub_id AND f.uniquename = &#39;FBgn0000042&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">OTHER COMMENTS</td>
-</tr>
 <tr class="even">
 <td> </td>
 <td>
@@ -2246,11 +1620,6 @@ Component</td>
  cvt.name = &#39;misc&#39; AND fp.featureprop_id = fpp.featureprop_id AND
  fpp.pub_id = p.pub_id AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">(FOREIGN GENE DATA)</td>
-</tr>
 <tr class="even">
 <td> </td>
 <td>
@@ -2260,14 +1629,6 @@ Component</td>
  WHERE f.feature_id = fp.feature_id AND fp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;foreign_seq_data&#39; AND f.uniquename = &#39;FBgn0014442&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">EXTERNAL CROSSREFERENCES &amp; LINKOUTS</td>
-</tr>
-<tr class="even">
-<td colspan="2">Sequence Crossreferences</td>
-</tr>
 <tr class="odd">
 <td>DNA sequence</td>
 <td>
@@ -2285,8 +1646,6 @@ Component</td>
  dx.db_id = db.db_id AND db.name = &#39;REFSEQ&#39; AND
  f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Protein sequence</td>
 <td>
@@ -2309,8 +1668,6 @@ Component</td>
  dx.db_id = db.db_id AND db.name = &#39;REFSEQ&#39; AND
  g.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>UniProt/Swiss-Prot</td>
 <td>
@@ -2321,8 +1678,6 @@ Component</td>
  dx.db_id = db.db_id AND db.name = &#39;UniProt/Swiss-Prot&#39; AND
  f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>UniProt/TrEMBL</td>
 <td>
@@ -2333,74 +1688,6 @@ Component</td>
  dx.db_id = db.db_id AND db.name = &#39;UniProt/TrEMBL&#39; AND
  f.uniquename = &#39;FBgn0000015&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">Other Crossreferences</td>
-</tr>
-<tr class="even">
-<td>EPD</td>
-<td>See above</td>
-</tr>
-<tr class="odd">
-<td>GCR</td>
-<td>See above</td>
-</tr>
-<tr class="even">
-<td>InterPro domains</td>
-<td>See above</td>
-</tr>
-<tr class="odd">
-<td>MEROPS</td>
-<td>See above</td>
-</tr>
-<tr class="even">
-<td>MIR</td>
-<td>See above</td>
-</tr>
-<tr class="odd">
-<td>MITODROME</td>
-<td>See above</td>
-</tr>
-<tr class="even">
-<td>NRL_3D</td>
-<td>See above</td>
-</tr>
-<tr class="odd">
-<td>PDB</td>
-<td>See above</td>
-</tr>
-<tr class="even">
-<td>Rfam</td>
-<td>See above</td>
-</tr>
-<tr class="odd">
-<td>TransFac</td>
-<td>See above</td>
-</tr>
-<tr class="even">
-<td colspan="2">LinkOuts</td>
-</tr>
-<tr class="odd">
-<td>BioGRID</td>
-<td>See above</td>
-</tr>
-<tr class="even">
-<td>BDGP in situ</td>
-<td>See above</td>
-</tr>
-<tr class="odd">
-<td>DEDB Exons</td>
-<td>See above</td>
-</tr>
-<tr class="even">
-<td>Dros. PIMRider</td>
-<td>See above</td>
-</tr>
-<tr class="odd">
-<td>DRSC</td>
-<td>See above</td>
-</tr>
 <tr class="even">
 <td>FLIGHT</td>
 <td>
@@ -2413,8 +1700,6 @@ Component</td>
  dxp.type_id = cvt.cvterm_id AND cvt.name = &#39;linkout&#39; AND
  db.name = &#39;flight&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>FlyMine</td>
 <td>
@@ -2427,16 +1712,6 @@ Component</td>
  dxp.type_id = cvt.cvterm_id AND cvt.name = &#39;linkout&#39; AND
  db.name = &#39;flight&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td>Heidelberg RNAi</td>
-<td>See above</td>
-</tr>
-<tr class="odd">
-<td>InParanoid</td>
-<td>See above</td>
-</tr>
 <tr class="even">
 <td>Interactive Fly</td>
 <td>
@@ -2449,23 +1724,6 @@ Component</td>
  dxp.type_id = cvt.cvterm_id AND cvt.name = &#39;linkout&#39; AND
  db.name = &#39;if&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td>NCBI GEO</td>
-<td>See above</td>
-</tr>
-<tr class="even">
-<td>PANTHER</td>
-<td>See above</td>
-</tr>
-<tr class="odd">
-<td>Yale Dev. Expression</td>
-<td>See above</td>
-</tr>
-<tr class="even">
-<td colspan="2">REFERENCES</td>
-</tr>
 <tr class="odd">
 <td>Research paper</td>
 <td>
@@ -2475,31 +1733,11 @@ Component</td>
  WHERE f.feature_id = fp.feature_id AND fp.pub_id = p.pub_id AND
  p.type_id = cvt.cvterm_id AND f.uniquename = &#39;FBgn0000011&#39; ORDER BY cvt.name;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td> ;Supplementary material</td>
-<td>See above</td>
-</tr>
-<tr class="odd">
-<td>Review</td>
-<td>See above</td>
-</tr>
-<tr class="even">
-<td>Abstract</td>
-<td>See above</td>
-</tr>
-<tr class="odd">
-<td>Other</td>
-<td>See above</td>
-</tr>
-</tbody>
 </table>
 
 ## FlyBase Allele Report
 
 **Example report:**
-<a href="http://flybase.org/reports/FBal0000067.html"
 
 <table class="wikitable">
 <colgroup>
@@ -2513,9 +1751,8 @@ Component</td>
 <th colspan="2">GENERAL INFORMATION</th>
 <th></th>
 <th></th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td>Symbol</td>
 <td>
@@ -2531,10 +1768,9 @@ Component</td>
  fr.type_id = cvt3.cvterm_id AND cvt3.name = &#39;alleleof&#39; AND
  f.uniquename = &#39;FBal0000067&#39;;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="even">
 <td>Species</td>
 <td>
@@ -2545,10 +1781,9 @@ Component</td>
  f.is_obsolete = &#39;f&#39; AND f.uniquename = &#39;FBal0000067&#39; AND
  f.organism_id = o.organism_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="odd">
 <td>Name</td>
 <td>
@@ -2561,10 +1796,9 @@ Component</td>
  s.type_id = cvt2.cvterm_id AND cvt2.name = &#39;fullname&#39; AND
  f.is_obsolete = &#39;f&#39; AND f.uniquename = &#39;FBal0000046&#39;;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="even">
 <td>FlyBase ID</td>
 <td>
@@ -2574,16 +1808,9 @@ Component</td>
  WHERE f.type_id = cvt.cvterm_id AND cvt.name = &#39;gene&#39; AND
  f.name = &#39;ab[1];</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td>Feature type</td>
-<td>N/A</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="even">
 <td>Created/ Updated</td>
 <td>
@@ -2592,14 +1819,11 @@ Component</td>
  FROM feature f
  WHERE uniquename = &#39;FBal0000046&#39;;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="odd">
-<td>Associated gene (<a
-href="http://flybase.org/forums/viewtopic.php?f=14&amp;t=161#p292#p292"
-class="external text" rel="nofollow">reported to Flybase</a> as
+<td>Associated gene (<a href="http://flybase.org/forums/viewtopic.php?f=14&amp;t=161#p292#p292" class="external text" rel="nofollow">reported to Flybase</a> as
 potentially erroneous)</td>
 <td>
 
@@ -2609,10 +1833,9 @@ potentially erroneous)</td>
  fr.type_id = cvt.cvterm_id AND cvt.name = &#39;alleleof&#39; AND
  a.uniquename = &#39;FBal0000046&#39;;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="even">
 <td>Allele class</td>
 <td>
@@ -2622,10 +1845,9 @@ potentially erroneous)</td>
  WHERE a.feature_id = frp.feature_id AND frp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;promoted_allele_class&#39;;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="odd">
 <td>Mutagen</td>
 <td>
@@ -2637,15 +1859,9 @@ potentially erroneous)</td>
  cvtp.VALUE = &#39;origin_of_mutation&#39; AND f.uniquename = &#39;FBal0000049&#39; AND
  p.uniquename = &#39;unattributed&#39;;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="even">
-<td colspan="2">NATURE OF THE ALLELE</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="odd">
 <td>Allele class</td>
 <td>
@@ -2656,10 +1872,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_allele_class&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="even">
 <td>Mutagen</td>
 <td>
@@ -2671,44 +1886,9 @@ potentially erroneous)</td>
  cvtp.VALUE = &#39;origin_of_mutation&#39; AND f.uniquename = &#39;FBal0000049&#39; AND
  p.uniquename != &#39;unattributed&#39;;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">Mapped features and mutations</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Type</td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Symbol &amp; Location</td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Additional Notes</td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>References</td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">Associated sequence data</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="odd">
 <td>DNA sequence</td>
 <td>
@@ -2718,22 +1898,9 @@ potentially erroneous)</td>
  WHERE a.feature_id = frp.feature_id AND frp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;derived_supporting_accessions&#39; AND a.uniquename LIKE &#39;FBal%&#39;;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="even">
-<td>Protein sequence</td>
-<td>See above</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Name</td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="even">
 <td>UniProt/Swiss-Prot</td>
 <td>
@@ -2745,10 +1912,9 @@ potentially erroneous)</td>
  g.feature_id = fd.feature_id AND fd.dbxref_id = dbx.dbxref_id AND
  dbx.db_id = db.db_id AND db.name = &#39;UniProt/Swiss-Prot&#39;;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="odd">
 <td>UniProt/TrEMBL</td>
 <td>
@@ -2760,10 +1926,9 @@ potentially erroneous)</td>
  g.feature_id = fd.feature_id AND fd.dbxref_id = dbx.dbxref_id AND
  dbx.db_id = db.db_id AND db.name = &#39;UniProt/TrEMBL&#39;;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="even">
 <td>Progenitor genotype</td>
 <td>
@@ -2776,10 +1941,9 @@ potentially erroneous)</td>
  fr.feature_relationship_id = frp.feature_relationship_id AND frp.pub_id = p.pub_id AND
  f.uniquename = &#39;FBal0000080&#39;;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="odd">
 <td>Nature of the lesion</td>
 <td>
@@ -2791,10 +1955,9 @@ potentially erroneous)</td>
  &#39;nucleotide_sub&#39;) AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="even">
 <td>Mode of assay</td>
 <td>
@@ -2810,10 +1973,9 @@ potentially erroneous)</td>
  f.type_id = gtp.cvterm_id AND gtp.name = &#39;gene&#39; AND
  f.uniquename LIKE &#39;FBal%&#39;;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="odd">
 <td>(Caused by insertion)</td>
 <td>
@@ -2827,10 +1989,9 @@ potentially erroneous)</td>
  cvt2.name = &#39;associated_with&#39; AND cvt.name = &#39;transposable_element_insertion_site&#39; AND
  a.uniquename LIKE &#39;FBal%&#39;;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="even">
 <td>(Carried in construct)</td>
 <td>
@@ -2844,10 +2005,9 @@ potentially erroneous)</td>
  i.type_id = itp.cvterm_id AND itp.name = &#39;transgenic_transposon&#39; AND
  a.uniquename LIKE &#39;FBal%&#39;;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="odd">
 <td>(Tags)</td>
 <td>
@@ -2858,16 +2018,9 @@ potentially erroneous)</td>
  fr.type_id = cvt.cvterm_id AND cvt.name = &#39;included_in&#39; AND
  a.uniquename LIKE &#39;FBal%&#39;;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="even">
-<td>(Tagged with)</td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="odd">
 <td>(Caused by aberration)</td>
 <td>
@@ -2881,10 +2034,9 @@ potentially erroneous)</td>
  i.type_id = cvt.cvterm_id AND cvt.name = &#39;chromosome_structure_variation&#39; AND
  a.uniquename LIKE &#39;FBal%&#39;;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="even">
 <td>(Carried on aberration)</td>
 <td>
@@ -2898,10 +2050,9 @@ potentially erroneous)</td>
  i.type_id = cvt.cvterm_id AND cvt.name = &#39;chromosome_structure_variation&#39; AND
  a.uniquename LIKE &#39;FBal%&#39;;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="odd">
 <td>Cytology</td>
 <td>
@@ -2912,20 +2063,9 @@ potentially erroneous)</td>
  cvt.name = &#39;cyto_change_comment&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="even">
-<td colspan="2">PHENOTYPIC DATA</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">Phenotypic class</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="even">
 <td> </td>
 <td>
@@ -2936,15 +2076,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_pheno_class&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">Phenotype manifest in</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="even">
 <td> </td>
 <td>
@@ -2955,15 +2089,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_pheno_manifest&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">Detailed description</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="even">
 <td></td>
 <td>
@@ -2974,25 +2102,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_allele_pheno_description&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">GENETIC INTERACTIONS</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">Phenotypic class</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">Enhanced by</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="even">
 <td> </td>
 <td>
@@ -3003,15 +2115,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_enhanceable_class&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">NOT Enhanced by</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="even">
 <td> </td>
 <td>
@@ -3022,15 +2128,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_non-enhanceable_class&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">Suppressed by</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="even">
 <td> </td>
 <td>
@@ -3041,15 +2141,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_suppressible_class&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">NOT Suppressed by</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="even">
 <td> </td>
 <td>
@@ -3060,15 +2154,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_non-suppressible_class&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">Enhancer of</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="even">
 <td> </td>
 <td>
@@ -3079,15 +2167,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_enhancer_class&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">NOT Enhancer of</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="even">
 <td> </td>
 <td>
@@ -3098,15 +2180,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_non-enhancer_class&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">Suppressor of</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="even">
 <td> </td>
 <td>
@@ -3117,15 +2193,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_suppressor_class&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">NOT Suppressor of</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="even">
 <td> </td>
 <td>
@@ -3136,15 +2206,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_non-suppressor_class&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">Other</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="even">
 <td> </td>
 <td>
@@ -3155,20 +2219,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_other_class&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">Phenotype manifest in</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">Enhanced by</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="odd">
 <td> </td>
 <td>
@@ -3179,15 +2232,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_enhanceable_manifest&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="even">
-<td colspan="2">NOT Enhanced by</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="odd">
 <td> </td>
 <td>
@@ -3198,15 +2245,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_non-enhanceable_manifest&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="even">
-<td colspan="2">Suppressed by</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="odd">
 <td> </td>
 <td>
@@ -3217,15 +2258,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_suppressible_manifest&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="even">
-<td colspan="2">NOT Suppressed by</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="odd">
 <td> </td>
 <td>
@@ -3236,15 +2271,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_non-suppressible_manifest&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="even">
-<td colspan="2">Enhancer of</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="odd">
 <td> </td>
 <td>
@@ -3255,15 +2284,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_enhancer_manifest&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="even">
-<td colspan="2">NOT Enhancer of</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="odd">
 <td> </td>
 <td>
@@ -3274,15 +2297,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_non-enhancer_manifest&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="even">
-<td colspan="2">Suppressor of</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="odd">
 <td> </td>
 <td>
@@ -3293,15 +2310,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_suppressor_manifest&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="even">
-<td colspan="2">NOT Suppressor of</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="odd">
 <td> </td>
 <td>
@@ -3312,15 +2323,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_non-suppressor_manifest&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="even">
-<td colspan="2">Other</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="odd">
 <td> </td>
 <td>
@@ -3331,15 +2336,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_other_manifest&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="even">
-<td colspan="2">Additional comments (Genetic interactions)</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="odd">
 <td></td>
 <td>
@@ -3350,17 +2349,16 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_allele_interaction_comment&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="even">
 <td colspan="2">Additional comments (Xenogenetic interactions)
 <p><br />
 </p></td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="odd">
 <td></td>
 <td>
@@ -3371,15 +2369,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_allele_xeno_interaction_comment&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="even">
-<td colspan="2">COMPLEMENTATION &amp; RESCUE DATA</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="odd">
 <td>(Complements)</td>
 <td>
@@ -3390,10 +2382,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_complements&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="even">
 <td>(Partially complements)</td>
 <td>
@@ -3404,10 +2395,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_part_complements&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="odd">
 <td>(Fails to complement)</td>
 <td>
@@ -3418,10 +2408,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_non_complements&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="even">
 <td>(Rescued by)</td>
 <td>
@@ -3432,10 +2421,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_rescued_by&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="odd">
 <td>(Partially rescued by)</td>
 <td>
@@ -3446,10 +2434,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_part_rescued_by&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="even">
 <td>(Not rescued by)</td>
 <td>
@@ -3460,10 +2447,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_non_rescued_by&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="odd">
 <td>(Rescues)</td>
 <td>
@@ -3474,10 +2460,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_rescues&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="even">
 <td>(Partially rescues)</td>
 <td>
@@ -3488,10 +2473,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_part_rescues&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="odd">
 <td>(Fails to rescue)</td>
 <td>
@@ -3502,10 +2486,9 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_non_rescues&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="even">
 <td colspan="2">Comments</td>
 <td></td>
@@ -3517,13 +2500,6 @@ potentially erroneous)</td>
  cvt.name = &#39;derived_allele_complementation_comment&#39; AND frp.featureprop_id = frpp.featureprop_id AND
  frpp.pub_id = p.pub_id;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">STOCKS</td>
-<td></td>
-<td></td>
-</tr>
 <tr class="even">
 <td>Bloomington</td>
 <td>
@@ -3533,10 +2509,9 @@ potentially erroneous)</td>
  WHERE a.feature_id = frp.feature_id AND frp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;derived_stock_Bloomington&#39;;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="odd">
 <td>Kyoto</td>
 <td>
@@ -3546,10 +2521,9 @@ potentially erroneous)</td>
  WHERE a.feature_id = frp.feature_id AND frp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;derived_stock_Kyoto&#39;;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="even">
 <td>Szeged</td>
 <td>
@@ -3559,10 +2533,9 @@ potentially erroneous)</td>
  WHERE a.feature_id = frp.feature_id AND frp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;derived_stock_Szeged&#39;;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="odd">
 <td>Tucson</td>
 <td>
@@ -3572,10 +2545,9 @@ potentially erroneous)</td>
  WHERE a.feature_id = frp.feature_id AND frp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;derived_stock_Tucson&#39;;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="even">
 <td>Carpenter</td>
 <td>
@@ -3585,10 +2557,9 @@ potentially erroneous)</td>
  WHERE a.feature_id = frp.feature_id AND frp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;derived_stock_Carpenter&#39;;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="odd">
 <td>Garcia-Bellido</td>
 <td>
@@ -3598,10 +2569,9 @@ potentially erroneous)</td>
  WHERE a.feature_id = frp.feature_id AND frp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;derived_stock_Garcia-Bellido&#39;;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="even">
 <td>Harvard</td>
 <td>
@@ -3611,10 +2581,9 @@ potentially erroneous)</td>
  WHERE a.feature_id = frp.feature_id AND frp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;derived_stock_Harvard&#39;;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="odd">
 <td>Nusslein-Volhard</td>
 <td>
@@ -3624,10 +2593,9 @@ potentially erroneous)</td>
  WHERE a.feature_id = frp.feature_id AND frp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;derived_stock_Nusslein-Volhard&#39;;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
+
 <tr class="even">
 <td>Saxton</td>
 <td>
@@ -3637,112 +2605,20 @@ potentially erroneous)</td>
  WHERE a.feature_id = frp.feature_id AND frp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;derived_stock_Saxton&#39;;</code></pre>
 
-</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td>Notes on availability</td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">NOTES ON ORIGIN</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">Discoverer</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td> </td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">COMMENTS</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">SYNONYMS AND SECONDARY IDs</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">REPORTED AS</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">Symbol Synonym</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">Name Synonym</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">SECONDARY FLYBASE IDs</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">REFERENCES</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">Research paper</td>
-<td></td>
-<td></td>
-</tr>
+
 <tr class="odd">
 <td colspan="2">Supplementary<br />
 material</td>
 <td></td>
 <td></td>
-</tr>
-<tr class="even">
-<td colspan="2">Review</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">Abstract</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">Other</td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
+
 </table>
 
 ## FlyBase Gene Expression Report
 
 **Example report:**
-<a href="http://flybase.org/reports/FBgn0259750_exp.html"
 
 <table class="wikitable">
 <colgroup>
@@ -3752,9 +2628,8 @@ material</td>
 <thead>
 <tr class="header">
 <th colspan="2">GENERAL INFORMATION [unattributed]</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td>Symbol</td>
 <td>
@@ -3767,8 +2642,6 @@ material</td>
  s.type_id = cvt2.cvterm_id AND cvt2.name = &#39;symbol&#39; AND
  f.is_obsolete = &#39;f&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Species</td>
 <td>
@@ -3779,8 +2652,6 @@ material</td>
  f.is_obsolete = &#39;f&#39; AND f.uniquename LIKE &#39;FBgn%&#39; AND
  f.organism_id = o.organism_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Name</td>
 <td>
@@ -3793,8 +2664,6 @@ material</td>
  s.type_id = cvt2.cvterm_id AND cvt2.name = &#39;fullname&#39; AND
  f.is_obsolete = &#39;f&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Annotation symbol</td>
 <td>
@@ -3805,8 +2674,6 @@ material</td>
  fd.is_current = &#39;t&#39; AND d.db_id = db.db_id AND
  db.name = &#39;FlyBase Annotation IDs&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Feature type</td>
 <td>
@@ -3816,8 +2683,6 @@ material</td>
  WHERE f.feature_id = fp.feature_id AND fp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;promoted_gene_type&#39; AND f.uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>FlyBase ID</td>
 <td>
@@ -3827,8 +2692,6 @@ material</td>
  WHERE f.type_id = cvt.cvterm_id AND cvt.name = &#39;gene&#39; AND
  f.name = &#39;ab&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Created/ Updated</td>
 <td>
@@ -3837,14 +2700,6 @@ material</td>
  FROM feature f
  WHERE uniquename = &#39;FBgn0000011&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">TRANSCRIPT EXPRESSION</td>
-</tr>
-<tr class="odd">
-<td colspan="2">EXPRESSION DATA</td>
-</tr>
 <tr class="even">
 <td>Stage</td>
 <td>
@@ -3855,8 +2710,6 @@ material</td>
  cvt.name = &#39;derived_transcript_bodypart_expression_cv&#39; AND fp.featureprop_id = fpp.featureprop_id AND
  fpp.pub_id = pub.pub_id AND f.uniquename = &#39;FBgn0000490&#39;; NOTE that this will RETURN a structured string that contains stage information IN the bracketed &#39;t&#39; portion OF the statement.;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Tissue/Position</td>
 <td>
@@ -3867,8 +2720,6 @@ material</td>
  cvt.name = &#39;derived_transcript_bodypart_expression_cv&#39; AND fp.featureprop_id = fpp.featureprop_id AND
  fpp.pub_id = pub.pub_id AND f.uniquename = &#39;FBgn0000490&#39;; NOTE that this will RETURN a structured string that contains tissue/POSITION information IN the bracketed &#39;a&#39; (AND &#39;p&#39;) portion OF the statement.;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Reference</td>
 <td>
@@ -3879,11 +2730,6 @@ SELECT uniquename
  WHERE fp.featureprop_id = fpp.featureprop_id AND fpp.pub_id = pub.pub_id AND
  fp.featureprop_id = ?;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">ADDITIONAL DESCRIPTIVE DATA</td>
-</tr>
 <tr class="even">
 <td> </td>
 <td>
@@ -3894,8 +2740,6 @@ SELECT uniquename
  cvt.name = &#39;derived_transcript_bodypart_expression_text&#39; AND fp.featureprop_id = fpp.featureprop_id AND
  fpp.pub_id = pub.pub_id AND f.uniquename = &#39;FBgn0000490&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Assay mode</td>
 <td>
@@ -3906,8 +2750,6 @@ SELECT uniquename
  cvt.name = &#39;derived_transcript_mode_of_assay&#39; AND fp.featureprop_id = fpp.featureprop_id AND
  fpp.pub_id = pub.pub_id AND f.uniquename = &#39;FBgn0000490&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Marker for</td>
 <td>
@@ -3918,11 +2760,6 @@ SELECT uniquename
  cvt.name = &#39;derived_transcript_bodypart_expression_marker&#39; AND fp.featureprop_id = fpp.featureprop_id AND
  fpp.pub_id = pub.pub_id AND f.uniquename = &#39;FBgn0000490&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">SUBCELLULAR LOCALIZATION</td>
-</tr>
 <tr class="even">
 <td>Subcellular localization</td>
 <td>
@@ -3933,8 +2770,6 @@ SELECT uniquename
  cvt.name = &#39;derived_transcript_subcellular_expression_cv&#39; AND fp.featureprop_id = fpp.featureprop_id AND
  fpp.pub_id = pub.pub_id AND f.uniquename = &#39;FBgn0000490&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Reference</td>
 <td>
@@ -3945,8 +2780,6 @@ SELECT uniquename
  WHERE fp.featureprop_id = fpp.featureprop_id AND fpp.pub_id = pub.pub_id AND
  fp.featureprop_id = ?;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Notes</td>
 <td>
@@ -3957,14 +2790,6 @@ SELECT uniquename
  cvt.name = &#39;derived_transcript_subcellular_expression_text&#39; AND fp.featureprop_id = fpp.featureprop_id AND
  fpp.pub_id = pub.pub_id AND f.uniquename = &#39;FBgn0000490&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">POLYPEPTIDE EXPRESSION REPORT</td>
-</tr>
-<tr class="even">
-<td colspan="2">EXPRESSION DATA</td>
-</tr>
 <tr class="odd">
 <td>Stage</td>
 <td>
@@ -3975,8 +2800,6 @@ SELECT uniquename
  cvt.name = &#39;derived_polypeptide_bodypart_expression_cv&#39; AND fp.featureprop_id = fpp.featureprop_id AND
  fpp.pub_id = pub.pub_id AND f.uniquename = &#39;FBgn0000490&#39;; NOTE that this will RETURN a structured string that contains stage information IN the bracketed &#39;t&#39; portion OF the statement.;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Tissue/Position</td>
 <td>
@@ -3987,8 +2810,6 @@ SELECT uniquename
  cvt.name = &#39;derived_polypeptide_bodypart_expression_cv&#39; AND fp.featureprop_id = fpp.featureprop_id AND
  fpp.pub_id = pub.pub_id AND f.uniquename = &#39;FBgn0000490&#39;; NOTE that this will RETURN a structured string that contains stage information IN the bracketed &#39;a&#39; (AND &#39;p&#39;) portion OF the statement.;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Reference</td>
 <td>
@@ -3999,11 +2820,6 @@ SELECT uniquename
  WHERE fp.featureprop_id = fpp.featureprop_id AND fpp.pub_id = pub.pub_id AND
  fp.featureprop_id = ?;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">ADDITIONAL DESCRIPTIVE DATA</td>
-</tr>
 <tr class="odd">
 <td> </td>
 <td>
@@ -4014,8 +2830,6 @@ SELECT uniquename
  cvt.name = &#39;derived_polypeptide_bodypart_expression_text&#39; AND fp.featureprop_id = fpp.featureprop_id AND
  fpp.pub_id = pub.pub_id AND f.uniquename = &#39;FBgn0000490&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Assay mode</td>
 <td>
@@ -4026,8 +2840,6 @@ SELECT uniquename
  cvt.name = &#39;derived_polypeptide_bodypart_expression_cv&#39; AND fp.featureprop_id = fpp.featureprop_id AND
  fpp.pub_id = pub.pub_id AND f.uniquename = &#39;FBgn0000490&#39;; NOTE: assay IS found IN the &#39;as&#39; bracketed tag IN the statement;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Marker for</td>
 <td>
@@ -4038,11 +2850,6 @@ SELECT uniquename
  cvt.name = &#39;derived_polypeptide_bodypart_expression_marker&#39; AND fp.featureprop_id = fpp.featureprop_id AND
  fpp.pub_id = pub.pub_id AND f.uniquename = &#39;FBgn0000490&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">SUBCELLULAR LOCALIZATION</td>
-</tr>
 <tr class="odd">
 <td>Subcellular localization</td>
 <td>
@@ -4053,8 +2860,6 @@ SELECT uniquename
  cvt.name = &#39;derived_polypeptide_subcellular_expression_cv&#39; AND fp.featureprop_id = fpp.featureprop_id AND
  fpp.pub_id = pub.pub_id AND f.uniquename = &#39;FBgn0000490&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Reference</td>
 <td>
@@ -4065,8 +2870,6 @@ SELECT uniquename
  WHERE fp.featureprop_id = fpp.featureprop_id AND fpp.pub_id = pub.pub_id AND
  fp.featureprop_id = ?;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Notes</td>
 <td>
@@ -4077,39 +2880,16 @@ SELECT uniquename
  cvt.name = &#39;derived_polypeptide_subcellular_expression_text&#39; AND fp.featureprop_id = fpp.featureprop_id AND
  fpp.pub_id = pub.pub_id AND f.uniquename = &#39;FBgn0000490&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">REFERENCES</td>
-</tr>
-<tr class="odd">
-<td>Research paper</td>
-<td></td>
-</tr>
 <tr class="even">
 <td>Supplementary<br />
 material</td>
 <td></td>
-</tr>
-<tr class="odd">
-<td>Review</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Abstract</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Other</td>
-<td></td>
-</tr>
-</tbody>
+
 </table>
 
 ## FlyBase Transcript Report
 
 **Example report:**
-<a href="http://flybase.org/reports/FBtr0087703.html"
 
 <table class="wikitable">
 <colgroup>
@@ -4119,9 +2899,8 @@ material</td>
 <thead>
 <tr class="header">
 <th colspan="2">GENERAL INFORMATION</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td>Symbol</td>
 <td>
@@ -4135,8 +2914,6 @@ material</td>
  cvt2.name = &#39;symbol&#39; AND f.is_obsolete = &#39;f&#39; AND
  f.uniquename = &#39;FBtr0087703&#39; GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Species</td>
 <td>
@@ -4147,8 +2924,6 @@ material</td>
  cvt.name LIKE &#39;%RNA&#39;) AND f.is_obsolete = &#39;f&#39; AND
  f.uniquename = &#39;FBtr0087703&#39; AND f.organism_id = o.organism_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Annotation symbol</td>
 <td>
@@ -4159,8 +2934,6 @@ material</td>
  fd.is_current = &#39;t&#39; AND d.db_id = db.db_id AND
  db.name = &#39;FlyBase Annotation IDs&#39; AND f.uniquename = &#39;FBtr0087703&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>FlyBase ID</td>
 <td>
@@ -4171,8 +2944,6 @@ material</td>
  cvt.name LIKE &#39;%RNA&#39;) AND f.name = &#39;cnn-RA&#39; AND
  f.is_analysis=FALSE AND f.is_obsolete=FALSE;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Feature type</td>
 <td>
@@ -4182,8 +2953,6 @@ material</td>
  WHERE f.type_id = cvt.cvterm_id AND f.uniquename = &#39;FBtr0087703&#39; AND
  f.is_analysis=FALSE AND f.is_obsolete=FALSE;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Associated gene</td>
 <td>
@@ -4196,8 +2965,6 @@ material</td>
  g_type.name=&#39;gene&#39; AND tr.feature_id=fr.subject_id AND
  fr.object_id=g.feature_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Created/ Updated</td>
 <td>
@@ -4208,8 +2975,6 @@ material</td>
  cvt.name LIKE &#39;%RNA&#39;) AND f.uniquename = &#39;FBtr0087703&#39; AND
  f.is_analysis=FALSE AND f.is_obsolete=FALSE;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Evidence score</td>
 <td>
@@ -4219,8 +2984,6 @@ material</td>
  WHERE f.uniquename=&#39;FBtr0087703&#39; AND fp_type.name=&#39;score&#39; AND
  f.feature_id=fp.feature_id AND fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Evidence rank</td>
 <td>
@@ -4230,8 +2993,6 @@ material</td>
  WHERE f.uniquename=&#39;FBtr0087703&#39; AND fp_type.name=&#39;score_text&#39; AND
  f.feature_id=fp.feature_id AND fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Length (nt)</td>
 <td>
@@ -4242,18 +3003,6 @@ material</td>
  cvt.name LIKE &#39;%RNA&#39;) AND f.uniquename = &#39;FBtr0087703&#39; AND
  f.is_analysis=FALSE AND f.is_obsolete=FALSE;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td>Map (GBrowse)</td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">SUPPORTING cDNA CLONES</td>
-</tr>
-<tr class="odd">
-<td colspan="2">cDNA clones, fully sequenced</td>
-</tr>
 <tr class="even">
 <td>Exact Match</td>
 <td>
@@ -4269,8 +3018,6 @@ material</td>
  cDNA.type_id=cDNA_type.cvterm_id AND cDNA.feature_id=fr2.subject_id AND
  fr2.object_id=clone.feature_id AND clone.type_id=clone_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Contained within the<br />
 annotated transcript,<br />
@@ -4288,8 +3035,6 @@ internally consistent</td>
  cDNA.type_id=cDNA_type.cvterm_id AND cDNA.feature_id=fr2.subject_id AND
  fr2.object_id=clone.feature_id AND clone.type_id=clone_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>End(s) extend beyond<br />
 the annotated transcript,<br />
@@ -4308,11 +3053,6 @@ internally consistent</td>
  cDNA.type_id=cDNA_type.cvterm_id AND cDNA.feature_id=fr2.subject_id AND
  fr2.object_id=clone.feature_id AND clone.type_id=clone_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">cDNA clones, end sequence only (ESTs)</td>
-</tr>
 <tr class="even">
 <td>Contained within the<br />
 annotated transcript,<br />
@@ -4330,8 +3070,6 @@ internally consistent</td>
  EST.type_id=EST_type.cvterm_id AND EST.feature_id=fr2.subject_id AND
  fr2.object_id=clone.feature_id AND clone.type_id=clone_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>End(s) extend beyond<br />
 the annotated transcript,<br />
@@ -4350,22 +3088,6 @@ internally consistent</td>
  EST.type_id=EST_type.cvterm_id AND EST.feature_id=fr2.subject_id AND
  fr2.object_id=clone.feature_id AND clone.type_id=clone_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">EXONS</td>
-</tr>
-<tr class="odd">
-<td>Exon</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Sequence Location</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">SEQUENCE</td>
-</tr>
 <tr class="even">
 <td> </td>
 <td>
@@ -4376,14 +3098,6 @@ internally consistent</td>
  cvt.name LIKE &#39;%RNA&#39;) AND f.uniquename = &#39;FBtr0005009&#39; AND
  f.is_analysis=FALSE AND f.is_obsolete=FALSE;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">OTHER PRODUCTS OF THIS GENE</td>
-</tr>
-<tr class="even">
-<td colspan="2">Other Transcripts</td>
-</tr>
 <tr class="odd">
 <td>Name</td>
 <td>
@@ -4408,8 +3122,6 @@ internally consistent</td>
  otr.feature_id=fs.feature_id AND fs.synonym_id=s.synonym_id AND
  s.type_id=s_type.cvterm_id GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>FlyBase ID</td>
 <td>
@@ -4431,8 +3143,6 @@ internally consistent</td>
  g.type_id=g_type.cvterm_id AND otr.type_id=otr_type.cvterm_id AND
  otr.feature_id=fl.feature_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Length (nt)</td>
 <td>
@@ -4454,11 +3164,6 @@ internally consistent</td>
  g.type_id=g_type.cvterm_id AND otr.type_id=otr_type.cvterm_id AND
  otr.feature_id=fl.feature_id;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">Polypeptides derived from this transcript</td>
-</tr>
 <tr class="odd">
 <td>Name</td>
 <td>
@@ -4477,8 +3182,6 @@ internally consistent</td>
  p.feature_id=fs.feature_id AND fs.synonym_id=s.synonym_id AND
  s.type_id=s_type.cvterm_id GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>FlyBase ID</td>
 <td>
@@ -4494,8 +3197,6 @@ internally consistent</td>
  fr1.type_id=fr1_type.cvterm_id AND tr.type_id=tr_type.cvterm_id AND
  p.feature_id=fl.feature_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Length (nt)</td>
 <td>
@@ -4511,12 +3212,6 @@ internally consistent</td>
  fr1.type_id=fr1_type.cvterm_id AND tr.type_id=tr_type.cvterm_id AND
  p.feature_id=fl.feature_id;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">Polypeptides derived from other transcripts of this
-gene</td>
-</tr>
 <tr class="odd">
 <td>Name</td>
 <td>
@@ -4542,8 +3237,6 @@ gene</td>
  op.feature_id=fl.feature_id AND op.feature_id=fs.feature_id AND
  fs.synonym_id=s.synonym_id AND s.type_id=s_type.cvterm_id GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>FlyBase ID</td>
 <td>
@@ -4565,8 +3258,6 @@ gene</td>
  g.type_id=g_type.cvterm_id AND otr.type_id=otr_type.cvterm_id AND
  op.type_id=op_type.cvterm_id AND op.feature_id=fl.feature_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Length (nt)</td>
 <td>
@@ -4588,11 +3279,6 @@ gene</td>
  g.type_id=g_type.cvterm_id AND otr.type_id=otr_type.cvterm_id AND
  op.type_id=op_type.cvterm_id AND op.feature_id=fl.feature_id;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">COMMENTS</td>
-</tr>
 <tr class="odd">
 <td> </td>
 <td>
@@ -4602,22 +3288,6 @@ gene</td>
  WHERE tr.uniquename=&#39;FBtr0000021&#39; AND fp_type.name=&#39;comment&#39; AND
  tr.feature_id=fp.feature_id AND fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">EXTERNAL CROSSREFERENCES</td>
-</tr>
-<tr class="odd">
-<td>DNA sequence</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Name</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">SYNONYMS</td>
-</tr>
 <tr class="even">
 <td> </td>
 <td>
@@ -4628,11 +3298,6 @@ gene</td>
  fs.pub_id = p.pub_id AND s.type_id = cvt.cvterm_id AND
  fs.is_current = &#39;f&#39; AND f.uniquename = &#39;FBtr0087703&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">REFERENCES</td>
-</tr>
 <tr class="even">
 <td>Primary</td>
 <td>
@@ -4642,15 +3307,11 @@ gene</td>
  WHERE f.uniquename = &#39;FBtr0087703&#39; AND f.feature_id=fp.feature_id AND
  fp.pub_id=p.pub_id;</code></pre>
 
-</td>
-</tr>
-</tbody>
 </table>
 
 ## FlyBase Polypeptide Report
 
 **Example report:**
-<a href="http://flybase.org/reports/FBpp0086822.html"
 
 <table class="wikitable">
 <colgroup>
@@ -4660,9 +3321,8 @@ gene</td>
 <thead>
 <tr class="header">
 <th colspan="2">GENERAL INFORMATION</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td>Symbol</td>
 <td>
@@ -4675,8 +3335,6 @@ gene</td>
  s.type_id = cvt2.cvterm_id AND cvt2.name = &#39;symbol&#39; AND
  f.is_obsolete = &#39;f&#39; AND f.uniquename = &#39;FBpp0086822&#39; GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Species</td>
 <td>
@@ -4687,8 +3345,6 @@ gene</td>
  f.is_obsolete = &#39;f&#39; AND f.uniquename = &#39;FBpp0086822&#39; AND
  f.organism_id = o.organism_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Annotation symbol</td>
 <td>
@@ -4699,8 +3355,6 @@ gene</td>
  fd.is_current = &#39;t&#39; AND d.db_id = db.db_id AND
  db.name = &#39;FlyBase Annotation IDs&#39; AND f.uniquename = &#39;FBpp0086822&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>FlyBase ID</td>
 <td>
@@ -4711,8 +3365,6 @@ gene</td>
  f.name = &#39;cnn-PA&#39; AND f.is_analysis=FALSE AND
  f.is_obsolete=FALSE;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Associated gene</td>
 <td>
@@ -4727,8 +3379,6 @@ gene</td>
  fr1.object_id=tr.feature_id AND tr.feature_id=fr2.subject_id AND
  fr2.object_id=g.feature_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Created/ Updated</td>
 <td>
@@ -4739,8 +3389,6 @@ gene</td>
  f.uniquename = &#39;FBpp0086822&#39; AND f.is_analysis=FALSE AND
  f.is_obsolete=FALSE;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Length (aa)</td>
 <td>
@@ -4751,8 +3399,6 @@ gene</td>
  f.uniquename = &#39;FBpp0086822&#39; AND f.is_analysis=FALSE AND
  f.is_obsolete=FALSE;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Theoretical pI</td>
 <td>
@@ -4762,8 +3408,6 @@ gene</td>
  WHERE f.feature_id = fp.feature_id AND fp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;derived_isoelectric_point&#39; AND f.uniquename = &#39;FBpp0086822&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Predicted MW (kD)</td>
 <td>
@@ -4773,15 +3417,6 @@ gene</td>
  WHERE f.feature_id = fp.feature_id AND fp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;derived_molecular_weight&#39; AND f.uniquename = &#39;FBpp0086822&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td>Map (GBrowse)</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">SEQUENCE</td>
-</tr>
 <tr class="even">
 <td> </td>
 <td>
@@ -4792,14 +3427,6 @@ gene</td>
  f.uniquename = &#39;FBpp0086822&#39; AND f.is_analysis=FALSE AND
  f.is_obsolete=FALSE;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">OTHER PRODUCTS OF THIS GENE</td>
-</tr>
-<tr class="even">
-<td colspan="2">Transcripts Corresponding to THIS polypeptide</td>
-</tr>
 <tr class="odd">
 <td>Name</td>
 <td>
@@ -4813,8 +3440,6 @@ gene</td>
  fr.object_id=tr.feature_id AND tr.feature_id=fs.feature_id AND
  fs.synonym_id=s.synonym_id AND s.type_id=s_type.cvterm_id GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>FlyBase ID</td>
 <td>
@@ -4825,8 +3450,6 @@ gene</td>
  pp.feature_id=fr.subject_id AND fr.type_id=fr_type.cvterm_id AND
  fr.object_id=tr.feature_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Length (nt)</td>
 <td>
@@ -4837,11 +3460,6 @@ gene</td>
  pp.feature_id=fr.subject_id AND fr.type_id=fr_type.cvterm_id AND
  fr.object_id=tr.feature_id;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">Transcripts Corresponding to OTHER polypeptides</td>
-</tr>
 <tr class="odd">
 <td>Name</td>
 <td>
@@ -4863,8 +3481,6 @@ gene</td>
  otr.feature_id=fs.feature_id AND otr.feature_id=fl.feature_id AND
  fs.synonym_id=s.synonym_id AND s.type_id=s_type.cvterm_id GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>FlyBase ID</td>
 <td>
@@ -4883,8 +3499,6 @@ gene</td>
  g.feature_id=fr3.object_id AND fr3.type_id=fr3_type.cvterm_id AND
  fr3.subject_id=otr.feature_id AND otr.feature_id=fl.feature_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Length (nt)</td>
 <td>
@@ -4903,11 +3517,6 @@ gene</td>
  g.feature_id=fr3.object_id AND fr3.type_id=fr3_type.cvterm_id AND
  fr3.subject_id=otr.feature_id AND otr.feature_id=fl.feature_id;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">Other Polypeptides</td>
-</tr>
 <tr class="odd">
 <td>Name</td>
 <td>
@@ -4933,8 +3542,6 @@ gene</td>
  opp.feature_id=fs.feature_id AND fs.synonym_id=s.synonym_id AND
  s.type_id=s_type.cvterm_id GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>FlyBase ID</td>
 <td>
@@ -4956,8 +3563,6 @@ gene</td>
  fr4.subject_id=opp.feature_id AND otr.feature_id=otrfl.feature_id AND
  opp.feature_id=oppfl.feature_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Length (nt)</td>
 <td>
@@ -4979,11 +3584,6 @@ gene</td>
  fr4.subject_id=opp.feature_id AND otr.feature_id=otrfl.feature_id AND
  opp.feature_id=oppfl.feature_id;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">EXTERNAL CROSSREFERENCES</td>
-</tr>
 <tr class="odd">
 <td>Protein accessions</td>
 <td>
@@ -4994,11 +3594,6 @@ gene</td>
  db.name IN (&#39;GB_protein&#39;,&#39;REFSEQ&#39;) AND f.feature_id=fdbx.feature_id AND
  fdbx.dbxref_id=dbx.dbxref_id AND dbx.db_id=db.db_id;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">SYNONYMS</td>
-</tr>
 <tr class="odd">
 <td> </td>
 <td>
@@ -5009,11 +3604,6 @@ gene</td>
  fs.pub_id = p.pub_id AND s.type_id = cvt.cvterm_id AND
  fs.is_current = &#39;f&#39; AND f.uniquename = &#39;FBpp0086822&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">REFERENCES</td>
-</tr>
 <tr class="odd">
 <td>Primary</td>
 <td>
@@ -5023,15 +3613,11 @@ gene</td>
  WHERE f.uniquename = &#39;FBpp0086822&#39; AND f.feature_id=fp.feature_id AND
  fp.pub_id=p.pub_id;</code></pre>
 
-</td>
-</tr>
-</tbody>
 </table>
 
 ## FlyBase Insertion Report
 
 **Example report:**
-<a href="http://flybase.org/reports/FBti0000001.html"
 
 <table class="wikitable">
 <colgroup>
@@ -5041,9 +3627,8 @@ gene</td>
 <thead>
 <tr class="header">
 <th colspan="2">GENERAL INFORMATION [unattributed]</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td>Symbol</td>
 <td>
@@ -5055,8 +3640,6 @@ gene</td>
  s.type_id = cvt.cvterm_id AND cvt.name = &#39;symbol&#39; AND
  f.is_obsolete = &#39;f&#39; AND f.uniquename = &#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Species</td>
 <td>
@@ -5066,16 +3649,6 @@ gene</td>
  WHERE f.is_obsolete = &#39;f&#39; AND f.uniquename =&#39;FBti0000001&#39; AND
  f.organism_id = o.organism_id;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td>Name</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>FlyBase ID</td>
-<td></td>
-</tr>
 <tr class="odd">
 <td>Feature type</td>
 <td>
@@ -5084,8 +3657,6 @@ gene</td>
  FROM feature f, cvterm
  WHERE f.type_id=cvterm.cvterm_id AND f.uniquename = &#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Created\ Updated</td>
 <td>
@@ -5094,11 +3665,6 @@ gene</td>
  FROM feature f
  WHERE uniquename = &#39;FBti0000001&#39; AND is_obsolete=&#39;f&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">DESCRIPTION [unattributed]</td>
-</tr>
 <tr class="even">
 <td>Inserted element</td>
 <td>
@@ -5109,8 +3675,6 @@ gene</td>
  fr.type_id=27 AND f.uniquename=&#39;FBti0000001&#39; AND
  f.is_obsolete=&#39;f&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Affected gene(s)</td>
 <td>
@@ -5122,8 +3686,6 @@ gene</td>
  fg.type_id=219 AND fg.uniquename LIKE &#39;FBgn%&#39; AND
  fg.organism_id=f.organism_id AND f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Causes allele(s)</td>
 <td>
@@ -5135,8 +3697,6 @@ gene</td>
  fg.type_id=219 AND fg.uniquename LIKE &#39;FBal%&#39; AND
  fg.organism_id=f.organism_id AND f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>LINE ID</td>
 <td>
@@ -5147,12 +3707,6 @@ gene</td>
  f.is_obsolete=&#39;f&#39; AND f.uniquename=&#39;FBti0000001&#39; AND
  fp.feature_id=f.feature_id;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td>Localized function</td>
-<td></td>
-</tr>
 <tr class="odd">
 <td>Expression data</td>
 <td>
@@ -5163,8 +3717,6 @@ gene</td>
  f.is_obsolete=&#39;f&#39; AND fp.type_id=cvt.cvterm_id AND
  cvt.name=&#39;derived_expression_data&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Viability/fertility</td>
 <td>
@@ -5175,15 +3727,6 @@ gene</td>
  f.is_obsolete=&#39;f&#39; AND fp.type_id=cvt.cvterm_id AND
  cvt.name=&#39;curated_phenotype&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td>Stock availability</td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">GENOMIC LOCATION [unattributed]</td>
-</tr>
 <tr class="odd">
 <td>Chromosomal location [part 1: arm]</td>
 <td>
@@ -5194,8 +3737,6 @@ gene</td>
  f.is_obsolete=&#39;f&#39; AND fp.type_id=cvt.cvterm_id AND
  cvt.name=&#39;derived_chromosome_location&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Chromosomal location [part 2: cytol]</td>
 <td>
@@ -5206,8 +3747,6 @@ gene</td>
  f.is_obsolete=&#39;f&#39; AND fp.type_id=cvt.cvterm_id AND
  cvt.name=&#39;derived_genomic_cyto_location&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Sequence location</td>
 <td>
@@ -5217,15 +3756,6 @@ gene</td>
  WHERE fl.feature_id=f.feature_id AND f.is_obsolete=&#39;f&#39; AND
  f.uniquename=&#39;FBti0000001&#39; AND fl.srcfeature_id=src.feature_id;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td>Map (GBrowse)</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">DETAILED MAPPING DATA</td>
-</tr>
 <tr class="even">
 <td>Chromosome (arm)</td>
 <td>
@@ -5237,8 +3767,6 @@ gene</td>
  frp.pub_id=pub.pub_id AND frp.featureprop_id=fp.featureprop_id AND
  cvt.name=&#39;curated_chromosomal_location&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Sequence location</td>
 <td>
@@ -5250,8 +3778,6 @@ gene</td>
  flp.featureloc_id=fl.featureloc_id AND f.is_obsolete=&#39;f&#39; AND
  f.uniquename=&#39;FBti0000001&#39; AND fl.srcfeature_id=src.feature_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Orientation</td>
 <td>
@@ -5264,8 +3790,6 @@ gene</td>
  f.is_obsolete=&#39;f&#39; AND fp.type_id=cvt.cvterm_id AND
  cvt.name=&#39;chromosomal_orientation&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Cytological location (computed by FlyBase)</td>
 <td>
@@ -5276,8 +3800,6 @@ gene</td>
  f.is_obsolete=&#39;f&#39; AND fp.type_id=cvt.cvterm_id AND
  cvt.name=&#39;derived_compute_cyto_location&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Cytological location (reported)</td>
 <td>
@@ -5289,8 +3811,6 @@ gene</td>
  frp.pub_id=pub.pub_id AND frp.featureprop_id=fp.featureprop_id AND
  cvt.name=&#39;curated_cytological_location&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Comments concerning location</td>
 <td>
@@ -5302,15 +3822,6 @@ gene</td>
  frp.pub_id=pub.pub_id AND frp.featureprop_id=fp.featureprop_id AND
  cvt.name=&#39;gen_loc_comment&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td>Chromosome in situ</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">SEQUENCE DATA</td>
-</tr>
 <tr class="even">
 <td>Flanking sequence</td>
 <td>
@@ -5322,11 +3833,6 @@ gene</td>
  fo.type_id= cvt2.cvterm_id AND cvt2.name=&#39;transposable_element_flanking_region&#39; AND
  f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">INSERTED ELEMENT</td>
-</tr>
 <tr class="even">
 <td>Construct</td>
 <td>
@@ -5338,12 +3844,6 @@ gene</td>
  fo.type_id= cvt2.cvterm_id AND cvt2.name!=&#39;natural_transposon&#39; AND
  f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td>Location-dependent role</td>
-<td></td>
-</tr>
 <tr class="even">
 <td>Size</td>
 <td>
@@ -5357,8 +3857,6 @@ gene</td>
  (cvt2.name=&#39;compiled_kb_length&#39; OR cvt2.name=&#39;kb_length&#39;) AND
  f1.is_obsolete=&#39;f&#39; AND f1.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Associated alleles</td>
 <td>
@@ -5372,27 +3870,6 @@ gene</td>
  c2.name=&#39;derived_tp_assoc_alleles&#39; AND f.is_obsolete=&#39;f&#39; AND
  f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td>Molecular map</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Transposon class</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Element type</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">AFFECTED GENES</td>
-</tr>
-<tr class="even">
-<td>Insertion within gene</td>
-<td></td>
-</tr>
 <tr class="odd">
 <td>Insertion may affect gene</td>
 <td>
@@ -5405,8 +3882,6 @@ gene</td>
  frp.pub_id=pub.pub_id AND fo.uniquename LIKE &#39;FBgn%&#39; AND
  f.is_obsolete=&#39;f&#39; AND f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Orientation (relative to gene)</td>
 <td>
@@ -5421,11 +3896,6 @@ gene</td>
  frp.type_id= cvt2.cvterm_id AND cvt2.name=&#39;relative_orientation&#39; AND
  f.is_obsolete=&#39;f&#39; AND f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">ALLELES AND PHENOTYPES</td>
-</tr>
 <tr class="even">
 <td>Causes alleles</td>
 <td>
@@ -5437,76 +3907,6 @@ gene</td>
  fo.uniquename LIKE &#39;FBal%&#39; AND f.is_obsolete=&#39;f&#39; AND
  f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td>Lethality (table)</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Sterility (table)</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Phenotype manifest in</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Detailed description</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">EXPRESSION DATA</td>
-</tr>
-<tr class="even">
-<td>[Transcript]</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">Reporter expression</td>
-</tr>
-<tr class="even">
-<td>Stage</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Tissue/Position</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Reference</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">Additional Information</td>
-</tr>
-<tr class="even">
-<td>Statement</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Reference</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Assay mode</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Marker for</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Reflects expression of</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>EXTERNAL IMAGES</td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">DATA ON GENETIC LINE</td>
-</tr>
 <tr class="odd">
 <td>Line ID</td>
 <td>
@@ -5518,8 +3918,6 @@ gene</td>
  f.is_obsolete=&#39;f&#39; AND f.uniquename=&#39;FBti0000001&#39; AND
  fp.feature_id=f.feature_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Origin as multiple insertion line</td>
 <td>
@@ -5531,15 +3929,6 @@ gene</td>
  f.is_obsolete=&#39;f&#39; AND f.uniquename=&#39;FBti0000001&#39; AND
  fp.feature_id=f.feature_id;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">PROGENITOR(S) WITHIN GENOME</td>
-</tr>
-<tr class="even">
-<td> </td>
-<td></td>
-</tr>
 <tr class="odd">
 <td>Transposed descendant of</td>
 <td>
@@ -5551,8 +3940,6 @@ gene</td>
  fo.type_id= cvt2.cvterm_id AND cvt2.name=&#39;transgenic_transposon_insertion_site&#39; AND
  f.is_obsolete=&#39;f&#39; AND f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Recombinant descendant of (donor)</td>
 <td>
@@ -5564,8 +3951,6 @@ gene</td>
  fo.type_id= cvt2.cvterm_id AND cvt2.name=&#39;transgenic_transposon_insertion_site&#39; AND
  f.is_obsolete=&#39;f&#39; AND f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Replacement descendant of (target)</td>
 <td>
@@ -5577,8 +3962,6 @@ gene</td>
  fo.type_id= cvt2.cvterm_id AND cvt2.name=&#39;transgenic_transposon_insertion_site&#39; AND
  f.is_obsolete=&#39;f&#39; AND f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Modified descendant of</td>
 <td>
@@ -5590,11 +3973,6 @@ gene</td>
  fo.type_id= cvt2.cvterm_id AND cvt2.name=&#39;transgenic_transposon_insertion_site&#39; AND
  f.is_obsolete=&#39;f&#39; AND f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">RELATED ABERRATION OR BALANCER</td>
-</tr>
 <tr class="even">
 <td>Aberration</td>
 <td>
@@ -5606,8 +3984,6 @@ gene</td>
  fo.type_id= cvt2.cvterm_id AND cvt2.name=&#39;chromosome_structure_variation&#39; AND
  f.is_obsolete=&#39;f&#39; AND f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Balancer</td>
 <td>
@@ -5619,11 +3995,6 @@ gene</td>
  fo.type_id= cvt2.cvterm_id AND cvt2.name=&#39;single balancer&#39; AND
  f.is_obsolete=&#39;f&#39; AND f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">STOCKS</td>
-</tr>
 <tr class="odd">
 <td>Bloomington</td>
 <td>
@@ -5634,8 +4005,6 @@ gene</td>
  cvt.name=&#39;derived_stock_Bloomington&#39; AND f.is_obsolete=&#39;f&#39; AND
  f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Kyoto</td>
 <td>
@@ -5646,8 +4015,6 @@ gene</td>
  cvt.name=&#39;derived_stock_Kyoto&#39; AND f.is_obsolete=&#39;f&#39; AND
  f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Szeged</td>
 <td>
@@ -5658,8 +4025,6 @@ gene</td>
  cvt.name=&#39;derived_stock_Szeged&#39; AND f.is_obsolete=&#39;f&#39; AND
  f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Tucson</td>
 <td>
@@ -5670,8 +4035,6 @@ gene</td>
  cvt.name=&#39;derived_stock_Tucson&#39; AND f.is_obsolete=&#39;f&#39; AND
  f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Carpenter</td>
 <td>
@@ -5682,8 +4045,6 @@ gene</td>
  cvt.name=&#39;derived_stock_Carpenter&#39; AND f.is_obsolete=&#39;f&#39; AND
  f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Garcia-Bellido</td>
 <td>
@@ -5694,8 +4055,6 @@ gene</td>
  cvt.name=&#39;derived_stock_Garcia-Bellido&#39; AND f.is_obsolete=&#39;f&#39; AND
  f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Harvard</td>
 <td>
@@ -5706,8 +4065,6 @@ gene</td>
  cvt.name=&#39;derived_stock_Harvard&#39; AND f.is_obsolete=&#39;f&#39; AND
  f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Nusslein-Volhard</td>
 <td>
@@ -5718,8 +4075,6 @@ gene</td>
  cvt.name=&#39;derived_stock_Nusslein-Volhard&#39; AND f.is_obsolete=&#39;f&#39; AND
  f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Saxton</td>
 <td>
@@ -5730,8 +4085,6 @@ gene</td>
  cvt.name=&#39;derived_stock_Saxton&#39; AND f.is_obsolete=&#39;f&#39; AND
  f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Notes on availability</td>
 <td>
@@ -5743,22 +4096,6 @@ gene</td>
  frp.featureprop_id=fp.featureprop_id AND f.is_obsolete=&#39;f&#39; AND
  f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">LINK OUTS</td>
-</tr>
-<tr class="even">
-<td>DrosDel</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>FlyView</td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">COMMENTS</td>
-</tr>
 <tr class="odd">
 <td> </td>
 <td>
@@ -5770,14 +4107,6 @@ gene</td>
  frp.featureprop_id=fp.featureprop_id AND f.is_obsolete=&#39;f&#39; AND
  f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">SYNONYMS AND SECONDARY IDs</td>
-</tr>
-<tr class="odd">
-<td colspan="2">REPORTED AS</td>
-</tr>
 <tr class="even">
 <td>Symbol Synonym</td>
 <td>
@@ -5788,11 +4117,6 @@ gene</td>
  fs.is_internal=&#39;f&#39; AND fs.pub_id=pub.pub_id AND
  f.is_obsolete=&#39;f&#39; AND f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">SECONDARY FLYBASE IDs</td>
-</tr>
 <tr class="even">
 <td> </td>
 <td>
@@ -5804,11 +4128,6 @@ gene</td>
  db.name=&#39;FlyBase&#39; AND f.uniquename=&#39;FBti0000001&#39; AND
  f.is_obsolete=&#39;f&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">REFERENCES</td>
-</tr>
 <tr class="even">
 <td>Research paper</td>
 <td>
@@ -5818,44 +4137,16 @@ gene</td>
  WHERE f.feature_id = fp.feature_id AND fp.pub_id = p.pub_id AND
  p.type_id = cvt.cvterm_id AND f.uniquename = &#39;FBti0000001&#39; ORDER BY cvt.name;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td>High-throughput resource research paper</td>
-<td></td>
-</tr>
 <tr class="even">
 <td>Supplementary<br />
 material</td>
 <td></td>
-</tr>
-<tr class="odd">
-<td>FlyBase analysis</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Computer file</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Review</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Abstract</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Other</td>
-<td></td>
-</tr>
-</tbody>
+
 </table>
 
 ## FlyBase Clone Report
 
 **Example report:**
-<a href="http://flybase.org/reports/FBcl0000001.html"
 
 <table class="wikitable">
 <colgroup>
@@ -5865,9 +4156,8 @@ material</td>
 <thead>
 <tr class="header">
 <th colspan="2">General information</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td>Symbol</td>
 <td>
@@ -5876,8 +4166,6 @@ material</td>
  FROM feature
  WHERE uniquename = &#39;FBcl0000001&#39; AND is_obsolete=FALSE;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Species</td>
 <td>
@@ -5887,8 +4175,6 @@ material</td>
  WHERE f.is_obsolete = &#39;f&#39; AND f.uniquename = &#39;FBcl0000001&#39; AND
  f.organism_id = o.organism_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Name</td>
 <td>
@@ -5897,8 +4183,6 @@ material</td>
  FROM feature
  WHERE uniquename = &#39;FBcl0000001&#39; AND is_obsolete=FALSE;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>FlyBase ID</td>
 <td>
@@ -5907,8 +4191,6 @@ material</td>
  FROM feature
  WHERE uniquename = &#39;FBcl0000001&#39; AND is_obsolete=FALSE;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Feature type</td>
 <td>
@@ -5918,8 +4200,6 @@ material</td>
  WHERE f.uniquename = &#39;FBcl0000001&#39; AND f.is_obsolete=FALSE AND
  f.type_id=cvt.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Created/Updated</td>
 <td>
@@ -5928,8 +4208,6 @@ material</td>
  FROM feature
  WHERE uniquename = &#39;FBcl0000001&#39; AND is_obsolete=FALSE;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>(Computed) gene</td>
 <td>
@@ -5945,8 +4223,6 @@ material</td>
  tr.feature_id=fr3.subject_id AND fr3.object_id=g.feature_id AND
  g.type_id=g_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Collection Status</td>
 <td>
@@ -5956,8 +4232,6 @@ material</td>
  WHERE f.feature_id = fp.feature_id AND fp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;status&#39; AND f.uniquename = &#39;FBcl0000003&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Known Problems</td>
 <td>
@@ -5967,8 +4241,6 @@ material</td>
  WHERE f.feature_id = fp.feature_id AND fp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;problem&#39; AND f.uniquename = &#39;FBcl0000248&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Library</td>
 <td>
@@ -5978,8 +4250,6 @@ material</td>
  WHERE f.uniquename=&#39;FBcl0000001&#39; AND f.feature_id=lf.feature_id AND
  lf.library_id=l.library_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Strain</td>
 <td>
@@ -5990,8 +4260,6 @@ material</td>
  f.feature_id=lf.feature_id AND lf.library_id=l.library_id AND
  l.library_id=lp.library_id AND lp.type_id=lp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Stage</td>
 <td>
@@ -6000,8 +4268,6 @@ material</td>
  cvt.name=&#39;stage&#39; AND f.feature_id=lf.feature_id AND lf.library_id=l.library_id AND
  l.library_id=lbp.library_id AND lbp.type_id=cvt.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Tissue Source</td>
 <td>
@@ -6010,8 +4276,6 @@ material</td>
  WHERE f.uniquename=&#39;FBcl0000001&#39; AND cv.name IN (&#39;FlyBase anatomy CV&#39;,&#39;cellular_component&#39;) AND
  f.feature_id=lf.feature_id AND lf.library_id=l.library_id AND l.library_id=lcvt.library_id AND lcvt.cvterm_id=cvt.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Vector</td>
 <td>
@@ -6026,14 +4290,6 @@ material</td>
  vector.feature_id = fs.feature_id AND fs.synonym_id = s.synonym_id AND
  s.type_id = fs_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">INSERT SEQUENCE DATA</td>
-</tr>
-<tr class="even">
-<td colspan="2">Full length sequence</td>
-</tr>
 <tr class="odd">
 <td>Total bases</td>
 <td>
@@ -6044,12 +4300,6 @@ material</td>
  cl.feature_id=fr.object_id AND fr.subject_id=fls.feature_id AND
  fls.type_id=fls_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td>Submission date</td>
-<td></td>
-</tr>
 <tr class="odd">
 <td>Genbank</td>
 <td>
@@ -6063,8 +4313,6 @@ material</td>
  fls.type_id=fls_type.cvterm_id AND fls.feature_id=fdbx.feature_id AND
  fdbx.dbxref_id=dbx.dbxref_id AND dbx.db_id=db.db_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>sequence data</td>
 <td>
@@ -6075,11 +4323,6 @@ material</td>
  cl.feature_id=fr.object_id AND fr.subject_id=fls.feature_id AND
  fls.type_id=fls_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">5prime sequence</td>
-</tr>
 <tr class="even">
 <td>Total bases</td>
 <td>
@@ -6091,20 +4334,6 @@ material</td>
  fiveps.name LIKE &#39;%contig1&#39;) AND cl.feature_id=fr.object_id AND
  fr.subject_id=fiveps.feature_id AND fiveps.type_id=fiveps_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td>High quality bases</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Submission date</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>dbEST</td>
-<td></td>
-</tr>
 <tr class="even">
 <td>Genbank</td>
 <td>
@@ -6120,8 +4349,6 @@ material</td>
  fiveps.feature_id=fdbx.feature_id AND fdbx.dbxref_id=dbx.dbxref_id AND
  dbx.db_id=db.db_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>5prime<br />
 sequence data</td>
@@ -6134,11 +4361,6 @@ sequence data</td>
  fiveps.name LIKE &#39;%contig1&#39;) AND cl.feature_id=fr.object_id AND
  fr.subject_id=fiveps.feature_id AND fiveps.type_id=fiveps_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">3prime sequence</td>
-</tr>
 <tr class="odd">
 <td>Total bases</td>
 <td>
@@ -6150,20 +4372,6 @@ sequence data</td>
  threeps.name LIKE &#39;%contig2&#39;) AND cl.feature_id=fr.object_id AND
  fr.subject_id=threeps.feature_id AND threeps.type_id=threeps_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td>High quality bases</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Submission date</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>dbEST</td>
-<td></td>
-</tr>
 <tr class="odd">
 <td>Genbank</td>
 <td>
@@ -6179,8 +4387,6 @@ sequence data</td>
  threeps.feature_id=fdbx.feature_id AND fdbx.dbxref_id=dbx.dbxref_id AND
  dbx.db_id=db.db_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>3prime<br />
 sequence data</td>
@@ -6193,11 +4399,6 @@ sequence data</td>
  threeps.name LIKE &#39;%contig2&#39;) AND cl.feature_id=fr.object_id AND
  fr.subject_id=threeps.feature_id AND threeps.type_id=threeps_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">Partial sequence</td>
-</tr>
 <tr class="even">
 <td>Total bases</td>
 <td>
@@ -6209,20 +4410,6 @@ sequence data</td>
  cl.feature_id=fr.object_id AND fr.subject_id=partial.feature_id AND
  partial.type_id=partial_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td>High quality bases</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Submission date</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>dbEST</td>
-<td></td>
-</tr>
 <tr class="even">
 <td>Genbank</td>
 <td>
@@ -6237,8 +4424,6 @@ sequence data</td>
  partial.type_id=partial_type.cvterm_id AND partial.feature_id=fdbx.feature_id AND
  fdbx.dbxref_id=dbx.dbxref_id AND dbx.db_id=db.db_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Partial<br />
 sequence data</td>
@@ -6251,85 +4436,16 @@ sequence data</td>
  cl.feature_id=fr.object_id AND fr.subject_id=partial.feature_id AND
  partial.type_id=partial_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">SEQUENCING PRIMERS</td>
-</tr>
-<tr class="odd">
-<td>Forward</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Reverse</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">VECTOR INFORMATION</td>
-</tr>
 <tr class="even">
 <td>Vector map<br />
 &amp; Polylinker</td>
 <td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">COMMENTS</td>
-</tr>
-<tr class="even">
-<td> </td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">VECTOR SEQUENCE</td>
-</tr>
-<tr class="even">
-<td> </td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">VECTOR SYNONYMS AND SECONDARY IDs</td>
-</tr>
-<tr class="even">
-<td colspan="2">REPORTED AS</td>
-</tr>
-<tr class="odd">
-<td>Symbol Synonym</td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">SECONDARY FLYBASE IDs</td>
-</tr>
-<tr class="odd">
-<td> </td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">VECTOR REFERENCES</td>
-</tr>
-<tr class="odd">
-<td>Research paper</td>
-<td></td>
-</tr>
+
 <tr class="even">
 <td>Supplementary<br />
 material</td>
 <td></td>
-</tr>
-<tr class="odd">
-<td>Review</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Abstract</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Other</td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">LIBRARY INFORMATION</td>
-</tr>
+
 <tr class="odd">
 <td>Comments</td>
 <td>
@@ -6340,14 +4456,6 @@ material</td>
  f.feature_id=lf.feature_id AND lf.library_id=l.library_id AND
  l.library_id=lp.library_id AND lp.type_id=lp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">LIBRARY SYNONYMS AND SECONDARY IDs</td>
-</tr>
-<tr class="odd">
-<td colspan="2">REPORTED AS</td>
-</tr>
 <tr class="even">
 <td>Symbol Synonym</td>
 <td>
@@ -6358,18 +4466,6 @@ material</td>
  lf.library_id=l.library_id AND l.library_id=ls.library_id AND
  ls.synonym_id=s.synonym_id;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">SECONDARY FLYBASE IDs</td>
-</tr>
-<tr class="even">
-<td> </td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">LIBRARY REFERENCES</td>
-</tr>
 <tr class="even">
 <td>Research paper</td>
 <td>
@@ -6380,28 +4476,11 @@ material</td>
  lf.library_id=l.library_id AND l.library_id=lp.library_id AND
  lp.pub_id=p.pub_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Supplementary<br />
 material</td>
 <td>same as above use pub type to distinguish</td>
-</tr>
-<tr class="even">
-<td>Review</td>
-<td>same as above use pub type to distinguish</td>
-</tr>
-<tr class="odd">
-<td>Abstract</td>
-<td>same as above use pub type to distinguish</td>
-</tr>
-<tr class="even">
-<td>Other</td>
-<td>same as above use pub type to distinguish</td>
-</tr>
-<tr class="odd">
-<td colspan="2">COMMENTS</td>
-</tr>
+
 <tr class="even">
 <td> </td>
 <td>
@@ -6411,14 +4490,6 @@ material</td>
  WHERE f.feature_id = fp.feature_id AND fp.type_id = cvt.cvterm_id AND
  cvt.name = &#39;comment&#39; AND f.uniquename = &#39;FBcl0000001&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">SYNONYMS AND SECONDARY IDs</td>
-</tr>
-<tr class="even">
-<td colspan="2">REPORTED AS</td>
-</tr>
 <tr class="odd">
 <td>Symbol Synonym</td>
 <td>
@@ -6430,8 +4501,6 @@ material</td>
  fs.is_current = &#39;f&#39; AND f.uniquename = &#39;FBcl0000001&#39; AND
  cvt.name=&#39;symbol&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Name Synonym</td>
 <td>
@@ -6443,11 +4512,6 @@ material</td>
  fs.is_current = &#39;f&#39; AND f.uniquename = &#39;FBcl0000001&#39; AND
  cvt.name=&#39;fullname&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">SECONDARY FLYBASE IDs</td>
-</tr>
 <tr class="even">
 <td> </td>
 <td>
@@ -6459,11 +4523,6 @@ material</td>
  db.name=&#39;FlyBase&#39; AND f.uniquename=&#39;FBcl0006217&#39; AND
  f.is_obsolete=&#39;f&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">REFERENCES</td>
-</tr>
 <tr class="even">
 <td>Research paper</td>
 <td>
@@ -6473,32 +4532,16 @@ material</td>
  WHERE f.uniquename = &#39;FBcl0006217&#39; AND f.feature_id=fp.feature_id AND
  fp.pub_id=p.pub_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Supplementary<br />
 material</td>
 <td>same as above use pub type to distinguish</td>
-</tr>
-<tr class="even">
-<td>Review</td>
-<td>same as above use pub type to distinguish</td>
-</tr>
-<tr class="odd">
-<td>Abstract</td>
-<td>same as above use pub type to distinguish</td>
-</tr>
-<tr class="even">
-<td>Other</td>
-<td>same as above use pub type to distinguish</td>
-</tr>
-</tbody>
+
 </table>
 
 ## FlyBase Stock Report
 
 **Example report:**
-<a href="http://flybase.org/reports/FBst0000001.html"
 
 <table class="wikitable">
 <colgroup>
@@ -6508,9 +4551,8 @@ material</td>
 <thead>
 <tr class="header">
 <th colspan="2">GENERAL INFORMATION</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <th>Collection</th>
 <td>
@@ -6520,8 +4562,6 @@ material</td>
  WHERE s.uniquename=&#39;FBst0000001&#39; AND s.stock_id=scs.stock_id AND
  scs.stockcollection_id=sc.stockcollection_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <th>Collection Type</th>
 <td>
@@ -6531,8 +4571,6 @@ material</td>
  WHERE s.uniquename=&#39;FBst0000001&#39; AND s.stock_id=scs.stock_id AND
  scs.stockcollection_id=sc.stockcollection_id AND sc.type_id=sc_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <th>Stock Number</th>
 <td>
@@ -6541,8 +4579,6 @@ material</td>
  FROM stock s
  WHERE s.uniquename=&#39;FBst0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <th>Species</th>
 <td>
@@ -6551,8 +4587,6 @@ material</td>
  FROM stock s, organism o
  WHERE s.uniquename=&#39;FBst0000001&#39; AND s.organism_id=o.organism_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <th>FlyBase ID</th>
 <td>
@@ -6561,12 +4595,10 @@ material</td>
  FROM stock s
  WHERE s.uniquename=&#39;FBst0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <th>Created\ Updated</th>
 <td></td>
-</tr>
+
 <tr class="odd">
 <th>Stock List Description</th>
 <td>
@@ -6575,8 +4607,6 @@ material</td>
  FROM stock s
  WHERE s.uniquename=&#39;FBst0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <th>FlyBase Genotype</th>
 <td>
@@ -6586,8 +4616,6 @@ material</td>
  WHERE s.uniquename=&#39;FBst0000001&#39; AND s.stock_id=sg.stock_id AND
  sg.genotype_id=genotype.genotype_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <th>State of Stock</th>
 <td>
@@ -6596,8 +4624,6 @@ material</td>
  FROM stock s, cvterm s_type
  WHERE s.uniquename=&#39;FBst0000001&#39; AND s.type_id=s_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <th>Classification</th>
 <td>
@@ -6607,16 +4633,14 @@ material</td>
  WHERE s.uniquename=&#39;FBst0000001&#39; AND s.stock_id=scvt.stock_id AND
  scvt.cvterm_id=cvt.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <th>Images</th>
 <td></td>
-</tr>
+
 <tr class="even">
 <th>Expression</th>
 <td></td>
-</tr>
+
 <tr class="odd">
 <th>To Request Stock</th>
 <td>
@@ -6629,15 +4653,11 @@ material</td>
  s.stock_id=scs.stock_id AND scs.stockcollection_id=sc.stockcollection_id AND
  sc.stockcollection_id=scp.stockcollection_id AND scp.type_id=scp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-</tbody>
 </table>
 
 ## FlyBase Aberration Report
 
 **Example report:**
-<a href="http://flybase.org/reports/FBab0000001.html"
 
 <table class="wikitable">
 <colgroup>
@@ -6647,9 +4667,8 @@ material</td>
 <thead>
 <tr class="header">
 <th colspan="2">GENERAL INFORMATION [unattributed]</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td>Symbol</td>
 <td>
@@ -6662,8 +4681,6 @@ material</td>
  s.type_id = cvt2.cvterm_id AND cvt2.NAME = &#39;symbol&#39; AND
  f.is_obsolete = &#39;f&#39; AND f.uniquename = &#39;FBab0000001&#39; GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Species</td>
 <td>
@@ -6672,12 +4689,6 @@ material</td>
  FROM feature f, organism o
  WHERE f.uniquename=&#39;FBab0000001&#39; AND f.organism_id=o.organism_id;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td>Name</td>
-<td></td>
-</tr>
 <tr class="even">
 <td>FlyBase ID</td>
 <td>
@@ -6686,8 +4697,6 @@ material</td>
  FROM feature f
  WHERE f.uniquename=&#39;FBab0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Feature type</td>
 <td>
@@ -6701,8 +4710,6 @@ material</td>
  c2.name = &#39;wt_class&#39; AND fc.pub_id = p.pub_id AND
  p.uniquename LIKE &#39;FBrf%&#39; AND f.uniquename=&#39;FBab0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Created/ Updated</td>
 <td>
@@ -6711,11 +4718,6 @@ material</td>
  FROM feature f
  WHERE f.uniquename=&#39;FBab0000001&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">[additional unattributed data]</td>
-</tr>
 <tr class="even">
 <td>Formalized<br />
 genetic data</td>
@@ -6726,8 +4728,6 @@ genetic data</td>
  WHERE f.uniquename=&#39;FBab0000001&#39; AND fp_type.name = &#39;computed_map&#39; AND
  f.feature_id = fp.feature_id AND fp.type_id = fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Sequence coordinates</td>
 <td>
@@ -6742,8 +4742,6 @@ genetic data</td>
  fl.srcfeature_id = s.feature_id AND fl.featureloc_id = flp.featureloc_id AND
  flp.pub_id = p.pub_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Deleted segment</td>
 <td>
@@ -6753,12 +4751,6 @@ genetic data</td>
  WHERE f.uniquename=&#39;FBab0000001&#39; AND fp_type.name = &#39;deleted_segment&#39; AND
  f.feature_id = fp.feature_id AND fp.type_id = fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td>Duplicated segment</td>
-<td></td>
-</tr>
 <tr class="even">
 <td>Computed<br />
 Breakpoints include</td>
@@ -6775,15 +4767,6 @@ SELECT fp.VALUE
  fp_type.name = &#39;non_Dmel_location&#39; AND f.feature_id = fp.feature_id AND
  fp.type_id = fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td>Breakpoints Inherited</td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">NATURE OF THE ABERRATION</td>
-</tr>
 <tr class="odd">
 <td>Cytological Order</td>
 <td>
@@ -6794,8 +4777,6 @@ SELECT fp.VALUE
  f.feature_id = fp.feature_id AND fp.type_id = fp_type.cvterm_id AND
  fp.featureprop_id = fpp.featureprop_id AND fpp.pub_id = p.pub_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Progenitor</td>
 <td>
@@ -6810,8 +4791,6 @@ SELECT fp.VALUE
  prog.feature_id = fs.feature_id AND fs.synonym_id = s.synonym_id AND
  s.type_id = fs_type.cvterm_id GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Mutagen</td>
 <td>
@@ -6825,8 +4804,6 @@ SELECT fp.VALUE
  fc.pub_id = p.pub_id AND p.uniquename LIKE &#39;FBrf%&#39; AND
  f.uniquename=&#39;FBab0030010&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Class of aberration<br />
 (relative to progenitor)</td>
@@ -6841,8 +4818,6 @@ SELECT fp.VALUE
  c2.name = &#39;aberr_class&#39; AND fc.pub_id = p.pub_id AND
  p.uniquename LIKE &#39;FBrf%&#39; AND f.uniquename=&#39;FBab0030010&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Breakpoints</td>
 <td>
@@ -6860,321 +4835,41 @@ SELECT fp.VALUE, miniref AS citation
  fp.type_id = fp_type.cvterm_id AND fp.featureprop_id = fpp.featureprop_id AND
  fpp.pub_id = p.pub_id AND p.uniquename like &#39;FBrf%&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td>Causes alleles</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Carries alleles</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Transposon Insertions</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Genetic mapping information</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Comments</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">COMMENTS ON CYTOLOGY</td>
-</tr>
-<tr class="even">
-<td> </td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">MOLECULARLY MAPPED BREAKPOINTS</td>
-</tr>
-<tr class="even">
-<td>Symbol</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Location</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Additional Notes</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>References</td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">SEQUENCE CROSSREFERENCES</td>
-</tr>
-<tr class="odd">
-<td>DNA sequence</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Protein sequence</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Name</td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">GENE DELETION &amp; DUPLICATION DATA</td>
-</tr>
-<tr class="odd">
-<td colspan="2">GENES DELETED/DISRUPTED</td>
-</tr>
-<tr class="even">
-<td colspan="2">COMPLEMENTATION DATA</td>
-</tr>
-<tr class="odd">
-<td>Completely deleted/ disrupted</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Partially deleted/ disrupted</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">MOLECULAR DATA</td>
-</tr>
-<tr class="even">
-<td>Completely deleted</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Partially deleted</td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">GENES NOT DELETED/DISRUPTED</td>
-</tr>
-<tr class="odd">
-<td colspan="2">COMPLEMENTATION DATA</td>
-</tr>
-<tr class="even">
-<td> </td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">MOLECULAR DATA</td>
-</tr>
-<tr class="even">
-<td> </td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">GENES DUPLICATED</td>
-</tr>
-<tr class="even">
-<td colspan="2">COMPLEMENTATION DATA</td>
-</tr>
-<tr class="odd">
-<td>Completely duplicated</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Partially duplicated</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">MOLECULAR DATA</td>
-</tr>
-<tr class="even">
-<td>Completely duplicated</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Partially duplicated</td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">GENES NOT DUPLICATED</td>
-</tr>
-<tr class="odd">
-<td colspan="2">COMPLEMENTATION DATA</td>
-</tr>
-<tr class="even">
-<td> </td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">MOLECULAR DATA</td>
-</tr>
-<tr class="even">
-<td> </td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">RELATED COMMENTS</td>
-</tr>
-<tr class="even">
-<td> </td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">PHENOTYPIC DATA</td>
-</tr>
 <tr class="even">
 <td>In combination with<br />
 other aberrations</td>
 <td></td>
-</tr>
+
 <tr class="odd">
 <td>NOT in combination with<br />
 other aberrations</td>
 <td></td>
-</tr>
-<tr class="even">
-<td colspan="2">POSITION EFFECT VARIEGATION DATA</td>
-</tr>
+
 <tr class="odd">
 <td>Genes<br />
 subject to PEV</td>
 <td></td>
-</tr>
+
 <tr class="even">
 <td>Genes showing<br />
 dominant PEV</td>
 <td></td>
-</tr>
+
 <tr class="odd">
 <td>Genes NOT<br />
 subject to PEV</td>
 <td></td>
-</tr>
-<tr class="even">
-<td colspan="2">STOCKS</td>
-</tr>
-<tr class="odd">
-<td>Bloomington</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Kyoto</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Szeged</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Tucson</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Carpenter</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Garcia-Bellido</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Harvard</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Nusslein-Volhard</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Saxton</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Notes on availability</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">NOTES ON ORIGIN</td>
-</tr>
-<tr class="even">
-<td>Discoverer</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td> </td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">BALANCER/ GENOTYPE VARIANTS OF THE ABERRATION</td>
-</tr>
-<tr class="odd">
-<td> </td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">SEPARABLE COMPONENTS</td>
-</tr>
-<tr class="odd">
-<td> </td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">OTHER COMMENTS</td>
-</tr>
-<tr class="odd">
-<td> </td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">SYNONYMS AND SECONDARY IDs</td>
-</tr>
-<tr class="odd">
-<td colspan="2">REPORTED AS</td>
-</tr>
-<tr class="even">
-<td>Symbol Synonym</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Name Synonym</td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">SECONDARY FLYBASE IDs</td>
-</tr>
-<tr class="odd">
-<td> </td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">REFERENCES</td>
-</tr>
-<tr class="odd">
-<td>Research paper</td>
-<td></td>
-</tr>
+
 <tr class="even">
 <td>Supplementary<br />
 material</td>
 <td></td>
-</tr>
-<tr class="odd">
-<td>Review</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Abstract</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Other</td>
-<td></td>
-</tr>
-</tbody>
+
 </table>
 
 ## FlyBase Balancer Report
 
 **Example report:**
-<a href="http://flybase.org/reports/FBba0000005.html"
 
 <table class="wikitable">
 <colgroup>
@@ -7184,9 +4879,8 @@ material</td>
 <thead>
 <tr class="header">
 <th colspan="2">GENERAL INFORMATION [unattributed]</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td>Symbol</td>
 <td>
@@ -7199,8 +4893,6 @@ material</td>
  s.type_id = cvt2.cvterm_id AND cvt2.NAME = &#39;symbol&#39; AND
  f.is_obsolete = &#39;f&#39; AND f.uniquename = &#39;FBba0000005&#39; GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Species</td>
 <td>
@@ -7209,8 +4901,6 @@ material</td>
  FROM feature f, organism o
  WHERE f.uniquename=&#39;FBba0000005&#39; AND f.organism_id=o.organism_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>FlyBase ID</td>
 <td>
@@ -7219,8 +4909,6 @@ material</td>
  FROM feature f
  WHERE f.uniquename=&#39;FBba0000005&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Created/ Updated</td>
 <td>
@@ -7229,8 +4917,6 @@ material</td>
  FROM feature f
  WHERE f.uniquename=&#39;FBba0000005&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Short genotype</td>
 <td>
@@ -7243,8 +4929,6 @@ material</td>
  s.type_id = cvt2.cvterm_id AND cvt2.NAME = &#39;nickname&#39; AND
  f.is_obsolete = &#39;f&#39; AND f.uniquename = &#39;FBba0000005&#39; GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Parent aberration</td>
 <td>
@@ -7259,8 +4943,6 @@ material</td>
  pab.feature_id = fs.feature_id AND fs.synonym_id = s.synonym_id AND
  s.type_id = fs_type.cvterm_id GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Parent Cytology</td>
 <td>
@@ -7273,8 +4955,6 @@ material</td>
  fr.type_id=fr_type.cvterm_id AND fr.object_id=pab.feature_id AND
  pab.feature_id = fp.feature_id AND fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Progenitor</td>
 <td>
@@ -7289,8 +4969,6 @@ material</td>
  prog.feature_id = fs.feature_id AND fs.synonym_id = s.synonym_id AND
  s.type_id = fs_type.cvterm_id GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>(Described as Balancer)</td>
 <td>
@@ -7302,8 +4980,6 @@ material</td>
  fp.type_id=fp_type.cvterm_id AND fp.featureprop_id=fpp.featureprop_id AND
  fpp.pub_id=p.pub_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Alleles</td>
 <td>
@@ -7318,8 +4994,6 @@ material</td>
  al.feature_id = fs.feature_id AND fs.synonym_id = s.synonym_id AND
  s.type_id = fs_type.cvterm_id GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Transposon Insertions</td>
 <td>
@@ -7334,8 +5008,6 @@ material</td>
  ti.feature_id = fs.feature_id AND fs.synonym_id = s.synonym_id AND
  s.type_id = fs_type.cvterm_id GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Discoverer</td>
 <td>
@@ -7345,11 +5017,6 @@ material</td>
  WHERE ba.uniquename =&#39;FBba0000006&#39; AND fp_type.NAME=&#39;discoverer&#39; AND
  ba.feature_id=fp.feature_id AND fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">STOCKS</td>
-</tr>
 <tr class="even">
 <td>Bloomington</td>
 <td>
@@ -7359,8 +5026,6 @@ material</td>
  WHERE ba.uniquename =&#39;FBba0000001&#39; AND fp_type.NAME=&#39;derived_stock_Bloomington&#39; AND
  ba.feature_id=fp.feature_id AND fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Kyoto</td>
 <td>
@@ -7370,8 +5035,6 @@ material</td>
  WHERE ba.uniquename =&#39;FBba0000002&#39; AND fp_type.NAME=&#39;derived_stock_Bloomington&#39; AND
  ba.feature_id=fp.feature_id AND fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Szeged</td>
 <td>
@@ -7381,8 +5044,6 @@ material</td>
  WHERE ba.uniquename =&#39;FBba0000003&#39; AND fp_type.NAME=&#39;derived_stock_Szeged&#39; AND
  ba.feature_id=fp.feature_id AND fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Tucson</td>
 <td>
@@ -7392,8 +5053,6 @@ material</td>
  WHERE ba.uniquename =&#39;FBba0000001&#39; AND fp_type.NAME=&#39;derived_stock_Tucson&#39; AND
  ba.feature_id=fp.feature_id AND fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Carpenter</td>
 <td>
@@ -7403,8 +5062,6 @@ material</td>
  WHERE ba.uniquename =&#39;FBba0000001&#39; AND fp_type.NAME=&#39;derived_stock_Carpenter&#39; AND
  ba.feature_id=fp.feature_id AND fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Garcia-Bellido</td>
 <td>
@@ -7414,8 +5071,6 @@ material</td>
  WHERE ba.uniquename =&#39;FBba0000001&#39; AND fp_type.NAME=&#39;derived_stock_Garcia-Bellido&#39; AND
  ba.feature_id=fp.feature_id AND fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Harvard</td>
 <td>
@@ -7425,8 +5080,6 @@ material</td>
  WHERE ba.uniquename =&#39;FBba0000001&#39; AND fp_type.NAME=&#39;derived_stock_Harvard&#39; AND
  ba.feature_id=fp.feature_id AND fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Nusslein-Volhard</td>
 <td>
@@ -7436,8 +5089,6 @@ material</td>
  WHERE ba.uniquename =&#39;FBba0000001&#39; AND fp_type.NAME=&#39;derived_stock_Nusslein-Volhard&#39; AND
  ba.feature_id=fp.feature_id AND fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Saxton</td>
 <td>
@@ -7447,8 +5098,6 @@ material</td>
  WHERE ba.uniquename =&#39;FBba0000001&#39; AND fp_type.NAME=&#39;derived_stock_Saxton&#39; AND
  ba.feature_id=fp.feature_id AND fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Notes on availability</td>
 <td>
@@ -7458,11 +5107,6 @@ material</td>
  WHERE ba.uniquename =&#39;FBba0000001&#39; AND fp_type.NAME=&#39;availability&#39; AND
  ba.feature_id=fp.feature_id AND fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">GENETIC DATA</td>
-</tr>
 <tr class="odd">
 <td>Genes subject to position-effect variegation</td>
 <td>
@@ -7477,8 +5121,6 @@ material</td>
  g.feature_id = fs.feature_id AND fs.synonym_id = s.synonym_id AND
  s.type_id = fs_type.cvterm_id GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Genes showing dominant position-effect variegation</td>
 <td>
@@ -7493,8 +5135,6 @@ material</td>
  g.feature_id = fs.feature_id AND fs.synonym_id = s.synonym_id AND
  s.type_id = fs_type.cvterm_id GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Genes NOT subject to position-effect variegation</td>
 <td>
@@ -7509,11 +5149,6 @@ material</td>
  g.feature_id = fs.feature_id AND fs.synonym_id = s.synonym_id AND
  s.type_id = fs_type.cvterm_id GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">OTHER INFORMATION</td>
-</tr>
 <tr class="odd">
 <td> </td>
 <td>
@@ -7523,14 +5158,6 @@ material</td>
  WHERE ba.uniquename =&#39;FBba0000002&#39; AND fp_type.NAME=&#39;misc&#39; AND
  ba.feature_id=fp.feature_id AND fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">SYNONYMS AND SECONDARY IDs</td>
-</tr>
-<tr class="odd">
-<td colspan="2">REPORTED AS</td>
-</tr>
 <tr class="even">
 <td>Symbol Synonym</td>
 <td>
@@ -7542,8 +5169,6 @@ material</td>
  fs.is_current = &#39;f&#39; AND f.uniquename = &#39;FBba0000116&#39; AND
  cvt.name=&#39;symbol&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Name Synonym</td>
 <td>
@@ -7555,11 +5180,6 @@ material</td>
  fs.is_current = &#39;f&#39; AND f.uniquename = &#39;FBba0000116&#39; AND
  cvt.name=&#39;fullname&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">SECONDARY FLYBASE IDs</td>
-</tr>
 <tr class="odd">
 <td> </td>
 <td>
@@ -7570,11 +5190,6 @@ material</td>
  fd.is_current = &#39;f&#39; AND d.db_id = db.db_id AND
  db.NAME = &#39;FlyBase&#39; AND f.uniquename = &#39;FBba0000005&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">REFERENCES</td>
-</tr>
 <tr class="odd">
 <td>Research paper</td>
 <td>
@@ -7584,32 +5199,16 @@ material</td>
  WHERE f.uniquename = &#39;FBba0000005&#39; AND f.feature_id=fp.feature_id AND
  fp.pub_id=p.pub_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Supplementary<br />
 material</td>
 <td>Same as above use pub type to distinguish</td>
-</tr>
-<tr class="odd">
-<td>Review</td>
-<td>Same as above use pub type to distinguish</td>
-</tr>
-<tr class="even">
-<td>Abstract</td>
-<td>Same as above use pub type to distinguish</td>
-</tr>
-<tr class="odd">
-<td>Other</td>
-<td>Same as above use pub type to distinguish</td>
-</tr>
-</tbody>
+
 </table>
 
 ## FlyBase Reference Report
 
 **Example report:**
-<a href="http://flybase.org/reports/FBrf0126983.html"
 
 <table class="wikitable">
 <colgroup>
@@ -7619,9 +5218,8 @@ material</td>
 <thead>
 <tr class="header">
 <th colspan="2">REFERENCE</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td>Citation</td>
 <td>
@@ -7639,8 +5237,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  FROM pub p
  WHERE p.uniquename=&#39;FBrf0126983&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>FlyBase ID</td>
 <td>
@@ -7649,12 +5245,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  FROM pub
  WHERE uniquename=&#39;FBrf0126983&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td>Type of publication</td>
-<td></td>
-</tr>
 <tr class="even">
 <td>Offprint</td>
 <td>
@@ -7664,11 +5254,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  WHERE p.uniquename=&#39;FBrf0126983&#39; AND cvt.name=&#39;cam_offprint&#39; AND
  p.pub_id=pp.pub_id AND pp.type_id=cvt.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">EXTERNAL CROSSREFERENCES</td>
-</tr>
 <tr class="even">
 <td>PubMed ID</td>
 <td>
@@ -7679,8 +5264,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  pdbx.is_current=TRUE AND p.pub_id=pdbx.pub_id AND
  pdbx.dbxref_id = dbx.dbxref_id AND dbx.db_id=db.db_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>PubMed Abstract</td>
 <td>
@@ -7690,8 +5273,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  WHERE p.uniquename=&#39;FBrf0126983&#39; AND cvt.name=&#39;pubmed_abstract&#39; AND
  p.pub_id=pp.pub_id AND pp.type_id=cvt.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>(Conference Abstract)</td>
 <td>
@@ -7701,8 +5282,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  WHERE p.uniquename=&#39;FBrf0188865&#39; AND cvt.name=&#39;conf_abs_text&#39; AND
  p.pub_id=pp.pub_id AND pp.type_id=cvt.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Biosis</td>
 <td>
@@ -7713,8 +5292,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  pdbx.is_current=TRUE AND p.pub_id=pdbx.pub_id AND
  pdbx.dbxref_id = dbx.dbxref_id AND dbx.db_id=db.db_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Zoological record</td>
 <td>
@@ -7725,11 +5302,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  pdbx.is_current=TRUE AND p.pub_id=pdbx.pub_id AND
  pdbx.dbxref_id = dbx.dbxref_id AND dbx.db_id=db.db_id;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">ASSOCIATED INFORMATION</td>
-</tr>
 <tr class="even">
 <td>Comments</td>
 <td>
@@ -7739,8 +5311,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  WHERE p.uniquename=&#39;FBrf0148886&#39; AND cvt.name=&#39;associated_text&#39; AND
  p.pub_id=pp.pub_id AND pp.type_id=cvt.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Text of personal<br />
 communication</td>
@@ -7751,8 +5321,6 @@ communication</td>
  WHERE p.uniquename=&#39;FBrf0188739&#39; AND cvt.name=&#39;perscommtext&#39; AND
  p.pub_id=pp.pub_id AND pp.type_id=cvt.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Associated files</td>
 <td>
@@ -7762,11 +5330,6 @@ communication</td>
  WHERE p.uniquename=&#39;FBrf0191798&#39; AND cvt.name=&#39;deposited_files&#39; AND
  p.pub_id=pp.pub_id AND pp.type_id=cvt.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">RELATED PUBLICATIONS</td>
-</tr>
 <tr class="even">
 <td>Research paper</td>
 <td>
@@ -7782,45 +5345,16 @@ SELECT related_pub.uniquename, related_pub.miniref, pub_type.name
  p.pub_id=pr.subject_id AND pr.object_id=related_pub.pub_id AND
  pr.type_id=rel_type.cvterm_id AND related_pub.type_id=pub_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Supplementary<br />
 material</td>
 <td>same as above, use pub type to distinguish</td>
-</tr>
-<tr class="even">
-<td>Review</td>
-<td>same as above, use pub type to distinguish</td>
-</tr>
-<tr class="odd">
-<td>Erratum</td>
-<td>same as above, use pub type to distinguish</td>
-</tr>
-<tr class="even">
-<td>Retraction</td>
-<td>same as above, use pub type to distinguish</td>
-</tr>
+
 <tr class="odd">
 <td>Personal<br />
 communication</td>
 <td>same as above, use pub type to distinguish</td>
-</tr>
-<tr class="even">
-<td>Abstract</td>
-<td>same as above, use pub type to distinguish</td>
-</tr>
-<tr class="odd">
-<td>FlyBase analysis</td>
-<td>same as above, use pub type to distinguish</td>
-</tr>
-<tr class="even">
-<td>Other</td>
-<td>same as above, use pub type to distinguish</td>
-</tr>
-<tr class="odd">
-<td colspan="2">ALSO PUBLISHED AS</td>
-</tr>
+
 <tr class="even">
 <td>Research paper</td>
 <td>
@@ -7836,45 +5370,16 @@ SELECT related_pub.uniquename, related_pub.miniref, pub_type.name
  p.pub_id=pr.subject_id AND pr.object_id=related_pub.pub_id AND
  pr.type_id=rel_type.cvterm_id AND related_pub.type_id=pub_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Supplementary<br />
 material</td>
 <td>same as above, use pub type to distinguish</td>
-</tr>
-<tr class="even">
-<td>Review</td>
-<td>same as above, use pub type to distinguish</td>
-</tr>
-<tr class="odd">
-<td>Erratum</td>
-<td>same as above, use pub type to distinguish</td>
-</tr>
-<tr class="even">
-<td>Retraction</td>
-<td>same as above, use pub type to distinguish</td>
-</tr>
+
 <tr class="odd">
 <td>Personal<br />
 communication</td>
 <td>same as above, use pub type to distinguish</td>
-</tr>
-<tr class="even">
-<td>Abstract</td>
-<td>same as above, use pub type to distinguish</td>
-</tr>
-<tr class="odd">
-<td>FlyBase analysis</td>
-<td>same as above, use pub type to distinguish</td>
-</tr>
-<tr class="even">
-<td>Other</td>
-<td>same as above, use pub type to distinguish</td>
-</tr>
-<tr class="odd">
-<td colspan="2">OTHER REFERENCE INFORMATION</td>
-</tr>
+
 <tr class="even">
 <td>Secondary IDs</td>
 <td>
@@ -7885,8 +5390,6 @@ communication</td>
  pdbx.is_current=FALSE AND p.pub_id=pdbx.pub_id AND
  pdbx.dbxref_id = dbx.dbxref_id AND dbx.db_id=db.db_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Language of publication</td>
 <td>
@@ -7896,8 +5399,6 @@ communication</td>
  WHERE p.uniquename=&#39;FBrf0000002&#39; AND cvt.name=&#39;languages&#39; AND
  p.pub_id=pp.pub_id AND pp.type_id=cvt.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Additional Language(s)<br />
 of abstract</td>
@@ -7908,8 +5409,6 @@ of abstract</td>
  WHERE p.uniquename=&#39;FBrf0064412&#39; AND cvt.name=&#39;abstract_languages&#39; AND
  p.pub_id=pp.pub_id AND pp.type_id=cvt.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>ISBN</td>
 <td>
@@ -7920,8 +5419,6 @@ of abstract</td>
  pdbx.is_current=TRUE AND p.pub_id=pdbx.pub_id AND
  pdbx.dbxref_id = dbx.dbxref_id AND dbx.db_id=db.db_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Place of Publication</td>
 <td>
@@ -7930,11 +5427,6 @@ of abstract</td>
  FROM pub
  WHERE uniquename =&#39;FBrf0075564&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">PUBLISHED IN</td>
-</tr>
 <tr class="even">
 <td>Abbreviation</td>
 <td>
@@ -7945,8 +5437,6 @@ of abstract</td>
  p.pub_id=pr.subject_id AND pr.object_id=pub_in.pub_id AND
  pr.type_id=rel_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Title</td>
 <td>
@@ -7957,8 +5447,6 @@ of abstract</td>
  p.pub_id=pr.subject_id AND pr.object_id=pub_in.pub_id AND
  pr.type_id=rel_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Authors</td>
 <td>
@@ -7972,8 +5460,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  p.pub_id=pr.subject_id AND pr.object_id=pub_in.pub_id AND
  pr.type_id=rel_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Volume Range</td>
 <td>
@@ -7984,8 +5470,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  p.pub_id=pr.subject_id AND pr.object_id=pub_in.pub_id AND
  pr.type_id=rel_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Year Range</td>
 <td>
@@ -7996,8 +5480,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  p.pub_id=pr.subject_id AND pr.object_id=pub_in.pub_id AND
  pr.type_id=rel_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Page Range</td>
 <td>
@@ -8008,8 +5490,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  p.pub_id=pr.subject_id AND pr.object_id=pub_in.pub_id AND
  pr.type_id=rel_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Publisher</td>
 <td>
@@ -8020,8 +5500,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  p.pub_id=pr.subject_id AND pr.object_id=pub_in.pub_id AND
  pr.type_id=rel_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Place of publication</td>
 <td>
@@ -8032,8 +5510,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  p.pub_id=pr.subject_id AND pr.object_id=pub_in.pub_id AND
  pr.type_id=rel_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Language of publication</td>
 <td>
@@ -8046,8 +5522,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  pr.object_id=pub_in.pub_id AND pr.type_id=rel_type.cvterm_id AND
  pp.type_id=pp_type.cvterm_id AND pub_in.pub_id=pp.pub_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>ISBN or ISSN</td>
 <td>
@@ -8061,8 +5535,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  pr.type_id=rel_type.cvterm_id AND pub_in.pub_id=pdbx.pub_id AND
  pdbx.dbxref_id=dbx.dbxref_id AND dbx.db_id=db.db_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>CODEN</td>
 <td>
@@ -8076,8 +5548,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  pr.type_id=rel_type.cvterm_id AND pub_in.pub_id=pdbx.pub_id AND
  pdbx.dbxref_id=dbx.dbxref_id AND dbx.db_id=db.db_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Associated files</td>
 <td>
@@ -8090,14 +5560,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  pr.object_id=pub_in.pub_id AND pr.type_id=rel_type.cvterm_id AND
  pp.type_id=pp_type.cvterm_id AND pub_in.pub_id=pp.pub_id;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">DATA FROM REFERENCE</td>
-</tr>
-<tr class="odd">
-<td colspan="2">Genes</td>
-</tr>
 <tr class="even">
 <td> </td>
 <td>
@@ -8111,11 +5573,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  f.feature_id=fs.feature_id AND fs.synonym_id=s.synonym_id AND
  s.type_id=cvt.cvterm_id GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">Transcripts</td>
-</tr>
 <tr class="even">
 <td> </td>
 <td>
@@ -8129,11 +5586,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  f.feature_id=fs.feature_id AND fs.synonym_id=s.synonym_id AND
  s.type_id=cvt.cvterm_id GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">Polypeptides</td>
-</tr>
 <tr class="even">
 <td> </td>
 <td>
@@ -8147,11 +5599,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  f.feature_id=fs.feature_id AND fs.synonym_id=s.synonym_id AND
  s.type_id=cvt.cvterm_id GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">Alleles</td>
-</tr>
 <tr class="even">
 <td> </td>
 <td>
@@ -8165,11 +5612,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  f.feature_id=fs.feature_id AND fs.synonym_id=s.synonym_id AND
  s.type_id=cvt.cvterm_id GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">Constructs</td>
-</tr>
 <tr class="even">
 <td> </td>
 <td>
@@ -8183,11 +5625,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  f.feature_id=fs.feature_id AND fs.synonym_id=s.synonym_id AND
  s.type_id=cvt.cvterm_id GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">Insertions</td>
-</tr>
 <tr class="even">
 <td> </td>
 <td>
@@ -8201,11 +5638,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  f.feature_id=fs.feature_id AND fs.synonym_id=s.synonym_id AND
  s.type_id=cvt.cvterm_id GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">Aberations</td>
-</tr>
 <tr class="even">
 <td> </td>
 <td>
@@ -8219,11 +5651,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  f.feature_id=fs.feature_id AND fs.synonym_id=s.synonym_id AND
  s.type_id=cvt.cvterm_id GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">Balancers</td>
-</tr>
 <tr class="even">
 <td> </td>
 <td>
@@ -8237,18 +5664,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  f.feature_id=fs.feature_id AND fs.synonym_id=s.synonym_id AND
  s.type_id=cvt.cvterm_id GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">Images</td>
-</tr>
-<tr class="even">
-<td> </td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">Clones</td>
-</tr>
 <tr class="even">
 <td> </td>
 <td>
@@ -8262,11 +5677,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  f.feature_id=fs.feature_id AND fs.synonym_id=s.synonym_id AND
  s.type_id=cvt.cvterm_id GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">Natural Transposons</td>
-</tr>
 <tr class="even">
 <td> </td>
 <td>
@@ -8280,15 +5690,11 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  f.feature_id=fs.feature_id AND fs.synonym_id=s.synonym_id AND
  s.type_id=cvt.cvterm_id GROUP BY s.synonym_sgml;</code></pre>
 
-</td>
-</tr>
-</tbody>
 </table>
 
 ## FlyBase Transgenic Construct Report
 
 **Example report:**
-<a href="http://flybase.org/reports/FBtp0000001.html"
 
 <table class="wikitable">
 <colgroup>
@@ -8298,9 +5704,8 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
 <thead>
 <tr class="header">
 <th colspan="2">GENERAL INFORMATION [unattributed]</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td>Symbol</td>
 <td>
@@ -8312,8 +5717,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  s.type_id = cvt.cvterm_id AND cvt.name = &#39;symbol&#39; AND
  f.is_obsolete = &#39;f&#39; AND f.uniquename = &#39;FBtp0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>FlyBase ID</td>
 <td>
@@ -8322,8 +5725,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  FROM feature f
  WHERE f.uniquename = &#39;FBtp0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Feature type</td>
 <td>
@@ -8332,8 +5733,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  FROM feature f, cvterm cvt
  WHERE f.uniquename = &#39;FBtp0000001&#39; AND f.type_id=cvt.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Created / Updated</td>
 <td>
@@ -8342,11 +5741,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  FROM feature f
  WHERE f.uniquename = &#39;FBtp0000001&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">[additional unattributed data]</td>
-</tr>
 <tr class="even">
 <td>Size</td>
 <td>
@@ -8357,8 +5751,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  fp_type.name=&#39;compiled_kb_length&#39;) AND f.feature_id=fp.feature_id AND
  fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Expression data</td>
 <td>
@@ -8368,12 +5760,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  WHERE f.uniquename=&#39;FBtp0036669&#39; AND fp_type.name=&#39;derived_expression_data&#39; AND
  f.feature_id=fp.feature_id AND fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td>Localized function</td>
-<td></td>
-</tr>
 <tr class="odd">
 <td>Associated insertions</td>
 <td>
@@ -8388,18 +5774,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  ins.feature_id=fs.feature_id AND fs.synonym_id=s.synonym_id AND
  s.type_id=fs_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td>Molecular map</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">DESCRIPTION &amp; USES</td>
-</tr>
-<tr class="even">
-<td colspan="2">Description</td>
-</tr>
 <tr class="odd">
 <td>Species</td>
 <td>
@@ -8408,8 +5782,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  FROM feature f, organism o
  WHERE f.uniquename=&#39;FBtp0000001&#39; AND f.organism_id=o.organism_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>CV term</td>
 <td>
@@ -8420,8 +5792,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  f.feature_id=fcvt.feature_id AND fcvt.cvterm_id=cvt.cvterm_id AND
  cvt.cv_id=cv.cv_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Qualifiers and info</td>
 <td>
@@ -8432,8 +5802,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  fcvt.feature_cvterm_id=fcvtp.feature_cvterm_id AND f.feature_id=fcvt.feature_id AND
  fcvt.cvterm_id=cvt.cvterm_id AND cvt.cv_id=cv.cv_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Reference</td>
 <td>
@@ -8444,11 +5812,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  fcvt.pub_id=p.pub_id AND f.feature_id=fcvt.feature_id AND
  fcvt.cvterm_id=cvt.cvterm_id AND cvt.cv_id=cv.cv_id;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">Uses</td>
-</tr>
 <tr class="even">
 <td>CV term</td>
 <td>
@@ -8459,8 +5822,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  f.feature_id=fcvt.feature_id AND fcvt.cvterm_id=cvt.cvterm_id AND
  cvt.cv_id=cv.cv_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Qualifier &amp; info</td>
 <td>
@@ -8471,8 +5832,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  fcvt.feature_cvterm_id=fcvtp.feature_cvterm_id AND f.feature_id=fcvt.feature_id AND
  fcvt.cvterm_id=cvt.cvterm_id AND cvt.cv_id=cv.cv_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Reference</td>
 <td>
@@ -8483,44 +5842,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  fcvt.pub_id=p.pub_id AND f.feature_id=fcvt.feature_id AND
  fcvt.cvterm_id=cvt.cvterm_id AND cvt.cv_id=cv.cv_id;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">Cloning Sites</td>
-</tr>
-<tr class="even">
-<td>Location</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Restriction sites</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Reference</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">SEQUENCE DATA</td>
-</tr>
-<tr class="even">
-<td>Sequence (FB)</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Sequence</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Alternative sequence</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">ASSOCIATED SEQUENCE DATA</td>
-</tr>
-<tr class="even">
-<td colspan="2">DDBJ /EMBL /GenBank</td>
-</tr>
 <tr class="odd">
 <td>DNA sequence</td>
 <td>
@@ -8530,8 +5851,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  WHERE f.uniquename=&#39;FBtp0000078&#39; AND f.feature_id=fl.feature_id AND
  fl.srcfeature_id=arm.feature_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Comments</td>
 <td>
@@ -8541,11 +5860,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  WHERE f.uniquename=&#39;FBtp0036625&#39; AND fp_type.name=&#39;comment&#39; AND
  f.feature_id=fp.feature_id AND fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">SEGMENTS &amp; SIZE</td>
-</tr>
 <tr class="even">
 <td>Total Size</td>
 <td>
@@ -8556,8 +5870,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  fp_type.name=&#39;compiled_kb_length&#39;) AND f.feature_id=fp.feature_id AND
  fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Left end</td>
 <td>
@@ -8567,8 +5879,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  WHERE f.uniquename=&#39;FBtp0000078&#39; AND fp_type.name=&#39;original_left_end&#39; AND
  f.feature_id=fp.feature_id AND fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Right end</td>
 <td>
@@ -8578,11 +5888,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  WHERE f.uniquename=&#39;FBtp0000078&#39; AND fp_type.name=&#39;original_right_end&#39; AND
  f.feature_id=fp.feature_id AND fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">Segments</td>
-</tr>
 <tr class="even">
 <td>Number</td>
 <td>
@@ -8593,8 +5898,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  f.feature_id=fr.object_id AND fr.subject_id=seg.feature_id AND
  fr.type_id=fr_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Orientation</td>
 <td>
@@ -8607,8 +5910,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  fr.subject_id=seg.feature_id AND fr.type_id=fr_type.cvterm_id AND
  fr.feature_relationship_id=frp.feature_relationship_id AND frp.type_id=frp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Symbol</td>
 <td>
@@ -8622,8 +5923,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  fr.type_id=fr_type.cvterm_id AND seg.feature_id=fs.feature_id AND
  fs.synonym_id=s.synonym_id AND s.type_id=s_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Reference</td>
 <td>
@@ -8636,11 +5935,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  fr.type_id=fr_type.cvterm_id AND fr.feature_relationship_id=frp.feature_relationship_id AND
  frp.pub_id=p.pub_id;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">FEATURES</td>
-</tr>
 <tr class="odd">
 <td>CV term</td>
 <td>
@@ -8650,8 +5944,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  WHERE f.uniquename=&#39;FBtp0022777&#39; AND fp_type.name=&#39;derived_transgene_features&#39; AND
  f.feature_id=fp.feature_id AND fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Qualifiers &amp; info</td>
 <td>
@@ -8661,8 +5953,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  WHERE f.uniquename=&#39;FBtp0022777&#39; AND fp_type.name=&#39;derived_transgene_features&#39; AND
  f.feature_id=fp.feature_id AND fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Reference</td>
 <td>
@@ -8673,11 +5963,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  f.feature_id=fp.feature_id AND fp.type_id=fp_type.cvterm_id AND
  fp.featureprop_id=fpp.featureprop_id AND fpp.pub_id=p.pub_id;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">COMPONENT ALLELES</td>
-</tr>
 <tr class="odd">
 <td>Allele</td>
 <td>
@@ -8692,8 +5977,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  al.feature_id = fs.feature_id AND fs.synonym_id = s.synonym_id AND
  s.type_id = fs_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Reference(s)</td>
 <td>
@@ -8706,8 +5989,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  fr.subject_id=al.feature_id AND fr.feature_relationship_id=frp.feature_relationship_id AND
  frp.pub_id=p.pub_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Molecular data</td>
 <td>
@@ -8720,8 +6001,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  fr.type_id=fr_type.cvterm_id AND fr.subject_id=al.feature_id AND
  al.feature_id = fp.feature_id AND fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Phenotypic class</td>
 <td>
@@ -8734,8 +6013,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  fr.type_id=fr_type.cvterm_id AND fr.subject_id=al.feature_id AND
  al.feature_id = fp.feature_id AND fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Phenotype manifest in</td>
 <td>
@@ -8748,8 +6025,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  fr.type_id=fr_type.cvterm_id AND fr.subject_id=al.feature_id AND
  al.feature_id = fp.feature_id AND fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Other information</td>
 <td>
@@ -8762,18 +6037,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  fr.type_id=fr_type.cvterm_id AND fr.subject_id=al.feature_id AND
  al.feature_id = fp.feature_id AND fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">EXPRESSION DATA</td>
-</tr>
-<tr class="even">
-<td>[Transcript]</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="2">Reporter expression</td>
-</tr>
 <tr class="even">
 <td>Stage</td>
 <td>
@@ -8787,8 +6050,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  fr.subject_id=al.feature_id AND al.feature_id = fp.feature_id AND
  fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Tissue/Position</td>
 <td>
@@ -8802,8 +6063,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  fr.subject_id=al.feature_id AND al.feature_id = fp.feature_id AND
  fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Reference</td>
 <td>
@@ -8818,11 +6077,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  fp.type_id=fp_type.cvterm_id AND fp.featureprop_id=fpp.featureprop_id AND
  fpp.pub_id=p.pub_id;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">Additional Information</td>
-</tr>
 <tr class="even">
 <td>Statement</td>
 <td>
@@ -8836,8 +6090,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  fr.subject_id=al.feature_id AND al.feature_id = fp.feature_id AND
  fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Reference</td>
 <td>
@@ -8852,8 +6104,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  fp.type_id=fp_type.cvterm_id AND fp.featureprop_id=fpp.featureprop_id AND
  fpp.pub_id=p.pub_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Assay mode</td>
 <td>
@@ -8867,8 +6117,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  fr.subject_id=al.feature_id AND al.feature_id = fp.feature_id AND
  fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Marker for</td>
 <td>
@@ -8882,8 +6130,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  fr.subject_id=al.feature_id AND al.feature_id = fp.feature_id AND
  fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Reflects expression of</td>
 <td>
@@ -8903,11 +6149,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  gn.feature_id=fs.feature_id AND fs.synonym_id=s.synonym_id AND
  s.type_id=s_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">PROGENITORS &amp; DESCENDANTS</td>
-</tr>
 <tr class="even">
 <td>Progenitor(s)</td>
 <td>
@@ -8922,8 +6163,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  prog.feature_id=fs.feature_id AND fs.synonym_id=s.synonym_id AND
  s.type_id=s_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Descendant(s)</td>
 <td>
@@ -8938,11 +6177,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  descn.feature_id=fs.feature_id AND fs.synonym_id=s.synonym_id AND
  s.type_id=s_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">COMMENTS</td>
-</tr>
 <tr class="odd">
 <td> </td>
 <td>
@@ -8953,14 +6187,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  fp_type.name=&#39;restriction_sites&#39;) AND f.feature_id=fp.feature_id AND
  fp.type_id=fp_type.cvterm_id;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">SYNONYMS AND SECONDARY IDs</td>
-</tr>
-<tr class="odd">
-<td colspan="2">REPORTED AS</td>
-</tr>
 <tr class="even">
 <td>Symbol Synonym</td>
 <td>
@@ -8971,11 +6197,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  fs.is_internal=FALSE AND fs.synonym_id=s.synonym_id AND
  s.type_id=s_type.cvterm_id AND s_type.name=&#39;symbol&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">SECONDARY FLYBASE IDs</td>
-</tr>
 <tr class="even">
 <td> </td>
 <td>
@@ -8986,11 +6207,6 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  fdbx.is_current=FALSE AND fdbx.dbxref_id=dbx.dbxref_id AND
  dbx.db_id=db.db_id AND db.name=&#39;FlyBase&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">REFERENCES</td>
-</tr>
 <tr class="even">
 <td>Research paper</td>
 <td>
@@ -9000,32 +6216,16 @@ SELECT pa.surname | &#39;, &#39; | pa.givennames
  WHERE f.uniquename = &#39;FBtp0023480&#39; AND f.feature_id=fp.feature_id AND
  fp.pub_id=p.pub_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Supplementary<br />
 material</td>
 <td>same as above use pub type to distinguish</td>
-</tr>
-<tr class="even">
-<td>Review</td>
-<td>same as above use pub type to distinguish</td>
-</tr>
-<tr class="odd">
-<td>Abstract</td>
-<td>same as above use pub type to distinguish</td>
-</tr>
-<tr class="even">
-<td>Other</td>
-<td>same as above use pub type to distinguish</td>
-</tr>
-</tbody>
+
 </table>
 
 ## FlyBase Natural Transposon Report
 
 **Example report:**
-<a href="http://flybase.org/reports/FBte0000001.html"
 
 <table class="wikitable">
 <colgroup>
@@ -9035,9 +6235,8 @@ material</td>
 <thead>
 <tr class="header">
 <th colspan="2">General information</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td>Symbol</td>
 <td>
@@ -9049,8 +6248,6 @@ material</td>
  s.type_id = cvt2.cvterm_id AND cvt2.name = &#39;symbol&#39; AND
  f.is_obsolete = &#39;f&#39; AND f.uniquename = &#39;FBte0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Species</td>
 <td>
@@ -9060,8 +6257,6 @@ material</td>
  WHERE f.is_obsolete = &#39;f&#39; AND f.uniquename =&#39;FBte0000001&#39; AND
  f.organism_id = o.organism_id;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Name</td>
 <td>
@@ -9073,12 +6268,6 @@ material</td>
  s.type_id = cvt2.cvterm_id AND cvt2.name = &#39;fullname&#39; AND
  f.is_obsolete = &#39;f&#39; AND f.uniquename = &#39;FBte0000001&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td>FlyBase ID</td>
-<td></td>
-</tr>
 <tr class="odd">
 <td>Created/ Updated</td>
 <td>
@@ -9087,11 +6276,6 @@ material</td>
  FROM feature f
  WHERE uniquename = &#39;FBte0000001&#39; AND is_obsolete=&#39;f&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">SEQUENCES &amp; COMPONENTS</td>
-</tr>
 <tr class="odd">
 <td>Complete element (bp)</td>
 <td>
@@ -9103,8 +6287,6 @@ material</td>
  fp.featureprop_id=fpp.featureprop_id AND fpp.pub_id=pub.pub_id AND
  fp.feature_id=f.feature_id;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Terminal repeat (bp)</td>
 <td>
@@ -9116,12 +6298,6 @@ material</td>
  fp.featureprop_id=fpp.featureprop_id AND fpp.pub_id=pub.pub_id AND
  fp.feature_id=f.feature_id;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td>Reference sequence</td>
-<td></td>
-</tr>
 <tr class="even">
 <td>Component genes</td>
 <td>
@@ -9132,15 +6308,6 @@ material</td>
  fr.type_id=cvt.cvterm_id AND cvt.name=&#39;has_component_gene&#39; AND
  f.uniquename=&#39;FBte0000001&#39; AND f.is_obsolete=&#39;f&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">SEQUENCE ACCESSIONS</td>
-</tr>
-<tr class="even">
-<td> </td>
-<td></td>
-</tr>
 <tr class="odd">
 <td>Transposon sequence</td>
 <td>
@@ -9152,8 +6319,6 @@ material</td>
  db.name LIKE &#39;GB%&#39; AND f.uniquename=&#39;FBte0000001&#39; AND
  f.is_obsolete=&#39;f&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Flanking sequence</td>
 <td>
@@ -9165,11 +6330,6 @@ material</td>
  fo.type_id= cvt2.cvterm_id AND cvt2.name=&#39;transposable_element_flanking_region&#39; AND
  f.is_obsolete=&#39;f&#39; AND f.uniquename=&#39;FBte0000001&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">SEQUENCE ONTOLOGY (SO)</td>
-</tr>
 <tr class="even">
 <td>Transposon type</td>
 <td>
@@ -9180,11 +6340,6 @@ material</td>
  c.cv_id=cv.cv_id AND cv.name=&#39;SO&#39; AND
  f.is_obsolete=&#39;f&#39; AND f.uniquename=&#39;FBte0000001&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">INSERTIONS &amp; COPY NUMBER</td>
-</tr>
 <tr class="even">
 <td>Copy number<br />
 and comments</td>
@@ -9197,8 +6352,6 @@ and comments</td>
  frp.featureprop_id=fp.featureprop_id AND f.is_obsolete=&#39;f&#39; AND
  f.uniquename=&#39;FBte0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Search for</td>
 <td>
@@ -9209,8 +6362,6 @@ and comments</td>
  c.name=&#39;producedby&#39; AND fr.subject_id=s.feature_id AND
  f.is_obsolete=&#39;f&#39; AND f.uniquename=&#39;FBte0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Sequenced genome</td>
 <td>
@@ -9222,25 +6373,16 @@ and comments</td>
  frp.featureprop_id=fp.featureprop_id AND f.is_obsolete=&#39;f&#39; AND
  f.uniquename=&#39;FBte0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Copies in<br />
 sequenced genome</td>
 <td>Same as above</td>
-</tr>
-<tr class="even">
-<td>Other genomes</td>
-<td></td>
-</tr>
+
 <tr class="odd">
 <td>Copies in<br />
 other genomes</td>
 <td></td>
-</tr>
-<tr class="even">
-<td colspan="2">TARGET SITE DUPLICATION</td>
-</tr>
+
 <tr class="odd">
 <td>Size</td>
 <td>
@@ -9252,8 +6394,6 @@ other genomes</td>
  frp.featureprop_id=fp.featureprop_id AND f.is_obsolete=&#39;f&#39; AND
  f.uniquename=&#39;FBte0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>consensus sequence</td>
 <td>
@@ -9265,11 +6405,6 @@ other genomes</td>
  frp.featureprop_id=fp.featureprop_id AND f.is_obsolete=&#39;f&#39; AND
  f.uniquename=&#39;FBte0000001&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">DERIVATIVES &amp; RELATED CONSTRUCTS</td>
-</tr>
 <tr class="even">
 <td>Named isolates</td>
 <td>
@@ -9282,8 +6417,6 @@ other genomes</td>
  pub.pub_id=frp.pub_id AND cvt.name=&#39;isolate_of&#39; AND
  f.is_obsolete=&#39;f&#39; AND f.uniquename=&#39;FBte0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Characterisation constructs</td>
 <td>
@@ -9297,8 +6430,6 @@ other genomes</td>
  cvt.name=&#39;in_vitro_descendant_of&#39; AND f.is_obsolete=&#39;f&#39; AND
  f.uniquename=&#39;FBte0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="even">
 <td>Derived constructs</td>
 <td>
@@ -9312,8 +6443,6 @@ other genomes</td>
  (cvt.name=&#39;in_vitro_descendant_of&#39; OR cvt.name=&#39;belongs_to&#39;) AND
  f.is_obsolete=&#39;f&#39; AND f.uniquename=&#39;FBte0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Other variants</td>
 <td>
@@ -9327,11 +6456,6 @@ other genomes</td>
  cvt.name=&#39;alleleof&#39; AND f.is_obsolete=&#39;f&#39; AND
  f.uniquename=&#39;FBte0000001&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">ORTHOLOGS</td>
-</tr>
 <tr class="odd">
 <td>Curated drosophilid orthologs</td>
 <td>
@@ -9353,11 +6477,6 @@ SELECT fo.name, pub.uniquename
  cvt.name=&#39;homologue&#39; AND f.is_obsolete=&#39;f&#39; AND
  f.uniquename=&#39;FBte0000001&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">COMMENTS</td>
-</tr>
 <tr class="odd">
 <td> </td>
 <td>
@@ -9369,14 +6488,6 @@ SELECT fo.name, pub.uniquename
  frp.featureprop_id=fp.featureprop_id AND f.is_obsolete=&#39;f&#39; AND
  f.uniquename=&#39;FBte0000001&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">OTHER INFORMATION</td>
-</tr>
-<tr class="odd">
-<td colspan="2">ETYMOLOGY</td>
-</tr>
 <tr class="even">
 <td> </td>
 <td>
@@ -9388,11 +6499,6 @@ SELECT fo.name, pub.uniquename
  frp.featureprop_id=fp.featureprop_id AND f.is_obsolete=&#39;f&#39; AND
  f.uniquename=&#39;FBte0000001&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">PHYLOGENETIC RANGE</td>
-</tr>
 <tr class="even">
 <td> </td>
 <td>
@@ -9404,14 +6510,6 @@ SELECT fo.name, pub.uniquename
  frp.featureprop_id=fp.featureprop_id AND f.is_obsolete=&#39;f&#39; AND
  f.uniquename=&#39;FBte0000001&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="odd">
-<td colspan="2">EXTERNAL CROSSREFERENCES &amp; LINKOUTS</td>
-</tr>
-<tr class="even">
-<td colspan="2">SEQUENCE CROSSREFERENCES</td>
-</tr>
 <tr class="odd">
 <td> </td>
 <td>
@@ -9423,18 +6521,6 @@ SELECT fo.name, pub.uniquename
  (db.name LIKE &#39;GB%&#39; OR db.name =&#39;UNIPROT/TREMBL&#39; )AND f.uniquename=&#39;FBte0000001&#39; AND
  f.is_obsolete=&#39;f&#39; AND fd.is_current=&#39;t&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">OTHER CROSSREFERENCES</td>
-</tr>
-<tr class="odd">
-<td> </td>
-<td></td>
-</tr>
-<tr class="even">
-<td colspan="2">LINKOUTS</td>
-</tr>
 <tr class="odd">
 <td> </td>
 <td>
@@ -9446,14 +6532,6 @@ SELECT fo.name, pub.uniquename
  cvt.name = &#39;linkout&#39; AND f.is_obsolete=&#39;f&#39; AND
  f.uniquename = &#39;FBsf0000000001&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">SYNONYMS &amp; SECONDARY IDs</td>
-</tr>
-<tr class="odd">
-<td colspan="2">REPORTED AS</td>
-</tr>
 <tr class="even">
 <td>Symbol Synonym</td>
 <td>
@@ -9465,8 +6543,6 @@ SELECT fo.name, pub.uniquename
  cvt.cvterm_id=s.type_id AND cvt.name=&#39;symbol&#39; AND
  f.is_obsolete=&#39;f&#39; AND f.uniquename=&#39;FBti0000001&#39;;</code></pre>
 
-</td>
-</tr>
 <tr class="odd">
 <td>Name Synonym</td>
 <td>
@@ -9478,11 +6554,6 @@ SELECT fo.name, pub.uniquename
  cvt.cvterm_id=s.type_id AND cvt.name=&#39;fullname&#39; AND
  f.is_obsolete=&#39;f&#39; AND f.uniquename=&#39;FBte0000001&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">SECONDARY FLYBASE IDs</td>
-</tr>
 <tr class="odd">
 <td> </td>
 <td>
@@ -9494,11 +6565,6 @@ SELECT fo.name, pub.uniquename
  db.name=&#39;FlyBase&#39; AND f.uniquename=&#39;FBte0000001&#39; AND
  f.is_obsolete=&#39;f&#39;;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td colspan="2">REFERENCES</td>
-</tr>
 <tr class="odd">
 <td>Research paper</td>
 <td>
@@ -9508,23 +6574,4 @@ SELECT fo.name, pub.uniquename
  WHERE f.feature_id = fp.feature_id AND fp.pub_id = p.pub_id AND
  p.type_id = cvt.cvterm_id AND f.uniquename = &#39;FBte0000001&#39; ORDER BY cvt.name;</code></pre>
 
-</td>
-</tr>
-<tr class="even">
-<td>Supplementary material</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Review</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Abstract</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Other</td>
-<td></td>
-</tr>
-</tbody>
 </table>

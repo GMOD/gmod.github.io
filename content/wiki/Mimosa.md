@@ -17,15 +17,11 @@ title: "Mimosa"
 ## Mimosa - Miniature Model Organism Sequence Aligner
 
 Mimosa is a newly proposed GMOD component that is being developed on
-Github <a href="https://github.com/GMOD/mimosa" class="external free"
-
+Github 
 You can play around with an example Mimosa instance at
-<a href="http://testing.mimosa.sgn.cornell.edu" class="external free"
 
 The Mimosa README on Github has all the details about installing, using
 and developing Mimosa:
-
-<a href="https://github.com/GMOD/mimosa/blob/master/README.md"
 
 ### Integration With GMOD Components
 
@@ -36,7 +32,6 @@ already-existing Chado database.
 ### Mimosa on CPAN
 
 You can view App::Mimosa documentation online at
-<a href="http://p3rl.org/App::Mimosa" class="external free"
 
 command-line with CPAN.pm or cpanminus:
 
@@ -48,11 +43,8 @@ command-line with CPAN.pm or cpanminus:
 If you are interested in using Mimosa or helping develop it, you are
 invited to join our mailing list:
 
-<a href="http://groups.google.com/group/gmod-mimosa"
-
 ### Bug Tracker
 
 If you have found a bug or you would like to review our current tickets,
 check out our Github Issues:
 
-<a href="https://github.com/GMOD/mimosa/issues" class="external free"

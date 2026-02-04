@@ -53,11 +53,9 @@ Here is a list of the proposed project ideas for 2017:
 - **Project Idea 2: Reactome Diagrams WebGL (Reactome)**
  - *Brief explanation:* Implementing WebGL support in the renderer
  layer of Reactome's new DiagramViewer
- (<a href="https://github.com/reactome-pwp/diagram" class="external free"
- rel="nofollow">https://github.com/reactome-pwp/diagram</a>) using
+ (<a href="https://github.com/reactome-pwp/diagram" class="external free" rel="nofollow">https://github.com/reactome-pwp/diagram</a>) using
  the Parallax project
- (<a href="http://parallax3d.org/" class="external free"
- rel="nofollow">http://parallax3d.org/</a>) or similar.
+ (<a href="http://parallax3d.org/" class="external free" rel="nofollow">http://parallax3d.org/</a>) or similar.
  - *Expected results:* Faster renderings, nicer and smoother
  transitions, overlay more data in any zoom level, use of textures to
  make pathway elements more realistic and ending up having a
@@ -72,8 +70,7 @@ Here is a list of the proposed project ideas for 2017:
  - *Brief explanation:* InterMine already has an Android application
  that allow users to search for genes across most of the 29 public
  InterMine instances, with a well documented API
- (<a href="http://iodocs.apps.intermine.org/" class="external free"
- rel="nofollow">http://iodocs.apps.intermine.org/</a>). We’d love to
+ (<a href="http://iodocs.apps.intermine.org/" class="external free" rel="nofollow">http://iodocs.apps.intermine.org/</a>). We’d love to
  see this reflected in an iOS application, designed using HTML5 or
  native technologies. As a minimum we'd like to see the Android app
  features replicated whilst querying a single re-badgeable InterMine.
@@ -88,51 +85,7 @@ Here is a list of the proposed project ideas for 2017:
  - Yo yo@intermine.org
  - Josh josh@intermine.org
  - *Expected results:* an iOS application with functionality similar to
- <a
- href="https://play.google.com/store/apps/details?id=org.intermine.app"
- class="external free"
- rel="nofollow">https://play.google.com/store/apps/details?id=org.intermine.app</a>
- that is ready to be submitted to the Apple store.
- - *Skill level:* Medium.
- - Guidance for applying: <a
- href="https://intermineorg.wordpress.com/2017/02/28/google-summer-of-code-at-intermine/"
- class="external free"
- rel="nofollow">https://intermineorg.wordpress.com/2017/02/28/google-summer-of-code-at-intermine/</a>
-
-- **Project Idea 4: Similarity project (InterMine)**
- - *Brief explanation:* InterMine is a large graph (matrix) of entities
- with relationships and this holds potentially valuable data. For
- instance, entities that share a large number of neighbours in a
- graph might be biologically similar. Entities in which many other
- entities pass through it might be biologically important.
- Precalculating this information and serving it via a web service
- would greatly enhance InterMine’s discovery potential.
- - *Knowledge prerequisites:*
- - Development experience; most languages ok
- - Math skills (matrix theory?)
- - Some database experience (ability to query using SQL)
- - Biology knowledge an advantage, but not required.
- - Git or other version control
- - *Expected results:* A script or program that build statistics about
- the relationships of objects in our database.
- - *Mentors:*
- - Josh josh@intermine.org
- - Yo yo@intermine.org
- - *Skill level:* Medium.
- - Guidance for applying: <a
- href="https://intermineorg.wordpress.com/2017/02/28/google-summer-of-code-at-intermine/"
- class="external free"
- rel="nofollow">https://intermineorg.wordpress.com/2017/02/28/google-summer-of-code-at-intermine/</a>
-
-- **Project Idea 5: ElasticSearch and InterMine: (InterMine)**
- - *Brief explanation:* (Project no longer available).
-
-- **Project Idea 6: Create a set of exciting bioinformatics R demos
- using the InterMineR package (InterMine)**
- - *Brief explanation:* Fan of R and biology? InterMine has recently
- created an R package
- (<a href="https://github.com/intermine/interminer" class="external free"
- rel="nofollow">https://github.com/intermine/interminer</a>) to take
+ <a href="https://play.google.com/store/apps/details?id=org.intermine.app" rel="nofollow">https://github.com/intermine/interminer</a>) to take
  advantage of InterMine’s biological data warehouse web services, but
  we could use someone who is familiar with R and biology to create
  and document/blog some interesting code examples based on use cases
@@ -149,16 +102,7 @@ Here is a list of the proposed project ideas for 2017:
  - Rachel rachel@intermine.org
  - Julie julie@intermine.org
  - *Skill level:* Easy
- - Guidance for applying: <a
- href="https://intermineorg.wordpress.com/2017/02/28/google-summer-of-code-at-intermine/"
- class="external free"
- rel="nofollow">https://intermineorg.wordpress.com/2017/02/28/google-summer-of-code-at-intermine/</a>
-
-- **Project Idea 7: InterMine Registry (InterMine)**
- - *Brief explanation:* Currently there are 29 different instances of
- InterMine, a bioinformatics data warehouse, available on the web
- (see footer of <a href="http://intermine.org/" class="external free"
- rel="nofollow">http://intermine.org/</a>). We’d like to create a
+ - Guidance for applying: <a href="https://intermineorg.wordpress.com/2017/02/28/google-summer-of-code-at-intermine/" rel="nofollow">http://intermine.org/</a>). We’d like to create a
  registry for all public instances - essentially an API that exposes
  the names, URLS, datatypes, and other useful information regarding
  an InterMine instance. This could be served from a manually curated
@@ -173,22 +117,7 @@ Here is a list of the proposed project ideas for 2017:
  about existing InterMine instances around the world.
  - *Mentors*
  - Daniela daniela@intermine.org
- - Guidance for applying: <a
- href="https://intermineorg.wordpress.com/2017/02/28/google-summer-of-code-at-intermine/"
- class="external free"
- rel="nofollow">https://intermineorg.wordpress.com/2017/02/28/google-summer-of-code-at-intermine/</a>
-
-- **Project Idea 8: Query Visualiser: (InterMine)**
- - *Brief explanation:* InterMine’s biological data warehouse has an
- extensible XML data model designed to be heavily queryable. Similar
- to SQL, most queries have a combination of views and constraints.
- This can probably be visualised as an interactive network graph and
- should offer some good opportunities for creative data
- visualisation, and would complement InterMine’s existing Query
- Builder (user documentation for the query builder is here: <a
- href="http://flymine.readthedocs.io/en/latest/query-builder/Documentationquerybuilder.html"
- class="external free"
- rel="nofollow">http://flymine.readthedocs.io/en/latest/query-builder/Documentationquerybuilder.html</a>)
+ - Guidance for applying: <a href="https://intermineorg.wordpress.com/2017/02/28/google-summer-of-code-at-intermine/" rel="nofollow">http://flymine.readthedocs.io/en/latest/query-builder/Documentationquerybuilder.html</a>)
  - *Knowledge prerequisites:*
  - Good understanding of RESTful APIs
  - Client-side dev skills (JS or a language which compiles to JS).
@@ -199,88 +128,7 @@ Here is a list of the proposed project ideas for 2017:
  - *Mentors*
  - Yo yo@intermine.org
  - Josh josh@intermine.org
- - Guidance for applying: <a
- href="https://intermineorg.wordpress.com/2017/02/28/google-summer-of-code-at-intermine/"
- class="external free"
- rel="nofollow">https://intermineorg.wordpress.com/2017/02/28/google-summer-of-code-at-intermine/</a>
-
-- **Project Idea 9: Prototype a new RESTFull API querying Neo4j database
- (InterMine)**
- - *Brief explanation:* InterMine is a biological data warehouse,
- currently running with a PostgreSQL database. We'd like to prototype
- InterMine with Neo4j replacing PostgreSQL. The task: given an
- instance of Neo4j loaded with testmodel data, implement a new
- RESTful API which receives in input a query in Path-Query XML format
- and returns the result using Neo4j Java API or the traversal
- framework
- - *Knowledge prerequisites:*
- - Good understanding of Java
- - Good understanding of RESTful API
- - Basic understanding of graph databases
- - Git or other version control
- - No biology skills needed
- - *Expected results:*
- - Verify and eventually adapt the xml model to represent the
- relationships and their properties in Neo4j
- - Prototype a parser which reads from a simple data source and
- uploads Neo4j
- - Prototype a new RESTful API which returns a query result using
- Neo4j Java API or the traversal framework
- - *Mentors*
- - Daniela daniela@intermine.org
- - Guidance for applying: <a
- href="https://intermineorg.wordpress.com/2017/02/28/google-summer-of-code-at-intermine/"
- class="external free"
- rel="nofollow">https://intermineorg.wordpress.com/2017/02/28/google-summer-of-code-at-intermine/</a>
-
-- **Project Idea 10: Use Galaxy to run Reactome analysis and processes
- on genomic data (Reactome)**
- - *Brief explanation:* Reactome is a free, open-source, curated and
- peer reviewed pathway database. Our goal is to provide intuitive
- bioinformatics tools for the visualization, interpretation and
- analysis of pathway knowledge to support basic research, genome
- analysis, modeling, systems biology and education. Galaxy is an
- open, web-based platform for data intensive biomedical research,
- which allows users to perform, reproduce, and share complete
- analyses.
- - *Expected results:* There are two potential sub-projects. 1) Adding
- Reactome as a data resource in Galaxy, to enable Galaxy users to use
- Reactome reaction and pathway annotation data, and 2) Performing
- identifier mapping and over-representation analysis workflows from
- Reactome in Galaxy. Reactome Github:
- <a href="https://github.com/reactome/" class="external free"
- rel="nofollow">https://github.com/reactome/</a>
- - *Knowledge prerequisites:* Galaxy, Java, web services
- - *Skill level:* Medium
- - *Mentor:* Joel Weiser (joel.weiser@oicr.on.ca)
-
-- **Project Idea 11: Stand-alone Reactome server in a Docker image
- (Reactome)**
- - *Brief explanation:* Reactome is a free, open-source, curated and
- peer reviewed pathway database. The goal of this project is to
- produce a Docker image that contains everything that is needed for a
- user to run Reactome on their own workstation. This includes the web
- applications, databases, scripts, and other supporting
- infrastructure components that make up Reactome.
- - *Expected results:* A Docker image that can be pulled from an image
- repository such as dockerhub or quay.io which contains the latest
- Reactome data and software, and can be run on any Docker-capable
- workstation. A process by which such docker images could be
- automatically built as a part of the Reactome data-release cycle
- would also be a goal.
- - *Knowledge prerequisites:* linux, Docker, Apache web servers,
- Tomcat, bash
- - *Skill level:* Medium
- - *Mentor:* Solomon Shorser (solomon.shorser@oicr.on.ca)
-
-- **Project Idea 12: Pan-Genome Module for the Genome Context Viewer
- (GMOD)**
- - *Brief explanation:* With the number of sequenced and annotated
- genomes continuously increasing, there is a need for new algorithms
- and tools for comparative analyses both at the nucleotide and genic
- levels. The Genome Context Viewer (GCV,
- <a href="https://goo.gl/trvfg1" class="external free"
- rel="nofollow">https://goo.gl/trvfg1</a>) is an OSS tool that
+ - Guidance for applying: <a href="https://intermineorg.wordpress.com/2017/02/28/google-summer-of-code-at-intermine/" rel="nofollow">https://goo.gl/trvfg1</a>) is an OSS tool that
  enables comparative genomics by using gene families as a unit of
  search and comparison. It currently uses Chado as a reference
  implementation for its data services and can be integrated with
@@ -320,8 +168,7 @@ Here is a list of the proposed project ideas for 2017:
  Predicted gene models are thus visually inspected and manually
  corrected before using them in an analysis, which in turn take a lot
  of time. Inspired by the success of GalxyZoo and Foldit, we created
- <a href="https://github.com/wurmlab/afra" class="external text"
- rel="nofollow">Afra</a> to crowdsoucrce manual curation of predicted
+  rel="nofollow">Afra</a> to crowdsoucrce manual curation of predicted
  gene models. In short, Afra redundantly collects corrections for a
  given gene model from different user and calls a winner. Conflicts
  are resolved manually by a senior curator. Broadly, Afra has two
@@ -358,8 +205,7 @@ Here is a list of the proposed project ideas for 2017:
  there would make it easier to handle the overall codebase.
  - *Skill level:* Intermediate-Advanced
  - *Mentors:* Anurag Priyam (firstname.lastname at qmul.ac.uk), Yannick
- Wurm (<a href="https://wurmlab.github.io" class="external text"
- rel="nofollow">Wurmlab</a>, Queen Mary University of London)
+ Wurm ( rel="nofollow">Wurmlab</a>, Queen Mary University of London)
 
 - **Project Idea 14: activedriverdb.org (Reimand Lab)**
  - *Brief explanation:*activedriverdb.org is a newly developed

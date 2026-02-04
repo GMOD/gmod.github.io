@@ -9,11 +9,9 @@ using Position Weight Matrix and display results graphically as tracks
 in the genome browser.
 
 Please feel free to
-<a href="mailto:xshi@oicr.on.ca?subject=MotifFinder%20plugin"
-class="external text" rel="nofollow">contact the author</a> for help or
+<a href="mailto:xshi@oicr.on.ca?subject=MotifFinder%20plugin" class="external text" rel="nofollow">contact the author</a> for help or
 more information. Follow this link for
-<span class="pops"><a href="http://en.wikipedia.org/wiki/Position-specific_scoring_matrix"
-class="external text" rel="nofollow">background reading of Position
+<span class="pops">
 Weight Matrix</a></span>
 
  plugin</span>](#download_the_plugin)
@@ -39,13 +37,7 @@ Weight Matrix</a></span>
 
 The plugin is installed on the GBrowse of WormBase&modENCODE, you may
 access it directory here:
-<a href="http://www.wormbase.org/db/gb2/gbrowse" class="external free"
-
-<a href="http://modencode.oicr.on.ca/" class="external free"
-
-If you want to install it on your own GBrowse, please
-<a href="mailto:xshi@oicr.on.ca?subject=MotifFinder%20plugin"
-class="external text" rel="nofollow">contact the author</a> for source
+<a href="http://www.wormbase.org/db/gb2/gbrowse" class="external free" <a href="http://modencode.oicr.on.ca/" class="external free" If you want to install it on your own GBrowse, please <a href="mailto:xshi@oicr.on.ca?subject=MotifFinder%20plugin" class="external text" rel="nofollow">contact the author</a> for source
 code and then follow the instruction below:
 
 - save both 'motiffinder' and 'MotifFinder.pm' under GBrowse plugin
@@ -91,9 +83,6 @@ configuration directory, they are mostly curated PFMs from existing
 publications.
 
 Click here for a list of
-<a href="http://www.wormbase.org/db/seq/position_matrix?list=all"
-class="external text" rel="nofollow">all the available PFMs from
-WormBase</a>
 
 However, you can also add your own PFMs to the toggle section "Paste
 PFMs Here" in fasta format(arrange rows in A C G T order). e.g.
@@ -129,8 +118,6 @@ position matrix) in new sequences.
 ## Calculate Weight Score
 
 Scoring function is the same as the
-<a href="http://tfbs.genereg.net/" class="external text"
-
  w = log2 ( ( f + sqrt(N) * p ) / ( N + sqrt(N) ) / 0.25 )
 
 If we have PFM from TRANSFAC 7.0:

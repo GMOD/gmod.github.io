@@ -21,29 +21,13 @@ Americas](/wiki/2010_GMOD_Summer_School_-_Americas).
 It walks you through setting up and running
 [GBrowse](/wiki/GBrowse) with some sample data. It provides a VMware image to
 work on, and relies heavily on the
-<a href="http://cloud.gmod.org/gbrowse2/tutorial/tutorial.html"
-class="external text" rel="nofollow">GBrowse2 Admin Tutorial</a>.
-<a href="http://www.openhelix.com/gbrowse" class="external text"
-
+<a href="http://cloud.gmod.org/gbrowse2/tutorial/tutorial.html" class="external text" rel="nofollow">GBrowse2 Admin Tutorial</a>.
 Demonstrates the GBrowse *user* interface.
-<a href="http://cloud.gmod.org/gbrowse2/tutorial/tutorial.html"
-class="external text" rel="nofollow">GBrowse2 Admin Tutorial</a>
-Step by step guide on how to configure and load data into
-[GBrowse](/wiki/GBrowse). Administration tutorials are available
-for both the
-<a href="http://cloud.gmod.org/gbrowse2/tutorial/tutorial.html"
-class="external text" rel="nofollow">GBrowse2 Admin Tutorial</a>, and
-the earlier <a
-href="http://gmod.svn.sourceforge.net/viewvc/gmod/Generic-Genome-Browser/branches/stable/docs/tutorial/tutorial.html"
-class="external text" rel="nofollow">1.x versions</a>.
+<a href="http://cloud.gmod.org/gbrowse2/tutorial/tutorial.html" Step by step guide on how to configure and load data into [GBrowse](/wiki/GBrowse). Administration tutorials are available for both the <a href="http://cloud.gmod.org/gbrowse2/tutorial/tutorial.html" class="external text" rel="nofollow">GBrowse2 Admin Tutorial</a>, and
+the earlier <a href="http://gmod.svn.sourceforge.net/viewvc/gmod/Generic-Genome-Browser/branches/stable/docs/tutorial/tutorial.html" class="external text" rel="nofollow">1.x versions</a>.
 [GBrowse NGS Tutorial](/wiki/GBrowse_NGS_Tutorial)
 Instructions on how to visualize
-<a href="/wiki/Next_generation_sequencing" class="mw-redirect"
-title="Next generation sequencing">next generation sequencing</a> data
+<a href="/wiki/Next_generation_sequencing" class="mw-redirect" title="Next generation sequencing">next generation sequencing</a> data
 in GBrowse using
-<a href="http://samtools.sourceforge.net" class="external text"
-
 uses the example data that comes with SAMtools.
-<a href="http://youtu.be/jxA6VMN97Y8" class="external text"
-
-Produced by <a href="http://eupathdb.org" class="external text"
+Produced by 

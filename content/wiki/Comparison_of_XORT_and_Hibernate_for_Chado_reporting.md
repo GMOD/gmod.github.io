@@ -9,14 +9,10 @@ occurred with the databases and ORM technologies discussed herein. It is
 left here for historical purposes.</span>
 
 **Comparison of [XORT](/wiki/XORT) and
-<a href="http://www.hibernate.org/" class="external text"
-
 Goodman, FlyBase - Indiana University
 
 **Introduction**
-At <a href="http://flybase.org/" class="external text"
-
-all our existing data into Chado. In order to deal with data in this new
+At all our existing data into Chado. In order to deal with data in this new
 format we are re-vamping all of our report generation tools. The
 qualities we were looking for in a new reporting framework were a good
 balance of speed, flexibility, and minimizing the amount of in house
@@ -31,8 +27,6 @@ Chado into XML. Hibernate was chosen because it is one of the most
 mature and stable object to relational mapping tools available. It is
 very well documented, maintained by a large community, and can mostly be
 tweaked through its XML files rather than modifying java code.
-<a href="http://ibatis.org/" class="external text"
-
 done with it, more on that later.
 
 In the end XORT proved to be the better choice, but only because it
@@ -43,17 +37,9 @@ experience can prove to be useful in this respect.
 
 **Tools Used**
 
-- <a href="http://hibernate.org/" class="external text"
- rel="nofollow">Hibernate 3.0</a>
-- <a
- href="http://sourceforge.net/project/showfiles.php?group_id=27707&amp;package_id=148718"
- class="external text" rel="nofollow">XORT 0.001</a>
-- <a href="http://eclipse.org/" class="external text"
- rel="nofollow">Eclipse Java IDE 3.1.1</a>
-- <a href="http://www.jboss.com/products/jbosside/downloads"
- class="external text" rel="nofollow">JBOSS Eclipse plugin v1.5</a>
-- <a href="http://www.postgresql.org/" class="external text"
- rel="nofollow">Postgres 8.0</a>
+-  rel="nofollow">Hibernate 3.0</a>
+- <a href="http://sourceforge.net/project/showfiles.php?group_id=27707&amp;package_id=148718" -  rel="nofollow">Eclipse Java IDE 3.1.1</a>
+- <a href="http://www.jboss.com/products/jbosside/downloads" -  rel="nofollow">Postgres 8.0</a>
 
 **Setting up Hibernate**
 In order to use Hibernate you need two things, the Hibernate XML mapping

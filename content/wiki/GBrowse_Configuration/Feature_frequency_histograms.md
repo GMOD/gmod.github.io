@@ -7,8 +7,7 @@ This article describes **feature frequency histograms** and how to
 configure them in GBrowse.
 
 *For the main GBrowse configuration article, see:
-<a href="../GBrowse_Configuration" class="mw-redirect"
-title="GBrowse Configuration">GBrowse Configuration</a>.*
+<a href="../GBrowse_Configuration" class="mw-redirect" title="GBrowse Configuration">GBrowse Configuration</a>.*
 
 ## Generating Feature Frequency Histograms
 
@@ -18,8 +17,7 @@ slightly for GFF3*
 With a little bit of additional effort, you can set one or more tracks
 up to display a density histogram of the features contained within the
 track. For example, the human data source in the
-<a href="http://www.wormbase.org/db/seq/gbrowse/human"
-class="external text" rel="nofollow">GBrowse demo</a> uses density
+<a href="http://www.wormbase.org/db/seq/gbrowse/human" class="external text" rel="nofollow">GBrowse demo</a> uses density
 histograms in the chromosomal overview. In addition, when the features
 in the SNP track become too dense to view, this track converts into a
 histogram. To see this in action, turn on the SNP track and then zoom
@@ -95,8 +93,7 @@ This article describes **glyphs** and **glyph configuration options** in
 GBrowse.
 
 *For the main GBrowse configuration article, see:
-<a href="../GBrowse_Configuration" class="mw-redirect"
-title="GBrowse Configuration">GBrowse Configuration</a>.*
+<a href="../GBrowse_Configuration" class="mw-redirect" title="GBrowse Configuration">GBrowse Configuration</a>.*
 
 This is declaring a new constant track in the overview named "SNP
 Density." The feature is "snp_density", corresponding to the aggregator

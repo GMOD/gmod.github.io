@@ -82,8 +82,7 @@ It is the list of Frequently Asked Questions about
 ### How is it maintained?
 
 It is now maintained as a
-<a href="http://en.wikipedia.org/wiki/Wiki" class="extiw"
-title="wp:Wiki">Wiki</a> on this site. You can help maintain it by
+<a href="http://en.wikipedia.org/wiki/Wiki" class="extiw" title="wp:Wiki">Wiki</a> on this site. You can help maintain it by
 adding questions and answers.
 
 ## General Questions
@@ -120,14 +119,11 @@ you credit the original authors for their contribution.
 ### I have a problem. What do I do?
 
 First consult the
-<a href="http://old.nabble.com/gmod-gbrowse-f3500.html"
-class="external text" rel="nofollow">GBrowse mailing list archive at
+
 Nabble</a>. Your problem may already have been reported and discussed.
 If you find no help there, then send email to
 gmod-gbrowse@lists.sourceforge.net. If you are pretty certain you have
-found a bug, please report it to the <a
-href="http://sourceforge.net/tracker/?func=add&amp;group_id=27707&amp;atid=391291"
-class="external text" rel="nofollow">bug report tracking system</a> (set
+found a bug, please report it to the <a href="http://sourceforge.net/tracker/?func=add&amp;group_id=27707&amp;atid=391291" class="external text" rel="nofollow">bug report tracking system</a> (set
 the category to "GBrowse").
 
 ## Problem-solving
@@ -135,12 +131,10 @@ the category to "GBrowse").
 ### Where do I download GBrowse?
 
 From
-<a href="http://sourceforge.net/project/showfiles.php?group_id=27707"
-class="external text" rel="nofollow">SourceForge</a>. If you want to
+<a href="http://sourceforge.net/project/showfiles.php?group_id=27707" class="external text" rel="nofollow">SourceForge</a>. If you want to
 live on the bleeding edge, you may try the development version of
 GBrowse. Instructions for accessing the development version of GBrowse
-can be found at <a href="/wiki/Subversion" class="mw-redirect"
-title="Subversion">Subversion</a>.
+can be found at <a href="/wiki/Subversion" class="mw-redirect" title="Subversion">Subversion</a>.
 
 ### How do I install GBrowse?
 
@@ -150,8 +144,7 @@ found in the top level directory, in the file INSTALL.
 ### Where do I find a list of all available glyphs?
 
 There is a list of glyphs at the end of the documentation for
-<a href="http://search.cpan.org/perldoc?Bio::Graphics::Glyph"
-class="external text" rel="nofollow">Bio::Graphics::Glyph</a> which you
+<a href="http://search.cpan.org/perldoc?Bio::Graphics::Glyph" class="external text" rel="nofollow">Bio::Graphics::Glyph</a> which you
 can also see by executing
 
  perldoc Bio::Graphics::Glyph
@@ -206,8 +199,7 @@ parent part that spans the whole feature from end to end. When using
 [GBrowse Adaptors](/wiki/GBrowse_Adaptors)), that is all
 you have to do. For example, using "match" as the feature in track
 configuration of the
-<a href="/wiki/GBrowse_Configuration_HOWTO" class="mw-redirect"
-title="GBrowse Configuration HOWTO">GBrowse configuration file</a> and
+<a href="/wiki/GBrowse_Configuration_HOWTO" class="mw-redirect" title="GBrowse Configuration HOWTO">GBrowse configuration file</a> and
 GFF3 like this would work:
 
  Chr1 . match 1 1000 . . . ID=Hit27
@@ -225,8 +217,7 @@ this case, the "match" aggregator. Example GFF2 will look like this:
 
 And you will use "match" (the name of the aggregator, not the name of
 the parent feature) as the feature in the track configuration in the
-<a href="/wiki/GBrowse_Configuration_HOWTO" class="mw-redirect"
-title="GBrowse Configuration HOWTO">GBrowse config file</a>.
+<a href="/wiki/GBrowse_Configuration_HOWTO" class="mw-redirect" title="GBrowse Configuration HOWTO">GBrowse config file</a>.
 
 For transcripts, use the "processed_transcript" aggregator and create
 features with a main part of "mRNA" and subparts of "CDS", "exon",
@@ -236,9 +227,7 @@ and/or various types of UTRs.
 
 [GFF3](/wiki/GFF3).
 
-[GFF2](/wiki/GFF2), described in the <a
-href="http://gmod.svn.sourceforge.net/viewvc/gmod/Generic-Genome-Browser/branches/stable/docs/tutorial/dbgff/tutorial.html?content-type=text%2Fhtml"
-class="external text" rel="nofollow">Using GBrowse with Bio::DB::GFF</a>
+[GFF2](/wiki/GFF2), described in the 
 tutorial, is the older version of the [GFF](/wiki/GFF) feature
 annotation format. Its main limitation is that it cannot represent
 features that have more than one level of nested subparts. For example,
@@ -273,41 +262,8 @@ Note that you'll need GBrowse version 1.63 or higher for this to work.
 
 A patch is currently being developed to display circular genomes. You
 can **git clone** the branch code at
-<a href="https://github.com/GMOD/GBrowse/tree/nliles_gbrowse_circular"
-
-The patch will display basic glyphs, but has problems showing sequences.
-To implement the patch, you must add the tag **region=circular;** to
-column 9 of the first line of the gff file.
-
-### There's a problem with my overview and detail images - they're the same scale
-
-That usually is a problem with your reference sequences. Either you
-haven't set you reference class correctly in your config file (if you
-are using [GFF3](/wiki/GFF3), it should probably be set to 'Sequence'),
-or you don't have reference sequences in your [GFF](/wiki/GFF)
-file/database. That is, you don't have the lines in your GFF file that
-correspond to the chromosomes.
-
-### Can I add Popup Balloon Tips to GBrowse?
-
-Yes! As of version 1.69, you can populate popup balloons similar to the
-ones used by Google Maps. The balloons can contain arbitrary HTML
-(including images) and can be set to appear when the user hovers over a
-feature or left clicks on it. See [GBrowse
-Configuration/Balloons](/wiki/GBrowse_Configuration/Balloons)
-for details.
-
-### Why is GBrowse on Chado so slow?
-
-While it is convenient to run GBrowse on top of a Chado database that is
-being actively edited (so that users can see "live" edits), the Chado
-adaptor for GBrowse is fairly slow. This is because Chado is not
-designed as a database to drive an interactive display like GBrowse.
-Other adaptors like
-<a href="http://bioperl.org/wiki/Module:Bio::DB::GFF"
-class="external text" rel="nofollow">Bio::DB::GFF</a> and
-<a href="http://bioperl.org/wiki/Module:Bio::DB::SeqFeature::Store"
-class="external text" rel="nofollow">Bio::DB::SeqFeature::Store</a> run
+<a href="https://github.com/GMOD/GBrowse/tree/nliles_gbrowse_circular" The patch will display basic glyphs, but has problems showing sequences. To implement the patch, you must add the tag **region=circular;** to column 9 of the first line of the gff file. ### There's a problem with my overview and detail images - they're the same scale That usually is a problem with your reference sequences. Either you haven't set you reference class correctly in your config file (if you are using [GFF3](/wiki/GFF3), it should probably be set to 'Sequence'), or you don't have reference sequences in your [GFF](/wiki/GFF) file/database. That is, you don't have the lines in your GFF file that correspond to the chromosomes. ### Can I add Popup Balloon Tips to GBrowse? Yes! As of version 1.69, you can populate popup balloons similar to the ones used by Google Maps. The balloons can contain arbitrary HTML (including images) and can be set to appear when the user hovers over a feature or left clicks on it. See [GBrowse Configuration/Balloons](/wiki/GBrowse_Configuration/Balloons) for details. ### Why is GBrowse on Chado so slow? While it is convenient to run GBrowse on top of a Chado database that is being actively edited (so that users can see "live" edits), the Chado adaptor for GBrowse is fairly slow. This is because Chado is not designed as a database to drive an interactive display like GBrowse. Other adaptors like <a href="http://bioperl.org/wiki/Module:Bio::DB::GFF" class="external text" rel="nofollow">Bio::DB::GFF</a> and
+<a href="http://bioperl.org/wiki/Module:Bio::DB::SeqFeature::Store" class="external text" rel="nofollow">Bio::DB::SeqFeature::Store</a> run
 on highly denormalized but fast to query databases. Chado on the other
 hand is highly normalized, which is good for preventing data handling
 errors, but bad in general for speed. There are some things that can be
@@ -315,22 +271,7 @@ done, like [materializing
 views](/wiki/Materialized_views) to speed some of the
 slower queries, but in practice most users find it easier to dump the
 contents of their Chado database to GFF3 and and load it into a
-<a href="http://bioperl.org/wiki/Module:Bio::DB::SeqFeature::Store"
-class="external text" rel="nofollow">Bio::DB::SeqFeature::Store</a>
-database. [GMODTools](/wiki/GMODTools) is a good tool for setting
-up periodic dumps of your Chado database to GFF3.
-
-### The "Bio::Graphics::BrowserConfig=HASH ... Bio/Graphics/Browser.pm line 587" Error
-
-Users of GBrowse 1.69 will see this message in their Apache error logs:
-
- Bio::Graphics::BrowserConfig=HASH(0xnnnnnnn) at some_path/Bio/Graphics/Browser.pm line 587
-
-This is a debugging statement that was accidentally left in the GBrowse
-1.69 release. You can either ignore it (it does not affect anything), or
-install the latest version of GBrowse from
-<a href="/wiki/Subversion" class="mw-redirect"
-title="Subversion">Subversion</a>.
+<a href="http://bioperl.org/wiki/Module:Bio::DB::SeqFeature::Store" database. [GMODTools](/wiki/GMODTools) is a good tool for setting up periodic dumps of your Chado database to GFF3. ### The "Bio::Graphics::BrowserConfig=HASH ... Bio/Graphics/Browser.pm line 587" Error Users of GBrowse 1.69 will see this message in their Apache error logs: Bio::Graphics::BrowserConfig=HASH(0xnnnnnnn) at some_path/Bio/Graphics/Browser.pm line 587 This is a debugging statement that was accidentally left in the GBrowse 1.69 release. You can either ignore it (it does not affect anything), or install the latest version of GBrowse from <a href="/wiki/Subversion" class="mw-redirect" title="Subversion">Subversion</a>.
 
 ### Can I show more than one glyph in the same track?
 
@@ -362,21 +303,15 @@ callbacks.
 
 From email threads:
 
-- <a
- href="http://gmod.827538.n3.nabble.com/more-than-one-glyph-in-same-track-tp951795p951795.html"
- class="external text" rel="nofollow">More than one glyph in the same
+- 
  track</a>, Alaguraj Veluchamy, July 2010.
-- <a
- href="http://gmod.827538.n3.nabble.com/Turn-some-Wiggle-tracks-off-when-no-value-in-selected-region-td946842.html#a946982#a946982"
- class="external text" rel="nofollow">Callbacks on Glyphs</a>, Andreas
+- <a href="http://gmod.827538.n3.nabble.com/Turn-some-Wiggle-tracks-off-when-no-value-in-selected-region-td946842.html#a946982#a946982" class="external text" rel="nofollow">Callbacks on Glyphs</a>, Andreas
  Redl, July 2010.
 
 ### How many tracks can be displayed in GBrowse?
 
 There is no set maximum number of tracks. As of about GBrowse 2.13,
-GBrowse works with more than 1,000 tracks. From this <a
-href="http://gmod.827538.n3.nabble.com/http://gmod.827538.n3.nabble.com/Turn-some-Wiggle-tracks-off-when-no-value-in-selected-region-tp946842p946842.html"
-class="external text" rel="nofollow">email thread (Kai Xia, 2010/07</a>,
+GBrowse works with more than 1,000 tracks. From this <a href="http://gmod.827538.n3.nabble.com/http://gmod.827538.n3.nabble.com/Turn-some-Wiggle-tracks-off-when-no-value-in-selected-region-tp946842p946842.html" class="external text" rel="nofollow">email thread (Kai Xia, 2010/07</a>,
 Lincoln Stein said:
 
 I think you'll find that 20,000 track definitions are going to slow

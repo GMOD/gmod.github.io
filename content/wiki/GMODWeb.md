@@ -11,18 +11,12 @@ GMODWeb is a Web application that uses
 <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>, a flexible
 and modular schema for representing biological data. GMODWeb is based on
 [Turnkey](/wiki/Turnkey), a generic Web framework built on
-<a href="http://apache.org" class="external text"
-
-<a href="http://sqlfairy.sourceforge.net/" class="external text"
-
 with the Chado schema and adds to the default templates to create a
 custom look and feel for GMOD. This GMODWeb *skin* includes code to
 display information using a variety of GMOD applications, including
 [GBrowse](/wiki/GBrowse). New model organism databases can use the
 GMODWeb skin as a starting point for creating a new organism website.
-See <a
-href="http://radius.genomics.ctrl.ucla.edu/turnkey/pmwiki.php?n=Main.NewMod"
-class="external text" rel="nofollow">Making a New MOD</a> for more
+See <a href="http://radius.genomics.ctrl.ucla.edu/turnkey/pmwiki.php?n=Main.NewMod" class="external text" rel="nofollow">Making a New MOD</a> for more
 information about his process.
 
 ## Turnkey
@@ -33,8 +27,6 @@ customizable website within minutes. This automated process frees
 developers to work on the content of a website rather than the
 underlying architectural details. For more detailed information see the
 "About Turnkey" section of the
-<a href="http://genome.ucla.edu/turnkey/" class="external text"
-
 <img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/1b/Turnkey.png" width="552" height="335"
 alt="Turnkey.png" />
@@ -42,14 +34,10 @@ alt="Turnkey.png" />
 ## Installation
 
 For site administrators installing GMODWeb we recommend using the
-<a href="http://biopackages.net" class="external free"
 
 [CVS](/wiki/Glossary#CVS) repository located at
-<a href="http://sourceforge.net/projects/turnkey" class="external free"
 
 ## Documentation
-
-<a href="http://genomebiology.com/2008/9/6/R102" class="external text"
 
 by Brian D O'Connor, Allen Day, Scott Cain,
 Olivier Arnaiz, Linda Sperling and

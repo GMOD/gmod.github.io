@@ -10,8 +10,7 @@ Malaysia 2014](../GMOD_Malaysia_2014.1), February
 2014.
 
 The most recent WebApollo tutorial can be found at the
-<a href="../WebApollo_Tutorial" class="mw-redirect"
-title="WebApollo Tutorial">WebApollo Tutorial</a> page.
+<a href="../WebApollo_Tutorial" class="mw-redirect" title="WebApollo Tutorial">WebApollo Tutorial</a> page.
 
 This tutorial uses the AWS AMI ' ***named '*** in the '
 
@@ -27,9 +26,7 @@ guide (). The guide below details the steps I used to set up the GMOD
 Summer School 2013 AMI.
 
 For more information about using WebApollo, please see the user guide,
-located here: <a
-href="http://genomearchitect.org/webapollo/docs/webapollo_user_guide.pdf"
-
+located here: 
  Prerequisites](#Prerequisites)
 - [Database
  Setup](#Database_Setup)

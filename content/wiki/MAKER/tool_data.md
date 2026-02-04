@@ -9,21 +9,7 @@ wiki page.
 \| name = MAKER \| full_name = \| status = mature \|
 dev = active \| support = active \| type = Genome Annotation \| platform
 = linux, os x, unix \| logo = MAKERLogo.png \| home =
-<a href="http://www.yandell-lab.org/software/maker.html"
-
-about = MAKER is a portable and easy to configure genome
-[annotation](../Category:Annotation) pipeline.
-MAKER allows smaller _eukaryotic_ genome projects and _prokaryotic_
-genome projects to annotate their genomes and to create genome
-databases. MAKER identifies repeats, aligns ESTs and proteins to a
-genome, produces _ab initio_ gene predictions and automatically
-synthesizes these data into gene annotations with evidence-based quality
-values. MAKER is also easily trainable: outputs of preliminary runs can
-be used to automatically retrain its gene prediction algorithm,
-producing higher quality gene-models on subsequent runs. MAKER's inputs
-are minimal. Its outputs are in [GFF3](../GFF3) or
-[FASTA](../Glossary#FASTA) format, and can be directly loaded
-into <a href="../Chado" class="mw-redirect" title="Chado">Chado</a>,
+<a href="http://www.yandell-lab.org/software/maker.html" about = MAKER is a portable and easy to configure genome [annotation](../Category:Annotation) pipeline. MAKER allows smaller _eukaryotic_ genome projects and _prokaryotic_ genome projects to annotate their genomes and to create genome databases. MAKER identifies repeats, aligns ESTs and proteins to a genome, produces _ab initio_ gene predictions and automatically synthesizes these data into gene annotations with evidence-based quality values. MAKER is also easily trainable: outputs of preliminary runs can be used to automatically retrain its gene prediction algorithm, producing higher quality gene-models on subsequent runs. MAKER's inputs are minimal. Its outputs are in [GFF3](../GFF3) or [FASTA](../Glossary#FASTA) format, and can be directly loaded into <a href="../Chado" class="mw-redirect" title="Chado">Chado</a>,
 [GBrowse](../GBrowse.1), [JBrowse](../JBrowse.1) or
 [Apollo](../Apollo.1).
 

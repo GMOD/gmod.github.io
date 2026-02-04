@@ -5,16 +5,10 @@ title: "JBrowse Tutorial PAG 2018"
 
 This [JBrowse](/wiki/JBrowse) tutorial was presented by Scott
 Cain at the
-<a href="http://www.intlpag.org" class="external text"
-
 1.12.3.
 
 This tutorial assumes a
-<a href="https://www.virtualbox.org" class="external text"
-
-tutorial bundle zip file, also available on Amazon S3: <a
-href="https://s3.amazonaws.com/jbrowse-tutorials/JBrowse+PAG+2018.ova.bz2"
-class="external text" rel="nofollow">JBrowse PAG 2018.ova.bz2</a> (about
+tutorial bundle zip file, also available on Amazon S3: <a href="https://s3.amazonaws.com/jbrowse-tutorials/JBrowse+PAG+2018.ova.bz2" class="external text" rel="nofollow">JBrowse PAG 2018.ova.bz2</a> (about
 3GB).
 
  Prerequisites](#Prerequisites)
@@ -100,11 +94,7 @@ console, click the "gear" icon (settings) and check the box labeled
 How and why [JBrowse](/wiki/JBrowse) is different from most other
 web-based genome browsers, including [GBrowse](/wiki/GBrowse).
 
-More detail: <a href="http://genome.cshlp.org/content/19/9/1630.full"
-class="external text" rel="nofollow">paper</a>
-
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/11/JBrowse_PAG_2018.pdf" class="internal"
-title="JBrowse PAG 2018.pdf">JBrowse presentation</a>
+More detail: <a href="http://genome.cshlp.org/content/19/9/1630.full" <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/11/JBrowse_PAG_2018.pdf" class="internal" title="JBrowse PAG 2018.pdf">JBrowse presentation</a>
 
 ## Setting up JBrowse
 
@@ -154,13 +144,8 @@ to [that page](/wiki/GFF) to talk about it a bit.
 ### Features from a directory of files
 
 Here, we'll use the
-<a href="http://search.cpan.org/perldoc?Bio::DB::SeqFeature::Store"
-class="external text" rel="nofollow">Bio::DB::SeqFeature::Store</a>
-adaptor in "memory" mode to read a directory of files. There are
-adaptors available for use with many other databases, such as
-<a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> and
-<a href="http://search.cpan.org/perldoc?Bio::DB::GFF"
-class="external text" rel="nofollow">Bio::DB::GFF</a>.
+<a href="http://search.cpan.org/perldoc?Bio::DB::SeqFeature::Store" adaptor in "memory" mode to read a directory of files. There are adaptors available for use with many other databases, such as <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> and
+<a href="http://search.cpan.org/perldoc?Bio::DB::GFF" class="external text" rel="nofollow">Bio::DB::GFF</a>.
 
 Config file: `pythium-1.conf`
 
@@ -558,15 +543,9 @@ configuration file should now look something like this:
 
 JBrowse is built with a very flexible and powerful plugin system. There
 is a
-<a href="https://github.com/GMOD/jbrowse-registry" class="external text"
-
-the source code that drives the website in the <a
-href="https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=1&amp;ved=0ahUKEwjyssGCz7fPAhUK2IMKHfcODEkQFggeMAA&amp;url=https%253A%2F%2Fgithub.com%2FGMOD%2Fjbrowse-registry&amp;usg=AFQjCNEZ9oH5eRRhbZtDcN-W78HcFuAxZw&amp;sig2=J5pff9m409Qv0eQ5Hnli8g"
-class="external text" rel="nofollow">jbrowse-registry github repo</a>,
+the source code that drives the website in the <a href="https://www.google.com/url?sa=t&amp;rct=j&amp;q=&amp;esrc=s&amp;source=web&amp;cd=1&amp;ved=0ahUKEwjyssGCz7fPAhUK2IMKHfcODEkQFggeMAA&amp;url=https%253A%2F%2Fgithub.com%2FGMOD%2Fjbrowse-registry&amp;usg=AFQjCNEZ9oH5eRRhbZtDcN-W78HcFuAxZw&amp;sig2=J5pff9m409Qv0eQ5Hnli8g" class="external text" rel="nofollow">jbrowse-registry github repo</a>,
 and in particular, the file that contains the info about the available
-plugins, <a
-href="https://github.com/GMOD/jbrowse-registry/blob/master/plugins.yaml"
-class="external text" rel="nofollow">plugins.yaml</a>.
+plugins, <a href="https://github.com/GMOD/jbrowse-registry/blob/master/plugins.yaml" class="external text" rel="nofollow">plugins.yaml</a>.
 
 For this tutorial, we'll look at a plugin that is shipped with JBrowse
 but isn't turned on by default. JBrowse plugins are typically stored in
@@ -646,17 +625,4 @@ running the `setup.sh` script.
 
 - Config file ref: [JBrowse Configuration
  Guide](/wiki/JBrowse_Configuration_Guide)
-- DIV test: <a href="http://jbrowse.org/test/boatdiv/boat.html"
- class="external free"
- rel="nofollow">http://jbrowse.org/test/boatdiv/boat.html</a>
-
-### JBrowse install details
-
- sudo apt-get update
- sudo apt-get upgrade
- sudo apt-get install nodejs-legacy npm
- sudo apt-get install git
- npm install GMOD/jbrowse
-
-This leaves two command in the home directory: `jb_setup.sh` and
-`jb_run.sh`.
+- DIV test: 

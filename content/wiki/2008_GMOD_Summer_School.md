@@ -10,7 +10,6 @@ data-cellpadding="10">
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td>
 
@@ -18,15 +17,13 @@ data-cellpadding="10">
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/fa/SummerSchoolSmall.png" width="200"
 height="182" alt="SummerSchoolSmall.png" />
 
-</td>
 <td data-valign="center"><strong>2008 GMOD Summer School</strong><br />
 <br />
 July 11-13, 2008<br />
-<a href="http://nescent.org" class="external text"
-rel="nofollow">National Evolutionary Synthesis<br />
+
   Center (NESCent)</a><br />
 Durham, North Carolina, USA</td>
-</tr>
+
 <tr class="even">
 <td colspan="2">
 
@@ -34,22 +31,16 @@ Durham, North Carolina, USA</td>
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e3/SummerSchool2008Class2.jpg" width="378"
 height="120" alt="SummerSchool2008Class2.jpg" />
 
-</td>
-</tr>
-</tbody>
 </table>
 
-The first annual <a href="/wiki/GMOD_Summer_School" class="mw-redirect"
-title="GMOD Summer School">GMOD Summer School</a> was a 2 1/2 day
+The first annual <a href="/wiki/GMOD_Summer_School" class="mw-redirect" title="GMOD Summer School">GMOD Summer School</a> was a 2 1/2 day
 hands-on workshop aimed at teaching new GMOD users how to get up and
 running with popular GMOD components such as
 [Apollo](/wiki/Apollo),
 <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>,
 [CMap](/wiki/CMap), and [GBrowse](/wiki/GBrowse). Participants
 included 25 students and 4 instructors, from 19 states and 4 countries.
-It was held at the <a href="http://nescent.org" class="external text"
-
-Durham, North Carolina, USA, July 11-13, 2008.
+It was held at the Durham, North Carolina, USA, July 11-13, 2008.
 
  Program](#Program)
  - [Instructors](#Instructors)
@@ -84,12 +75,11 @@ data-cellspacing="0">
 <tr class="header">
 <th width="15%" style="background-color: #FFBBAA">Time</th>
 <th style="background-color: #d6eee4">Session</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <th colspan="2" style="background-color: #FFDDCC">Friday July 11</th>
-</tr>
+
 &#10;<tr class="odd">
 <td style="background-color: #FFCCBB">9am - 10:30am</td>
 <td style="text-align: center; background-color: #d6fff5;"><strong>GMOD
@@ -99,7 +89,7 @@ Participant and instructor introductions, how the GMOD project works,
 what software tools are available in GMOD, how they interoperate, what
 resources are needed to get a GMOD installation up and running, course
 overview, and installing VMware appliances on student computers.</td>
-</tr>
+
 <tr class="even">
 <td style="background-color: #FFCCBB">10:30am - Noon</td>
 <td style="text-align: center; background-color: #d6fff5;"><strong><a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>:
@@ -109,18 +99,13 @@ Architecture and logical design of the Chado database <a href="/wiki/Glossary#Sc
 extensibility, how IDs and database cross references are handled, the
 central role of , and
 an overview of how sequence data is handled.</td>
-</tr>
+
 <tr class="odd">
 <td style="background-color: #FFCCBB">Noon - 1pm</td>
 <td style="text-align: center; background-color: #d6fff5;"><strong>Lunch
 Break</strong><br />
-<a href="http://www.ninthst.com/eat.html" class="external text"
+<a href="http://www.ninthst.com/" class="external text" rel="nofollow">Durham's 9<sup>th</sup> Street District</a>.</td>
 
-<a href="http://nescent.org" class="external text"
-
-href="http://www.ninthst.com/" class="external text"
-rel="nofollow">Durham's 9<sup>th</sup> Street District</a>.</td>
-</tr>
 <tr class="even">
 <td style="background-color: #FFCCBB">1pm - 3pm</td>
 <td style="text-align: center; background-color: #d6fff5;"><strong><a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>:
@@ -128,31 +113,27 @@ Practice</strong><br />
 Scott Cain<br />
 Using Chado: Installation, importing and exporting data, and a complete
 worked example of loading example sequence data.</td>
-</tr>
+
 <tr class="odd">
 <td style="background-color: #FFCCBB">3pm - 5pm</td>
 <td style="text-align: center; background-color: #d6fff5;"><strong><a href="/wiki/GBrowse" title="GBrowse">GBrowse</a> 1</strong><br />
 Scott Cain<br />
-Overview, GBrowse installation and using <a href="/wiki/GBrowse_adaptors"
-class="mw-redirect" title="GBrowse adaptors">GBrowse adaptors</a></td>
-</tr>
+Overview, GBrowse installation and using <a href="/wiki/GBrowse_adaptors" class="mw-redirect" title="GBrowse adaptors">GBrowse adaptors</a></td>
+
 <tr class="even">
 <td style="background-color: #FFCCBB">5pm - 6pm</td>
 <td
 style="text-align: center; background-color: #d6fff5;"><strong>Social
 Hour</strong><br />
 Get to know your fellow GMOD Summer School participants, the
-instructors, and <a href="http://www.nescent.org/dir/"
-class="external text" rel="nofollow">NESCent researchers</a>.</td>
-</tr>
+instructors, and <a href="http://www.nescent.org/dir/" class="external text" rel="nofollow">NESCent researchers</a>.</td>
+
 <tr class="odd">
 <td style="background-color: #FFCCBB">6pm - 7:30pm</td>
 <td
 style="text-align: center; background-color: #d6fff5;"><strong>Dinner
 Break</strong><br />
-<a href="http://www.ninthst.com/eat.html" class="external text"
 
-</tr>
 <tr class="even">
 <td style="background-color: #FFCCBB">7:30pm - 9:30pm</td>
 <td style="text-align: center; background-color: #d6fff5;"><strong>Open
@@ -163,65 +144,53 @@ on the GMOD Project, GMOD components, and GMOD users. The instructors
 will come with their knowledge of GMOD and their opinions on the
 project's strengths, weaknesses, and future directions. We expect this
 to be lively.</td>
-</tr>
-<tr class="odd">
-<td colspan="2" style="background-color: #FFF6CC">Saturday July 12</td>
-</tr>
+
 <tr class="even">
 <td style="background-color: #FFE5BB">9am - 11:30pm</td>
 <td style="text-align: center; background-color: #d6fff5;"><strong><a href="/wiki/GBrowse" title="GBrowse">GBrowse</a> 2</strong><br />
 Scott Cain<br />
 GBrowse Configuration: Changing defaults and displays, adding tracks,
 and performance tuning</td>
-</tr>
+
 <tr class="odd">
 <td style="background-color: #FFE5BB">11:30pm - 12:30pm</td>
 <td style="text-align: center; background-color: #d6fff5;"><strong>Lunch
 Break</strong><br />
-<a href="http://www.ninthst.com/eat.html" class="external text"
 
-</tr>
 <tr class="even">
 <td style="background-color: #FFE5BB">12:30pm - 4pm</td>
 <td style="text-align: center; background-color: #d6fff5;"><strong><a href="/wiki/Apollo" title="Apollo">Apollo</a></strong><br />
 Ed Lee<br />
 Overview, installation, configuration, reading/writing data, setting up
 a Java WebStart instance.</td>
-</tr>
+
 <tr class="odd">
 <td style="background-color: #FFE5BB">4pm - 5pm</td>
 <td style="text-align: center; background-color: #d6fff5;"><strong><a href="/wiki/CMap" title="CMap">CMap</a> 1</strong><br />
 Ben Faga<br />
 Overview, installation, configuration and data importation.</td>
-</tr>
+
 <tr class="even">
 <td style="background-color: #FFE5BB">5pm - 6:30pm</td>
 <td
 style="text-align: center; background-color: #d6fff5;"><strong>Dinner
 Break</strong><br />
-<a href="http://www.ninthst.com/eat.html" class="external text"
 
-</tr>
 <tr class="odd">
 <td style="background-color: #FFE5BB">6:30pm - 9pm</td>
 <td style="text-align: center; background-color: #d6fff5;"><strong><a href="/wiki/CMap" title="CMap">CMap</a> 2</strong><br />
 Ben Faga<br />
 Overview, installation, configuration and data importation.</td>
-</tr>
-<tr class="even">
-<td colspan="2" style="background-color: #FFF6DD">Sunday July 13</td>
-</tr>
+
 <tr class="odd">
 <td style="background-color: #FFE5CC">9am - 12:30pm</td>
-<td style="text-align: center; background-color: #d6fff5;"><strong><a href="/wiki/Community_Annotation_System"
-title="Community Annotation System">Community Annotation
-System</a></strong><br />
+<td style="text-align: center; background-color: #d6fff5;"><strong><a href="/wiki/Community_Annotation_System" title="Community Annotation System">Community Annotation System</a></strong><br />
 Scott Cain<br />
 How to install and configure the GMOD Community Annotation System, an
 integrated package of GMOD components (including all the ones covered in
 this course) that reduces much of the installation, integration, and
 configuration work of doing each component individually.</td>
-</tr>
+
 <tr class="even">
 <td style="background-color: #FFE5CC">12:30 - 1pm</td>
 <td
@@ -230,8 +199,7 @@ and Resources</strong><br />
 Scott Cain and Dave Clements<br />
 Describe the resources available to GMOD users and attempt to bring the
 course to a coherent close.</td>
-</tr>
-</tbody>
+
 </table>
 
 ## Instructors
@@ -291,8 +259,6 @@ alt="Linux" />
 A free VMware player is available for and
  [operating
 systems](/wiki/Glossary#Operating_System) from
-<a href="http://vmware.com/products/player/" class="external text"
-
 VMware on Mac OS X
 
 Participants can also bring _newer Macs with Intel processors_. The
@@ -311,23 +277,16 @@ VMware Fusion
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/02/VMWareFusionsLogo.jpg" width="48"
 height="48" alt="VMWareFusionsLogo.jpg" /></a>
 
-<a href="http://www.vmware.com/products/fusion/" class="external text"
-
 images, Windows and Linux under Mac OS. **We recommend this option for
 Mac users. There is a fully functional, 30 day free trial version of
 VMware Fusion available for download.**
 
 Mac OS 10.5 (Leopard) and Boot Camp
 
-<a href="http://www.apple.com/macosx/features/bootcamp.html"
-rel="nofollow" title="Boot Camp"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/09/AppleBootCampLogo.jpg" width="48"
 height="60" alt="Boot Camp" /></a>
 
-The <a href="http://www.apple.com/macosx/" class="external text"
-
-<a href="http://www.apple.com/macosx/features/bootcamp.html"
-class="external text" rel="nofollow">Boot Camp</a>, a feature that
+The <a href="http://www.apple.com/macosx/features/bootcamp.html" class="external text" rel="nofollow">Boot Camp</a>, a feature that
 allows you to boot your Mac into another operating system, including
 Windows or Linux. From there you can install the VMware player for your
 OS.\*
@@ -349,16 +308,12 @@ everyone who applied into the course (and we still had a full course).
 
 Participants were responsible for their own transportation, lodging and
 meals. Everyone who flew, came in through
-<a href="http://www.rdu.com/" class="external text"
-
 minute drive from NESCent. Most participants stayed at
-<a href="http://www.millenniumhotels.com/millenniumdurham/index.html"
-class="external text" rel="nofollow">Millennium Hotel Durham</a>, which
+<a href="http://www.millenniumhotels.com/millenniumdurham/index.html" class="external text" rel="nofollow">Millennium Hotel Durham</a>, which
 provided a free shuttle to and from NESCent.
 
 NESCent is adjacent to
-<a href="http://www.ninthst.com/" class="external text"
-rel="nofollow">Durham's 9<sup>th</sup> Street District</a> where
+
 participants ate most of their meals.
 
 # Posters and Fliers
@@ -372,34 +327,25 @@ details shown on the second one have now changed.
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
-<td style="text-align: center;" data-valign="top"><a href="/wiki/File:SummerSchoolPoster2008Thumb.png" class="image"
+<td style="text-align: center;" data-valign="top">
 title="Poster 1"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/80/SummerSchoolPoster2008Thumb.png"
 width="150" height="196" alt="Poster 1" /></a><br />
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/75/SummerSchoolPoster2008.pdf"
-class="internal" title="SummerSchoolPoster2008.pdf">Download</a><br />
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/75/SummerSchoolPoster2008.pdf" class="internal" title="SummerSchoolPoster2008.pdf">Download</a><br />
 A poster (US Letter size) announcing the 2008 GMOD Summer School.</td>
-<td style="text-align: center;" data-valign="top"><a href="/wiki/File:SummerSchoolFlier2008.png" class="image"
+<td style="text-align: center;" data-valign="top">
 title="Poster 2"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c9/SummerSchoolFlier2008.png" width="254"
 height="196" alt="Poster 2" /></a><br />
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/30/GMODSummerSchoolFlier2008.pdf"
-
-title="GMODSummerSchoolFlier2008.pdf">Download</a><br />
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/30/GMODSummerSchoolFlier2008.pdf" title="GMODSummerSchoolFlier2008.pdf">Download</a><br />
 A flier with the schedule on it also available.</td>
-</tr>
-</tbody>
+
 </table>
 
 # Acknowledgments and Feedback
 
-The 2008 GMOD Summer School was funded by <a
-href="http://crisp.cit.nih.gov/crisp/CRISP_LIB.getdoc?textkey=7234938&amp;p_grant_num=1R01HG004483-01&amp;p_query=&amp;ticket=&amp;p_audit_session_id=&amp;p_keywords="
-class="external text" rel="nofollow">NIH grant 1R01HG004483-01</a> under
-<a href="http://biowiki.org/IanHolmes" class="external text"
-
+The 2008 GMOD Summer School was funded by <a href="http://crisp.cit.nih.gov/crisp/CRISP_LIB.getdoc?textkey=7234938&amp;p_grant_num=1R01HG004483-01&amp;p_query=&amp;ticket=&amp;p_audit_session_id=&amp;p_keywords=" class="external text" rel="nofollow">NIH grant 1R01HG004483-01</a> under
 \*Comments on the **2008 GMOD Summer School\***
 
 <table data-cellspacing="2"
@@ -408,7 +354,6 @@ style="border: 2px solid #A6A6BC; margin: 1em; padding: 1em">
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td style="text-align: center;"><em>“This was a very smooth course. All
 of the programs were focused, and well prepared. The instructions on the
@@ -418,7 +363,7 @@ lively.”</em></td>
 <br />
 <span style="font-size: 120%"><em>“Overall an exceptional
 experience!”</em></span></td>
-</tr>
+
 <tr class="even">
 <td style="text-align: center;"><span style="font-size: 220%">“Well
 done!”</span><br />
@@ -429,13 +374,11 @@ around.”</strong></em></span></p></td>
 involved in putting on the school. It was very apparent that they had
 gone the extra mile and really cared about the quality of the
 classes.”<br />
- </td>
-</tr>
+
 <tr class="odd">
 <td style="text-align: center; font-size: 130%;">“Thank you very much
 for this first GMOD Summer School.”</td>
 <td style="text-align: center;"><span style="font-size: 140%">“The
 course was what I was expecting and more.”</span></td>
-</tr>
-</tbody>
+
 </table>

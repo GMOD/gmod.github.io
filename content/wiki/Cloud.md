@@ -83,8 +83,6 @@ srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/ima
 width="200" height="55" alt="WebApollo logo" />](/wiki/WebApollo)
 11/22/2013
 
-<a href="http://cloud.gmod.org" class="external text"
-
 ## Where to find GMOD in the Cloud
 
 - Amazon AMI ID: ami-a9d7f9c0 (in the US East-Virgina zone);
@@ -108,15 +106,11 @@ Versions 1.1-1.3 of GMOD in the Cloud are compatible with
 While GMOD in the Cloud 2.0 will run as a micro instance, it won't run
 well. Specifically, running GBrowse with FastCGI will have a hard time,
 and WebApollo won't work at all. The demo instance running at
-<a href="http://cloud.gmod.org/" class="external text"
-
 #### Build information
 
 Scott has fairly extensive notes on the
 configuration file edits and the commands used when building GMOD in the
-Cloud. See his <a
-href="https://github.com/scottcain/GMODintheCloud/blob/master/GitC2_build"
-class="external text" rel="nofollow">github repository</a> for more
+Cloud. See his <a href="https://github.com/scottcain/GMODintheCloud/blob/master/GitC2_build" class="external text" rel="nofollow">github repository</a> for more
 information.
 
 ## Getting Started
@@ -137,8 +131,7 @@ be kept in the `data` partition. There is a link to the `data` partition
 called `dataHome`, so you can easily change directories by running
 `cd /home/ubuntu/dataHome` or `cd ~/dataHome`. The `dataHome` directory
 contains a `bashrc`
-(<a href="http://en.wikipedia.org/wiki/Bash_(Unix_shell)‎"
-class="external text" rel="nofollow">bash shell</a> configuration file)
+(<a href="http://en.wikipedia.org/wiki/Bash_(Unix_shell)‎" class="external text" rel="nofollow">bash shell</a> configuration file)
 that is automatically executed when you log in, and any shell
 environment changes you want to make should be added to this file.
 
@@ -147,8 +140,6 @@ the `data` partition. In all cases, the original files have been
 replaced by symlinks, so changes made to the files noted below are
 picked up as if the files were in their original locations. If you need
 other files moved to the `data` partition, please
-<a href="mailto:gmod-devel@lists.sourceforge.net" class="external text"
-
 incorporate the changes into future iterations of GMOD in the Cloud.
 
 |----|----|
@@ -224,84 +215,14 @@ command line tools from GMOD).
 Version: 6.28
 
 Source:
-<a href="http://drupal.org" class="external text" rel="nofollow">Drupal
-website</a>
+<a href="http://drupal.org" class="external text" rel="nofollow">Drupal website</a>
 
 Installation dir: `/var/www`
 
 Web URL: ec2-##-##-##-##.compute-1.amazonaws.com/
 
 When navigating with a web browser to the Apache document root (i.e.,
-<a href="http://127.0.0.1/" class="external free"
-
-you will get the Drupal home page.
-
-New modules can be added at `/data/var/www/sites/default/modules` and
-new themes can be added at `/data/var/www/sites/default/themes`.
-
-### Tripal
-
-Version: 1.1
-
-Source: [Tripal](/wiki/Tripal) svn
-
-Installation dir: `/var/www/sites/all/modules/tripal`
-
-### Chado
-
-Version: 1.23
-
-Tripal was used to install the Chado 1.23 database schema and load
-ontologies and a GFF file containing yeast genome annotations from SGD
-(source: <a
-href="http://downloads.yeastgenome.org/curation/chromosomal_feature/saccharomyces_cerevisiae.gff"
-
-as well as a sample GFF contig file output from [MAKER](/wiki/MAKER)
-for the *Pythium ultimum* (source:
-<a href="http://icebox.lbl.gov/webapollo/data/pyu_data.tgz"
-
-The Chado software package is in the home directory, ~/sources/chado,
-and was used to install many utility scripts via the standard
-installation method for Perl modules
-(`perl Makefile.PL; make; sudo make install`). This checkout can be
-updated with "svn update" like the Tripal svn checkout.
-
-### GBrowse2
-
-Version: 2.55
-
-The configuration file for the Chado database is /data/etc/gbrowse2;
-config files for the demo data: yeast: `07.chado.conf`; *P. ultimum*:
-`pythium.conf`.
-
-GBrowse is configured to use
-<a href="https://httpd.apache.org/mod_fcgid/" class="external text"
-
-GBrowse. To use it, your GBrowse URLs should look like this:
-
- ec2-##-##-##-##.compute-1.amazonaws.com/fgb2/gbrowse/yeast
-
-If there are problems with fcgid, you can still use the non-accelerated
-GBrowse at
-
- ec2-##-##-##-##.compute-1.amazonaws.com/cgi-bin/gb2/gbrowse/yeast
-
-### JBrowse
-
-Version: 1.10.12
-
-Source: <a href="http://jbrowse.org" class="external text"
-
-Installation dir: `/var/www/jbrowse`
-
-Web URL: ec2-##-##-##-##.compute-1.amazonaws.com/jbrowse
-
-Configuration file (defines database connection parameters, tracks):
-`~/jbrowse.conf`.
-
-The Pythium dataset was created in a way similar to the
-<a href="/wiki/JBrowse_Tutorial_2012" class="mw-redirect"
-title="JBrowse Tutorial 2012">JBrowse tutorial</a> and using the
+<a href="http://127.0.0.1/" class="external free" you will get the Drupal home page. New modules can be added at `/data/var/www/sites/default/modules` and new themes can be added at `/data/var/www/sites/default/themes`. ### Tripal Version: 1.1 Source: [Tripal](/wiki/Tripal) svn Installation dir: `/var/www/sites/all/modules/tripal` ### Chado Version: 1.23 Tripal was used to install the Chado 1.23 database schema and load ontologies and a GFF file containing yeast genome annotations from SGD (source: <a href="http://downloads.yeastgenome.org/curation/chromosomal_feature/saccharomyces_cerevisiae.gff" as well as a sample GFF contig file output from [MAKER](/wiki/MAKER) for the *Pythium ultimum* (source: <a href="http://icebox.lbl.gov/webapollo/data/pyu_data.tgz" The Chado software package is in the home directory, ~/sources/chado, and was used to install many utility scripts via the standard installation method for Perl modules (`perl Makefile.PL; make; sudo make install`). This checkout can be updated with "svn update" like the Tripal svn checkout. ### GBrowse2 Version: 2.55 The configuration file for the Chado database is /data/etc/gbrowse2; config files for the demo data: yeast: `07.chado.conf`; *P. ultimum*: `pythium.conf`. GBrowse is configured to use GBrowse. To use it, your GBrowse URLs should look like this: ec2-##-##-##-##.compute-1.amazonaws.com/fgb2/gbrowse/yeast If there are problems with fcgid, you can still use the non-accelerated GBrowse at ec2-##-##-##-##.compute-1.amazonaws.com/cgi-bin/gb2/gbrowse/yeast ### JBrowse Version: 1.10.12 Source: Installation dir: `/var/www/jbrowse` Web URL: ec2-##-##-##-##.compute-1.amazonaws.com/jbrowse Configuration file (defines database connection parameters, tracks): `~/jbrowse.conf`. The Pythium dataset was created in a way similar to the <a href="/wiki/JBrowse_Tutorial_2012" class="mw-redirect" title="JBrowse Tutorial 2012">JBrowse tutorial</a> and using the
 configuration file `~/pythium-1.conf`.
 
 JBrowse was configured to have multiple datasets using the

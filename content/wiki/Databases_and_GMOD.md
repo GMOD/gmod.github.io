@@ -66,9 +66,7 @@ A database can be implemented in a *[relational database management
 system](/wiki/Glossary#Relational_Database_Management_System)*
 using a defined *[database
 schema](/wiki/Glossary#Database_Schema)*. For example, the database
-behind the <a href="http://flybase.org" class="external text"
-
-uses the <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>
+behind the uses the <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>
 schema and the [PostgreSQL](/wiki/PostgreSQL) database management
 system.
 
@@ -92,36 +90,7 @@ Chado) can be reused across multiple databases.
 
 Web sites that feature a lot of database driven content, such as
 
-(<a href="http://flybase.org" class="external free"
-
-[ParameciumDB](/wiki/ParameciumDB)
-(<a href="http://paramecium.cgm.cnrs-gif.fr" class="external free"
-
-referred to as databases. This is somewhat accurate as there are
-databases backing the web sites, but it is also misleading. These
-websites also show information that doesn't come from their database and
-they also may not show everything in their databases.
-
-### Relational Database Terminology
-
-The [brief guide to
-databases](/wiki/A_Brief_Guide_to_Databases)
-defines some basic database concepts, and the [Relational
-Databases](/wiki/Overview#Relational_Databases) section in
-[Overview](/wiki/Overview) explains many terms that are useful in
-understanding relational databases.
-
-## GMOD Database Components
-
-There are three main GMOD components that are fundamentally about
-databases, and several more that help you manage databases or that use
-(or can use) databases to accomplish their purpose.
-
-GMOD's database related components are:
-
-### Chado
-
-<a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> is the
+(<a href="http://flybase.org" class="external free" [ParameciumDB](/wiki/ParameciumDB) (<a href="http://paramecium.cgm.cnrs-gif.fr" class="external free" referred to as databases. This is somewhat accurate as there are databases backing the web sites, but it is also misleading. These websites also show information that doesn't come from their database and they also may not show everything in their databases. ### Relational Database Terminology The [brief guide to databases](/wiki/A_Brief_Guide_to_Databases) defines some basic database concepts, and the [Relational Databases](/wiki/Overview#Relational_Databases) section in [Overview](/wiki/Overview) explains many terms that are useful in understanding relational databases. ## GMOD Database Components There are three main GMOD components that are fundamentally about databases, and several more that help you manage databases or that use (or can use) databases to accomplish their purpose. GMOD's database related components are: ### Chado <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> is the
 modular [database schema](#Database_Schema) of GMOD. Chado is about
 organizing your data in a database so that you can manage it and can
 connect other GMOD components to it (either directly or via data
@@ -231,8 +200,6 @@ GMOD.
 
 #### SQLite
 
-<a href="http://sqlite.org/" class="external text"
-
 self-contained, serverless, zero-configuration, transactional SQL
 database engine. SQLite is the most widely deployed SQL database engine
 in the world. The source code for SQLite is in the public domain.
@@ -246,30 +213,17 @@ for its data store. It is the default database when installing
 
 #### DB2
 
-<a href="http://xenbase.org" class="external text"
-
-<a href="http://www.ibm.com/db2" class="external text"
-
 <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>
 installation. DB2 is a high-end database from
 <a href="http://ibm.com" class="external text" rel="nofollow">IBM</a>
 that has a
-<a href="http://www-306.ibm.com/software/data/db2/express/download.html"
-class="external text" rel="nofollow">free version</a> and also a <a
-href="http://www-304.ibm.com/jct09002c/university/scholars/academicinitiative/"
-class="external text" rel="nofollow">free academic licenses</a>. DB2 is
+<a href="http://www-306.ibm.com/software/data/db2/express/download.html" class="external text" rel="nofollow">free version</a> and also a <a href="http://www-304.ibm.com/jct09002c/university/scholars/academicinitiative/" class="external text" rel="nofollow">free academic licenses</a>. DB2 is
 one of the big players in the commercial database market.
 
 #### Oracle
 
 Oracle is a supported DBMS for [CMap](/wiki/CMap) and
 [GBrowse](/wiki/GBrowse).
-
-<a href="http://apidb.org" class="external text"
-
-<a href="http://http://www.oracle.com/database/" class="external text"
-
-<a href="http://www.dictybase.org" class="external text"
 
 GMODTools](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e7/Just-050516.ppt).
 
@@ -278,8 +232,7 @@ Work is being done on
 also support Oracle.
 
 Oracle is a high-end database management system from
-<a href="http://oracle.com" class="external text" rel="nofollow">Oracle
-Corporation</a>. It is the most popular commercial database in the
+<a href="http://oracle.com" class="external text" rel="nofollow">Oracle Corporation</a>. It is the most popular commercial database in the
 world.
 
 #### Sybase
@@ -288,8 +241,7 @@ Due to its heritage at JCVI, the default database of the
 <a href="/wiki/Ergatis" class="mw-redirect" title="Ergatis">Ergatis</a>
 workflow management tool was originally Sybase. Currently, it is usually
 used with MySQL and PostgreSQL by way of the
-<a href="https://sourceforge.net/projects/coati-api/"
-class="external text" rel="nofollow">Coati</a> development framework.
+<a href="https://sourceforge.net/projects/coati-api/" class="external text" rel="nofollow">Coati</a> development framework.
 
 ## See Also
 

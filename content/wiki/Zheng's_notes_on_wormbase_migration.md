@@ -55,14 +55,9 @@ feature.dbxref_id is nullable. Dbxref could be lower-case
 both bio-chaos 0.02 and gmod_bulk_load_gff3 can theoretically work. btw,
 bio-chaos 0.01 is included in the schema cvs download, but no
 gff3-\>chaos script in it. so go to
-<a href="http://www.fruitfly.org/chaos-xml/" class="external text"
-
-read a book <a
-href="http://www.amazon.com/Nutshell-Third-Elliotte-Rusty-Harold/dp/0596007647/ref=pd_bbs_sr_1/002-2233708-5183202?ie=UTF8&amp;s=books&amp;qid=1174502632&amp;sr=8-1"
-class="external text" rel="nofollow">XML in a nutshell</a> helps a lot
+read a book <a href="http://www.amazon.com/Nutshell-Third-Elliotte-Rusty-Harold/dp/0596007647/ref=pd_bbs_sr_1/002-2233708-5183202?ie=UTF8&amp;s=books&amp;qid=1174502632&amp;sr=8-1" class="external text" rel="nofollow">XML in a nutshell</a> helps a lot
 for me to understand
-<a href="http://www.fruitfly.org/chaos-xml/specification.html#DTD#DTD"
-class="external text" rel="nofollow">chaos DTD</a>.
+<a href="http://www.fruitfly.org/chaos-xml/specification.html#DTD#DTD" class="external text" rel="nofollow">chaos DTD</a>.
 
 Now I know XMLXORT will be finally used not only for sequence-related
 data but also for other data, I have to [learn

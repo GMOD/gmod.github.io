@@ -13,8 +13,6 @@ software development and the GMOD helpdesk.
 We know surveys are thankless and dull. Your time in filling out this
 one is GREATLY appreciated.
 
-<a href="https://goo.gl/forms/1bKIuAMjGKrS0hUi1" class="external free"
-
 Thanks & best wishes, The JBrowse team
 
 *Posted to the [GMOD News](../GMOD_News) on 2016/09/23*

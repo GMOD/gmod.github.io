@@ -27,9 +27,7 @@ course begins.
 | Day 3, AM | [InterMine](/wiki/Intermine_Tutorial) | [Alex Kalderimis](../User:Alexkalderimis) |
 | Day 3, PM | [WebApollo](/wiki/WebApollo_Tutorial) | [Scott Cain](../User:Scott)/[Michael Campbell](../User:Michael_Campbell) |
 
-**Please fill out the <a
-href="https://docs.google.com/forms/d/1BB1PUjlEH7NGcUVIWbDC2FBfu1DGMBILARzVNJdzw_4/viewform"
-class="external text" rel="nofollow">end of course survey</a>**
+**Please fill out the <a href="https://docs.google.com/forms/d/1BB1PUjlEH7NGcUVIWbDC2FBfu1DGMBILARzVNJdzw_4/viewform" class="external text" rel="nofollow">end of course survey</a>**
 
 ## Course Tutors
 
@@ -42,25 +40,13 @@ class="external text" rel="nofollow">end of course survey</a>**
 I work on the [Galaxy](../Galaxy.1) Project for Johns Hopkins
 University, where I organize meetings and courses, prepare training
 materials, and improve
-<a href="http://wiki.galaxyproject.org/" class="external text"
-
 also hoping to touch the (Python!) code.
 
 Prior to working on Galaxy I ran the [GMOD Help
 Desk](../GMOD_Help_Desk) from 2007-2010, where I did
 similar work. I am still involved in the GMOD community as a
 representative of Galaxy. Since 2013 I telecommute from the
-<a href="http://pages.uoregon.edu/drt/" class="external text"
-
-<a href="http://geology.uoregon.edu/" class="external text"
-
-<a href="http://uoregon.edu" class="external text"
-
 telecommuted from the
-<a href="http://www.uoregon.edu/~pphil/index.html" class="external text"
-
-<a href="http://ceeb.uoregon.edu/" class="external text"
-
 also at Oregon.
 
 **[Alex Kalderimis](../User:Alexkalderimis)**

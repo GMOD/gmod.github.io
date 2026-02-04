@@ -101,8 +101,6 @@ Sequence" track.
 The exact interpretation of "reference sequence" will depend on how you
 are using JBrowse. For a model organism genome database, each reference
 sequence would typically represent a chromosome or a
-<a href="http://en.wikipedia.org/wiki/Contig" class="external text"
-
 displayed in JBrowse, the reference sequences must be defined using the
 prepare-refseqs.pl formatting tool.
 
@@ -244,8 +242,7 @@ of these tools also adds a track configuration stanza to the
 Each run of this script formats a single track for JBrowse. A *flat
 file* is a data set that exists entirely in a single file. For this
 script, the file must be a [GFF3](../GFF3),
-<a href="http://www.ensembl.org/info/website/upload/bed.html"
-class="external text" rel="nofollow">BED</a>, or GenBank text file.
+<a href="http://www.ensembl.org/info/website/upload/bed.html" class="external text" rel="nofollow">BED</a>, or GenBank text file.
 
 Basic usage:
 
@@ -295,8 +292,7 @@ FeatureTrack)
 ### biodb-to-json.pl
 
 This script uses a
-<a href="/wiki/Current/Usage/ConfigFiles" class="mw-redirect"
-title="JBrowseDev/Current/Usage/ConfigFiles">config file</a> to produce
+<a href="/wiki/Current/Usage/ConfigFiles" class="mw-redirect" title="JBrowseDev/Current/Usage/ConfigFiles">config file</a> to produce
 a set of feature tracks in JBrowse. It can be used to obtain information
 from any database with appropriate
 [schema](../Glossary#Database_Schema), or from flat files.
@@ -316,8 +312,7 @@ with the --help option, like:
 
 This script uses data from a local dump of the UCSC genome annotation
 MySQL database. To reach this data, go to
-<a href="http://hgdownload.cse.ucsc.edu/downloads.html"
-class="external text" rel="nofollow">hgdownload.cse.ucsc.edu</a> and
+<a href="http://hgdownload.cse.ucsc.edu/downloads.html" class="external text" rel="nofollow">hgdownload.cse.ucsc.edu</a> and
 click the link for the genome of interest. Next, click the "Annotation
 Database" link. The data relevant to ucsc-to-json.pl (\*.sql and
 \*.txt.gz files) can be downloaded from either this page or the FTP
@@ -732,7 +727,6 @@ PhantomJS
 
 The jbrowse-rasterize tool from cpgJBrowseToolkit provides a tool for
 automating puppeteer
-<a href="https://github.com/cancerit/cgpJBrowseToolkit/"
 
 A stripped down puppeteer example is as follows
 
@@ -762,7 +756,6 @@ screenshot.js
  })();
 
 Then you can run "node screenshot.js
-<a href="http://localhost/jbrowse/" class="external free"
 
 needed. The third, fourth, fifth and sixth arguments are optional a)
 output filename b) output width c) output height and d) zoom factor to
@@ -770,8 +763,7 @@ make it higher resolution
 
 # External Links
 
-- <a href="http://genome.cshlp.org/content/19/9/1630.full"
- class="external text" rel="nofollow">JBrowse: A Next Generation Genome
+- 
  Browser</a> paper
 
 - [JBrowse](../Category:JBrowse)

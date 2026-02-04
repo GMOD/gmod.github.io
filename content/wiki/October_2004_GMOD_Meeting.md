@@ -18,12 +18,11 @@ Cold Spring Harbor Laboratory
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td data-valign="top" width="15%">9:00am</td>
 <td width="85%">Introductions<br />
 Scott Cain, GMOD coordinator</td>
-</tr>
+
 <tr class="even">
 <td data-valign="top" width="15%">9:15</td>
 <td width="85%">Project updates (short!)<br />
@@ -31,53 +30,44 @@ Scott Cain, GMOD coordinator</td>
 <li>CMAP</li>
 <li>Flybase tools (other than Apollo and chado)</li>
 <li>GBrowse</li>
-<li><a
-href="http://brebiou.cshl.org/gmod/meetings/oct-2004/gmod-041004-kr.ppt"
-
+<li>
 Pathways tools</li>
-<li><a
-href="http://brebiou.cshl.org/gmod/meetings/oct-2004/04_10_1_GMOD_presentation.ppt"
-
+<li>
 PubSearch/Fetch/Track</li>
 <li>Textpresso</li>
 <li>WormBase</li>
 </ul></td>
-</tr>
+
 <tr class="odd">
 <td data-valign="top" width="15%">10:45</td>
 <td width="85%">Break<br />
-</td>
-</tr>
+
 <tr class="even">
 <td data-valign="top" width="15%">11:00</td>
 <td width="85%">gmod, gmod-web and future directions<br />
 Scott Cain</td>
-</tr>
+
 <tr class="odd">
 <td data-valign="top" width="15%">12:00</td>
 <td width="85%">Lunch<br />
-</td>
-</tr>
+
 <tr class="even">
 <td data-valign="top" width="15%">1:00</td>
 <td width="85%">Progress on Apollo and chado<br />
 Mark Gibson, BDGP<br />
 Guanming Wu, CSHL</td>
-</tr>
+
 <tr class="odd">
 <td data-valign="top" width="15%">2:30</td>
 <td width="85%">Break<br />
-</td>
-</tr>
+
 <tr class="even">
 <td data-valign="top" width="15%">3:00</td>
 <td width="85%">EST Clustering tools<br />
 Feng Sun, Pratt Lab, University of Georgia<br />
-<a href="http://brebiou.cshl.org/gmod/meetings/oct-2004/ESTminer.ppt"
 
 Huang Yecheng, Gingle Lab, University of Georgia</td>
-</tr>
-</tbody>
+
 </table>
 
 #### October 5, Gerry Conference room, Marks Laboratory
@@ -87,45 +77,35 @@ Huang Yecheng, Gingle Lab, University of Georgia</td>
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td data-valign="top" width="15%">9:30</td>
-<td width="85%"><a
-href="http://brebiou.cshl.org/gmod/meetings/oct-2004/GenePattern_GMOD.ppt"
-
+<td width="85%">
 GenePattern for MicroArray analysis<br />
 Ted Liefeld, Broad Institute</td>
-</tr>
+
 <tr class="even">
 <td data-valign="top" width="15%">10:30</td>
 <td width="85%">Break<br />
-</td>
-</tr>
+
 <tr class="odd">
 <td data-valign="top" width="15%">11:00</td>
-<td width="85%"><a
-href="http://brebiou.cshl.org/gmod/meetings/oct-2004/GMOD_SynBrowse1.ppt"
-
+<td width="85%">
 SynBrowse: A Synteny Browser for Comparative Sequence Analysis<br />
 Xiaokang Pan, Iowa State University</td>
-</tr>
+
 <tr class="even">
 <td data-valign="top" width="15%">12:00</td>
 <td width="85%">Lunch<br />
-</td>
-</tr>
+
 <tr class="odd">
 <td data-valign="top" width="15%">1:00</td>
-<td width="85%"><a
-href="http://brebiou.cshl.org/gmod/meetings/oct-2004/gmod-oct04.ppt"
-
+<td width="85%">
 GMDOTools<br />
 Don Gilbert, Indiana University</td>
-</tr>
+
 <tr class="even">
 <td data-valign="top" width="15%">2:30</td>
 <td width="85%">Discussion, wrap up, and what to do next<br />
 Scott Cain</td>
-</tr>
-</tbody>
+
 </table>

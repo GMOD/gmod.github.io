@@ -14,26 +14,10 @@ Molecular Pathway Visualization, Ontology Visualization \| platform =
 linux, os x, unix, win\|platform = linux, os x, unix, win\|platform =
 linux, os x, unix, win \| platform = web \| logo = PathwayTools.png \|
 home =
-<a href="http://bioinformatics.ai.sri.com/ptools/" class="external free"
-
-Pathway Tools is a comprehensive symbolic systems biology software
-system that supports several use cases in bioinformatics and systems
-biology:
-
-- Development of organism-specific databases called Pathway/Genome
- Databases (PGDBs) that integrate many bioinformatics datatypes, from
- genomes to pathways to regulatory networks.
-- Development of metabolic-flux models using flux-balance analysis
-- Scientific visualization, web publishing, and dissemination of those
- organism-specific databases, including:
- - Automatic display of metabolic pathways and full metabolic networks;
- generation of metabolic map diagram and of metabolic map poster
- (<a href="http://bioinformatics.ai.sri.com/posters/ecoli-metab.pdf"
- class="external text" rel="nofollow">example</a>).
+<a href="http://bioinformatics.ai.sri.com/ptools/" class="external free" Pathway Tools is a comprehensive symbolic systems biology software system that supports several use cases in bioinformatics and systems biology: - Development of organism-specific databases called Pathway/Genome Databases (PGDBs) that integrate many bioinformatics datatypes, from genomes to pathways to regulatory networks. - Development of metabolic-flux models using flux-balance analysis - Scientific visualization, web publishing, and dissemination of those organism-specific databases, including: - Automatic display of metabolic pathways and full metabolic networks; generation of metabolic map diagram and of metabolic map poster (<a href="http://bioinformatics.ai.sri.com/posters/ecoli-metab.pdf" class="external text" rel="nofollow">example</a>).
  - Genome browser; comparative genome browser; generation of genome
  poster
- (<a href="http://bioinformatics.ai.sri.com/posters/ecoli-genome.pdf"
- class="external text" rel="nofollow">example</a>).
+ (<a href="http://bioinformatics.ai.sri.com/posters/ecoli-genome.pdf" class="external text" rel="nofollow">example</a>).
  - Display of operons, regulons, and full transcriptional regulatory
  networks
 - Analysis of omics datasets, including painting omics data on to
@@ -59,18 +43,13 @@ Pathway Tools has four components:
  PGDBs.
 
 \| screenshot = \| public_server =
-<a href="http://biocyc.org/" class="external free"
-
-<a href="http://biocyc.org/download.shtml" class="external free"
 
 code is available on execution of software license. \| dl_src_url = \|
 dl_dev = \| dl_dev_url = \| getting_started_preamble = Start with an
 annotated genome in the form of a Genbank file; Pathway Tools will do
 the rest. \| req = \| install = \| config = \| doc = Documentation is
 available within the software distribution. For an overview of the tool,
-see <a href="http://www.ncbi.nlm.nih.gov/pubmed/19955237"
-class="external text" rel="nofollow">Pathway Tools version 13.0:
-integrated software for pathway/genome informatics and systems
+see 
 biology</a> <sup>[\[1\]](#cite_note-PMID:19955237-1)</sup> \| papers =
 
 - Pathway Tools version 13.0: integrated software for pathway/genome
@@ -85,38 +64,16 @@ biology</a> <sup>[\[1\]](#cite_note-PMID:19955237-1)</sup> \| papers =
 
 \| presentations = \| tutorials =
 
-<a href="http://bioinformatics.ai.sri.com/ptools/" class="external text"
-
 General information about Pathway Tools, including slides from tutorials
 and user guides
 
-<a href="http://bioinformatics.ai.sri.com/ptools/tutorial/"
-class="external text" rel="nofollow">Upcoming Events</a>
-Pathway Tools tutorials and workshops
-
-\| wild_urls = There are a large number of PGDBs available via the
-<a href="http://biocyc.org" class="external text" rel="nofollow">BioCyc
-website</a>, e.g. the
-<a href="http://biocyc.org/ECOLI/" class="external text"
-
-<a href="http://biocyc.org/otherpgdbs.shtml" class="external text"
-
+<a href="http://bioinformatics.ai.sri.com/ptools/tutorial/" Pathway Tools tutorials and workshops \| wild_urls = There are a large number of PGDBs available via the <a href="http://biocyc.org" class="external text" rel="nofollow">BioCyc website</a>, e.g. the
 | | --------------------------------------------------- | ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | ---------- | | Mailing List Link | Description | Archive(s) | [Pathway Tools](../Pathway_Tools.1) | ptools-users@ai.sri.com | [Pathway Tools](../Pathway_Tools.1) users list. To subscribe to this list, send a request to ptools-support@ai.sri.com. | _None_ |
 
 \| logo_info = \| dev_ppl = Pathway Tools was developed by
-<a href="http://www.ai.sri.com/pkarp/" class="external text"
-
-<a href="http://bioinformatics.ai.sri.com/" class="external text"
-
 \| dev_status = The
-<a href="http://pathwaytools.blogspot.com/" class="external text"
-
 information on current and proposed Pathway Tools developments. \|
-contact_email = <a href="mailto:pkarp@ai.sri.com" class="external text"
-
-Genbank format; SBML; BioPAX \| see_also = See the
-<a href="http://biocyc.org/samples.shtml" class="external text"
-
+contact_email = Genbank format; SBML; BioPAX \| see_also = See the
 the types of data that are stored in a PGDB. \| demo_server = \|
 survey_link = Pathway_Tools \|release date=1999
 **Cite error: `<ref>` tags exist, but no `<references/>` tag was found**

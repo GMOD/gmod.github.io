@@ -8,8 +8,6 @@ has been organized and programmed, and is intended for developers to get
 a feel for the structure of the program so they can become more
 comfortable adding features to it or modifying it for their own needs.
 Help is always available via the
-<a href="/wiki/GMOD_Mailing_Lists#GMOD_Components" class="external text"
-
  Structure</span>](#Program_Structure)
  - [The AJAX
  Pipeline](#The_AJAX_Pipeline)
@@ -28,11 +26,8 @@ GBrowse is split into two parts, an HTML/CSS/Javascript frontend and a
 Perl backend.
 
 The backend is built as a series of modules in the
-<a href="http://search.cpan.org/dist/GBrowse/" class="external text"
-
 convenient, graphical, front-end to using the
-<a href="http://search.cpan.org/dist/Bio-Graphics/"
-class="external text" rel="nofollow">Bio::Graphics</a> library.
+<a href="http://search.cpan.org/dist/Bio-Graphics/" class="external text" rel="nofollow">Bio::Graphics</a> library.
 Bio::Graphics can load libraries of features on a genome and render
 images to display sections of the genome showing those features, but it
 can only be called via a Perl script or larger program. GBrowse
@@ -44,8 +39,6 @@ users & sessions, uploaded files, and sharing information.
 The frontend is a set of Javascript and CSS files which determine the
 look and feel, as well as the control events, of the GUI. The main HTML
 is rendered through the Perl
-<a href="http://search.cpan.org/dist/CGI.pm/" class="external text"
-
 there's no formal HTML file that determines the markup. Each section of
 HTML has a subroutine in Render\HTML.pm that will generate it.
 
@@ -108,12 +101,7 @@ in the SVN. They are as follows:
  the [BED file
  format](/wiki/GBrowse/Uploading_Wiggle_Tracks#Wiggle_.28BED.29).
  - **bigwig** (Bio::Graphics::Browser2::DataLoader::bigwig) - A loader
- for the <a href="http://search.cpan.org/perldoc?Bio::DB::BigWig"
- class="external text" rel="nofollow">BigWig file format</a>
- - **featurefile** (Bio::Graphics::Browser2::DataLoader::featurefile) -
- A loader for <a
- href="http://search.cpan.org/~birney/bioperl-1.2.3/Bio/Graphics/FeatureFile.pm"
- class="external text" rel="nofollow">Bio::Graphics Feature Files</a>.
+ for the <a href="http://search.cpan.org/perldoc?Bio::DB::BigWig" - **featurefile** (Bio::Graphics::Browser2::DataLoader::featurefile) - A loader for <a href="http://search.cpan.org/~birney/bioperl-1.2.3/Bio/Graphics/FeatureFile.pm" class="external text" rel="nofollow">Bio::Graphics Feature Files</a>.
  - **generic** (Bio::Graphics::Browser2::DataLoader::generic) - A
  generic loader module.
  - **gff** (Bio::Graphics::Browser2::DataLoader::gff) - A loader for

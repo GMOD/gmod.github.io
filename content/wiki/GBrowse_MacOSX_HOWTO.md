@@ -7,10 +7,7 @@ title: "GBrowse MacOSX HOWTO"
 GBrowse 1.X. Since Mac OS X is very "unix-y", once libgd installed,
 [GBrowse2](/wiki/GBrowse) can be installed just like it would on
 any other unix like system. A libgd installer for Leopard and Snow
-Leopard can be obtained from <a
-href="https://sourceforge.net/projects/gmod/files/Generic%20Genome%20Browser/libgd-MacOSX/20100406/"
-class="external text" rel="nofollow">sourceforge</a>
-
+Leopard can be obtained from 
 GBrowse runs well on both PowerPC and Intel Macs running OS X. These
 instructions describe how to install GBrowse on these platforms.
 
@@ -65,8 +62,7 @@ Perl installations on new Macs. These can be installed using CPAN. As of
 ## The Fink Way
 
 Make sure you have installed the most recent version of Fink, available
-from <a href="http://www.finkproject.org/download/index.php?phpLang=en"
-class="external text" rel="nofollow">finkproject.org</a>. Configure fink
+from <a href="http://www.finkproject.org/download/index.php?phpLang=en" class="external text" rel="nofollow">finkproject.org</a>. Configure fink
 and run `fink selfupdate`
 
 Open up a command window, and install the following Fink packages:
@@ -117,8 +113,6 @@ one caveat after installing libgd.
 
 Make sure you have installed the most recent version of MacPorts,
 available from
-<a href="http://www.macports.org/install.php" class="external text"
-
 `port selfupdate`.
 
 Open up a command window, and install the following MacPorts packages:
@@ -183,18 +177,7 @@ found," then you should (re)install the developer tools.
 
 **2. Install MySQL** (optional; only if you want to run a mysql backend)
 
-Go to <a
-href="http://www.mysql.org/downloads/mysql/5.0.html#macosx-dmg#macosx-dmg"
-
-download and run the appropriate OSX installer for your version of the
-operating system. Note that there are separate installers for OS X
-versions 10.3 and upward on PowerPC 32-bit, 64-bit and Intel platforms.
-You may need to take care here. Joan Pontius reports that you must use
-the 32-bit MySQL server and DBD::mysql version 2.9007 in order for the
-Perl that is preinstalled on MacOS X systems to work nicely with MySQL.
-You can get the correct DBD::mysql version at
-<a href="http://search.cpan.org/~capttofu/DBD-mysql-2.9007/"
-class="external text" rel="nofollow">CPAN</a>.
+Go to <a href="http://www.mysql.org/downloads/mysql/5.0.html#macosx-dmg#macosx-dmg" download and run the appropriate OSX installer for your version of the operating system. Note that there are separate installers for OS X versions 10.3 and upward on PowerPC 32-bit, 64-bit and Intel platforms. You may need to take care here. Joan Pontius reports that you must use the 32-bit MySQL server and DBD::mysql version 2.9007 in order for the Perl that is preinstalled on MacOS X systems to work nicely with MySQL. You can get the correct DBD::mysql version at <a href="http://search.cpan.org/~capttofu/DBD-mysql-2.9007/" class="external text" rel="nofollow">CPAN</a>.
 
 **3. Install libgd**
 
@@ -226,21 +209,7 @@ This will print out the version number. It must be 2.58 or higher. If
 the version is too low, then upgrade autoconf like this:
 
 Download version 2.58 or higher from
-<a href="http://ftp.gnu.org/gnu/autoconf/" class="external free"
-
-2.58 because it is known to work.
-
-Unpack autoconf, enter the distribution directory and type:
-
-  % ./configure --prefix=/usr
-  % make
-  % sudo make install
-
-**3.** _Install libpng_
-
-Get the latest libpng from
-<a href="http://www.libpng.org/pub/png/libpng.html"
-class="external text" rel="nofollow">libpng.org</a>. Look for the
+<a href="http://ftp.gnu.org/gnu/autoconf/" class="external free" 2.58 because it is known to work. Unpack autoconf, enter the distribution directory and type: % ./configure --prefix=/usr % make % sudo make install **3.** _Install libpng_ Get the latest libpng from <a href="http://www.libpng.org/pub/png/libpng.html" class="external text" rel="nofollow">libpng.org</a>. Look for the
 version "with config script."
 
 Unpack libpng, enter the distribution directory and type:
@@ -252,7 +221,6 @@ Unpack libpng, enter the distribution directory and type:
 **4.** _Install libgd_
 
 Get the latest libgd from
-<a href="http://www.libgd.org" class="external free"
 
 Unpack libgd, enter the distribution directory and type:
 
@@ -278,10 +246,7 @@ you will now use the GBrowse net installer to install
 [BioPerl](/wiki/BioPerl), GD and other perl-based prerequisites. You
 will need a working Internet connection for this step.
 
-Download the <a
-href="http://gmod.svn.sourceforge.net/viewvc/gmod/Generic-Genome-Browser/trunk/bin/gbrowse_netinstall.pl"
-
-rel="nofollow"><code>gbrowse_netinstall.pl</code></a> script from the
+Download the 
 GBrowse distribution. Run the following command as the root user or
 using "sudo":
 
@@ -318,26 +283,7 @@ your machine's web server from the Internet.
 
 # Test the browser
 
-Open <a href="http://localhost/gbrowse" class="external free"
-
-example yeast chromosome 1 database.
-
-# Install Perl MySQL driver
-
-_Optional; only if you want to run the Mysql backend_
-
-If you have Mysql running and wish to take advantage of the GBrowse
-Mysql interface, then you will need to install the Perl DBD::mysql
-driver.
-
-From the command line, type:
-
-  % perl -MCPAN -e 'install DBD::mysql'
-
-If you get a lot of errors about not having read/write privileges on the
-test database, download the
-<a href="http://search.cpan.org/perldoc?DBD::mysql"
-class="external text" rel="nofollow">DBD::mysql</a> package from CPAN,
+Open <a href="http://localhost/gbrowse" class="external free" example yeast chromosome 1 database. # Install Perl MySQL driver _Optional; only if you want to run the Mysql backend_ If you have Mysql running and wish to take advantage of the GBrowse Mysql interface, then you will need to install the Perl DBD::mysql driver. From the command line, type: % perl -MCPAN -e 'install DBD::mysql' If you get a lot of errors about not having read/write privileges on the test database, download the <a href="http://search.cpan.org/perldoc?DBD::mysql" class="external text" rel="nofollow">DBD::mysql</a> package from CPAN,
 unpack it, and follow the directions for building it manually.
 
 There is one other issue to take care of. The bp_bulk_load_gff.pl file,

@@ -10,15 +10,13 @@ data-cellpadding="10">
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td><span style="font-size: 200%; line-height: 120%"><strong>August 2009
 GMOD Meeting</strong><br />
 6-7 August, 2009<br />
 Oxford UK</span><br />
 <span style="font-size: 160%; line-height: 120%">Part of <a href="/wiki/GMOD_Europe_2009" title="GMOD Europe 2009">GMOD Europe 2009</a>,
-five days of GMOD including a <a href="/wiki/2009_GMOD_Summer_School_-_Europe"
-title="2009 GMOD Summer School - Europe">GMOD Summer School</a></span>
+five days of GMOD including a <a href="/wiki/2009_GMOD_Summer_School_-_Europe" title="2009 GMOD Summer School - Europe">GMOD Summer School</a></span>
 <p><br />
 <img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c8/Aug2009MeetingPhoto.JPG" width="300"
@@ -26,8 +24,7 @@ height="85" alt="August 2009 GMOD Meeting" /></p></td>
 <td><a href="/wiki/GMOD_Europe_2009" title="GMOD Europe 2009"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/2f/GMOD2009Europe300.png" width="300"
 height="256" alt="GMOD Europe 2009" /></a></td>
-</tr>
-</tbody>
+
 </table>
 
 This [GMOD Community Meeting](/wiki/Meetings) was held 6-7 August,
@@ -169,22 +166,12 @@ learn (and affect) what's coming in the project.
 
 Heng Li
 
-<a href="http://www.sanger.ac.uk" class="external text"
-
-<a href="http://www.sanger.ac.uk/Users/lh3/" class="external text"
-
 guest speaker. Heng
 [discussed](#Quest_for_Standard:_Sequence_alignment.2Fmap_format_.28SAM.29_and_SAMtools)
 his recent work on
-<a href="http://samtools.sourceforge.net" class="external text"
-
 efficiently storing and accessing next generation sequence data. Heng is
 a developer on several projects focused on next generation sequencing,
 including
-<a href="http://samtools.sourceforge.net" class="external text"
-
-<a href="http://maq.sourceforge.net" class="external text"
-
 <table class="wikitable" data-border="1" data-cellpadding="5"
 data-cellspacing="0">
 <colgroup>
@@ -199,38 +186,26 @@ data-cellspacing="0">
 <th width="8%">Time</th>
 <th width="70%">Session</th>
 <th width="10%">Link(s)</th>
-</tr>
+
 </thead>
-<tbody>
-<tr class="odd">
-<td colspan="4"></td>
-</tr>
 <tr class="even">
 <td rowspan="11">Thursday<br />
 6 August</td>
 <td style="background-color: #fefefe; color: #aaaaaa">8:30-12:00</td>
 <td
 style="text-align: center; background-color: #fefefe; color: #aaaaaa;">Last
-half day of <a href="/wiki/2009_GMOD_Summer_School_-_Europe"
+half day of 
 title="2009 GMOD Summer School - Europe"><span
 style="color: #aaaaff">2009 GMOD Summer School - Europe</span></a></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td colspan="3"></td>
-</tr>
+
 <tr class="even">
 <td>13:30-14:30</td>
 <td style="text-align: center;">Scott Cain - Introductions and the State of
 GMOD</td>
-<td><a href="http://prezi.com/143773/" class="external text"
+<td>href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/15/Aug2009StateOfGMOD.ppt" class="internal"
+title="Aug2009StateOfGMOD.ppt">PPT</a>, <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/fb/Aug2009StateOfGMOD.pdf" class="internal" title="Aug2009StateOfGMOD.pdf">PDF</a>, <a href="#GMOD_Project_Talks">Summary</a></td>
 
-href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/15/Aug2009StateOfGMOD.ppt" class="internal"
-title="Aug2009StateOfGMOD.ppt">PPT</a>, <a
-href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/fb/Aug2009StateOfGMOD.pdf" class="internal"
-title="Aug2009StateOfGMOD.pdf">PDF</a>, <a
-href="#GMOD_Project_Talks">Summary</a></td>
-</tr>
 <tr class="odd">
 <td>14:30-15:00</td>
 <td style="text-align: center;">Dave Clements

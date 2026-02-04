@@ -17,8 +17,7 @@ title: "Web-apollo-meeting-2011-3-21"
  - Keeping in the loop with Mitch on the two-level problem
  - AI - Ed to look at different approaches to implementing
  Authorization.
- - <a href="http://genomancer.elasticbeanstalk.com/" class="external text"
- rel="nofollow">demo</a>
+ -  rel="nofollow">demo</a>
 - Ed
  - Thinking about approaches for undo.
  - Committed code updates, now combined UTR/CDS comes back as single

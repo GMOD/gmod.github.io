@@ -15,10 +15,6 @@ available tracks.
 The custom tracks system can run with no additional tools in a basic
 mode, or use a more advanced mode that requires a database but allows
 more flexible sharing. It has been tested using
-<a href="http://www.sqlite.org/" class="external text"
-
-<a href="http://www.mysql.com/" class="external text"
-
 use others.
 
  Display](#Display)
@@ -206,15 +202,9 @@ configure GBrowse to allow custom tracks. For basic user uploads are all
 set up upon the first installation, everything you need to use them is
 on the "Custom Tracks" tab. For advanced sharing, you will need to
 install the
-<a href="http://search.cpan.org/~gbarr/libnet-1.22/Net/SMTP.pm"
-class="external text" rel="nofollow">Net::SMTP</a> and
-<a href="http://search.cpan.org/~nanis/Crypt-SSLeay-0.58/lib/Net/SSL.pm"
-class="external text" rel="nofollow">Net::SSL</a> modules from
-<a href="http://search.cpan.org/" class="external text"
-
-will also need the <a
-href="http://search.cpan.org/~mart/Net-OpenID-Consumer-1.03/lib/Net/OpenID/Consumer.pm"
-class="external text" rel="nofollow">Net::OpenID::Consumer</a> module -
+<a href="http://search.cpan.org/~gbarr/libnet-1.22/Net/SMTP.pm" class="external text" rel="nofollow">Net::SMTP</a> and
+<a href="http://search.cpan.org/~nanis/Crypt-SSLeay-0.58/lib/Net/SSL.pm" class="external text" rel="nofollow">Net::SSL</a> modules from
+will also need the <a href="http://search.cpan.org/~mart/Net-OpenID-Consumer-1.03/lib/Net/OpenID/Consumer.pm" class="external text" rel="nofollow">Net::OpenID::Consumer</a> module -
 OpenID is optional in GBrowse 2.20 or later.
 
 The custom tracks system is linked to the user accounts system, it uses

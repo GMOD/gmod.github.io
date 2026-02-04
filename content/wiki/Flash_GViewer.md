@@ -29,8 +29,7 @@ resolution information.
 ## Demo & Screenshots
 
 Check out the
-<a href="http://blog.gmod.org/nondrupal/FlashGViewer_forWeb/index.html"
-class="external text" rel="nofollow">live version of the Flash
+
 GViewer</a>!
 
 Screenshots of the tool are provided below.
@@ -86,9 +85,7 @@ height="54" alt="Gviewer example hs-01.jpg" />
 ## Requirements
 
 - Macromedia Flash Plugin version 7, it can be downloaded from
- Macromedia <a
- href="http://www.macromedia.com/shockwave/download/download.cgi?P1_Prod_Version=ShockwaveFlash&amp;promoid=BIOW"
- class="external text" rel="nofollow">here</a>. To edit the source code
+ Macromedia <a href="http://www.macromedia.com/shockwave/download/download.cgi?P1_Prod_Version=ShockwaveFlash&amp;promoid=BIOW" class="external text" rel="nofollow">here</a>. To edit the source code
  (the `.fla` file in
  <a href="/wiki/SVN" class="mw-redirect" title="SVN">SVN</a>) and publish
  modified versions of the `.swf` requires Macromedia Flash Professional
@@ -103,10 +100,5 @@ documentation](/wiki/Flash_GViewer_Documentation).
 
 ## Contact
 
-<a href="mailto:simont@mcw.edu" class="external text"
-
 ## Downloads
 
-<a
-href="http://sourceforge.net/project/showfiles.php?group_id=27707&amp;package_id=161280"
-class="external text" rel="nofollow">Via the web from sourceforge</a>

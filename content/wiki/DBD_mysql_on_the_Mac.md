@@ -7,9 +7,7 @@ title: "DBD::mysql on the Mac"
 
 This may have been fixed, but as of August 1, 2007: The CPAN installer
 for DBD::mysql fails due to inability to find the proper locations for
-various mysql configuration files. Some possible solutions are on <a
-href="http://jayallen.org/journey/2006/04/dbd-mysql-build-problems-on-mac-book-pro"
-class="external text" rel="nofollow">Jay Allen's blog</a>.
+various mysql configuration files. Some possible solutions are on <a href="http://jayallen.org/journey/2006/04/dbd-mysql-build-problems-on-mac-book-pro" class="external text" rel="nofollow">Jay Allen's blog</a>.
 
 On a new Mac mini, getting this to work involved the manual rebuild
 described in the post, and making a symlink to the config as described

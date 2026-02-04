@@ -13,9 +13,7 @@ guide (). The guide below details the steps I used to set up the GMOD
 Summer School 2013 AMI.
 
 For more information about using WebApollo, please see the user guide,
-located here: <a
-href="http://genomearchitect.org/webapollo/docs/webapollo_user_guide.pdf"
-
+located here: 
  Prerequisites](#Prerequisites)
 - [Database
  Setup](#Database_Setup)

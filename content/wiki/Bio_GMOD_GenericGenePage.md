@@ -18,18 +18,13 @@ database populated with *S. cerevisiae* data obtained from
  as GFF3. Currently, the output of
 this implementation can be seen at
 
-<a href="http://gmod.org/cgi-bin/gbrowse/chado_yeast/"
-
 and by clicking on any of the genes (red arrows).
 
 The other implementation, CXGN::Phenome::GenericGenePage, is from . The XML they
 provide can be seen by clicking on the "Download GMOD XML" link on any
 of there locus pages; for example, this one:
 
-<a href="http://sgn.cornell.edu/phenome/locus_display.pl?locus_id=1238"
-
 For more information see
-<a href="/wiki/Bio_GMOD_GenericGenePage" class="external free"
 
 contact Scott Cain, scain@cpan.org.
 
@@ -39,14 +34,9 @@ distribution if there is interest in it.
 
 ## FlyBase implementation
 
-<a
-href="http://flybase.org/genome/Drosophila_melanogaster/current/genepage/FBgn0000490"
-
 ## EcoliWiki implementation
 
 The EcoliWiki implementation is written as a REST-like service in PHP.
-
-<a href="http://ecoliwiki.net/rest/gmod_gene.php/gene_symbol/pfkA"
 
 See the discussion page for issues arising.
 

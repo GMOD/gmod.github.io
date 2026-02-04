@@ -13,8 +13,6 @@ alt="It&#39;s a bird! It&#39;s a plane! It&#39;s the GMOD project on Twitter!" /
 The GMOD project is now on Twitter! We'll be tweeting about all things
 GMOD--components, papers, projects, people--and other news of note, so
 if you're in the twittersphere, you can find us at
-<a href="http://twitter.com/gmodproject" class="external text"
-
 in touch if you want us to retweet your GMOD-related publication, check
 out your database, answer a question, or share your news.
 

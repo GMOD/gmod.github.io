@@ -4,14 +4,10 @@ title: "GBrowse UCSC Plugin Install HOWTO"
 # GBrowse UCSC Plugin Install HOWTO
 
 This page contains detailed installation instructions for setting up
-<a href="http://genome.ucsc.edu" class="external text"
-
 and [GBrowse](/wiki/GBrowse)
 [plugins](/wiki/GBrowse_Install_HOWTO#Plugins) to
 display them. It assumes that you already have a working installation of
 [GBrowse](/wiki/GBrowse) and
-<a href="http://www.mysql.com/" class="external text"
-
  Prerequisites](#Prerequisites)
 - [UCSC naming
  conventions and other relevant
@@ -66,8 +62,7 @@ display them. It assumes that you already have a working installation of
 - A working installation of [GBrowse](/wiki/GBrowse) (see also
  [GBrowse_Install_HOWTO](/wiki/GBrowse_Install_HOWTO))
 - A working installation of
- <a href="http://www.mysql.com/" class="external text"
- rel="nofollow">MySQL http://www.mysql.com/</a>
+
 - Plenty of disk space, ideally local to your server.
 - For Conservation plugin: a C compiler and mysql client library.
 
@@ -210,12 +205,10 @@ First, identify the UCSC database name that corresponds to the assembly
 version on which your GBrowse installation is built. For example,
 WormBase version WS170 corresponds to UCSC database ce4. This version
 correspondence is usually available on the assembly description page at
-<a href="http://genome.ucsc.edu/cgi-bin/hgGateway" class="external free"
 
 need to change the clade and genome in order to see your species of
 interest and its available assembly dates. If you still aren't sure
 about the correspondence, ask
-<a href="mailto:genome@soe.ucsc.edu" class="external free"
 
 ### Which tables for my track(s) of interest?
 
@@ -230,36 +223,28 @@ These are the database tables required for each type of track:
 <tr class="header">
 <th>Track type</th>
 <th>MySQL table(s)</th>
-</tr>
+
 </thead>
-<tbody>
-<tr class="odd">
-<td>all tracks</td>
-<td>chromInfo, trackDb, hgcentral.dbDb</td>
-</tr>
 <tr class="even">
 <td>Chain</td>
 <td>chain<em>OtherDb</em>, chain<em>OtherDb</em>Link<br />
 or if split:<br />
 chr*_chain<em>OtherDb</em>, chr*_chain<em>OtherDb</em>Link</td>
-</tr>
+
 <tr class="odd">
 <td>Net</td>
 <td>net<em>OtherDb</em></td>
-</tr>
+
 <tr class="even">
 <td>Conservation</td>
 <td>multiz<em>N</em>way, extFile, multiz<em>N</em>wayFrames,
 multiz<em>N</em>waySummary, phastCons<em>N</em>way*</td>
-</tr>
-</tbody>
+
 </table>
 
 ### Download mysql dump files from UCSC
 
 All UCSC Genome Browser data can be downloaded from
-<a href="http://hgdownload.cse.ucsc.edu/" class="external text"
-
 protocols are supported.
 
 For each database table \$TABLE, there are two files: \$TABLE.sql, which
@@ -293,7 +278,6 @@ several assembly metadata tables.
  http://hgdownload.cse.ucsc.edu/admin/hgcentral.sql
 
 If you encounter any problems while fetching the files, contact
-<a href="mailto:genome-mirror@soe.ucsc.edu" class="external free"
 
 which database and file(s), which version of downloading tool you were
 using, error messages if any, and any other relevant info.
@@ -374,30 +358,28 @@ These are the Perl module files required for each plugin:
 <tr class="header">
 <th>plugin</th>
 <th>Perl modules (glyph and plugin)</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td><strong>all</strong></td>
 <td>Bio/Graphics/Glyph/ucsc_glyph.pm<br />
 Bio/Graphics/Browser/Plugin/UcscPlugin.pm</td>
-</tr>
+
 <tr class="even">
 <td>UcscChain</td>
 <td>Bio/Graphics/Glyph/ucsc_chain.pm<br />
 Generic_Genome_Browser/conf/plugins/UcscChain.pm</td>
-</tr>
+
 <tr class="odd">
 <td>UcscNet</td>
 <td>Bio/Graphics/Glyph/ucsc_net.pm<br />
 Generic_Genome_Browser/conf/plugins/UcscNet.pm</td>
-</tr>
+
 <tr class="even">
 <td>UcscConservation</td>
 <td>Generic_Genome_Browser/conf/plugins/UcscWiggle.pm<br />
 Generic_Genome_Browser/conf/plugins/UcscConservation.pm</td>
-</tr>
-</tbody>
+
 </table>
 
 ### Conservation track only: C extension required
@@ -514,11 +496,9 @@ and loading into MySQL.
 ## Bug Reports and Support Requests
 
 Please send general questions and/or bug reports to
-<a href="mailto:genome@soe.ucsc.edu" class="external free"
 
 specifically about fetching data from hgdownload.cse.ucsc.edu, send to
-<a href="mailto:genome_mirror@soe.ucsc.edu" class="external free"
 
 ## AUTHORS
 
-Angie Hinrichs <a href="mailto:angiehinrichs@users.sourceforge.net"
+Angie Hinrichs 

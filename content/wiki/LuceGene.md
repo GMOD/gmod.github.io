@@ -23,8 +23,6 @@ LuceGene is similar in concept to the widely used, commercially
 successful, bioinformatics program SRS (Sequence Retrieval System).
 
 It is built with the
-<a href="http://jakarta.apache.org/lucene/" class="external text"
-
 It includes common text search features: booleans, phrases, word
 stemming, fuzzy and field range searches, relevance ranking. It supports
 data field structure of many kinds. Lucene is comparable to web-indexing
@@ -69,8 +67,7 @@ ChadoDB queries.
 ### EBI's EB-eye
 
 Please note that
-<a href="http://www.ebi.ac.uk/inc/help/search_help.html"
-class="external text" rel="nofollow">EBI's new search-everything
+
 EB-eye</a> is based on Lucene, like LuceGene: it is fast, and works
 easily and well on huge, complex bio-data sets:
 
@@ -94,67 +91,25 @@ an Advance search.*
 
 Uniprot's new version (2007) also uses Lucene as it's
 search-all-proteins system. See it in action at
-<a href="http://www.uniprot.org/" class="external free"
-
-## Demo & Screenshots
-
-- [Demo Screenshots](/wiki/LuceGene_Screenshots)
-- Daphnia genome search
- <a href="http://wfleabase.org/lucegene" class="external free"
- rel="nofollow">http://wfleabase.org/lucegene</a>
- - newly updated with full Daphnia genome, see notes at
- [LuceGene_for_Daphnia_genome](/wiki/LuceGene_for_Daphnia_genome)
-
-Dongilbert 16:25, 4 September 2007
-(EDT)
-
-- Demonstration server is available at
- <a href="http://eugenes.org/demolucegene/" class="external free"
- rel="nofollow">http://eugenes.org/demolucegene/</a>
-- euGenes genome search
- <a href="http://eugenes.org/lucegene/" class="external free"
- rel="nofollow">http://eugenes.org/lucegene/</a>
-- FlyBase Search preview
- <a href="http://chipmunk.bio.indiana.edu:7082/lucegene/"
- class="external free"
- rel="nofollow">http://chipmunk.bio.indiana.edu:7082/lucegene/</a>
-
-## Requirements
-
-- LuceGene requires Java versions 1.4 or later to compile and run.
-- A Java/JSP web server like
- <a href="http://tomcat.apache.org/" class="external text"
- rel="nofollow">Jakarta Tomcat</a> is used for the web application.
+<a href="http://www.uniprot.org/" class="external free" ## Demo & Screenshots - [Demo Screenshots](/wiki/LuceGene_Screenshots) - Daphnia genome search <a href="http://wfleabase.org/lucegene" class="external free" - newly updated with full Daphnia genome, see notes at [LuceGene_for_Daphnia_genome](/wiki/LuceGene_for_Daphnia_genome) Dongilbert 16:25, 4 September 2007 (EDT) - Demonstration server is available at <a href="http://eugenes.org/demolucegene/" class="external free" - euGenes genome search <a href="http://eugenes.org/lucegene/" class="external free" - FlyBase Search preview <a href="http://chipmunk.bio.indiana.edu:7082/lucegene/" rel="nofollow">Jakarta Tomcat</a> is used for the web application.
 
 Jakarta Lucene software is included with this package, as are other
 required java libraries.
 
 ## Documentation
 
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/fc/Lucegene-readme.txt" class="internal"
- title="Lucegene-readme.txt">LuceGene README</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/fd/Lucegene-index-overview.txt"
- class="internal" title="Lucegene-index-overview.txt">Indexing methods
- overview</a>
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/07/Gmod-argos-sep03.pdf" class="internal"
- title="Gmod-argos-sep03.pdf">Talk slides on Argos/LuceGene, Sept
- 2003</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/fc/Lucegene-readme.txt" class="internal" title="Lucegene-readme.txt">LuceGene README</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/fd/Lucegene-index-overview.txt" class="internal" title="Lucegene-index-overview.txt">Indexing methods overview</a>
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/07/Gmod-argos-sep03.pdf" class="internal" title="Gmod-argos-sep03.pdf">Talk slides on Argos/LuceGene, Sept 2003</a>
 
 ## Downloads
 
-Current distribution files are at <a
-href="http://sourceforge.net/project/showfiles.php?group_id=27707&amp;package_id=120452"
-class="external text" rel="nofollow">SourceForge</a> and
-<a href="http://eugenes.org/gmod/lucegene/" class="external free"
-
-- <a href="http://prdownloads.sourceforge.net/gmod/lucegene.war"
- class="external text" rel="nofollow">lucegene.war</a>: web application
+Current distribution files are at <a href="http://sourceforge.net/project/showfiles.php?group_id=27707&amp;package_id=120452" class="external text" rel="nofollow">SourceForge</a> and
+<a href="http://eugenes.org/gmod/lucegene/" class="external free" - <a href="http://prdownloads.sourceforge.net/gmod/lucegene.war" class="external text" rel="nofollow">lucegene.war</a>: web application
  archive
 - lucegene-\*-src.jar : sources, documents, configurations
-- <a href="http://eugenes.org/gmod/lucegene/dist/" class="external text"
- rel="nofollow">sample data</a> for lucegene.war as lucegene_demo\*.zip
-- <a href="http://eugenes.org/gmod/genomeview-package2008/"
- class="external text" rel="nofollow">Genome Viewer package</a> Lucene
+-  rel="nofollow">sample data</a> for lucegene.war as lucegene_demo\*.zip
+- <a href="http://eugenes.org/gmod/genomeview-package2008/" class="external text" rel="nofollow">Genome Viewer package</a> Lucene
  is packaged here with GBrowse as a genome viewing system
  (platform-independent) that has minimal installation/configuration
  requirements. Also included are the several organism genome data sets

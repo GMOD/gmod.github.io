@@ -47,12 +47,9 @@ Which gets all of the prereqs that aren't installed on the machine.
 
 # Tutorial
 
-Go to <a href="http://localhost/gbrowse2" class="external free"
+Go to <a href="http://localhost/gbrowse2" class="external free" # Basic <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> Configuration (if we have time)
 
-# Basic <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> Configuration (if we have time)
-
-<a href="http://search.cpan.org/perldoc?Bio::DB::Das::Chado"
-class="external text" rel="nofollow">Bio::DB::Das::Chado</a> was
+<a href="http://search.cpan.org/perldoc?Bio::DB::Das::Chado" class="external text" rel="nofollow">Bio::DB::Das::Chado</a> was
 installed when we created the image. Sample configuration files are
 available with GBrowse, and we'll get the sample Chado file:
 
@@ -252,8 +249,7 @@ similarly suffer, with a decreasing "information" content. Newer
 versions of GBrowse provide the ability to automatically generate
 density plots when zoomed out. This functionality is available from
 Chado and
-<a href="http://search.cpan.org/perldoc?Bio::DB::SeqFeature::Store"
-class="external text" rel="nofollow">Bio::DB::SeqFeature::Store</a> data
+<a href="http://search.cpan.org/perldoc?Bio::DB::SeqFeature::Store" class="external text" rel="nofollow">Bio::DB::SeqFeature::Store</a> data
 adaptors. To prepare our Chado database to do this semantic zooming, we
 need to run a script that comes with Bio::DB::Das::Chado:
 

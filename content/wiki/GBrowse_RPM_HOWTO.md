@@ -23,15 +23,7 @@ ignore this note.
 # Biopackages
 
 RPM-based Linux distributions, including
-<a href="http://fedoraproject.org/" class="external text"
-
-<a href="http://www.centos.org" class="external text"
-
-<a href="http://www.biopackages.net/" class="external free"
-
-using the
-<a href="http://en.wikipedia.org/wiki/Yellow_dog_Updater_Modified"
-class="external text" rel="nofollow">yum</a> installer tool. For more
+<a href="http://www.biopackages.net/" class="external free" using the <a href="http://en.wikipedia.org/wiki/Yellow_dog_Updater_Modified" class="external text" rel="nofollow">yum</a> installer tool. For more
 information please see the [Biopackages
 HOWTO](/wiki/Biopackages_HOWTO).
 
@@ -65,14 +57,10 @@ Then install gbrowse:
 
 You can now visit the documentation and try out the example Yeast
 database by visiting
-<a href="http://localhost/gbrowse" class="external free"
 
 NOTE: One problem with the RPM install is it currently installs gbrowse
 into it's own directory (e.g. /var/www/cgi-bin/gbrowse/). This means
 that the yeast example referenced in
-<a href="http://localhost/gbrowse" class="external free"
-
-<a href="http://localhost/cgi-bin/gbrowse/gbrowse/yeast_chr1"
 
 # Authors
 

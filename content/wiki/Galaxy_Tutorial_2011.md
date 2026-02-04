@@ -3,8 +3,6 @@ title: "Galaxy Tutorial 2011"
 ---
 # Galaxy Tutorial 2011
 
-<a href="http://galaxyproject.org" class="external text"
-
 tools. It allows nearly any tool that can be run from the command line
 to be wrapped in a structured well defined interface.
 
@@ -112,8 +110,6 @@ include version 2.6.4 of the interpreter:
 
 Galaxy is distributed (and developed) using a distributed version
 control system called
-<a href="http://mercurial.selenic.com/" class="external text"
-
 mercurial version 1.3.1:
 
  gmod@ubuntu:~$ hg --version
@@ -123,8 +119,6 @@ mercurial version 1.3.1:
 ### Cloning the Galaxy repository
 
 The development and release repositories are available through the
-<a href="http://bitbucket.org" class="external text"
-
 **DO NOT DO THIS NOW**: To create a local clone of the release
 repository run the following:
 
@@ -200,8 +194,7 @@ run:
  `universe_wsgi.ini` (but not this time, because we created it), and
  empty directories for storing data files
 - Fetches all of the Galaxy framework's
- <a href="http://bitbucket.org/galaxy/galaxy-central/wiki/Config/Eggs"
- class="external text" rel="nofollow">dependencies</a>, packaged as
+ <a href="http://bitbucket.org/galaxy/galaxy-central/wiki/Config/Eggs" class="external text" rel="nofollow">dependencies</a>, packaged as
  Python eggs, for the current platform.
 - Initialize its database. Galaxy uses a database migration system to
  automatically handle any changes to the database schema. On first load
@@ -211,25 +204,19 @@ run:
 Once the database is initialized, the normal startup process proceeds,
 loading tool configurations, starting the job runner, and finally
 initializing the web interface on port. You can now access your Galaxy
-at <a href="http://localhost:8081" class="external free"
-
-See <a href="http://bitbucket.org/galaxy/galaxy-central/wiki/GetGalaxy"
-class="external text" rel="nofollow">GetGalaxy</a> for more information
+at <a href="http://localhost:8081" class="external free" See <a href="http://bitbucket.org/galaxy/galaxy-central/wiki/GetGalaxy" class="external text" rel="nofollow">GetGalaxy</a> for more information
 on setting up Galaxy on other platforms (e.g. Mac OS X).
 
 # Running analyses with Galaxy
 
 Without any additional configuration, there is already a lot we can do
 with our first Galaxy instance. As an example, let's work through the
-first example from our recent <a
-href="http://lava.mathcs.emory.edu/outgoing/publications/galaxy_cpmb_2010.pdf"
-class="external text" rel="nofollow">Current Protocols in Molecular
+first example from our recent 
 Biology publication</a>.
 
 ### 1. Access your new Galaxy instance
 
 Load a web browser and access
-<a href="http://localhost:8081" class="external free"
 
 <img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/5a/Galaxy_FirstAnalysis_1.png" width="1049"
@@ -492,9 +479,7 @@ Let's examine the **Get Flanks** tool by looking at the file
  </tool>
 ```
 
-This syntax is defined at <a
-href="https://bitbucket.org/galaxy/galaxy-central/wiki/ToolConfigSyntax"
-class="external text" rel="nofollow">Tool Config Syntax</a> on the
+This syntax is defined at <a href="https://bitbucket.org/galaxy/galaxy-central/wiki/ToolConfigSyntax" class="external text" rel="nofollow">Tool Config Syntax</a> on the
 Galaxy wiki. You can guess what most of it is about, but some of it,
 such as:
 
@@ -524,8 +509,7 @@ class Interval( Tabular ):
 Test and help details have been removed from the listing here. The
 `<help>` section describes the tool. This text is displayed on the tool
 page. The markup used is
-<a href="http://docutils.sourceforge.net/docs/user/rst/quickref.html"
-class="external text" rel="nofollow">reStructured Text (RST)</a>, a
+<a href="http://docutils.sourceforge.net/docs/user/rst/quickref.html" class="external text" rel="nofollow">reStructured Text (RST)</a>, a
 popular markup language in the Python community.
 
 This file contains everything necessary to define the user interface of
@@ -608,13 +592,9 @@ So far we have used tools that are completely packaged with the Galaxy
 distribution. However, many tools require external software to be
 installed to be used (we are currently working on an enhanced dependency
 management system to make this easier). In the meantime, we maintain a
-list of <a
-href="http://bitbucket.org/galaxy/galaxy-central/wiki/ToolDependencies"
-class="external text" rel="nofollow">tool dependencies</a>. Suppose we'd
+list of <a href="http://bitbucket.org/galaxy/galaxy-central/wiki/ToolDependencies" class="external text" rel="nofollow">tool dependencies</a>. Suppose we'd
 like to analyze some Illumina datasets. We see that the **Map with BWA**
 tool requires us to install
-<a href="http://bio-bwa.sourceforge.net/" class="external text"
-
 compiled on the VM image, so let's copy it to a location on the `PATH`:
 
  $ sudo cp /home/gmod/Documents/Software/galaxy/bwa-0.5.9/bwa /usr/local/bin
@@ -640,8 +620,7 @@ and run Galaxy using `sh run.sh`
 # A second example with NGS data
 
 Having made these changes, start Galaxy again using `run.sh` and access
-it at <a href="http://localhost:8081" class="external free"
-
+it at 
 You will notice that your history has been lost. This is the result of
 moving to Postgres. On startup, Galaxy will again have created a new
 database from scratch.
@@ -682,10 +661,8 @@ Illumina**.
 
 *Change* the value of the first parameter to **Use one from the
 history** and make sure that **1:
-<a href="http://...genome.fa" class="external free"
 
 Make sure that for parameter **FASTQ file** that **2:
-<a href="http://...fastqsanger" class="external free"
 
 *Click* **Execute**.
 
@@ -698,9 +675,7 @@ height="578" alt="Galaxy SecondAnalysis 3.png" />
 
 # Adding a new tool
 
-The <a href="http://samtools.sourceforge.net/" class="external text"
-
-the read and the position it maps to, followed by a variable number of
+The the read and the position it maps to, followed by a variable number of
 optional fields of the form *`CODE:TYPE:VALUE`*. Suppose we want to
 filter by these optional fields. We can whip up a quick command line
 tool in Python (or perl, or awk, or...) to do this.
@@ -1095,36 +1070,13 @@ with your embedded history.
 We've only scratched the surface of what can be done with Galaxy. Here
 are some pointers for learning more:
 
-- <a
- href="http://main.g2.bx.psu.edu/u/jeremy/p/galaxy-rna-seq-analysis-exercise"
- class="external text" rel="nofollow">Jeremy Goecks' RNA-seq Analysis
+- 
  Exercise shared page</a>.
-- <a
- href="http://bitbucket.org/galaxy/galaxy-central/wiki/ToolConfigSyntax"
- class="external text" rel="nofollow">You can build much more complicated
- tool configurations</a>
-- <a href="http://bitbucket.org/galaxy/galaxy-central/wiki/Config/Cluster"
- class="external text" rel="nofollow">Your Galaxy instance can run jobs
- on a cluster</a>
-- <a
- href="http://bitbucket.org/galaxy/galaxy-central/wiki/Config/ProductionServer"
- class="external text" rel="nofollow">Your Galaxy can be more robust and
- scalable</a>
-- <a
- href="http://bitbucket.org/galaxy/galaxy-central/wiki/DataIntegration"
- class="external text" rel="nofollow">You can make local genomes,
- alignments, and other data available to Galaxy</a>
-- <a
- href="http://bitbucket.org/galaxy/galaxy-central/wiki/ExternalDisplayApplications/Tutorial"
- class="external text" rel="nofollow">You can customize what external
- applications are available for displaying datasets</a>
-- <a
- href="http://bitbucket.org/galaxy/galaxy-central/wiki/AddingDatatypes"
- class="external text" rel="nofollow">You can customize the datatypes for
- a Galaxy instance</a>
-- <a href="http://bitbucket.org/galaxy/galaxy-central/wiki/cloud"
- class="external text" rel="nofollow">You can instantiate Galaxy on the
- Amazon cloud</a>
-- <a href="http://bitbucket.org/galaxy/galaxy-central/wiki/Home"
- class="external text" rel="nofollow">You can find even more at the
- Galaxy wiki</a>
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 

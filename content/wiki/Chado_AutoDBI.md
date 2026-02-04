@@ -25,9 +25,7 @@ project which is a generic ORM/website code generation tool.
 
 - Chado. See [Chado - Getting
  Started](/wiki/Chado_-_Getting_Started)
-- <a href="http://search.cpan.org/perldoc?Class::DBI"
- class="external text" rel="nofollow">Class::DBI</a>
-
+- 
 ## Documentation
 
 - [Chado::AutoDBI
@@ -37,12 +35,9 @@ project which is a generic ORM/website code generation tool.
 
 ## Contact
 
-<a href="mailto:cain.cshl@gmail.com" class="external text"
-
 ## Downloads
 
 Chado%253A%253AAutoDBI is part of the Chado package. You can download the latest
 stable Chado at
-<a href="http://sourceforge.net/project/showfiles.php?group_id=27707"
 
 the name of the package is **gmod**.

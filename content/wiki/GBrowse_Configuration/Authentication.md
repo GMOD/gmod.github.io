@@ -52,8 +52,7 @@ mechanisms:
 3. Authentication via a plugin architecture (GBrowse 2.20 and higher).
 
 The first mechanism uses
-<a href="http://httpd.apache.org/docs/2.0/howto/auth.html"
-class="external text" rel="nofollow">Apache's standard authentication
+
 and authorization modules</a>. This provides you with a large number of
 authentication backends, but users will not be able to examine and
 change their credentials unless you install a third-party application
@@ -81,8 +80,7 @@ of the other two mechanisms allows. Currently there is are two GBrowse
 authentication plugins defined, the [PamAuthenticate
 plugin](../GBrowse_Plugins/PamAuthenticate),
 which authenticates users via the
-<a href="http://www.kernel.org/pub/linux/libs/pam/"
-class="external text" rel="nofollow">Pluggable Authentication Module
+
 (PAM)</a> system, and fetches groups from whatever group database is
 defined in /etc/nsswitch.conf, and the LDAP authentication plugin,
 [LDAPAuthenticate.pm](../LDAPAuthenticate.pm). The
@@ -99,7 +97,6 @@ select which data source is active:
 
 where "your_datasource" is the name of the currently selected
 datasource. For example, the yeast datasource is
-<a href="http://your.host/cgi-bin/gbrowse/yeast" class="external free"
 
 Apache's access control mechanism is based on URLs. To control access to
 an entire datasource, create a \<Location\> section in httpd.conf. The
@@ -117,8 +114,7 @@ an entire datasource, create a \<Location\> section in httpd.conf. The
 This denies access to everybody except for "localhost" and browsers from
 the domains .oirc.on.ca, .cshl.edu and .ebi.ac.uk. You can also limit by
 IP address, by username and password or by combinations of these
-techniques. See <a href="http://httpd.apache.org/docs/howto/auth.html"
-class="external text" rel="nofollow">Apache Authentication</a> for the
+techniques. See <a href="http://httpd.apache.org/docs/howto/auth.html" class="external text" rel="nofollow">Apache Authentication</a> for the
 full details. Note that the datasource will still be visible in the
 pop-up menu of datasources in the GBrowse navigation panel, unless you
 specify "hide=1" in the GBrowse.conf stanza that defines the datasource.
@@ -248,12 +244,9 @@ The GBrowse user account system is activated when the following
 requirements are met:
 
 1. The Perl
- <a href="http://search.cpan.org/perldoc?DBI" class="external text"
- rel="nofollow">DBI</a> module is installed, and one or both of
- <a href="http://search.cpan.org/perldoc?DBD::mysql"
- class="external text" rel="nofollow">DBD::mysql</a> and
- <a href="http://search.cpan.org/perldoc?DBD::SQLite"
- class="external text" rel="nofollow">DBD::SQLite</a>.
+  rel="nofollow">DBI</a> module is installed, and one or both of
+ <a href="http://search.cpan.org/perldoc?DBD::mysql" class="external text" rel="nofollow">DBD::mysql</a> and
+ <a href="http://search.cpan.org/perldoc?DBD::SQLite" class="external text" rel="nofollow">DBD::SQLite</a>.
 2. The "user accounts" option is set to a "1" (or any other true value)
  in GBrowse.conf's \[GENERAL\] section.
 3. No "authentication plugin" option is defined in GBrowse.conf's
@@ -274,46 +267,7 @@ can register themselves and manage their own account settings if:
 To enable users to log in using OpenIDs, these requirements must be met:
 
 1. The Perl
- <a href="http://search.cpan.org/perldoc?Net::OpenID::Consumer"
- class="external text" rel="nofollow">Net::OpenID::Consumer</a>
- module must be installed.
-2. The "user_accounts_openid" option in the \[GENERAL\] section of
- GBrowse.conf should be set to a true value.
-
-The following is a GBrowse.conf configuration file with all the bells
-and whistles turned on:
-
-``` de1
-
- [GENERAL]
- # ...lots of stuff...
-
- # Login Settings
- user_accounts = 1
- user_accounts_registration = 1
- user_accounts_openid = 1
- user_account_db = DBI:SQLite:/var/www/gbrowse2/databases/users.sqlite
- smtp_gateway = localhost
- application_name = GBrowse
- application_name_long = The Generic Genome Browser
- email_address = noreply@gbrowse.com
-```
-
-This configuration should work on most servers provided that there is a
-properly-configured mail exchanger running on the server itself. You
-will need to replace this with an appropriate mail exchanger if this is
-not the case. The format of this option is described in more detail
-below. In the case of new installations of GBrowse2 (versions 2.20 and
-higher), the installer will detect if the prerequisites are present, and
-establish reasonable starting values.
-
-Here is more information on these options:
-
-user_account_db
-
-This is a
-<a href="http://dbi.perl.org/" class="external text" rel="nofollow">Perl
-DBI</a>-style description of the database that will hold user accounts.
+ <a href="http://search.cpan.org/perldoc?Net::OpenID::Consumer" module must be installed. 2. The "user_accounts_openid" option in the \[GENERAL\] section of GBrowse.conf should be set to a true value. The following is a GBrowse.conf configuration file with all the bells and whistles turned on: ``` de1 [GENERAL] # ...lots of stuff... # Login Settings user_accounts = 1 user_accounts_registration = 1 user_accounts_openid = 1 user_account_db = DBI:SQLite:/var/www/gbrowse2/databases/users.sqlite smtp_gateway = localhost application_name = GBrowse application_name_long = The Generic Genome Browser email_address = noreply@gbrowse.com ``` This configuration should work on most servers provided that there is a properly-configured mail exchanger running on the server itself. You will need to replace this with an appropriate mail exchanger if this is not the case. The format of this option is described in more detail below. In the case of new installations of GBrowse2 (versions 2.20 and higher), the installer will detect if the prerequisites are present, and establish reasonable starting values. Here is more information on these options: user_account_db This is a <a href="http://dbi.perl.org/" class="external text" rel="nofollow">Perl DBI</a>-style description of the database that will hold user accounts.
 Only SQLite and MySQL databases are usable at the current time. For
 MySQL databases, the full form of the option is:
 
@@ -432,8 +386,6 @@ will be generated and printed out for your use.
 Both of these scripts need to run as the web user (e.g. "www-data") in
 order to access and update the accounts database. If they are not run as
 this user, then the script will relaunch itself under
-<a href="http://en.wikipedia.org/wiki/Sudo" class="external text"
-
 not get your password confused with the new user's password!
 
 ##### Restricting Access to Datasources with GBrowse Account Database

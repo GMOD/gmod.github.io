@@ -32,8 +32,7 @@ First, the Chado tables or schema that you want to document has to be
 installed in Postgres. Then:
 
 - Install postgresql_autodoc
- (<a href="http://www.rbt.ca/autodoc/" class="external free"
- rel="nofollow">http://www.rbt.ca/autodoc/</a>)
+ (<a href="http://www.rbt.ca/autodoc/" class="external free" rel="nofollow">http://www.rbt.ca/autodoc/</a>)
 - Save [this text](/wiki/Html.tmpl.main) as *html.tmpl* if
  you want to create table documentation for the entire schema
 - Save [this text](/wiki/Html.tmpl.module) as *html.tmpl*

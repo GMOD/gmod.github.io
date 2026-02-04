@@ -126,8 +126,7 @@ models in Chado.
 
 #### Canonical Gene Model
 
-The <a href="http://en.wikipedia.org/wiki/Central_dogma" class="extiw"
-title="wp:Central dogma">central dogma</a> model states that "gene makes
+The <a href="http://en.wikipedia.org/wiki/Central_dogma" class="extiw" title="wp:Central dogma">central dogma</a> model states that "gene makes
 mRNA makes polypeptide" - for many people using Chado this may be the
 only data model that's relevant. This typical protein-coding gene model
 consists of one gene, one or more mRNAs, one or more exons, and at least
@@ -143,12 +142,8 @@ value of the _srcfeature_id_ column should be identical (i.e. all
 features are located relative to the same feature), except in rare
 circumstances such as when a feature crosses two contigs (software is
 not guaranteed to support this). The _srcfeature_id_ can point to a
-<a href="http://www.sequenceontology.org/miSO/SO_CVS/contig.html"
-class="external text" rel="nofollow">contig</a>, a
-<a href="http://www.sequenceontology.org/miSO/SO_CVS/chromosome.html"
-class="external text" rel="nofollow">chromosome</a>, <a
-href="http://www.sequenceontology.org/miSO/SO_CVS/chromosome_arm.html"
-class="external text" rel="nofollow">chromosome_arm</a> or other
+<a href="http://www.sequenceontology.org/miSO/SO_CVS/contig.html" class="external text" rel="nofollow">contig</a>, a
+<a href="http://www.sequenceontology.org/miSO/SO_CVS/chromosome.html" class="external text" rel="nofollow">chromosome</a>, <a href="http://www.sequenceontology.org/miSO/SO_CVS/chromosome_arm.html" class="external text" rel="nofollow">chromosome_arm</a> or other
 appropriate assembly unit.
 
 This scenario involves rows in the following tables:
@@ -206,8 +201,7 @@ A pseudogene is a non-functional relic of a gene. A pseudogene may look
 like an ordinary gene, and may even have discernible parts such as
 exons. It may sometimes be desirable to annotate the exon structure of a
 pseudogene - this can in principle be done using SO types such as
-<a href="http://www.sequenceontology.org/miSO/SO_CVS/decayed_exon.html"
-class="external text" rel="nofollow">decayed_exon</a>. In practice
+<a href="http://www.sequenceontology.org/miSO/SO_CVS/decayed_exon.html" class="external text" rel="nofollow">decayed_exon</a>. In practice
 no-one is using Chado to do this. There are currently two practices:
 
 - Pseudogenes are treated analogously to [Noncoding
@@ -215,11 +209,9 @@ no-one is using Chado to do this. There are currently two practices:
  features. However, in place of a subtype of RNA, there is a feature of
  type pseudogene. This practice is **strongly discouraged** (it is not
  compliant with the relations in
- <a href="http://sequenceontology.org" class="external text"
- rel="nofollow">SO</a>, it gives false counts to the number of real
+  rel="nofollow">SO</a>, it gives false counts to the number of real
  genes in the database). Note that this is the current default for
- <a href="http://flybase.org" class="external text"
- rel="nofollow">FlyBase</a>.
+  rel="nofollow">FlyBase</a>.
 - Pseudogenes are normal [singleton features](#Singleton_Feature). There
  is no annotation of exon structure. This practice is encouraged. If at
  a later date it becomes desirable to annotated the exon structure of a
@@ -261,14 +253,11 @@ It may be necessary to configure apollo to make the feature type
 
 A dicistronic gene is a gene with a mRNA that codes for two distinct
 non-overlapping CDSs. Dicistronic genes (see for example, the
-<a href="http://www.flybase.org/reports/FBgn0000056.html"
-class="external text" rel="nofollow"><em>Drosophila</em> Adh and Adhr
+
 genes</a>) have totally distinct gene products deriving from the same
 transcript. To confuse matters, the two polypeptides are commonly
 referred to as being derived from two distinct genes (e.g. Adh and Adhr).
-In a database such as <a href="http://flybase.org" class="external text"
-
-database - one for each of the two non-overlapping genes, and one for
+In a database such as database - one for each of the two non-overlapping genes, and one for
 the gene cassette.
 
 Dicistronic genes make it difficult to have a formal definition of gene
@@ -280,7 +269,6 @@ data-align="right" width="200px">
 <colgroup>
 <col style="width: 100%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td><span class="small"><strong>Problem/Question</strong></span>:<br />
 &#10;<p>I actually find this assertion kind of offensive, since it relegates
@@ -289,8 +277,7 @@ biologists who use the term "gene". Note that although the test refers
 to two proposals, they are not linked/or described. What the heck are
 they?!!! JimHu 13:33, 10
 April 2007 (EDT)</p></td>
-</tr>
-</tbody>
+
 </table>
 
 There are currently two proposals for handling dicistronic genes. The
@@ -302,8 +289,7 @@ but introduces a lot of complexity to software.
 
 Bacterial genes are often transcribed in groups; e.g. _lacZ_, _lacA_ and
 _lacY_ make up the
-<a href="http://en.wikipedia.org/wiki/Lac_operon" class="extiw"
-title="wp:Lac operon">Lac operon</a>. There are many similarities with
+<a href="http://en.wikipedia.org/wiki/Lac_operon" class="extiw" title="wp:Lac operon">Lac operon</a>. There are many similarities with
 [dicistronic genes](#Dicistronic_Gene) here.
 
 #### Trans-spliced Gene
@@ -364,15 +350,11 @@ insertion, with a loc of type 0 for insertion sites when the insertion
 is absent, 1 if present, and -1 (?) to link to the "template" -- generic
 representation of the transposon?
 
-A transposon may consist of various parts such as <a
-href="http://www.sequenceontology.org/miSO/SO_CVS/long_terminal_repeats.html"
-class="external text" rel="nofollow">long_terminal_repeats</a> and gene
+A transposon may consist of various parts such as <a href="http://www.sequenceontology.org/miSO/SO_CVS/long_terminal_repeats.html" class="external text" rel="nofollow">long_terminal_repeats</a> and gene
 models coding for genes like gag, pol, and env. These parts may have all
 decayed over time. Transposon annotation typically ignores these
 subtleties as all that is usually required is a singleton-feature of
-type <a
-href="http://www.sequenceontology.org/miSO/SO_CVS/transposable_element_feature.html"
-class="external text" rel="nofollow">transposable_element_feature</a>.
+type <a href="http://www.sequenceontology.org/miSO/SO_CVS/transposable_element_feature.html" class="external text" rel="nofollow">transposable_element_feature</a>.
 In this case, there is no difficulty.
 
 If one requires detailed transposon annotation then one is entering
@@ -444,10 +426,7 @@ recognized by most software.
 In an assembled genome, it is common to locate relative to the top-level
 assembly units (e.g. chromosomes). However, it is also permissible to
 locate to smaller units such as
-<a href="http://www.sequenceontology.org/miSO/SO_CVS/contig.html"
-class="external text" rel="nofollow">contigs</a> or <a
-href="http://www.sequenceontology.org/miSO/SO_CVS/golden_path_unit.html"
-class="external text" rel="nofollow">golden_path_units</a>.
+<a href="http://www.sequenceontology.org/miSO/SO_CVS/contig.html" class="external text" rel="nofollow">contigs</a> or <a href="http://www.sequenceontology.org/miSO/SO_CVS/golden_path_unit.html" class="external text" rel="nofollow">golden_path_units</a>.
 
 If a genome assembly is not stable, it is common to locate relative to
 assembly units such as contigs. These contigs may then be localized
@@ -807,8 +786,7 @@ bp_search2gff.pl and gmod_bulk_load_gff3.pl
  [featureloc](/wiki/Chado_Tables#Table:_featureloc) table,
  where the featureloc entry for the query sequence has a
  featureloc.rank of 0 and the featureloc.rank of the target sequence
- is 1. The <a href="http://sequenceontology" class="external text"
- rel="nofollow">SO</a> term is _match_.
+ is 1. The  rel="nofollow">SO</a> term is _match_.
  - Note: _featureloc.locgroup_ is not used.
 - Store the HSPs in both the
  [feature](/wiki/Chado_Tables#Table:_feature) and
@@ -817,8 +795,7 @@ bp_search2gff.pl and gmod_bulk_load_gff3.pl
  [featureloc](/wiki/Chado_Tables#Table:_featureloc) table,
  where the featureloc entry for the query sequence has a
  featureloc.rank of 0 and the featureloc.rank of the target sequence
- is 1. The <a href="http://sequenceontology" class="external text"
- rel="nofollow">SO</a> term is _match_part_.
+ is 1. The  rel="nofollow">SO</a> term is _match_part_.
  - Note: _featureloc.locgroup_ is not used.
 - Map the hits and the HSPs to each other _via_ entries in the
  [feature_relationship](/wiki/Chado_Tables#Table:_feature_relationship)
@@ -844,8 +821,7 @@ bp_search2gff.pl and gmod_bulk_load_gff3.pl
 ### GO annotations
 
 The details on GO annotation can be foind on the
-<a href="http://www.geneontology.org/GO.annotation.shtml"
-class="external text" rel="nofollow">Gene Ontology Consortium</a>
+
 website. GO annotations can be captured in the Chado schema using the CV
 and the SEQUENCE modules. The CV module can be used to store the GO
 Ontology. Details of the CV module can be found at CV module

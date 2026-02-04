@@ -74,46 +74,41 @@ featuremap_pub Structure
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>featurepos_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_featuremap"
-title="Chado Tables">featuremap</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_featuremap" title="Chado Tables">featuremap</a></p></td>
 <td>featuremap_id</td>
 <td>serial</td>
 <td><em>NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_feature"
-title="Chado Tables">feature</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_feature" title="Chado Tables">feature</a></p></td>
 <td>feature_id</td>
 <td>integer</td>
 <td><em>NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_feature"
-title="Chado Tables">feature</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_feature" title="Chado Tables">feature</a></p></td>
 <td>map_feature_id</td>
 <td>integer</td>
 <td><em>NOT NULL</em><br />
 <br />
 map_feature_id links to the feature (map) upon which the feature is
 being localized.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>mappos</td>
 <td>double precision</td>
 <td><em>NOT NULL</em></td>
-</tr>
-</tbody>
+
 </table>
 
 featurepos Structure
@@ -141,66 +136,58 @@ which the feature is being mapped. These may be cytological bands.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>featurerange_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_featuremap"
-title="Chado Tables">featuremap</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_featuremap" title="Chado Tables">featuremap</a></p></td>
 <td>featuremap_id</td>
 <td>integer</td>
 <td><em>NOT NULL</em><br />
 <br />
 featuremap_id is the id of the feature being mapped.</td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_feature"
-title="Chado Tables">feature</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_feature" title="Chado Tables">feature</a></p></td>
 <td>feature_id</td>
 <td>integer</td>
 <td><em>NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_feature"
-title="Chado Tables">feature</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_feature" title="Chado Tables">feature</a></p></td>
 <td>leftstartf_id</td>
 <td>integer</td>
 <td><em>NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_feature"
-title="Chado Tables">feature</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_feature" title="Chado Tables">feature</a></p></td>
 <td>leftendf_id</td>
 <td>integer</td>
 <td><em></em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_feature"
-title="Chado Tables">feature</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_feature" title="Chado Tables">feature</a></p></td>
 <td>rightstartf_id</td>
 <td>integer</td>
 <td><em></em></td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_feature"
-title="Chado Tables">feature</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_feature" title="Chado Tables">feature</a></p></td>
 <td>rightendf_id</td>
 <td>integer</td>
 <td><em>NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>rangestr</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
-</tbody>
+
 </table>
 
 featurerange Structure

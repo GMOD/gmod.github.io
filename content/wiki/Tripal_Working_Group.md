@@ -11,26 +11,21 @@ data-cellpadding="10">
 <col style="width: 33%" />
 <col style="width: 33%" />
 </colgroup>
-<tbody>
 <tr class="odd">
-<td style="text-align: center;"><a href="/wiki/January_2010_GMOD_Meeting"
+<td style="text-align: center;">
 title="January 2010 GMOD Meeting"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/3/39/Jan2010MtgLogo170.png/120px-Jan2010MtgLogo170.png"
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/39/Jan2010MtgLogo170.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/39/Jan2010MtgLogo170.png 2x"
 width="120" height="114" alt="January 2010 GMOD Meeting" /></a></td>
-<td data-valign="middle"><strong><a href="/wiki/January_2010_GMOD_Meeting"
-title="January 2010 GMOD Meeting">January 2010 Satellite
-Meeting</a></strong><br />
+<td data-valign="middle"><strong><a href="/wiki/January_2010_GMOD_Meeting" title="January 2010 GMOD Meeting">January 2010 Satellite Meeting</a></strong><br />
 January 13, 2010<br />
 <br />
 Following <a href="/wiki/PAG_2010" title="PAG 2010">PAG 2010</a><br />
 San Diego, California, USA</td>
-<td data-valign="middle"><a href="http://www.sandiego.org/nav/Visitors"
-rel="nofollow" title="San Diego Convention and Visitors Bureau"><img
+<td data-valign="middle">
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a6/SanDiegoConvention.gif" width="145"
 height="97" alt="San Diego Convention and Visitors Bureau" /></a></td>
-</tr>
-</tbody>
+
 </table>
 
 [<img

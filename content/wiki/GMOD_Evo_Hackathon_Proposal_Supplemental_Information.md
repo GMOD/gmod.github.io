@@ -9,7 +9,6 @@ data-cellpadding="10">
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td>
 
@@ -18,14 +17,9 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/a8/EvoHackathonLogo.png/300px-EvoHackathonLogo.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/a8/EvoHackathonLogo.png/400px-EvoHackathonLogo.png 2x"
 width="200" height="200" alt="EvoHackathonLogo.png" />
 
-</td>
-<td><span style="font-size: 200%; line-height: 120%"><strong><a href="/wiki/GMOD_Evo_Hackathon" title="GMOD Evo Hackathon">Tools for
-Evolutionary Biology Hackathon</a></strong><br />
+<td><span style="font-size: 200%; line-height: 120%"><strong><a href="/wiki/GMOD_Evo_Hackathon" title="GMOD Evo Hackathon">Tools for Evolutionary Biology Hackathon</a></strong><br />
 November 8-12, 2010<br />
-<a href="http://nescent.org/" class="external text"
 
-</tr>
-</tbody>
 </table>
 
 On this page you will find additional information related to the [GMOD
@@ -91,8 +85,6 @@ modified to recognize this data.
 #### Web-based display of Chado Phenotype/Natural Diversity data
 
 [Tripal](/wiki/Tripal) is a
-<a href="http://drupal.org" class="external text"
-
 supports interfaces for several popular data types, but does not
 currently support phylogenies, phenotypes, expression, or natural
 diversity data. We could extend it to evolutionary data types as part of
@@ -113,8 +105,7 @@ all of the strains.
 #### Support for annotation tools based on phylogenetic analysis, such as PAINT
 
 The RefGenome project of the GO consortium is working on
-<a href="http://wiki.geneontology.org/index.php/PAINT"
-class="external text" rel="nofollow">PAINT</a>, a system for doing
+<a href="http://wiki.geneontology.org/index.php/PAINT" class="external text" rel="nofollow">PAINT</a>, a system for doing
 inference of GO annotations based on the distribution of curated
 annotations within clades and outgroups. GMOD tools and schemas need to
 be prepared to handle this kind of annotation. For example, ancestor
@@ -127,8 +118,7 @@ addition of new genomes or revision of the orthology analysis.
 
 The conservation track is a staple of the UCSC browser. Evofold
 predictions form another useful track. Tools like xrate
-(<a href="http://biowiki.org/XRATE" class="external free"
-
+(
 generalization of these kinds of phylogenetic HMM or SCFG model.
 Development would focus on linking these into existing GMOD browsers
 (e.g. JBrowse).

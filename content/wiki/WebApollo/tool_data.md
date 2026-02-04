@@ -42,16 +42,12 @@ The features of WebApollo include:
  other sequence search programs
 
 The public demo can be accessed at:
-<a href="http://genomearchitect.org/WebApolloDemo" class="external free"
 
 taurus_ genome).
 
 \| screenshot = \| public_server = \| dl = \| dl_url =
-<a href="http://genomearchitect.org/webapollo/releases/"
 
 dl_src =
-<a href="https://github.com/berkeleybop/jbrowse" class="external text"
-
 - [GMOD in the
  Cloud](../Category:GMOD_in_the_Cloud)
 - [Webapollo](../Category:Webapollo)

@@ -264,27 +264,8 @@ wikis are springing up, running on the reusable software and
 documentation provided by
 <a href="http://www.mediawiki.org/" class="external text">Wikipedia</a>.
 Members of this new generation of wikis include:
-<a href="http://wiki.gmod.org/" class="external free"
 
-meeting , <a href="http://genomewiki.ucsc.edu/" class="external free"
-
-<a href="http://www.bioperl.org/wiki/" class="external free"
-
-<a href="http://www.wormbase.org/wiki/" class="external free"
-
-<a href="http://wiki.dictybase.org/dictywiki/" class="external free"
-
-<a href="http://rana.lbl.gov/drosophila/wiki/" class="external free"
-
-<a href="http://www.nescent.org/wikis.php" class="external free"
-
-<a href="http://openwetware.org/wiki/" class="external free"
-
-<a href="http://darwin.nerc-oxford.ac.uk/gc_wiki/" class="external free"
-
-<a href="http://wiki2.germonline.org/wiki/" class="external free"
-
-<a href="http://www.biodirectory.com/biowiki/" class="external free"
+meeting , 
 
 list of wikis offer scientists a common, well-documented user interface
 that is expected to facilitate expanded use, as experience in
@@ -315,8 +296,6 @@ further, using virtualization technology to capture the complete state
 of the WormBase site for each snapshot. These snapshot images can be
 accessed via the web in the same manner as the main WormBase site, or
 can be downloaded for playback on any computer that supports the free
-<a href="http://www.vmware.com" class="external text"
-
 reproduction of results from papers that cite WormBase.
 
 ## Using Google and Other General Search Engines
@@ -348,10 +327,6 @@ acceptable level.
 
 A different strategy pursued by some MODs is to use generalized search
 software on their own servers, such as
-<a href="http://lucene.apache.org/" class="external text"
-
-<a href="http://www.gmod.org/lucegene" class="external text"
-
 many types of biological data. This approach offers more control over
 the indexing, searching, and result presentation than using an external
 search engine.

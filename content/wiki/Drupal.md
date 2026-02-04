@@ -5,8 +5,6 @@ title: "Drupal"
 
 # Overview
 
-<a href="http://drupal.org" class="external text"
-
 individual, a community of users, or an enterprise to easily publish,
 manage and organize a wide variety of content on a website. It is a
 Content Management System (CMS). CMSs are platforms for storing,
@@ -30,7 +28,6 @@ documented, and has a very large active community of users and
 developers as it is used by both grassroot communities, scientific
 establishments and even the United Nations, the British Broadcasting
 Corporation and the White House (see
-<a href="http://egressive.com/article/who-uses-drupal"
 
 # Drupal for biosciences
 

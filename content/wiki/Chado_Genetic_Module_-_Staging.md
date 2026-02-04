@@ -88,38 +88,34 @@ public.environment_cvterm Structure
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>feature_genotype_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_feature"
-title="Chado Tables">feature</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_feature" title="Chado Tables">feature</a></p></td>
 <td>feature_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_genotype"
-title="Chado Tables">genotype</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_genotype" title="Chado Tables">genotype</a></p></td>
 <td>genotype_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_feature"
-title="Chado Tables">feature</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_feature" title="Chado Tables">feature</a></p></td>
 <td>chromosome_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 <br />
 A feature of SO type "chromosome".</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>rank</td>
@@ -127,7 +123,7 @@ A feature of SO type "chromosome".</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
 <br />
 rank can be used for n-ploid organisms or to preserve order.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>cgroup</td>
@@ -138,15 +134,13 @@ Spatially distinguishable group. group can be used for distinguishing
 the chromosomal groups, for example (RNAi products and so on can be
 treated as different groups, as they do not fall on a particular
 chromosome).</td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>cvterm_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
-</tbody>
+
 </table>
 
 public.feature_genotype Structure
@@ -173,15 +167,14 @@ constructs.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>genotype_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>name</td>
@@ -189,7 +182,7 @@ constructs.
 <td><em></em><br />
 <br />
 Optional alternative name for a genotype, for display purposes.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>uniquename</td>
@@ -198,14 +191,13 @@ Optional alternative name for a genotype, for display purposes.</td>
 <br />
 The unique name for a genotype; typically derived from the features
 making up the genotype.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>description</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
-</tbody>
+
 </table>
 
 public.genotype Structure

@@ -9,19 +9,15 @@ title: "Arthropod Genomics 2011"
 <col style="width: 33%" />
 <col style="width: 33%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td><a href="http://www.k-state.edu/agc/symp2011" rel="nofollow"
 title="Arthropod Genomics Symposium"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c1/AGSBug170.png" width="170" height="183"
 alt="Arthropod Genomics Symposium" /></a></td>
 <td> </td>
-<td><a href="http://www.k-state.edu/agc/symp2011" class="external text"
-
-&#10;<p>Kansas City, Missouri, United States<br />
+<td>&#10;<p>Kansas City, Missouri, United States<br />
 June 9-12</p></td>
-</tr>
-</tbody>
+
 </table>
 
 GMOD will have a strong presence again with a mixture of talks, poster,
@@ -92,5 +88,4 @@ please add it here.
 ## Brochure
 
 Download
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/fd/AGS2011Brochure.pdf" class="internal"
-title="AGS2011Brochure.pdf">conference brochure</a>.
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/fd/AGS2011Brochure.pdf" class="internal" title="AGS2011Brochure.pdf">conference brochure</a>.

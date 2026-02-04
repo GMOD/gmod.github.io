@@ -10,28 +10,18 @@ data-cellpadding="10">
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td><a href="http://www.intl-pag.org/" rel="nofollow"
 title="PAG 2009"><img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c2/Paglogo.gif"
 width="114" height="107" alt="PAG 2009" /></a></td>
-<td data-valign="middle"><strong><a
-href="http://www.intl-pag.org/17/17-gbrowse.html" class="external text"
-
-<br />
+<td data-valign="middle"><strong><br />
 January 11, 2009<br />
-<a href="http://www.intl-pag.org/" class="external text"
-
 San Diego, California, USA</td>
-</tr>
-</tbody>
+
 </table>
 
 This page provides additional information about the
-<a href="http://www.intl-pag.org/17/17-gbrowse.html"
-class="external text" rel="nofollow">GBrowse workshop</a> at the
-<a href="http://www.intl-pag.org/" class="external text"
-
+<a href="http://www.intl-pag.org/17/17-gbrowse.html" class="external text" rel="nofollow">GBrowse workshop</a> at the
 2009](/wiki/PAG_2009)) held in San Diego on January 10-14, 2009.
 This workshop was attended by over 60 people.
 
@@ -52,8 +42,6 @@ This workshop was attended by over 60 people.
 ## Note on Installation
 
 An installer package for Microsoft Windows can be downloaded
-<a href="http://mckay.cshl.edu/a.zip" class="external text"
-
 - download the zip file and double-click to unpack
 - enter the directory 'a' and double-click the executable file
  'install_gbrowse'
@@ -62,8 +50,7 @@ An installer package for Microsoft Windows can be downloaded
 
 Also, see the [Windows
 installation](/wiki/GBrowse_Windows_HOWTO) guide and
-<a href="/wiki/Gbrowse.1#Installation" class="mw-redirect"
-title="Gbrowse">guides for other operating systems</a>.
+<a href="/wiki/Gbrowse.1#Installation" class="mw-redirect" title="Gbrowse">guides for other operating systems</a>.
 
 ## Overview
 
@@ -108,8 +95,6 @@ intended to help them over those hurdles.
 ## Workshop Instructor
 
 - Scott Cain, GMOD Project Coordinator,
- <a href="http://www.oicr.on.ca/" class="external text"
- rel="nofollow">Ontario Institute for Cancer Research</a>
 
 ## Datasets
 

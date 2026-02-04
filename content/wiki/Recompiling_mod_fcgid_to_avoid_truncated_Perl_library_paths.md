@@ -4,8 +4,6 @@ title: "Recompiling mod fcgid to avoid truncated Perl library paths"
 # Recompiling mod fcgid to avoid truncated Perl library paths
 
 Apache's
-<a href="http://httpd.apache.org/mod_fcgid/" class="external text"
-
 over the older mod_fastcgi, but has one major gotcha. Many people will
 install custom Perl libraries in non-standard locations, and then use
 the PERL5LIB environment variable to point GBrowse at those locations.

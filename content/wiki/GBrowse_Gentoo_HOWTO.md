@@ -59,8 +59,6 @@ The advantage of this approach is it's stepwise, so it's easy to stop
 and analyze in case of any problem.
 
 Download, then unpack the
-<a href="http://bioperl.org/DIST/" class="external text"
-
  >gunzip bioperl-1.5.2_102.tar.gz
  >tar xvf bioperl-1.5.2_102.tar
  >cd bioperl-1.5.2_102
@@ -93,12 +91,10 @@ concerned about a failed test and need assistance or advice then contact
 To `'./Build install'` you need write permission in the
 `perl5/site_perl/source` area (or similar, depending on your
 environment). Usually this will require you becoming
-<a href="http://en.wikipedia.org/wiki/Superuser" class="extiw"
-title="wp:Superuser">root</a>, so you will want to talk to your systems
+<a href="http://en.wikipedia.org/wiki/Superuser" class="extiw" title="wp:Superuser">root</a>, so you will want to talk to your systems
 manager if you don't have the necessary privileges.
 
 Cite from
-<a href="http://www.bioperl.org/wiki/Installing_Bioperl_for_Unix"
 
 # Installing GBrowse using net installer
 
@@ -106,14 +102,10 @@ Now we have a very convenient way to have Gbrowse and all its
 prerequisites, like latest leased version of bioperl, GD, which were
 absent from your computer installed.
 
-Download the network installer script: <a
-href="http://gmod.svn.sourceforge.net/viewvc/gmod/Generic-Genome-Browser/trunk/bin/gbrowse_netinstall.pl"
-
-rel="nofollow"><code>gbrowse_netinstall.pl</code></a>
+Download the network installer script: 
 
 I edit gbrowse_netinstall.pl file, change the the gbrowse download
-mirror to <a href="http://jaist.dl.sourceforge.net/sourceforge/gmod/"
-
+mirror to 
 because the mirror is faster than others, download from China.
 
  use constant SOURCEFORGE_MIRROR1 => 'http://jaist.dl.sourceforge.net/sourceforge/gmod/';
@@ -162,7 +154,6 @@ Start mysql and apache
  /etc/init.d/apache2 start
 
 Now browse the documentation and example database at
-<a href="http://localhost/gbrowse" class="external free"
 
 # AUTHORS
 

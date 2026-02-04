@@ -43,8 +43,6 @@ via user authentication.
 
 ## Running GBrowse under FastCGI
 
-<a href="http://www.fastcgi.com/drupal/" class="external text"
-
 replaces the usual CGI mechanism. The first time a script is requested,
 FastCGI launches that script as a long-running process. Subsequent
 requests are forwarded to that process. Because startup time is
@@ -53,11 +51,7 @@ eliminated, the responsiveness of a FastCGI script is greatly improved.
 GBrowse is FastCGI ready. To take advantage of this facility, you will
 need a version of Apache equipped with FastCGI support, and a short
 Apache configuration stanza for GBrowse. There are two FastCGI Apache
-modules: <a href="http://www.fastcgi.com/dist/" class="external text"
-
-<a href="http://httpd.apache.org/mod_fcgid/" class="external text"
-
-faster than mod_fcgid when working with GBrowse. If you have a binary
+modules: faster than mod_fcgid when working with GBrowse. If you have a binary
 distribution, please install the appropriate package:
 *libapache2-mod-fastcgi* or *libapache2-mod-fcgid* for APT/Debian
 systems, or "mod_fcgid" for RPM systems. You will also need the Perl
@@ -74,8 +68,7 @@ web server's configuration directory (depending on your system,
 /etc/apache/conf.d/gbrowse2.conf, /etc/apache2/conf.d/gbrowse2.conf,
 /etc/httpd/conf.d/gbrowse2.conf, or similar). If this file is already
 installed, then you are all done. Fetch URL
-*<a href="http://localhost/fgb2/gbrowse" class="external free"
-
+*
 performance to GBrowse running as a CGI script.
 
 If you declined to have the configuration script create this file and
@@ -98,279 +91,10 @@ Copy this stanza into your main Apache configuration file, or, better,
 into the site configuration file directory, /etc/apache/conf.d (or
 similar). Restart Apache to pick up the configuration file changes and
 fetch the URL
-*<a href="http://localhost/fgb2/gbrowse" class="external free"
-
-marked improvement in load and update speed. The improvement will be
-particularly noticeable if you combine FastCGI with a rendering slave,
-as described in [Running a GBrowse2 Render
-Farm](../Running_a_GBrowse2_render_farm).
-
-If things don't seem to work as advertised, please check the Apache
-server error log file, usually /var/log/apache/error_log, for clues
-about where things are going wrong.
-
-## Running GBrowse under modperl
-
-<a href="http://perl.apache.org/" class="external text"
-
-interpreter in the Apache process. Unfortunately signal handling is
-inconsistent among different combinations of Perl, mod_perl, and Apache,
-and **mod_perl is no longer supported by GBrowse2**. Please use FastCGI
-instead.
-
-## Configuring the User Account Database
-
-GBrowse offers an optional feature that allows users to register
-themselves and establish password-protected accounts. When a user logs
-into her account from any machine, her custom tracks and visual settings
-(such as panel width) are restored. Otherwise, these settings are lost
-as soon as the user moves to a different machine or web browser
-software. In future versions of GBrowse, enabling this feature will
-allow users to search for public shared tracks and selectively share
-custom tracks with each other. The user accounts feature also allows
-users to login using an
-<a href="http://openid.net/" class="external text"
-
-to associate one or several OpenIDs with their account.
-
-Once user accounts are installed, you may use a special administrator's
-account to upload and manage public tracks remotely. This eliminates the
-need to log into the server each time you need to create or modify a
-track. This facility is described in [\#The_Admin_Interface The Admin
-interface](#The_Admin_Interface_The_Admin_interface).
-
-There are three steps to getting the user account database going: (1)
-installing the required Perl modules; (2) creating and configuring the
-user account database; and (3) configuring GBrowse to send outgoing
-email.
-
-- Installing the necessary Perl modules
-
-The login module needs to process OpenID transactions. It also needs to
-send outgoing email, which nowadays frequently requires authentication
-between the GBrowse web server host and the mail hub. The following
-additional libraries and modules are required for basic functionality:
-
-**Digest::SHA**
-For creating and storing passwords. Available from
-<a href="http://www.cpan.org" class="external text"
-
-libdigest-sha-perl.
-**Crypt::SSLeay**
-For OpenID authentication. Available from
-<a href="http://www.cpan.org" class="external text"
-
-module in turn requires the
-<a href="http://www.openssl.org/" class="external text"
-
-**Math::BigInt::Pari** or **Math::BigInt::GMP**
-These libraries speed up Net::OpenID::Consumer, and in particular reduce
-the time needed to run the Net::OpenID::Consumer tests. To use the Pari
-module you will first need to install libpari
-(<a href="http://pari.math.u-bordeaux.fr/).To" class="external free"
-
-libGMP (<a href="http://gmplib.org/" class="external free"
-
-*libmath-bigint-gmp-perl*.
-**Net::OpenID::Consumer**
-For OpenID authentication. Available from
-<a href="http://www.cpan.org" class="external text"
-
-*libnet-openid-consumer-perl*.
-
-If your preferred mail server requires user authentication to forward
-outgoing mail, then you will also need the following two modules:
-
-**Net::SMTP::SSL**
-Encrypted connections to mail servers. Available from
-<a href="http://www.cpan.org" class="external text"
-
-**Authen::SASL**
-Handle the authentication between mail client and server. Available from
-<a href="http://www.cpan.org" class="external text"
-
-### Creating and configuring the user account database
-
-First, choose the desired Perl DBI backend for the user account
-database. Currently two DBI backends are supported: mysql and SQLite.
-Mysql is appropriate for an environment in which multiple load-balancing
-GBrowse servers are running because the database can be hosted on a
-common network-connected server. SQLite is simpler to set up, and
-possibly faster.
-
-To create and initialize a mysql login database run the script
-**gbrowse_create_useraccount_db.pl** which should have been installed
-when you installed GBrowse:
-
- gbrowse_create_useraccount_db.pl \
- -dsn DBI:mysql:gbrowse_login;user=gbrowse;password=gbrowse \
- -admin root \
- -p
-
-**-dsn** specifies the full Perl-style path to a Mysql database named
-"gbrowse_login". GBrowse will access the newly-created database using a
-username of "gbrowse" and a password of "gbrowse".
-
-**-admin** specifies the Mysql administrator's name (this user must have
-the ability to add and drop databases). You may combine the admin's name
-and password into a single argumenton the command line by following the
-format "-admin username:password".
-
-**-p** tells the script to prompt for the administrator's password on
-standard input. This avoids having to put the password on the command
-line.
-
-To create a SQLite database you can use the same script with options
-like these:
-
- gbrowse_create_useraccount_db.pl \
- -dsn DBI:SQLite:/var/tmp/gbrowse2/users.sqlite \
- -owner www-data:www-data
-
-This creates a user database at /var/tmp/gbrowse2/users.sqlite. This
-database has to be readable and writable by the web user and/or group,
-and so we must set this ownership using the **-owner** option. If you
-get a permissions error when you try to create the database, you may
-need to run the script as the superuser using "sudo" or "su".
-
-Once the database has been created, you need to tell GBrowse about it,
-by setting the following options in the GBrowse.conf \[GENERAL\]
-section:
-
- user accounts = 1
- user_account_db = DBI:SQLite:/var/tmp/gbrowse2/users.sqlite
-
-**user accounts = 1** activates the login system. Change
-**user_account_db** to the DBI path specified when you created the
-database.
-
-### Configuring outgoing email
-
-When a user registers an account in GBrowse, the system sends a
-confirmation message to the email address she provided during
-registration. When she receives the message, she is prompted to click a
-link to confirm her account.
-
-To successfully send out this email message, the web server host on
-which GBrowse runs needs to send a message through an email gateway. You
-will need to identify the appropriate gateway to use and update
-GBrowse.conf with its address.
-
-Only SMTP gateways are supported at this time, but almost all
-organizations and home computers will have access to one. Please see
-your local IT group, or check your internet service provider's
-documentation, to find out the hostname, port, and authentication
-required by your local gateway. As a last resort, you can always create
-a Google or Yahoo email account dedicated to the use of your GBrowse
-instance.
-
-Once you have the gateway information, update the **smtp_gateway**
-option in GBrowse.conf. The full format is
-*smtp_server:port:encryption:user:password*, but many of the fields are
-optional. Here is a config that is appropriate for a simple SMTP server
-that does not require authentication:
-
- smtp_gateway = smtp.res.oicr.on.ca
-
-Here is a config that is appropriate for a server listening on an
-unusual port (port 75 rather than the usual 25):
-
- smtp_gateway = smtp.res.oicr.on.ca:75
-
-Here is a config for a server that requires SSL encryption and listens
-on the standard ssl-mail port 465:
-
- smtp_gateway = smtp.res.oicr.on.ca:465:ssl
-
-And here is a config for GMail's gateway, which requires SSL encryption
-as well as the name and password of a user with a GMail account:
-
- smtp_gateway = smtp.gmail.com:465:ssl:joe.user:joespasswd
-
-The "encryption" field is one of "plain" or "ssl", defaulting to "plain"
-(no encryption). The port field defaults to 25 for plain encryption, and
-465 for ssl encryption.
-
-If the email step of the registration process does not work, check the
-server error log to see if there are any messages about the mail being
-rejected due to bad authentication or inadequate authorization, which
-could indicate that your SMTP gateway needs SSL or user authentication
-to accept mail. During debugging, it may be helpful to connect to the
-user database and periodically empty the "users" table of aborted user
-registrations by issuing the SQL command "delete from users".
-
-There are several customization options in the user accounts section
-that you may wish to change. These are:
-
-**application_name**
-When the registration confirmation email arrives, it will appear to have
-been sent from a user named "GBrowse". You can change this value via
-this option.
-
-**application_name_long**
-The registration confirmation also includes a longer description of the
-e-mail sender. You may wish to change this as well.
-
-**email_address**
-This value will change the reply-to address on the confirmation email.
-
-Here is a fully worked example:
-
- application_name = Arabidopsis Genome Browser
- application_name_long = The Arabidopsis Information Resource
- email_address = help@arabidopsis.org
-
-The email will now appear to come from a user named "Arabidopsis Genome
-Browser" and the letter will be signed by "The Arabidopsis Information
-Resource."
-
-Note that some authenticated SMTP gateways do not allow you to
-arbitrarily change the apparent sender in order to reduce spam. In this
-case, the email address will always appear to come from the user whose
-authentication information was provided in the smtp_gateway information.
-
-### The Admin Interface
-
-GBrowse recognizes a special privileged user who can upload and
-configure tracks that will be public. These tracks become part of the
-standard list of tracks that everyone sees. By default this user is
-known as "admin", but you can change the name by editing the value of
-the "admin_account" option in GBrowse.conf.
-
-Because it is privileged, you cannot use the login registration system
-to create the account. Instead, run the script
-"gbrowse_set_admin_passwd.pl" which was installed when you installed
-GBrowse. It does not need any arguments. Simply run it from the command
-line, and it will prompt you for a password to use for the admin
-account:
-
- bin/gbrowse_set_admin_passwd.pl
- Not running as www-data. Trying to use sudo to remedy. You may be asked for your login password.
- New password for admin: ******
- Confirm password for admin: ******
- admin userid set to 38bc6f6c526f390c1422d1fd1476b2f7
- Admin account "admin" is now registered.
-
-The only potentially confusing aspect of this script is that it needs to
-run with the same permissions as the web server. If it detects that it
-is not being run as this user, it invokes "sudo" to change the userid.
-This means that you may be prompted for your **own** passwd before being
-asked for the new admin password. You will know this is happening
-because the initial password prompt will begin with "\[sudo\]".
-
-Once the admin user is set up, you can log into GBrowse as "admin" using
-the password you supplied. When you do so, uploading files to the
-"Upload and Share Tracks" section will create public tracks that all can
-see. It is suggested that you first upload a file, and then use the
-inline editing interface to customize the track configuration file as
-shown in the illustration below.
-
-<a href="../File:Editing_track_config2.png" class="image"></a>
+*<a href="http://localhost/fgb2/gbrowse" class="external free" marked improvement in load and update speed. The improvement will be particularly noticeable if you combine FastCGI with a rendering slave, as described in [Running a GBrowse2 Render Farm](../Running_a_GBrowse2_render_farm). If things don't seem to work as advertised, please check the Apache server error log file, usually /var/log/apache/error_log, for clues about where things are going wrong. ## Running GBrowse under modperl interpreter in the Apache process. Unfortunately signal handling is inconsistent among different combinations of Perl, mod_perl, and Apache, and **mod_perl is no longer supported by GBrowse2**. Please use FastCGI instead. ## Configuring the User Account Database GBrowse offers an optional feature that allows users to register themselves and establish password-protected accounts. When a user logs into her account from any machine, her custom tracks and visual settings (such as panel width) are restored. Otherwise, these settings are lost as soon as the user moves to a different machine or web browser software. In future versions of GBrowse, enabling this feature will allow users to search for public shared tracks and selectively share custom tracks with each other. The user accounts feature also allows users to login using an to associate one or several OpenIDs with their account. Once user accounts are installed, you may use a special administrator's account to upload and manage public tracks remotely. This eliminates the need to log into the server each time you need to create or modify a track. This facility is described in [\#The_Admin_Interface The Admin interface](#The_Admin_Interface_The_Admin_interface). There are three steps to getting the user account database going: (1) installing the required Perl modules; (2) creating and configuring the user account database; and (3) configuring GBrowse to send outgoing email. - Installing the necessary Perl modules The login module needs to process OpenID transactions. It also needs to send outgoing email, which nowadays frequently requires authentication between the GBrowse web server host and the mail hub. The following additional libraries and modules are required for basic functionality: **Digest::SHA** For creating and storing passwords. Available from libdigest-sha-perl. **Crypt::SSLeay** For OpenID authentication. Available from module in turn requires the **Math::BigInt::Pari** or **Math::BigInt::GMP** These libraries speed up Net::OpenID::Consumer, and in particular reduce the time needed to run the Net::OpenID::Consumer tests. To use the Pari module you will first need to install libpari (<a href="http://pari.math.u-bordeaux.fr/).To" class="external free" libGMP (<a href="http://gmplib.org/" class="external free" *libmath-bigint-gmp-perl*. **Net::OpenID::Consumer** For OpenID authentication. Available from *libnet-openid-consumer-perl*. If your preferred mail server requires user authentication to forward outgoing mail, then you will also need the following two modules: **Net::SMTP::SSL** Encrypted connections to mail servers. Available from **Authen::SASL** Handle the authentication between mail client and server. Available from ### Creating and configuring the user account database First, choose the desired Perl DBI backend for the user account database. Currently two DBI backends are supported: mysql and SQLite. Mysql is appropriate for an environment in which multiple load-balancing GBrowse servers are running because the database can be hosted on a common network-connected server. SQLite is simpler to set up, and possibly faster. To create and initialize a mysql login database run the script **gbrowse_create_useraccount_db.pl** which should have been installed when you installed GBrowse: gbrowse_create_useraccount_db.pl \ -dsn DBI:mysql:gbrowse_login;user=gbrowse;password=gbrowse \ -admin root \ -p **-dsn** specifies the full Perl-style path to a Mysql database named "gbrowse_login". GBrowse will access the newly-created database using a username of "gbrowse" and a password of "gbrowse". **-admin** specifies the Mysql administrator's name (this user must have the ability to add and drop databases). You may combine the admin's name and password into a single argumenton the command line by following the format "-admin username:password". **-p** tells the script to prompt for the administrator's password on standard input. This avoids having to put the password on the command line. To create a SQLite database you can use the same script with options like these: gbrowse_create_useraccount_db.pl \ -dsn DBI:SQLite:/var/tmp/gbrowse2/users.sqlite \ -owner www-data:www-data This creates a user database at /var/tmp/gbrowse2/users.sqlite. This database has to be readable and writable by the web user and/or group, and so we must set this ownership using the **-owner** option. If you get a permissions error when you try to create the database, you may need to run the script as the superuser using "sudo" or "su". Once the database has been created, you need to tell GBrowse about it, by setting the following options in the GBrowse.conf \[GENERAL\] section: user accounts = 1 user_account_db = DBI:SQLite:/var/tmp/gbrowse2/users.sqlite **user accounts = 1** activates the login system. Change **user_account_db** to the DBI path specified when you created the database. ### Configuring outgoing email When a user registers an account in GBrowse, the system sends a confirmation message to the email address she provided during registration. When she receives the message, she is prompted to click a link to confirm her account. To successfully send out this email message, the web server host on which GBrowse runs needs to send a message through an email gateway. You will need to identify the appropriate gateway to use and update GBrowse.conf with its address. Only SMTP gateways are supported at this time, but almost all organizations and home computers will have access to one. Please see your local IT group, or check your internet service provider's documentation, to find out the hostname, port, and authentication required by your local gateway. As a last resort, you can always create a Google or Yahoo email account dedicated to the use of your GBrowse instance. Once you have the gateway information, update the **smtp_gateway** option in GBrowse.conf. The full format is *smtp_server:port:encryption:user:password*, but many of the fields are optional. Here is a config that is appropriate for a simple SMTP server that does not require authentication: smtp_gateway = smtp.res.oicr.on.ca Here is a config that is appropriate for a server listening on an unusual port (port 75 rather than the usual 25): smtp_gateway = smtp.res.oicr.on.ca:75 Here is a config for a server that requires SSL encryption and listens on the standard ssl-mail port 465: smtp_gateway = smtp.res.oicr.on.ca:465:ssl And here is a config for GMail's gateway, which requires SSL encryption as well as the name and password of a user with a GMail account: smtp_gateway = smtp.gmail.com:465:ssl:joe.user:joespasswd The "encryption" field is one of "plain" or "ssl", defaulting to "plain" (no encryption). The port field defaults to 25 for plain encryption, and 465 for ssl encryption. If the email step of the registration process does not work, check the server error log to see if there are any messages about the mail being rejected due to bad authentication or inadequate authorization, which could indicate that your SMTP gateway needs SSL or user authentication to accept mail. During debugging, it may be helpful to connect to the user database and periodically empty the "users" table of aborted user registrations by issuing the SQL command "delete from users". There are several customization options in the user accounts section that you may wish to change. These are: **application_name** When the registration confirmation email arrives, it will appear to have been sent from a user named "GBrowse". You can change this value via this option. **application_name_long** The registration confirmation also includes a longer description of the e-mail sender. You may wish to change this as well. **email_address** This value will change the reply-to address on the confirmation email. Here is a fully worked example: application_name = Arabidopsis Genome Browser application_name_long = The Arabidopsis Information Resource email_address = help@arabidopsis.org The email will now appear to come from a user named "Arabidopsis Genome Browser" and the letter will be signed by "The Arabidopsis Information Resource." Note that some authenticated SMTP gateways do not allow you to arbitrarily change the apparent sender in order to reduce spam. In this case, the email address will always appear to come from the user whose authentication information was provided in the smtp_gateway information. ### The Admin Interface GBrowse recognizes a special privileged user who can upload and configure tracks that will be public. These tracks become part of the standard list of tracks that everyone sees. By default this user is known as "admin", but you can change the name by editing the value of the "admin_account" option in GBrowse.conf. Because it is privileged, you cannot use the login registration system to create the account. Instead, run the script "gbrowse_set_admin_passwd.pl" which was installed when you installed GBrowse. It does not need any arguments. Simply run it from the command line, and it will prompt you for a password to use for the admin account: bin/gbrowse_set_admin_passwd.pl Not running as www-data. Trying to use sudo to remedy. You may be asked for your login password. New password for admin: ****** Confirm password for admin: ****** admin userid set to 38bc6f6c526f390c1422d1fd1476b2f7 Admin account "admin" is now registered. The only potentially confusing aspect of this script is that it needs to run with the same permissions as the web server. If it detects that it is not being run as this user, it invokes "sudo" to change the userid. This means that you may be prompted for your **own** passwd before being asked for the new admin password. You will know this is happening because the initial password prompt will begin with "\[sudo\]". Once the admin user is set up, you can log into GBrowse as "admin" using the password you supplied. When you do so, uploading files to the "Upload and Share Tracks" section will create public tracks that all can see. It is suggested that you first upload a file, and then use the inline editing interface to customize the track configuration file as shown in the illustration below. <a href="../File:Editing_track_config2.png" class="image"></a>
 
 editing_track_config2.png\]
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/34/Editing_track_config2.png"
-class="internal" title="Editing track config2.png">View at full
-resolution</a>
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/34/Editing_track_config2.png" class="internal" title="Editing track config2.png">View at full resolution</a>
 
 The format of the track configuration files is identical to that
 described above. The only difference is that the *database* option is
@@ -394,7 +118,6 @@ Indiana University. With it, you can create new GBrowse datasources,
 configure them, and manage tracks all from a convenient web-based user
 interface. You can try it out and download the source code for your own
 use from
-<a href="http://webgbrowse.cgb.indiana.edu/" class="external free"
 
 ## Displaying Next Generation Sequencing Data
 
@@ -403,91 +126,7 @@ will need to install the following:
 
 - Bio::DB::Sam from CPAN
  - This requires the C Samtools library. See
- <a href="http://cpansearch.perl.org/src/LDS/Bio-SamTools-1.35/README"
- class="external free"
- rel="nofollow">http://cpansearch.perl.org/src/LDS/Bio-SamTools-1.35/README</a>
- for details.
-- Bio::DB::BigFile from CPAN
- - This requires the Jim Kent source tree. See
- <a href="http://cpansearch.perl.org/src/LDS/Bio-BigFile-1.07/README"
- class="external free"
- rel="nofollow">http://cpansearch.perl.org/src/LDS/Bio-BigFile-1.07/README</a>
- for details.
-- The following binaries installed in your PATH
- - bedGraphToBigWig, from the Jim Kent source tree.
- - genomeCoverageBed, from BEDTools
- <a href="http://code.google.com/p/bedtools/" class="external free"
- rel="nofollow">http://code.google.com/p/bedtools/</a>
-
-Once these are installed, users will be able to upload and view BAM and
-SAM files, as well as to link to indexed BAM files via the URL
-interface. See
-[GBrowse_NGS_Tutorial](../GBrowse_NGS_Tutorial)
-for a tutorial on configuration.
-
-## Configuring the Uploaded Track Database
-
-When a user uploads or imports a custom track, GBrowse creates a
-directory containing information about this upload. This directory is
-stored in the GBrowse temporary path (typically
-/var/tmp/gbrowse2/userdata) under a directory named after the user's
-session ID, which is a long hexadecimal number. For fast indexed access
-to the information in the track, GBrowse also creates a secondary
-database using the BioPerl Bio::DB::SeqFeature::Store genome feature
-storage system.
-
-A variety of backends are supported, and GBrowse will automatically pick
-one that your system supports based on Perl's installed DBI drivers.
-GBrowse prefers the SQLite backend because it requires no additional
-configuration and has excellent performance. You may wish to install
-DBD::SQLite if it is not already there.
-
-To force a particular backend, set the **userdb_adaptor** option in
-GBrowse.conf's \[GENERAL\] section. Valid options are "memory",
-"berkeleydb", "DBI::SQLite" and "DBI::mysql". Use the "memory" adaptor
-only as a last resort, as it has poor performance relative to the
-others.
-
-### Using the DBI::mysql backend
-
-The DBI::mysql backend has excellent performance, but it requires
-additional configuration to give the GBrowse server the rights to create
-and destroy databases on the Mysql server.
-
-First, choose a username and password for the GBrowse account. We will
-use "gbrowse" and "secret" in this example.
-
-Second, use the mysql client application to log into the Mysql server
-using the db administrator's name and password.
-
-Now, grant the GBrowse user the ability to create and drop databases
-that begin with the string "userdata\_":
-
- mysql> grant create on `userdata\_%`.* to 'gbrowse'@'localhost' identified by "secret";
-
-If you are using a Mysql server running on a different host from the web
-server, replace "localhost" with the name of the web server host, or use
-the wildcard character "%" to allow GBrowse to connect from any host.
-
-Last, update GBrowse.conf with the appropriate values for
-**userdb_adaptor**, **userdb_host**, **userdb_user** and
-**userdb_pass**.
-
-## Authentication and Authorization
-
-You can restrict who has access to gbrowse by IP address, host name,
-domain or username and password. Restriction can apply to the datasource
-as a whole, or to particular annotation tracks.
-
-To limit access to a whole datasource, you can use Apache's standard
-authentication and authorization. GBrowse uses a URL of this form to
-select which datasource it is set to:
-
- http://your.host/cgi-bin/gb2/gbrowse/your_datasource
-
-where "your_datasource" is the name of the currently selected database.
-For example, the yeast source is
-<a href="http://your.host/cgi-bin/gb2/gbrowse/yeast"
+ 
 
 To control access to the entire database, create a \<Location\> section
 in httpd.conf. The \<Location\> section should look like this:
@@ -503,7 +142,6 @@ in httpd.conf. The \<Location\> section should look like this:
 This denies access to everybody except for "localhost" and browsers from
 the domains .cshl.edu and .ebi.ac.uk. You can also limit by IP address,
 by username and password or by combinations of these techniques. See
-<a href="http://httpd.apache.org/docs/howto/auth.html"
 
 full details.
 

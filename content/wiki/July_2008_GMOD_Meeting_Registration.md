@@ -8,85 +8,63 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 height="148" alt="GMOD2008Attendees.JPG" />
 
 1. David Arcoleo -
- <a href="http://beespace.uiuc.edu" class="external text"
- rel="nofollow">BeeSpace</a>, University of Illinois
+  rel="nofollow">BeeSpace</a>, University of Illinois
 2. Brad Arshinoff -
- <a href="http://xanthusbase.org" class="external text"
- rel="nofollow">XanthusBase</a>
-3. Jeff Bowes - <a href="http://xenbase.org" class="external text"
- rel="nofollow">Xenbase</a>
+
+3. Jeff Bowes -  rel="nofollow">Xenbase</a>
 4. Robert Buels -
- <a href="http://www.sgn.cornell.edu" class="external text"
- rel="nofollow">Sol Genomics Network</a>
+
  ()
 5. Scott Cain - GMOD
 6. Dave Clements -
- <a href="http://nescent.org" class="external text"
- rel="nofollow">NESCent</a>, GMOD
+  rel="nofollow">NESCent</a>, GMOD
 7. Sean Davey - BirdBase, U of Arizona
 8. Victor de Jager
- <a href="http://www.cmbi.ru.nl" class="external text"
- rel="nofollow">University of Nijmegen, The Netherlands &amp; Centre for
- Molecular and Biomolecular Informatics</a>
+
 9. Mary E Dolan
- <a href="http://www.informatics.jax.org/" class="external text"
- rel="nofollow">Mouse Genome Informatics, The Jackson Laboratory</a>
+
 10. Ben Faga - CSHL
-11. Yunchen Gong - <a href="http://utoronto.ca" class="external text"
- rel="nofollow">University of Toronto</a>
+11. Yunchen Gong -  rel="nofollow">University of Toronto</a>
 12. Josh Goodman -
 
 13. Todd Harris -
- <a href="http://www.wormbase.org/" class="external text"
- rel="nofollow">WormBase</a>
+
 14. Chris Hemmerich - Center for
  Genomics and Bioinformatics, Indiana U.
-15. <a href="http://biowiki.org/IanHolmes" class="external text"
- rel="nofollow">Ian Holmes</a> - UC Berkeley
+15.  rel="nofollow">Ian Holmes</a> - UC Berkeley
 16. Jim Hu -
- <a href="http://ecoliwiki.net/" class="external text"
- rel="nofollow">EcoliWiki</a>, Texas A&M
+  rel="nofollow">EcoliWiki</a>, Texas A&M
 17. Thomas Keane -
- <a href="http://www/sanger.ac.uk" class="external text"
- rel="nofollow">Wellcome Trust Sanger Institute</a>
+
 18. Ed Lee -
- <a href="http://www.berkeleybop.org" class="external text"
- rel="nofollow">BBOP</a> and [Apollo](/wiki/Apollo)
+  rel="nofollow">BBOP</a> and [Apollo](/wiki/Apollo)
 19. Suzi Lewis - BBOP
 20. Margie Manker -
- <a href="http://populargenetics.ca" class="external text"
- rel="nofollow">The Centre for Applied Genomics, Toronto</a>
+
 21. Sheldon McKay -
- <a href="http://modencode.org" class="external text"
- rel="nofollow">modENCODE</a>,
+  rel="nofollow">modENCODE</a>,
 
 22. Lukas Mueller
- <a href="http://www.sgn.cornell.edu" class="external text"
- rel="nofollow">Sol Genomics Network</a>
+
  ()
 23. Brian O'Connor -
  <a href="http://ucla.edu" class="external text" rel="nofollow">UCLA</a>
 24. Joshua Orvis -
- <a href="http://www.igs.umaryland.edu" class="external text"
- rel="nofollow">Institute for Genome Sciences</a>, University of
+  rel="nofollow">Institute for Genome Sciences</a>, University of
  Maryland
 25. Barry Sanders -
- <a href="http://beespace.uiuc.edu" class="external text"
- rel="nofollow">BeeSpace</a>, University of Illinois
+  rel="nofollow">BeeSpace</a>, University of Illinois
 26. Stéphanie Sidibe Bocs -
  <a href="http://cirad.fr" class="external text" rel="nofollow">CIRAD</a>
 27. Richard Smith -
- <a href="http://www.intermine.org" class="external text"
- rel="nofollow">InterMine</a> (and
+  rel="nofollow">InterMine</a> (and
  [InterMine](/wiki/InterMine))
 28. Kevin Snyder -
- <a href="http://www.xenbase.org" class="external text"
- rel="nofollow">Xenbase</a>; University Of Calgary
+  rel="nofollow">Xenbase</a>; University Of Calgary
 29. Jason Stajich - UC Berkeley
 30. Haiyan Zhang -
 31. Junjun Zhang -
- <a href="http://www.tcag.ca" class="external text" rel="nofollow">The
- Hospital for Sick Children, Toronto</a>
+ <a href="http://www.tcag.ca" class="external text" rel="nofollow">The Hospital for Sick Children, Toronto</a>
 
 <img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/31/GMOD2008Discussion.JPG" width="245"
@@ -134,8 +112,6 @@ general approval.
 
 Dave Clements discussed the Chado
 Natural Diversity Module. It was developed at
-<a href="http://nescent.org" class="external text"
-
 <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> to better
 support natural diversity studies. This has been laying dormant for a
 while and it would be nice to get it in use by more groups so that we
@@ -173,9 +149,7 @@ includes
 - A Module::Build based installer that queries the user for needed setup
  data.
 
-cas-utils is now available for <a
-href="http://sourceforge.net/project/showfiles.php?group_id=27707&amp;package_id=284978"
-class="external text" rel="nofollow">download</a>.
+cas-utils is now available for <a href="http://sourceforge.net/project/showfiles.php?group_id=27707&amp;package_id=284978" class="external text" rel="nofollow">download</a>.
 
 ## TableEdit
 
@@ -296,9 +270,7 @@ wiggle tracks can also still be rendered on the server.
 
 GBrowse 3 uses nested containment lists to quickly determine what
 features to display. These are 5 to 500x faster than R-trees. The group
-is using the <a href="http://modencode.org" class="external text"
-
-Ian made the observation that when you are asking for guidance on GUIs,
+is using the Ian made the observation that when you are asking for guidance on GUIs,
 you need large sample sizes. Small sample sizes lead to a large set of
 suggestions with very little overlap between users. Large sample sizes
 enables you to identify a core set of requests.
@@ -360,8 +332,7 @@ actually moved forward on this at this meeting.
 There was discussion on what should be included in the gene page. The
 consensus was to keep track of only the minimal amount of information,
 See
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/80/Common_gene_page.ppt" class="internal"
-title="Common gene page.ppt">Scott's presentation</a> for the list we
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/80/Common_gene_page.ppt" class="internal" title="Common gene page.ppt">Scott's presentation</a> for the list we
 settled on.
 
 Uniprot [XML](/wiki/Glossary#XML) may be suitable for this.
@@ -387,8 +358,7 @@ of this program while at the meeting.
 ### Gene Wiki
 
 We also discussed the
-<a href="http://en.wikipedia.org/wiki/Gene_Wiki" class="extiw"
-title="wp:Gene Wiki">Gene Wiki project</a>. This project has created
+<a href="http://en.wikipedia.org/wiki/Gene_Wiki" class="extiw" title="wp:Gene Wiki">Gene Wiki project</a>. This project has created
 around 7,000 human gene pages in Wikipedia. Wikipedia asked
 
 - Only _interesting_ genes have pages. Interesting was defined as any
@@ -403,11 +373,7 @@ Common Web Pages.
 
 Sheldon McKay spoke about MediaWiki related
 work he's been doing for the
-<a href="http://www.modencode.org" class="external text"
-
 ### FCKEditor
-
-<a href="http://mediawiki.fckeditor.net/" class="external text"
 
 you use it off the shelf it becomes hard for your users to use any other
 editor, including the default MediaWiki editor, which they may already
@@ -447,10 +413,6 @@ These use the Yahoo autocomplettion library.
 ### Perl based Schema Abstraction Layer for Chado
 
 Brad Arshinoff from
-<a href="http://xanthusbase.org" class="external text"
-
-<a href="http://wikimods.org" class="external text"
-
 titled _Perl based Schema Abstraction Layer for
 <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>_. Brad's
 talk (slides unavailable) gave an overview of a
@@ -514,8 +476,6 @@ height="148" alt="GMOD2008Lukas.JPG" />
 
 Lukas Mueller from spoke about
 community annotation at the
-<a href="http://www.sgn.cornell.edu/" class="external text"
-
 - SGN does annotation on genotype and phenotype.
 - Have about 60 community annotators.
 - ~130 loci have been edited at least once by community members.
@@ -533,105 +493,11 @@ which will address issues with the current design.)
 ## WikiMods.org
 
 Brad Arshinoff from
-<a href="http://xanthusbase.org" class="external text"
-
-<a href="http://wikimods.org" class="external text"
-
 prokaryotes with small research scommunites. This will replace the
 existing XanthusBase site and add an additional organism in the process.
 It is scheduled to launch on July 30 2008 with these sites:
 
-- <a href="http://xanthus.wikimods.org" class="external free"
- rel="nofollow">http://xanthus.wikimods.org</a>
-- <a href="http://xeno.wikimods.org" class="external free"
- rel="nofollow">http://xeno.wikimods.org</a>
-- <a href="http://demo.wikimods.org" class="external free"
- rel="nofollow">http://demo.wikimods.org</a>
-
-They have migrated Chado from Oracle to
-.
-
-## CellFrame
-
-Yunchen Gong gave a talk about
-<a href="http://cellframe.bioknowledge.org/" class="external text"
-
-construction of cell perturbation networks
-
-## Xenbase
-
-Jeff Bowes of <a href="http://xenbase.org" class="external text"
-
-indexing publication abstracts. Xenbase downloads information for every
-_Xenopus_ related publication. The abstract is then scanned for gene
-names/symbols and other controlled vocabulary terms. The publication is
-then associated with those terms and genes in Xenbase.
-
-Xenbase has extended the schema to support this indexing scheme and uses
-DB2 Net Extender for indexing (but any indexing tool could be used).
-Xenbase also scrapes images from each journal they have an agreement
-with. They use a Java class for journals, and every journal has its own
-subclass.
-
-## Centre for Molecular and Biomolecular Informatics
-
-Victor de Jager of the University of Nijmegen and the Centre for
-Molecular and Biomolecular Informatics, gave a talk on using the Django
-web framework with Chado (see [Chado Django
-HOWTO](/wiki/Chado_Django_HOWTO) for more). A Django
-based web site could be layered on top of the BioObjects proposed by Ed
-Lee in his talk.
-
-# GMOD Project
-
-## Google Summer of Code
-
-Last year a Google Summer of Code student worked with Lincoln, and
-Hilmar Lapp (at NESCent) on a Google Summer of Code project to add
-phyogenetic information to GBrowse. Lincoln and Hilmar liked it enough
-that they recommend the program. Lincoln cautions that it is a lot of
-work to be a mentor in the program.
-
-**Action Items:**
-
-- Dave will investigate further and encourage the GMOD community to
- participate in the program during the summer of 2009.
-
-## Packages
-
-At the end of the [GMOD Help Desk talk (see below)](#GMOD_Help_Desk),
-Dave asked for what else he should be working on. The number one
-response was creating GMOD packages that could be installed with Linux
-package installers.
-
-Everyone agreed this was an excellent idea, and that it was hard to do,
-particularly to keep the packages up to date for all the distributions
-you want to support. BioPackages.net would be the place to put them, if
-we did this.
-
-Lincoln mentioned that there are 1 year infrastructure grants for this
-sort of thing. That would get us where we want to be for a year, but not
-after that.
-
-**Action Items:**
-
-- No solution or action item was settled on.
-
-## GMOD Help Desk
-
-Dave Clements gave a talk on his first
-10 months at the [GMOD Help Desk](/wiki/GMOD_Help_Desk), and
-what he is planning doing in the coming months.
-
-### What's Been Done
-
-- [Web
- Site](/wiki/News/Ten_Recent_Web_Site_Changes)
-- Outreach - Posters, talks, representation, and promotion
-- Education
- - <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/4a/ChadoWorkshopArthopod2008.pdf"
- class="internal" title="ChadoWorkshopArthopod2008.pdf">Chado
- Workshop</a> with Scott @ Arthropod Genomics, ~35 people
+- <a href="http://xanthus.wikimods.org" class="external free" - <a href="http://xeno.wikimods.org" class="external free" - <a href="http://demo.wikimods.org" class="external free" They have migrated Chado from Oracle to . ## CellFrame Yunchen Gong gave a talk about construction of cell perturbation networks ## Xenbase Jeff Bowes of indexing publication abstracts. Xenbase downloads information for every _Xenopus_ related publication. The abstract is then scanned for gene names/symbols and other controlled vocabulary terms. The publication is then associated with those terms and genes in Xenbase. Xenbase has extended the schema to support this indexing scheme and uses DB2 Net Extender for indexing (but any indexing tool could be used). Xenbase also scrapes images from each journal they have an agreement with. They use a Java class for journals, and every journal has its own subclass. ## Centre for Molecular and Biomolecular Informatics Victor de Jager of the University of Nijmegen and the Centre for Molecular and Biomolecular Informatics, gave a talk on using the Django web framework with Chado (see [Chado Django HOWTO](/wiki/Chado_Django_HOWTO) for more). A Django based web site could be layered on top of the BioObjects proposed by Ed Lee in his talk. # GMOD Project ## Google Summer of Code Last year a Google Summer of Code student worked with Lincoln, and Hilmar Lapp (at NESCent) on a Google Summer of Code project to add phyogenetic information to GBrowse. Lincoln and Hilmar liked it enough that they recommend the program. Lincoln cautions that it is a lot of work to be a mentor in the program. **Action Items:** - Dave will investigate further and encourage the GMOD community to participate in the program during the summer of 2009. ## Packages At the end of the [GMOD Help Desk talk (see below)](#GMOD_Help_Desk), Dave asked for what else he should be working on. The number one response was creating GMOD packages that could be installed with Linux package installers. Everyone agreed this was an excellent idea, and that it was hard to do, particularly to keep the packages up to date for all the distributions you want to support. BioPackages.net would be the place to put them, if we did this. Lincoln mentioned that there are 1 year infrastructure grants for this sort of thing. That would get us where we want to be for a year, but not after that. **Action Items:** - No solution or action item was settled on. ## GMOD Help Desk Dave Clements gave a talk on his first 10 months at the [GMOD Help Desk](/wiki/GMOD_Help_Desk), and what he is planning doing in the coming months. ### What's Been Done - [Web Site](/wiki/News/Ten_Recent_Web_Site_Changes) - Outreach - Posters, talks, representation, and promotion - Education - <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/4a/ChadoWorkshopArthopod2008.pdf" class="internal" title="ChadoWorkshopArthopod2008.pdf">Chado Workshop</a> with Scott @ Arthropod Genomics, ~35 people
  - [2008 GMOD Summer
  School](/wiki/2008_GMOD_Summer_School) with
  Scott, Ed, Ben, 25 students for 2 1/2 days
@@ -700,8 +566,6 @@ Dave will create a plan for
 
 #### [GMOD Logo Service](/wiki/GMOD_Logo_Program)
 
-<a href="http://zfin.org" class="external text"
-
 Kari Pape, a student in a University of Oregon design class. Judy
 Sprague, ZFIN's manager, worked with the professor and the students to
 communicate what ZFIN was all about and at the end of the quarter we had
@@ -747,20 +611,16 @@ If you have something you want to be on the agenda at this meeting
 please add it below.
 
 - The AJAX-GBrowse project, as demo'd at
- <a href="http://genome.biowiki.org/" class="external free"
- rel="nofollow">http://genome.biowiki.org/</a> - Ian Holmes
+ <a href="http://genome.biowiki.org/" class="external free" rel="nofollow">http://genome.biowiki.org/</a> - Ian Holmes
 - [InterMine](/wiki/InterMine) and
  <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> Richard
  Smith (Scott 14:04, 6 June 2008 (EDT))
 - Advances in the [Common Gene
  Page](/wiki/Common_Gene_Page) effort (see also here an
  old page at blog.gmod.org:
- <a href="http://blog.gmod.org/common_gene_pages" class="external free"
- rel="nofollow">http://blog.gmod.org/common_gene_pages</a> , as well as
+ <a href="http://blog.gmod.org/common_gene_pages" class="external free" rel="nofollow">http://blog.gmod.org/common_gene_pages</a> , as well as
  Don Gilbert's page on the topic on his server:
- <a href="http://eugenes.org/gmod/gene-report-examples/"
- class="external free"
- rel="nofollow">http://eugenes.org/gmod/gene-report-examples/</a> )
+ <a href="http://eugenes.org/gmod/gene-report-examples/" rel="nofollow">http://eugenes.org/gmod/gene-report-examples/</a> )
  (Scott 14:04, 6 June 2008 (EDT))
 - TableEdit round trip/integration progress and plans
  --JimHu 18:35, 6 June 2008 (EDT)

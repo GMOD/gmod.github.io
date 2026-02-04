@@ -208,8 +208,7 @@ be the relative path from the script to directory containing the Table
 Templates.
 
 This script uses the Mediawiki maintenance script
-<a href="http://www.mediawiki.org/wiki/Manual:ImportTextFile.php"
-class="external text"><code>ImportTextFile.php</code></a> to upload the
+
 Table Templates.
 
 #### Update Module Pages

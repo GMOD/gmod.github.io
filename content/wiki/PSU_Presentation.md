@@ -4,8 +4,7 @@ title: "PSU Presentation"
 # PSU Presentation
 
 This Wiki page is an edited version of
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/56/PSU.pdf" class="internal"
-title="PSU.pdf">Chinmay's presentation</a>.
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/56/PSU.pdf" class="internal" title="PSU.pdf">Chinmay's presentation</a>.
 
  Pathogen Sequencing Unit
  (PSU)</span>](#Sanger_Pathogen_Sequencing_Unit_.28PSU.29)

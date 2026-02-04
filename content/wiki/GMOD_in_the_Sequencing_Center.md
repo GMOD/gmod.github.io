@@ -19,8 +19,7 @@ GMOD can help you help your researchers.
 
 - Chris Hemmerich - Biological Database
  Unit Leader, and Project Lead for [ISGA](/wiki/ISGA) at the
- <a href="http://www.cgb.indiana.edu" class="external text"
- rel="nofollow">Center for Genomics and Bioinformatics (CGB)</a>,
+  rel="nofollow">Center for Genomics and Bioinformatics (CGB)</a>,
  Indiana University (which is also the home of
  [WebGBrowse](/wiki/WebGBrowse)).
 - Dave Clements -

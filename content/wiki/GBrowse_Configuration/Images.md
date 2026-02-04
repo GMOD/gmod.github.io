@@ -8,8 +8,7 @@ This article describes **static images** and how to create them in
 
 For the main GBrowse configuration article, see:
 
-- <a href="../GBrowse_Configuration" class="mw-redirect"
- title="GBrowse Configuration">GBrowse Configuration</a> or
+- <a href="../GBrowse_Configuration" class="mw-redirect" title="GBrowse Configuration">GBrowse Configuration</a> or
 - [GBrowse 2.0 HOWTO](../GBrowse_2.0_HOWTO).
 
 ## Generating Static Images: PNGs, SVGs and PDFs
@@ -31,18 +30,13 @@ page will be automatically set to reproduce the user's view as closely
 as possible. GBrowse_img customization options, including instructions
 on how to embed an image in a web page so that the clickable imagemap
 links are maintained, can be found
-<a href="http://www.wormbase.org/db/seq/gbrowse_img"
-class="external text" rel="nofollow">here</a>.
+<a href="http://www.wormbase.org/db/seq/gbrowse_img" class="external text" rel="nofollow">here</a>.
 
 The PNG generation will work in the default installation. In order to
 get SVG generation to work, you will need to install the perl SVG and
 GD::SVG modules, available from
-<a href="http://www.cpan.org" class="external text"
-
 For PDF generation, you will need the perl GD and GD::SVG modules
 installed, as well as a helper application called
-<a href="http://www.inkscape.org/index.php" class="external text"
-
 will convert SVG files into PDF. To install, download and install it
 somewhere on the standard system path (e.g. /usr/bin). You will then
 need to create two subdirectories in the web user's home directory in

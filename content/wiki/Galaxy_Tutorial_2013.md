@@ -63,8 +63,6 @@ School](/wiki/2013_GMOD_Summer_School).
 - [Running Galaxy
  on the Cloud](#Running_Galaxy_on_the_Cloud)
 
-<a href="http://galaxyproject.org/" class="external text"
-
 for biomedical research. Galaxy allows nearly any tool that can be run
 from the command line to be integrated into it.
 
@@ -93,116 +91,28 @@ all have been added.
 
 Get the starting image for this tutorial - **GMOD 2013 Galaxy Install
 Training Instance (ami-f1a1d998)**. It needs to be run as
-<a href="https://wiki.galaxyproject.org/CloudMan/AWS/CapacityPlanning"
-class="external text" rel="nofollow">at least a <strong>large</strong>
+
 instance</a>.
 
 ## Galaxy Project
 
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/6f/GMOD2013GalaxyIntro.pdf"
-class="internal" title="GMOD2013GalaxyIntro.pdf">Slides</a>
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/6f/GMOD2013GalaxyIntro.pdf" class="internal" title="GMOD2013GalaxyIntro.pdf">Slides</a>
 
 ### Some General Galaxy Resources
 
 Before we get started, let's highlight some Galaxy resources that may be
 useful to us along the way.
 
-<a href="http://galaxyproject.org" class="external free"
-
-The Galaxy Project home page
-<a href="https://wiki.galaxyproject.org/" class="external text"
-
-All things Galaxy.
-<a href="http://getgalaxy.org/" class="external free"
-
-Hub page for installing and managing your own Galaxy instance.
-<a href="http://usegalaxy.org/" class="external free"
-
-The Galaxy project's free public server.
-<a href="https://wiki.galaxyproject.org/PublicGalaxyServers"
-class="external text" rel="nofollow">Public Galaxy Servers</a>
-Current list of know publicly accessible Galaxy servers.
-<a href="http://galaxyproject.org/search/" class="external text"
-
-Integrated searches of all online Galaxy resources. Available searches:
-<a href="http://galaxyproject.org/search/web" class="external text"
-
-Search everything
-<a href="http://galaxyproject.org/search/mailinglists"
-class="external text" rel="nofollow">Galaxy Mailing Lists Search</a>
-Search the (Nabble-powered) mailing list archives
-<a href="http://galaxyproject.org/search/usegalaxy"
-class="external text" rel="nofollow">Using Galaxy Search</a>
-Search online resources related to *using* Galaxy
-<a href="http://galaxyproject.org/search/getgalaxy"
-class="external text" rel="nofollow">Galaxy Admin and Development
-Search</a>
-Search online resources related to *deploying and developing* Galaxy
-
-Results from searches are often further broken down into categories
-
-- **All**: give me everything
-- **Tools**: show me doc on tools related to my search.
-- **Email**: show email threads related to my search.
-- **Source code**: show Galaxy source code related to my search
-- **Shared**: Show published Galaxy objects related to my search
-- **Documentation**: Show documentation (e.g. wiki pages, tool doc, ...)
- related to my search.
-- **Abstracts**: Show papers related to my search.
-- **Requests**: Should feature requests related to my search.
-
-This is all implemented using Google Custom Search.
-
-<a href="https://wiki.galaxyproject.org/Mailing%20Lists"
-class="external text" rel="nofollow">Mailing Lists</a> and <a href="http://galaxyproject.org/search/mailinglists"
-class="external text" rel="nofollow">Mailing Lists Search</a>
-Galaxy has several mailing lists, some of which are
-<a href="https://wiki.galaxyproject.org/Statistics"
-class="external text" rel="nofollow">very active</a>
-<a href="https://wiki.galaxyproject.org/Learn" class="external text"
-
-Start here to learn how to use Galaxy.
-<a href="https://wiki.galaxyproject.org/CiteULike" class="external text"
-
-class="external text" rel="nofollow">@ CiteULike</a>)
-Seventeen different <a href="http://www.citeulike.org/group/16008/tags"
-class="external text" rel="nofollow">tags/categories</a> on *1066+
+<a href="http://galaxyproject.org" class="external free" The Galaxy Project home page All things Galaxy. <a href="http://getgalaxy.org/" class="external free" Hub page for installing and managing your own Galaxy instance. <a href="http://usegalaxy.org/" class="external free" The Galaxy project's free public server. <a href="https://wiki.galaxyproject.org/PublicGalaxyServers" Current list of know publicly accessible Galaxy servers. Integrated searches of all online Galaxy resources. Available searches: Search everything <a href="http://galaxyproject.org/search/mailinglists" Search the (Nabble-powered) mailing list archives <a href="http://galaxyproject.org/search/usegalaxy" Search online resources related to *using* Galaxy <a href="http://galaxyproject.org/search/getgalaxy" Search online resources related to *deploying and developing* Galaxy Results from searches are often further broken down into categories - **All**: give me everything - **Tools**: show me doc on tools related to my search. - **Email**: show email threads related to my search. - **Source code**: show Galaxy source code related to my search - **Shared**: Show published Galaxy objects related to my search - **Documentation**: Show documentation (e.g. wiki pages, tool doc, ...) related to my search. - **Abstracts**: Show papers related to my search. - **Requests**: Should feature requests related to my search. This is all implemented using Google Custom Search. <a href="https://wiki.galaxyproject.org/Mailing%20Lists" class="external text" rel="nofollow">Mailing Lists</a> and <a href="http://galaxyproject.org/search/mailinglists" Galaxy has several mailing lists, some of which are <a href="https://wiki.galaxyproject.org/Statistics" Start here to learn how to use Galaxy. class="external text" rel="nofollow">@ CiteULike</a>)
+Seventeen different <a href="http://www.citeulike.org/group/16008/tags" class="external text" rel="nofollow">tags/categories</a> on *1066+
 publications*
 
 ## Create a Galaxy instance
 
-See <a href="http://getgalaxy.org" class="external free"
-
-### Prerequisites
-
-You need a Python interpreter, version 2.6 or greater. Python 3 is a
-different language and is currently not supported. The Amazon Machine
-Image (AMI) used for this course includes version 2.7.3 of the
-interpreter.
-
- $ python --version
- Python 2.7.3
-
-Galaxy is distributed (and developed) using a distributed version
-control system called
-<a href="http://mercurial.selenic.com/" class="external text"
-
-2:0.2:
-
- $ hg --version
- Mercurial Distributed SCM (version 2.0.2)
- ...
-
-#### Galaxy needs a newer version of bedtools
-
-<a href="https://code.google.com/p/bedtools/" class="external text"
-
-<a href="http://packages.ubuntu.com/precise/bedtools"
-class="external text" rel="nofollow">older version</a> without the
+See <a href="http://getgalaxy.org" class="external free" ### Prerequisites You need a Python interpreter, version 2.6 or greater. Python 3 is a different language and is currently not supported. The Amazon Machine Image (AMI) used for this course includes version 2.7.3 of the interpreter. $ python --version Python 2.7.3 Galaxy is distributed (and developed) using a distributed version control system called 2:0.2: $ hg --version Mercurial Distributed SCM (version 2.0.2) ... #### Galaxy needs a newer version of bedtools <a href="http://packages.ubuntu.com/precise/bedtools" class="external text" rel="nofollow">older version</a> without the
 `bedtools` executable in it, and Galaxy needs that. Remove the existing
 bedtools package, and install
-<a href="https://code.google.com/p/bedtools/downloads/list"
-class="external text" rel="nofollow">a newer one</a>.
+<a href="https://code.google.com/p/bedtools/downloads/list" class="external text" rel="nofollow">a newer one</a>.
 
 **DO NOT DO THIS NOW** as it has already been done on your image:
 
@@ -222,8 +132,6 @@ then put it where it can be found.
 ### Clone the Galaxy repository
 
 The development and release repositories are available through the
-<a href="http://bitbucket.org" class="external text"
-
 **DO NOT DO THIS NOW** as it has already been done on your image:
 
 To create a local clone of the release repository run the following:
@@ -286,13 +194,7 @@ Actually use something shorter.
 
 ### Use a more robust database
 
-See <a
-href="https://wiki.galaxyproject.org/Admin/Config/Performance/Production%20Server"
-class="external text" rel="nofollow">Production Server</a>
-
-Out of the box Galaxy includes the embedded
-<a href="http://sqlite.org/" class="external text" rel="nofollow">SQLite
-database</a>. This allows Galaxy to run with zero-configuration and
+See <a href="https://wiki.galaxyproject.org/Admin/Config/Performance/Production%20Server" Out of the box Galaxy includes the embedded <a href="http://sqlite.org/" class="external text" rel="nofollow">SQLite database</a>. This allows Galaxy to run with zero-configuration and
 provides an excellent solution for single-user Galaxy installations
 being used for tool development. However, for any multi-user scenario a
 more robust database will be needed for Galaxy to be reliable. We
@@ -343,8 +245,7 @@ run:
 - Creates initial configuration files and empty directories for storing
  data files
 - Fetches all of the Galaxy framework's
- <a href="https://wiki.galaxyproject.org/Admin/Config/Eggs"
- class="external text" rel="nofollow">dependencies</a>, packaged as
+ <a href="https://wiki.galaxyproject.org/Admin/Config/Eggs" class="external text" rel="nofollow">dependencies</a>, packaged as
  Python eggs, for the current platform.
 - Initializes its database. Galaxy uses a database migration system to
  automatically handle any changes to the database schema. On first load
@@ -358,13 +259,9 @@ your Galaxy at http://ec2-##-##-##-##.compute-1.amazonaws.com:8081.
 
 ## Running analyses with Galaxy
 
-See also <a href="http://usegalaxy.org/galaxy101" class="external text"
-
-Without any additional configuration, there is already a lot we can do
+See also Without any additional configuration, there is already a lot we can do
 with our first Galaxy instance. As an example, let's work through an
 analysis that is based on, but distinct from the
-<a href="http://usegalaxy.org/galaxy101" class="external text"
-
 #### 1. Access your new Galaxy instance
 
 Start a web browser and access
@@ -403,8 +300,7 @@ potential transcription binding sites (TFBSs) using another pipeline.
 What we now want to know is: which exons/genes have the most overlapping
 / embedded TFBSs?
 
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/61/GMOD2013Galaxy101.pdf"
-class="internal" title="GMOD2013Galaxy101.pdf">Slides</a>
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/61/GMOD2013Galaxy101.pdf" class="internal" title="GMOD2013Galaxy101.pdf">Slides</a>
 
 #### 4. Get the data into Galaxy
 
@@ -551,9 +447,7 @@ other choices), we (as users) could just tell Galaxy that and be done.
 
 However, these datasets aren't from a common assembly - they are from
 your sequencing center and are for some novel archaea that was pulled
-out of a mudflat (that is a bald-faced lie; it is actually *<a
-href="http://microbewiki.kenyon.edu/index.php/Methanococcus_vannielii"
-class="external text" rel="nofollow">Methanococcus vannielii</a>* and
+out of a mudflat (that is a bald-faced lie; it is actually *<a href="http://microbewiki.kenyon.edu/index.php/Methanococcus_vannielii" class="external text" rel="nofollow">Methanococcus vannielii</a>* and
 this data came from the UCSC table browser, but we will pretend not to
 know that).
 
@@ -660,7 +554,4 @@ Success.
 
 ## Running Galaxy on the Cloud
 
-Go to <a href="http://usegalaxy.org/cloudlaunch" class="external text"
-
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/2b/GMOD2013GalaxyCloud.pdf"
-class="internal" title="GMOD2013GalaxyCloud.pdf">Slides</a>
+Go to <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/2b/GMOD2013GalaxyCloud.pdf" class="internal" title="GMOD2013GalaxyCloud.pdf">Slides</a>

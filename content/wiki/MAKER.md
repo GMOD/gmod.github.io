@@ -16,9 +16,7 @@ Status
 
 Licence
 
-<a href="http://opensource.org/licenses/gpl-license"
-class="external text" rel="nofollow">GNU GPL (for academics)</a>,
-<a href="http://opensource.org/licenses/artistic-license-2.0"
-class="external text" rel="nofollow">Artistic License 2.0 (for
+<a href="http://opensource.org/licenses/gpl-license" class="external text" rel="nofollow">GNU GPL (for academics)</a>,
+
 academics)</a>, custom license for commercial usage
 

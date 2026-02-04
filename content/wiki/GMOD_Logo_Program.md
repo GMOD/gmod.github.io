@@ -32,10 +32,7 @@ there are some general guidelines that apply to all programs.
 </a>
 
 We collaborated with the
-<a href="http://www.linnbenton.edu/go/graphic-arts"
-class="external text" rel="nofollow">Graphic Arts Department</a> of
-<a href="http://www.linnbenton.edu/" class="external text"
-
+<a href="http://www.linnbenton.edu/go/graphic-arts" class="external text" rel="nofollow">Graphic Arts Department</a> of
 Oregon, as part of an advanced graphic design course offered in Spring
 quarter 2010.
 

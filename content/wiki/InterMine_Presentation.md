@@ -4,8 +4,7 @@ title: "InterMine Presentation"
 # InterMine Presentation
 
 This Wiki page is an edited version of
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/23/InterMine_middleware.pdf"
-class="internal" title="InterMine middleware.pdf">Gos's presentation</a>
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/23/InterMine_middleware.pdf" class="internal" title="InterMine middleware.pdf">Gos's presentation</a>
 
  Background](#Background)
 - [Technical
@@ -38,11 +37,7 @@ class="internal" title="InterMine middleware.pdf">Gos's presentation</a>
 
 #### Background
 
-<a href="http://www.intermine.org" class="external text"
-
-of the <a href="http://www.flymine.org" class="external text"
-
-- Team of 7 FTE
+of the - Team of 7 FTE
  - 5 developers, one sys admin,
  - 1 biologist/ bioinformatician
 - Java/ postgreSQL

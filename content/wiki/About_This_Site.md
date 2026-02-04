@@ -6,10 +6,8 @@ title: "About This Site"
 This site is maintained by the [GMOD community](/wiki/MOD). It is
 implemented with
 <a href="http://mediawiki.org" class="external text">MediaWiki</a>, the
-<a href="http://en.wikipedia.org/wiki/Wiki" class="extiw"
-title="wp:Wiki">wiki</a> package used by
-<a href="http://en.wikipedia.org/wiki/Main_Page" class="extiw"
-title="wp:Main Page">Wikipedia</a>. Wiki software makes it relatively
+<a href="http://en.wikipedia.org/wiki/Wiki" class="extiw" title="wp:Wiki">wiki</a> package used by
+<a href="http://en.wikipedia.org/wiki/Main_Page" class="extiw" title="wp:Main Page">Wikipedia</a>. Wiki software makes it relatively
 easy for anyone to update the contents of the web site.
 
 At [GMOD.org](/wiki/Main_Page), anyone with a login can update a

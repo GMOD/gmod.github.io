@@ -40,28 +40,9 @@ other options that are still actively developed and supported.
 
 ## Demo
 
-Please see <a href="http://www.synbrowse.org" class="external free"
-
-## Requirements
-
-[GBrowse](/wiki/GBrowse), between 1.62 and 1.68. A new release of
-SynBrowse that works with GBrowse 1.70 is under development and is
-expected to be released in early 2010.
-
-## Downloads
-
-The source code and installation documentation of SynBrowse as well as
-the associated tools can be found at
-<a href="http://www.synbrowse.org" class="external free"
-
-## Citation
-
-Pan, X., Stein, L. and Brendel, V. 2005. SynBrowse: a Synteny Browser
-for Comparative Sequence Analysis. <a
-href="http://bioinformatics.oxfordjournals.org/cgi/content/abstract/21/17/3461"
-class="external text" rel="nofollow">Bioinformatics 21: 3461-3468</a>.
+Please see <a href="http://www.synbrowse.org" class="external free" ## Requirements [GBrowse](/wiki/GBrowse), between 1.62 and 1.68. A new release of SynBrowse that works with GBrowse 1.70 is under development and is expected to be released in early 2010. ## Downloads The source code and installation documentation of SynBrowse as well as the associated tools can be found at <a href="http://www.synbrowse.org" class="external free" ## Citation Pan, X., Stein, L. and Brendel, V. 2005. SynBrowse: a Synteny Browser for Comparative Sequence Analysis. <a href="http://bioinformatics.oxfordjournals.org/cgi/content/abstract/21/17/3461" class="external text" rel="nofollow">Bioinformatics 21: 3461-3468</a>.
 
 ## Contact
 
 If you have questions, comments and suggestions about SynBrowse, please
-contact <a href="mailto:xiaokangpan@gmail.com" class="external text"
+contact 

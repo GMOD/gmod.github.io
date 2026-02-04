@@ -8,5 +8,4 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 alt="BioMart" /></a>
 
 Please visit
-<a href="http://biomart.org" class="external text" rel="nofollow">the
-BioMart website</a> for all information on BioMart.
+<a href="http://biomart.org" class="external text" rel="nofollow">the BioMart website</a> for all information on BioMart.

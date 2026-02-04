@@ -3,8 +3,6 @@ title: "IGB"
 ---
 # IGB
 
-<a href="http://genoviz.sourceforge.net/" class="external text"
-
 is an application built upon the GenoViz SDK and Genometry for
 [visualization](/wiki/Visualization) and exploration of
 genomes and corresponding annotations from multiple data sources. IGB is
@@ -62,9 +60,7 @@ Settings" seems to have disappeared.)
 UPDATE from Gregg: Yep the IGB User's Guide definitely needs an update.
 I wouldn't worry about listing all the places the docs don't agree with
 the current release -- there's a lot of those. If you encounter any
-problems with IGB there is a discussion forum set up: <a
-href="https://www.affymetrix.com/community/forums/forum.jspa?forumID=28"
-
+problems with IGB there is a discussion forum set up: 
 ### Misc plist wars
 
  Command line:

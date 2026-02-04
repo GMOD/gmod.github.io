@@ -36,12 +36,10 @@ of pages related to Chado. See the for that.
 <th>Page</th>
 <th>Description</th>
 <th>Comments</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
-<td><a href="/wiki/Chado_-_Getting_Started"
-title="Chado - Getting Started">Chado - Getting Started</a></td>
+<td><a href="/wiki/Chado_-_Getting_Started" title="Chado - Getting Started">Chado - Getting Started</a></td>
 <td>Sections:<br />
 1 Documentation;<br />
 2 Modules;<br />
@@ -50,18 +48,16 @@ title="Chado - Getting Started">Chado - Getting Started</a></td>
 5 Contacts;<br />
 6 Pronunciation</td>
 <td>Need to reconstruct it.</td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Best_Practices" title="Chado Best Practices">Chado
-Best Practices</a></td>
+<td><a href="/wiki/Chado_Best_Practices" title="Chado Best Practices">Chado Best Practices</a></td>
 <td>Description of how various sequence features can be represented in
 Chado. Has placeholders for genotypes, phenotypes and a few others.</td>
 <td>This be a good starting point for a <em>how do you represent X in
 Chado</em> page - a Chado Cookbook page.</td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Chado_Doc_Project" title="Chado Doc Project">Chado Doc
-Project</a></td>
+<td><a href="/wiki/Chado_Doc_Project" title="Chado Doc Project">Chado Doc Project</a></td>
 <td>Brian Osborne's
 call-to-arms to write "material that is very practical and specific"
 meaning "Best Practices" and "module pages". Brian broke Chado up into 8
@@ -69,14 +65,14 @@ workpackages and sent out a call for volunteers. 3 of the 8 packages
 have been claimed.</td>
 <td>I'll follow up on this once the first pass at the reorganization is
 done.</td>
-</tr>
+
 <tr class="even">
 <td><a href="/wiki/Chado_FAQ" title="Chado FAQ">Chado FAQ</a></td>
 <td>Currently has 5 widely disparate questions.</td>
 <td>Split questions into FAQs and Chado Cookbook. Cookbook cover "How do
 you represent 'x' in Chado" questions, and FAQs handle everything
 else.</td>
-</tr>
+
 <tr class="odd">
 <td><a href="/wiki/Chado_Manual" title="Chado Manual">Chado Manual</a></td>
 <td>A high level, architectural view of Chado. Has 5 sections:<br />
@@ -87,10 +83,9 @@ Detail, Data Integration, Support),<br />
 4) Design Patterns,<br />
 5) DBMS Functions.</td>
 <td>Explains chado from a database practitioners point of view.</td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_New_Users" title="Chado New Users">Chado New
-Users</a></td>
+<td><a href="/wiki/Chado_New_Users" title="Chado New Users">Chado New Users</a></td>
 <td>This page, and its associated discussion page follow the learning
 curve for new Chado users learning the system at CSHL.</td>
 <td>A collection of user installation/experience logs would be darn
@@ -99,58 +94,46 @@ like versions used. This reduces the need to keep "Installing component
 <em>X</em> on platform <em>Y</em>" pages up to date for every possible
 combination. Just have a list of user log pages that detail <em>X</em>
 and <em>Y</em>.</td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Introduction_to_Chado"
-title="Introduction to Chado">Introduction to Chado</a></td>
+<td><a href="/wiki/Introduction_to_Chado" title="Introduction to Chado">Introduction to Chado</a></td>
 <td>An explanation of the Sequence module.</td>
 <td>Change the title. This is almost entirely about the Sequence module.
 Chris Mungall also indicates that this page is no longer current.</td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Sample_Chado_SQL" title="Sample Chado SQL">Sample Chado
-SQL</a></td>
+<td><a href="/wiki/Sample_Chado_SQL" title="Sample Chado SQL">Sample Chado SQL</a></td>
 <td>Shows 8 or 9 queries.</td>
 <td>All but one of the queries involves the feature table. Integrate the
 SQL with the Chado Cookbook.</td>
-</tr>
+
 <tr class="odd">
-<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/59/A_Chado_Case_Study.pdf"
-class="internal" title="A Chado Case Study.pdf">A Chado Case Study
-(pdf)</a></td>
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/59/A_Chado_Case_Study.pdf" class="internal" title="A Chado Case Study.pdf">A Chado Case Study (pdf)</a></td>
 <td>The official publication about Chado. From ISMB/ECCB 2007.</td>
 <td></td>
-</tr>
+
 <tr class="even">
-<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/1f/Chado-manual.pdf" class="internal"
-title="Chado-manual.pdf">Chado Manual (PDF)</a></td>
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/1f/Chado-manual.pdf" class="internal" title="Chado-manual.pdf">Chado Manual (PDF)</a></td>
 <td>A PDF Chado manual.</td>
 <td>The TOC is extensive, but many sections are empty. Much of this
 information has already been transferred to wiki pages. Sections with
 content:<br />
-1) DBMS Functions (see <a href="/wiki/Chado_Manual" title="Chado Manual">Chado
-Manual</a>),<br />
-2) The General Module (see <a href="/wiki/Chado_Manual"
-title="Chado Manual">Chado Manual</a>),<br />
-3) The CV Module (see <a href="/wiki/Chado_CV_Module"
-title="Chado CV Module">Chado CV Module</a>),<br />
-4) The Sequence Module (see <a href="/wiki/Chado_Sequence_Module"
-title="Chado Sequence Module">Chado Sequence Module</a>, <a href="/wiki/Chado_Best_Practices" title="Chado Best Practices">Chado Best
-Practices</a>), and<br />
-5) Chado Naming Conventions (see <a href="/wiki/Chado_Manual"
-title="Chado Manual">Chado Manual</a>).<br />
+1) DBMS Functions (see <a href="/wiki/Chado_Manual" title="Chado Manual">Chado Manual</a>),<br />
+2) The General Module (see <a href="/wiki/Chado_Manual" title="Chado Manual">Chado Manual</a>),<br />
+3) The CV Module (see <a href="/wiki/Chado_CV_Module" title="Chado CV Module">Chado CV Module</a>),<br />
+4) The Sequence Module (see <a href="/wiki/Chado_Sequence_Module" title="Chado Sequence Module">Chado Sequence Module</a>, <a href="/wiki/Chado_Best_Practices" title="Chado Best Practices">Chado Best Practices</a>), and<br />
+5) Chado Naming Conventions (see <a href="/wiki/Chado_Manual" title="Chado Manual">Chado Manual</a>).<br />
 Add pointers to the PDF page to the wiki pages that now cover the same
 material.</td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Template:ChadoModules"
-title="Template:ChadoModules">Template:ChadoModules</a></td>
+<td><a href="/wiki/Template:ChadoModules" title="Template:ChadoModules">Template:ChadoModules</a></td>
 <td>All the module documentation.</td>
 <td>There is a page for each module, and each page contains a complete
 physical description of each table and column. Many modules also have
 some explanatory text, as do many tables and columns. Keep and expand
 this.</td>
-</tr>
+
 <tr class="even">
 <td><a href="/wiki/GMOD_Users" title="GMOD Users">GMOD Users</a></td>
 <td>A list of GMOD users. Has a column for Chado users.</td>
@@ -164,8 +147,7 @@ use.<br />
 The overall list is high level; the component lists are detailed.
 Keeping them in synch, even though they are at different levels of
 detail, is the hard part.</td>
-</tr>
-</tbody>
+
 </table>
 
 ## Plan
@@ -215,14 +197,11 @@ You are encouraged to provide feedback on this effort by
 - Typing your comments right here.
 - Sending comments to the [GMOD Help
  Desk](/wiki/GMOD_Help_Desk) at
- <a href="mailto:help@gmod.org" class="external text"
- rel="nofollow">help@gmod.org</a>.
+  rel="nofollow">help@gmod.org</a>.
 - Sending comments to the [GMOD-Schema mailing
  list](/wiki/GMOD_Mailing_Lists) at
- <a href="mailto:gmod-schema@lists.sourceforge.net" class="external text"
- rel="nofollow">gmod-schema@lists.sourceforge.net</a>. You must first
- <a href="https://lists.sourceforge.net/lists/listinfo/gmod-schema"
- class="external text" rel="nofollow">subscribe to the list</a> to post
+  rel="nofollow">gmod-schema@lists.sourceforge.net</a>. You must first
+ <a href="https://lists.sourceforge.net/lists/listinfo/gmod-schema" class="external text" rel="nofollow">subscribe to the list</a> to post
  to it.
 
 **Note:** Unless you request otherwise anything sent to the [GMOD Help

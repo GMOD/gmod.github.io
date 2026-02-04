@@ -10,13 +10,7 @@ NOTE: This document is provided for versions of Web Apollo 2014-04-03 and older.
 ```
 
 Newer documentation can be found on
-<a href="http://genomearchitect.org" class="external text"
-
-<a href="https://genomearchitect.readthedocs.org/" class="external text"
-
-found on <a href="https://github.com/GMOD/Apollo" class="external text"
-
-------------------------------------------------------------------------
+found on ------------------------------------------------------------------------
 
  Introduction](#Introduction)
 - [Installation](#Installation)
@@ -103,13 +97,10 @@ Explorer.
 ## Installation
 
 You can download the latest Web Apollo release
-<a href="http://icebox.lbl.gov/webapollo/releases" class="external text"
-
 shell. We'll be using Tomcat 7 as our servlet container and PostgreSQL
 as our relational database management system. We'll use sample data from
 the Pythium ultimum genome, provided as a
-<a href="http://icebox.lbl.gov/webapollo/data/pyu_data.tgz"
-class="external text" rel="nofollow">separate download</a>.
+<a href="http://icebox.lbl.gov/webapollo/data/pyu_data.tgz" class="external text" rel="nofollow">separate download</a>.
 
 ### Server operating system
 
@@ -131,26 +122,16 @@ Any Unix like system (e.g., Unix, Linux, Mac OS X)
  on its prerequisites)
  - Perl modules
  - [BioPerl 1.6](/wiki/BioPerl)
- - <a href="http://search.cpan.org/perldoc?JSON" class="external text"
- rel="nofollow">JSON</a>
- - <a href="http://search.cpan.org/perldoc?JSON::XS" class="external text"
- rel="nofollow">JSON::XS</a> (optional, for speed)
- - <a href="http://search.cpan.org/perldoc?PerlIO::gzip"
- class="external text" rel="nofollow">PerlIO::gzip</a>
- - <a href="http://search.cpan.org/perldoc?Heap::Simple"
- class="external text" rel="nofollow">Heap::Simple</a>
- - <a href="http://search.cpan.org/perldoc?Heap::Simple::XS"
- class="external text" rel="nofollow">Heap::Simple::XS</a>
- - <a href="http://search.cpan.org/perldoc?Devel::Size"
- class="external text" rel="nofollow">Devel::Size</a>
- - <a href="http://search.cpan.org/perldoc?Hash::Merge"
- class="external text" rel="nofollow">Hash::Merge</a>
- - <a href="http://search.cpan.org/perldoc?Bio::GFF3::LowLevel::Parser"
- class="external text" rel="nofollow">Bio::GFF3::LowLevel::Parser</a>
- - <a href="http://search.cpan.org/perldoc?Digest::Crc32"
- class="external text" rel="nofollow">Digest::Crc32</a>
- - <a href="http://search.cpan.org/perldoc?Cache::Ref::FIFO"
- class="external text" rel="nofollow">Cache::Ref::FIFO</a>
+ -  rel="nofollow">JSON</a>
+ -  rel="nofollow">JSON::XS</a> (optional, for speed)
+ - 
+ - 
+ - 
+ - 
+ - 
+ - 
+ - 
+ - 
  - System packages
  - libpng12-0
  - libpng12-dev
@@ -248,8 +229,6 @@ want to create a separate account to manage the database. We’ll have the
 user `web_apollo_users_admin` with password `web_apollo_users_admin` who
 has database creation privilege. Depending on how your database server
 is setup, you might not need to set a password for the user. See the
-<a href="http://www.postgresql.org/docs" class="external text"
-
 assume that the database is in the same server where Web Apollo is being
 installed ("localhost"). These commands will be run as the *postgres*
 user.
@@ -865,8 +844,7 @@ like (e.g., LDAP). Currently available options are:
  - Uses the user permission database to also store authentication
  information, meaning it stores user passwords in the database
 - `org.bbop.apollo.web.user.browserid.BrowserIdUserAuthentication`
- - Uses Mozilla’s <a href="https://browserid.org" class="external text"
- rel="nofollow">BrowserID</a> service for authentication. This has
+ - Uses Mozilla’s  rel="nofollow">BrowserID</a> service for authentication. This has
  the benefits of offloading all authentication security to Mozilla
  and allows one account to have access to multiple resources (as long
  as they have BrowserID support). Being that the service is provided
@@ -1503,11 +1481,9 @@ currently supported tool is command line Blat.
 You’ll need to have Blat installed and a search database with your
 genomic sequences available to make use of this feature. You can get
 documentation on the Blat command line suite of tools at
-<a href="http://genome.ucsc.edu/goldenPath/help/blatSpec.html"
-class="external text" rel="nofollow">BLAT Suite Program Specifications
+
 and User Guide</a> and get information on setting up the tool in the
-official <a href="http://genome.ucsc.edu/FAQ/FAQblat.html#blat3#blat3"
-class="external text" rel="nofollow">BLAT FAQ</a>. The configuration is
+official <a href="http://genome.ucsc.edu/FAQ/FAQblat.html#blat3#blat3" class="external text" rel="nofollow">BLAT FAQ</a>. The configuration is
 stored in `$TOMCAT_WEBAPPS_DIR/WebApollo/config/blat_config.xml`. Let’s
 take a look at the configuration file:
 
@@ -1589,8 +1565,7 @@ for debugging why your search may have failed or returned no results.
 
 The GFF3 data adapter will allow exporting the current annotations as a
 GFF3 file. You can get more information about the GFF3 format at
-<a href="http://www.sequenceontology.org/gff3.shtml"
-class="external text" rel="nofollow">The Sequence Ontology GFF3 page</a>.
+<a href="http://www.sequenceontology.org/gff3.shtml" class="external text" rel="nofollow">The Sequence Ontology GFF3 page</a>.
 The configuration is stored in
 `$TOMCAT_WEBAPPS_DIR/WebApollo/config/gff3_config.xml`. Let’s take a
 look at the configuration file:
@@ -2403,9 +2378,7 @@ Note that before you run the update, you'll need to stop WebApollo
 Application Manager).
 
 You'll need to run `update_sequence_alterations.sh`. You can get the
-tarball <a
-href="http://genomearchitect.org/webapollo/releases/patches/2013-11-22/update_sequence_alterations.tgz"
-class="external text" rel="nofollow">here</a>.
+tarball <a href="http://genomearchitect.org/webapollo/releases/patches/2013-11-22/update_sequence_alterations.tgz" class="external text" rel="nofollow">here</a>.
 
 Uncompress the tarball:
 

@@ -4,8 +4,7 @@ title: "Chado%253A%253AAutoDBI Presentation"
 # Chado%253A%253AAutoDBI Presentation
 
 This Wiki section is an edited version of
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/34/AutoDBI.pdf" class="internal"
-title="AutoDBI.pdf">Brian O'Connor's presentation</a>.
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/34/AutoDBI.pdf" class="internal" title="AutoDBI.pdf">Brian O'Connor's presentation</a>.
 
  Turnkey</span>](#Relation_to_Turnkey)
 - [Technical
@@ -280,13 +279,9 @@ wrong SQL and Chado%253A%253AAutoDBI approach will be speedier.
 ##### For More Information
 
 - Class::DBI
- - <a href="http://www.class-dbi.com" class="external free"
- rel="nofollow">http://www.class-dbi.com</a>
- - <a href="http://search.cpan.org" class="external free"
- rel="nofollow">http://search.cpan.org</a>
+ - 
+ - 
 - Turnkey
- - <a href="http://turnkey.sf.net" class="external free"
- rel="nofollow">http://turnkey.sf.net</a>
+ - 
 - Biopackages
- - <a href="http://biopackages.net" class="external free"
- rel="nofollow">http://biopackages.net</a>
+ - 

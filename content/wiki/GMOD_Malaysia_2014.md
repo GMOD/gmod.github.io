@@ -13,8 +13,6 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 height="141" alt="NESCent" /></a>
 
 Enabled by a generous grant from the
-<a href="http://ambassadors.nescent.org/" class="external text"
-
 **February 26-28, 2014, Kuala Lumpur, Malaysia.**
 
 GMOD Malaysia offers an introduction to, and training in, the
@@ -42,8 +40,7 @@ project.
 Applications have now closed for the course. GMOD will be holding a
 summer school in Durham, North Carolina, in summer 2014; the date has
 yet to be confirmed. Please subscribe to the
-<a href="https://lists.sourceforge.net/lists/listinfo/gmod-announce"
-class="external text" rel="nofollow">GMOD announce mailing list</a> to
+<a href="https://lists.sourceforge.net/lists/listinfo/gmod-announce" class="external text" rel="nofollow">GMOD announce mailing list</a> to
 be kept apprised on updates on the summer school.
 
  Feedback](#Feedback)
@@ -55,9 +52,7 @@ be kept apprised on updates on the summer school.
 
 ## Feedback
 
-Please provide <a
-href="https://docs.google.com/forms/d/1BB1PUjlEH7NGcUVIWbDC2FBfu1DGMBILARzVNJdzw_4/viewform"
-class="external text" rel="nofollow">feedback on the course</a>.
+Please provide <a href="https://docs.google.com/forms/d/1BB1PUjlEH7NGcUVIWbDC2FBfu1DGMBILARzVNJdzw_4/viewform" class="external text" rel="nofollow">feedback on the course</a>.
 
 ## Schedule
 
@@ -68,9 +63,7 @@ Schedule](/wiki/GMOD_Malaysia_2014/Schedule)
 
 Date: 26-28 February 2014; starting 9am and finishing at 6pm each day.
 
-Venue: <a
-href="http://www.ibis.com/gb/hotel-8552-ibis-styles-kuala-lumpur-fraser-business-park/index.shtml"
-class="external text" rel="nofollow">Hotel Ibis Styles Kuala Lumpur
+Venue: 
 Fraser Business Park</a>, Kuala Lumpur, Malaysia.
 
 Cost and registration: the cost for the course is to be confirmed, but
@@ -78,8 +71,6 @@ will include lunch and refreshments for the three days of the course.
 
 Discounted accommodation (including wifi and breakfast) is available at
 the Hotel Ibis; please contact the hotel manager,
-<a href="mailto:h8552-sl2@accor.com" class="external text"
-
 room and mention that you are attending the GMOD training course to
 secure the discounted rate.
 
@@ -89,19 +80,13 @@ secure the discounted rate.
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/74/GMODMalaysia2014GroupPhoto.jpg/200px-GMODMalaysia2014GroupPhoto.jpg"
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/74/GMODMalaysia2014GroupPhoto.jpg/300px-GMODMalaysia2014GroupPhoto.jpg 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/74/GMODMalaysia2014GroupPhoto.jpg/400px-GMODMalaysia2014GroupPhoto.jpg 2x"
 width="200" height="123" alt="GMODMalaysia2014GroupPhoto.jpg" /> See
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/74/GMODMalaysia2014GroupPhoto.jpg"
-class="internal" title="GMODMalaysia2014GroupPhoto.jpg">the group
-photo</a>.
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/74/GMODMalaysia2014GroupPhoto.jpg" class="internal" title="GMODMalaysia2014GroupPhoto.jpg">the group photo</a>.
 
 ## Course Sponsor
 
 GMOD Malaysia 2014 is made possible by the extremely generous support of
-**<a href="http://nescent.org" class="external text"
-
-and the
-**<a href="http://ambassadors.nescent.org/" class="external text"
-
-synthesis of information, concepts and knowledge to address significant,
+**and the
+**synthesis of information, concepts and knowledge to address significant,
 emerging, or novel questions in evolutionary science and its
 applications. NESCent supports research and education across
 disciplinary, institutional, geographic, and demographic boundaries. The

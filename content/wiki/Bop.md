@@ -14,7 +14,5 @@ incorporated into other Java libraries.
 **Requirements**
 JDK 1.2 or higher.
 **Contact**
-<a href="mailto:fly-dev@fruitfly.org" class="external text"
-
 **Downloads**
 Not available, except via anonymous cvs.

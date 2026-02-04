@@ -10,13 +10,8 @@ NOTE: This document is provided for versions of Web Apollo 2014-04-03 and older.
 ```
 
 Newer documentation can be found at the
-<a href="http://genomearchitect.org" class="external text"
-
-<a href="https://github.com/GMOD/Apollo/blob/master/README.md"
-class="external text" rel="nofollow">README file on GitHub</a>. All
+<a href="https://github.com/GMOD/Apollo/blob/master/README.md" class="external text" rel="nofollow">README file on GitHub</a>. All
 source and documentation is still found on
-<a href="https://github.com/GMOD/Apollo" class="external text"
-
 ------------------------------------------------------------------------
 
 <img

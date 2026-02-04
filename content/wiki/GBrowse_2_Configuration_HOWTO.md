@@ -22,8 +22,7 @@ allow remote callbacks
 If this option is set to a true (non-zero) value, then uploaded and
 remote track files will be able to contain configuration stanzas with
 Perl callbacks. The callbacks will be executed if and only if the Perl
-<a href="http://search.cpan.org/perldoc?Safe::World"
-class="external text" rel="nofollow">Safe::World</a> module is installed
+<a href="http://search.cpan.org/perldoc?Safe::World" class="external text" rel="nofollow">Safe::World</a> module is installed
 on your server. This module provides a restricted execution environment
 that mitigates (but does not eliminate) the risk from untrusted code
 accessing local files and other sensitive content. *Note that
@@ -255,12 +254,10 @@ Which database backend to use for custom tracks. Valid options are
 "DBI::SQLite", "DBI::mysql", "berkeleydb" and "memory". The SQLite
 database backend combines great performance with little or no
 maintenance, but does require the perl
-<a href="http://search.cpan.org/perldoc?DBI::SQLite"
-class="external text" rel="nofollow">DBI::SQLite</a> module to be
+<a href="http://search.cpan.org/perldoc?DBI::SQLite" class="external text" rel="nofollow">DBI::SQLite</a> module to be
 installed. The memory backend requires no additional Perl modules, but
 is only appropriate for very small uploads (less than 10,000 features).
-The <a href="http://search.cpan.org/perldoc?DBI::mysql"
-class="external text" rel="nofollow">DBI::mysql</a> backend has the best
+The <a href="http://search.cpan.org/perldoc?DBI::mysql" class="external text" rel="nofollow">DBI::mysql</a> backend has the best
 performance, but needs additional configuration in order to make it
 possible for GBrowse to create and drop databases dynamically.
 upload_db_host
@@ -300,8 +297,7 @@ debug_external
 This turns on messages concerning the uploading and processing of
 user-supplied tracks, as well as tracks fetched from remote sources via
 the
-<a href="http://www.biodas.org" class="external text" rel="nofollow">DAS
-protocol</a>.
+<a href="http://www.biodas.org" class="external text" rel="nofollow">DAS protocol</a>.
 debug_plugins
 This turns on debugging messages concerning the operation of GBrowse's
 user-contributed [plugins](/wiki/GBrowse_Plugins).
@@ -405,10 +401,8 @@ and return "blue" if it is an exon, "orange" otherwise:
 ```
 
 See the manual page for
-<a href="http://search.cpan.org/perldoc?Bio::Graphics::Feature"
-class="external text" rel="nofollow">Bio::Graphics::Feature</a> and
-<a href="http://search.cpan.org/perldoc?Bio::SeqFeature::Lite"
-class="external text" rel="nofollow">Bio::SeqFeature::Lite</a> for
+<a href="http://search.cpan.org/perldoc?Bio::Graphics::Feature" class="external text" rel="nofollow">Bio::Graphics::Feature</a> and
+<a href="http://search.cpan.org/perldoc?Bio::SeqFeature::Lite" class="external text" rel="nofollow">Bio::SeqFeature::Lite</a> for
 information on how to interrogate the feature object.
 
 For special effects, such as coloring the first and last exons
@@ -709,8 +703,6 @@ will described the data in a structured way. This in turn can be used by
 automated scripts to discover the species, genomic build, the name of
 the maintainer, and other descriptive information about the data source.
 The information is compatible with the
-<a href="http://www.dasregistry.org/" class="external text"
-
 release will allow GBrowse instances to automatically register
 themselves so that users and automated scripts can easily find and
 extract information from the browser.
@@ -756,8 +748,7 @@ above, therefore, the build is described as WS180. For greatest power,
 you can use **-coordinates** to provide a DAS registry coordinate system
 URL so that software that uses the DAS system can reliably combine
 tracks from different data sources. Many coordinate systems are already
-registered <a href="http://www.dasregistry.org/help_coordsys.jsp"
-class="external text" rel="nofollow">at the DAS registry</a>; you may
+registered <a href="http://www.dasregistry.org/help_coordsys.jsp" class="external text" rel="nofollow">at the DAS registry</a>; you may
 register a new one if needed.
 
 **-source**
@@ -769,8 +760,6 @@ This provides an example range for new users to look at.
 
 **-species**,**-taxid**
 These indicate the species name (in long binomial format) and the
-<a href="http://www.ncbi.nlm.nih.gov/Taxonomy/" class="external text"
-
 Note that the support for automatic registration and discovery of
 GBrowse data sources is not available in the 2.00 release, but is
 expected to be added in a subsequent point release.

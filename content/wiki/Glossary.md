@@ -113,8 +113,7 @@ defined in a single place and then referred to from many pages.
 
 See also
 
-- <a href="http://www.w3.org/Style/CSS/" class="external text"
- rel="nofollow">CSS Home Page @ W3C</a>
+-  rel="nofollow">CSS Home Page @ W3C</a>
 - [MediaWiki:Common.css](/wiki/MediaWiki_Common.css) -
  Extensions to MediaWiki's default CSS that we have made on this web
  site.
@@ -128,10 +127,8 @@ files. GMOD now uses [SVN](#SVN).
 
 See Also:
 
-- <a href="/wiki/Subversion" class="mw-redirect"
- title="Subversion">Subversion</a>
-- <a href="http://ximbiot.com/cvs/" class="external text"
- rel="nofollow">CVS Home Page</a>
+- <a href="/wiki/Subversion" class="mw-redirect" title="Subversion">Subversion</a>
+-  rel="nofollow">CVS Home Page</a>
 
 ### DAG
 
@@ -142,25 +139,7 @@ follow connections out of that node, you will never return to it.
 
 See also:
 
-- <a href="http://en.wikipedia.org/wiki/Directed_acyclic_graph"
- class="external text" rel="nofollow">Wikipedia</a>
-
-### DAS
-
-See [Distributed Annotation
-System](/wiki/Distributed_Annotation_System)
-
-### Database
-
-A *database* can be any set of organized data that is readable by a
-computer. It can be anywhere from an implementation of a [database
-schema](#Database_Schema) in a particular [database management
-system](#Database_Management_System) to regular files that have a
-defined format.
-
-For example, the *database* behind the FlyBase web site contains data on
-drosopholids, and uses the
-<a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> schema and
+- <a href="http://en.wikipedia.org/wiki/Directed_acyclic_graph" ### DAS See [Distributed Annotation System](/wiki/Distributed_Annotation_System) ### Database A *database* can be any set of organized data that is readable by a computer. It can be anywhere from an implementation of a [database schema](#Database_Schema) in a particular [database management system](#Database_Management_System) to regular files that have a defined format. For example, the *database* behind the FlyBase web site contains data on drosopholids, and uses the <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> schema and
 the [PostgreSQL](/wiki/PostgreSQL) [database management
 system](#Database_Management_System).
 
@@ -240,8 +219,7 @@ See also:
 
 ### FASTA
 
-<a href="http://en.wikipedia.org/wiki/Fasta_format"
-class="external text" rel="nofollow">FASTA</a> is a widely used
+<a href="http://en.wikipedia.org/wiki/Fasta_format" class="external text" rel="nofollow">FASTA</a> is a widely used
 text-based data format for representing nucleic acid and peptide
 sequence data. FASTA entries start with a header line, followed by the
 sequence on the immediately following lines. The header line starts with
@@ -263,8 +241,7 @@ FASTA entries can be included at the end of [GFF3](#GFF3) files.
 
 See also:
 
-- <a href="http://en.wikipedia.org/wiki/Fasta_format"
- class="external text" rel="nofollow">FASTA format</a> at Wikipedia.
+- <a href="http://en.wikipedia.org/wiki/Fasta_format" class="external text" rel="nofollow">FASTA format</a> at Wikipedia.
 
 ### Foreign Key
 
@@ -321,24 +298,16 @@ should be used in favor of GFF2 whenever possible.
 See also:
 
 - [GFF3](/wiki/GFF3)
-- <a href="http://www.sequenceontology.org/gff3.shtml"
- class="external text" rel="nofollow">GFF3 Specification</a>
-
+- 
 ### Git
 
-*<a href="http://git-scm.com/" class="external text"
-
-(SVN)](#SVN), that is used to track and coordinate updates to files,
+*(SVN)](#SVN), that is used to track and coordinate updates to files,
 usually software and/or documentation. Git is a *distributed* version
 control system, in that it does not require use of a central server.
 However, in practice, most projects use a central server, either hosted
 themselves or on a public host such as
-<a href="http://github.com" class="external text"
-
 ### GTF
 
-<a href="http://mblab.wustl.edu/GTF2.html" class="external text"
-rel="nofollow"><em>GTF</em></a> is a genomic annotation file format that
 is very similar to [GFF2](#GFF2) and is sometimes referred to as GFF2.5.
 GTF is not a supported format in GMOD so if you have a GTF file you'll
 need to convert it to [GFF3](#GFF3).
@@ -381,8 +350,7 @@ data-interchange format. It is used in GMOD in
 
 See also:
 
-- <a href="http://www.json.org" class="external text"
- rel="nofollow">JSON.org</a>
+-  rel="nofollow">JSON.org</a>
 
 ### Linux
 
@@ -421,48 +389,8 @@ object-oriented languages, and relational databases.
 
 See also:
 
-- <a href="http://en.wikipedia.org/wiki/Object-relational_mapping"
- class="external text" rel="nofollow">Object-relational mapping at
- Wikipedia</a>
-
-### Operating System
-
-An *operating system* (OS) is the software that controls a computer and
-manages the sharing of resources on that computer. Example operating
-systems are <a href="http://www.microsoft.com" class="external text"
-
-See also:
-
-- [Computing
- Requirements](/wiki/Computing_Requirements)
-
-### ORM
-
-See [Object-Relational Mapping](#Object-Relational_Mapping).
-
-### OS
-
-See [Operating System](#Operating_System).
-
-### Perl
-
-*Perl* is the programming language most used in the bioinformatics
-realm, and it is the language most used by GMOD developers. It is
-well-suited to text and data processing and is also characterized by an
-extensive open source library, so it's highly functional. Many of GMOD
-components use [BioPerl](/wiki/BioPerl), a bioinformatics toolkit
-written in Perl.
-
-Some parts of GMOD, like [GBrowse](/wiki/GBrowse), can be extended
-or customized using Perl but beginners' skills in Perl is sufficient for
-this work.
-
-See also:
-
-- <a href="http://www.perl.org/" class="external text" rel="nofollow">Perl
- Home Page</a>
-- <a href="http://cpan.perl.org/" class="external text"
- rel="nofollow">Perl's open source library repository.</a>
+- <a href="http://en.wikipedia.org/wiki/Object-relational_mapping" ### Operating System An *operating system* (OS) is the software that controls a computer and manages the sharing of resources on that computer. Example operating systems are See also: - [Computing Requirements](/wiki/Computing_Requirements) ### ORM See [Object-Relational Mapping](#Object-Relational_Mapping). ### OS See [Operating System](#Operating_System). ### Perl *Perl* is the programming language most used in the bioinformatics realm, and it is the language most used by GMOD developers. It is well-suited to text and data processing and is also characterized by an extensive open source library, so it's highly functional. Many of GMOD components use [BioPerl](/wiki/BioPerl), a bioinformatics toolkit written in Perl. Some parts of GMOD, like [GBrowse](/wiki/GBrowse), can be extended or customized using Perl but beginners' skills in Perl is sufficient for this work. See also: - <a href="http://www.perl.org/" class="external text" rel="nofollow">Perl Home Page</a>
+-  rel="nofollow">Perl's open source library repository.</a>
 - - GMOD pages tagged as
  related to Perl.
 
@@ -501,9 +429,7 @@ data. It is a part of [SAMtools](#SAMtools).
 
 ### SAMtools
 
-*<a href="http://samtools.sourceforge.net" class="external text"
-
-storing, manipulating, and accessing Next Generation
+*storing, manipulating, and accessing Next Generation
 Sequencing
 data.
 
@@ -531,16 +457,13 @@ from [CVS](#CVS) to
 <a href="/wiki/SVN" class="mw-redirect" title="SVN">SVN</a> on 2009/09/15.
 
 GMOD's main source code repository is at
-<a href="http://gmod.svn.sourceforge.net/viewvc/gmod/"
-class="external text" rel="nofollow">SourceForge</a>.
-<a href="/wiki/Subversion" class="mw-redirect"
-title="Subversion">Subversion</a> explains how to both download and
+<a href="http://gmod.svn.sourceforge.net/viewvc/gmod/" class="external text" rel="nofollow">SourceForge</a>.
+<a href="/wiki/Subversion" class="mw-redirect" title="Subversion">Subversion</a> explains how to both download and
 update the main GMOD repository at SourceForge.
 
 See Also:
 
-- <a href="/wiki/Subversion" class="mw-redirect"
- title="Subversion">Subversion</a>
+- <a href="/wiki/Subversion" class="mw-redirect" title="Subversion">Subversion</a>
 
 ### Unix
 

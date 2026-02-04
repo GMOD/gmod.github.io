@@ -5,8 +5,6 @@ title: "JBrowse Desktop"
 
 This page provides a reference guide for "Desktop JBrowse" or "JBrowse
 Desktop", which is a
-<a href="https://electron.atom.io" class="external text"
-
 release of JBrowse 1.12.0.
 
 The operation of JBrowse Desktop is comparable to other desktop genome
@@ -33,8 +31,7 @@ that can easily be run locally on Windows, Mac OS, or Linux.
 At the most basic level, setting up JBrowse Desktop consists of:
 
 - Downloading a zip file script from jbrowse.org e.g. from
- <a href="http://jbrowse.org/jbrowse-1-12-1/" class="external free"
- rel="nofollow">http://jbrowse.org/jbrowse-1-12-1/</a> and OSX and a
+ <a href="http://jbrowse.org/jbrowse-1-12-1/" class="external free" rel="nofollow">http://jbrowse.org/jbrowse-1-12-1/</a> and OSX and a
  Windows version exists JBrowse-1.12.1-desktop-osx.zip and
  JBrowse-1.12.1-desktop-win.zip
 - After downloading unzip the file to somewhere. There is no official
@@ -111,7 +108,5 @@ apps are limited to Windows 7+)
 
 # External Links
 
-- <a
- href="https://genomebiology.biomedcentral.com/articles/10.1186/s13059-016-0924-1"
- class="external text" rel="nofollow">JBrowse: a dynamic web platform for
+- 
  genome visualization and analysis</a> paper

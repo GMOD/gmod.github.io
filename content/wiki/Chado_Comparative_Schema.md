@@ -41,12 +41,10 @@ describes how FlyBase has implemented comparative data for Dmel\<-\>Dpse
 and also how it plans to implement these analyses for 10 more Drosophila
 species.
 
-## <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/20/ParameciumDB_synteny.pdf"
-class="internal" title="ParameciumDB synteny.pdf">ParameciumDB</a>
+## <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/20/ParameciumDB_synteny.pdf" class="internal" title="ParameciumDB synteny.pdf">ParameciumDB</a>
 
 [ParameciumDB](/wiki/ParameciumDB)
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/20/ParameciumDB_synteny.pdf"
-class="internal" title="ParameciumDB synteny.pdf">working document</a>
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/20/ParameciumDB_synteny.pdf" class="internal" title="ParameciumDB synteny.pdf">working document</a>
 heavily inspired by the [FlyBase comparative implementation
 standard](/wiki/FlyBase_Comparative_Genomics_Data).
 This document describes how ParameciumDB models paralogy and synteny

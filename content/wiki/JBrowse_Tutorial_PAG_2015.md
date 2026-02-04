@@ -5,12 +5,9 @@ title: "JBrowse Tutorial PAG 2015"
 
 This [JBrowse](/wiki/JBrowse) tutorial was presented by Scott
 Cain at the
-<a href="/wiki/PAG" class="mw-redirect" title="PAG">Plant and Animal Genomes
-Meeting</a> in January 2015 using JBrowse 1.11.5.
+<a href="/wiki/PAG" class="mw-redirect" title="PAG">Plant and Animal Genomes Meeting</a> in January 2015 using JBrowse 1.11.5.
 
-This tutorial assumes an Ubuntu 14.04.1 <a
-href="https://s3.amazonaws.com/jbrowse-tutorials/JBrowse+PAG+tutorial.ova.bz2"
-class="external text" rel="nofollow">VirtualBox appliance</a> (2.3 GB)
+This tutorial assumes an Ubuntu 14.04.1 <a href="https://s3.amazonaws.com/jbrowse-tutorials/JBrowse+PAG+tutorial.ova.bz2" class="external text" rel="nofollow">VirtualBox appliance</a> (2.3 GB)
 that was distributed before the course.
 
  this tutorial</span>](#New_things_in_this_tutorial)
@@ -100,11 +97,7 @@ console, click the "gear" icon (settings) and check the box labeled
 How and why [JBrowse](/wiki/JBrowse) is different from most other
 web-based genome browsers, including [GBrowse](/wiki/GBrowse).
 
-More detail: <a href="http://genome.cshlp.org/content/19/9/1630.full"
-class="external text" rel="nofollow">paper</a>
-
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/9/9a/JBrowse_PAG_2015.pdf" class="internal"
-title="JBrowse PAG 2015.pdf">JBrowse presentation</a>
+More detail: <a href="http://genome.cshlp.org/content/19/9/1630.full" <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/9/9a/JBrowse_PAG_2015.pdf" class="internal" title="JBrowse PAG 2015.pdf">JBrowse presentation</a>
 
 ## Setting up JBrowse
 
@@ -131,30 +124,8 @@ title="JBrowse PAG 2015.pdf">JBrowse presentation</a>
 
 Visit in web browser:
 
-<a
-href="http://localhost/jbrowse_demo/PAG_2015_JBrowse/jbrowse/index.html"
-
-You should see a "Congratulations" page.
-
-### Basic Steps
-
-There are four basic steps to setting up an instance of JBrowse:
-
-1. Load and format reference sequences
-2. Format data for tracks
-3. Configure direct-access tracks
-4. Index feature names
-
-### Features from a directory of files
-
-Here, we'll use the
-<a href="http://search.cpan.org/perldoc?Bio::DB::SeqFeature::Store"
-class="external text" rel="nofollow">Bio::DB::SeqFeature::Store</a>
-adaptor in "memory" mode to read a directory of files. There are
-adaptors available for use with many other databases, such as
-<a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> and
-<a href="http://search.cpan.org/perldoc?Bio::DB::GFF"
-class="external text" rel="nofollow">Bio::DB::GFF</a>.
+<a href="http://localhost/jbrowse_demo/PAG_2015_JBrowse/jbrowse/index.html" You should see a "Congratulations" page. ### Basic Steps There are four basic steps to setting up an instance of JBrowse: 1. Load and format reference sequences 2. Format data for tracks 3. Configure direct-access tracks 4. Index feature names ### Features from a directory of files Here, we'll use the <a href="http://search.cpan.org/perldoc?Bio::DB::SeqFeature::Store" adaptor in "memory" mode to read a directory of files. There are adaptors available for use with many other databases, such as <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> and
+<a href="http://search.cpan.org/perldoc?Bio::DB::GFF" class="external text" rel="nofollow">Bio::DB::GFF</a>.
 
 Config file: `pythium-1.conf`
 
@@ -612,17 +583,9 @@ from the old JBrowse directory into the new JBrowse directory.
 ## Future JBrowse Plans
 
 See the
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/9/90/JBrowse_gmod_summerschool_jul2013.pdf"
-
-title="JBrowse gmod summerschool jul2013.pdf">accompanying slides
-(PDF)</a>
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/9/90/JBrowse_gmod_summerschool_jul2013.pdf" title="JBrowse gmod summerschool jul2013.pdf">accompanying slides (PDF)</a>
 
 ## Other links
 
 - Config file ref:
- <a href="http://jbrowse.org/code/jbrowse-master/docs/config.html"
- class="external free"
- rel="nofollow">http://jbrowse.org/code/jbrowse-master/docs/config.html</a>
-- DIV test: <a href="http://jbrowse.org/test/boatdiv/boat.html"
- class="external free"
- rel="nofollow">http://jbrowse.org/test/boatdiv/boat.html</a>
+ 

@@ -20,8 +20,7 @@ VMware images still exist in GMOD in several places. See:
 
 Initial versions of GMOD virtual machines have been uploaded/documented
 at the
-<a href="/wiki/VMWare_HOWTO" class="mw-redirect" title="VMWare HOWTO">VMWare
-HOWTO</a>. The [Community Annotation
+<a href="/wiki/VMWare_HOWTO" class="mw-redirect" title="VMWare HOWTO">VMWare HOWTO</a>. The [Community Annotation
 System](/wiki/Community_Annotation_System) is an
 example GMOD virtual machine.
 
@@ -81,8 +80,7 @@ Thanks for your time, Scott
  from GFF3 to [chadoxml](/wiki/Chado_XML) which will require
  changes to XORT.
 - There have been a few fixes to the
- <a href="/wiki/GBrowse_adaptors" class="mw-redirect"
- title="GBrowse adaptors">chado adaptor in GBrowse</a>, so it should
+ <a href="/wiki/GBrowse_adaptors" class="mw-redirect" title="GBrowse adaptors">chado adaptor in GBrowse</a>, so it should
  get a new release soon
 
 Also see [Community Annotation

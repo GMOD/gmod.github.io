@@ -10,13 +10,10 @@ data-cellpadding="10">
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td style="text-align: center;" data-valign="center"><strong>January
 2010 GMOD Meeting</strong><br />
 January 14-15, 2010<br />
-<a href="http://www.sandiego.org/nav/Visitors" class="external text"
-
 <br />
 <img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c5/January2010MeetingPic.JPG" width="300"
@@ -28,9 +25,6 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/cb/Jan2010MtgLogo300.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/cb/Jan2010MtgLogo300.png 2x"
 width="250" height="238" alt="Jan2010MtgLogo300.png" />
 
-</td>
-</tr>
-</tbody>
 </table>
 
 This [GMOD community meeting](/wiki/Meetings) was held January
@@ -38,8 +32,6 @@ This [GMOD community meeting](/wiki/Meetings) was held January
 Genome XVIII (PAG 2010)](/wiki/PAG_2010). This meeting was full.
 Thanks to the generous support of USDA-ARS and NIH, registration for
 this meeting was *free*. Special thanks to Scott Markel and
-<a href="http://accelrys.com" class="external text"
-
 use.
 
  Agenda](#Agenda)
@@ -61,86 +53,31 @@ use.
 
 ## Agenda
 
-<a
-href="http://login.ncmir.ucsd.edu/Contact/Personnel/maryann_Martone.htm"
-rel="nofollow" title="Maryann Martone"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/1/1a/Martone.jpg/140px-Martone.jpg"
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/1a/Martone.jpg 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/1a/Martone.jpg 2x"
 width="140" height="120" alt="Maryann Martone" /></a>
 
 Guest Speaker: Dr. Maryann Martone
 
-*<a href="http://www.neuinfo.org/" class="external text"
-
-a practical semantic framework for neuroscience* (<a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Meetings/2010/GMODJanuary/Jan2010NEUInfo.pptx"
-class="external text" rel="nofollow">PPT</a>, <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Meetings/2010/GMODJanuary/Jan2010NEUInfo.pdf"
-class="external text" rel="nofollow">PDF</a>, <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Meetings/2010/GMODJanuary/GMOD2.zip"
-class="external text" rel="nofollow">ZIP</a>)
+*a practical semantic framework for neuroscience* (<a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Meetings/2010/GMODJanuary/Jan2010NEUInfo.pptx" class="external text" rel="nofollow">PPT</a>, <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Meetings/2010/GMODJanuary/Jan2010NEUInfo.pdf" class="external text" rel="nofollow">PDF</a>, <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Meetings/2010/GMODJanuary/GMOD2.zip" class="external text" rel="nofollow">ZIP</a>)
 
 Our guest speaker was Dr. Maryann Martone, who discussed her work using
 ontologies in neuroscience. Her research demonstrated the power of
 ontologies to bring together large volumes of disparate data into a
 unified whole using the semantic relationships that ontologies enable.
 Maryann is a Professor at
-<a href="http://www.ucsd.edu/" class="external text" rel="nofollow">UC
-San Diego</a>, where she is the PI for the
-<a href="http://www.neuinfo.org/" class="external text"
-
+<a href="http://www.ucsd.edu/" class="external text" rel="nofollow">UC San Diego</a>, where she is the PI for the
 portal, providing simultaneous, deep web searches across multiple
 databases, web pages and literature. She is also Co-Director of the
-<a href="http://ncmir.ucsd.edu/" class="external text"
-
 and data mining tools.
 
 ### Thursday, January 14
 
 | Time | Topic | Presenter(s) | Links |
 |----|----|----|----|
-| 10:00 | Introductions and the State of GMOD | Scott Cain | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/2e/Jan2010StateOfGMOD.pdf" |
-class="internal" title="Jan2010StateOfGMOD.pdf">PDF</a> | 11:00 | Report from the [Help Desk](/wiki/GMOD_Help_Desk) | Dave Clements | <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Meetings/2010/GMODJanuary/Jan2010HelpDesk.ppt"
-class="external text" rel="nofollow">PPT</a>, [PDF](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/ea/Jan2010HelpDesk.pdf) | 11:30 | Brief status updates: [Satellite Meetings](#Satellite_Meetings) | | [GMOD REST Hackathon](/wiki/GMOD_REST_Hackathon) | Josh Goodman | [GMOD RPC API](/wiki/GMOD_RPC_API) | | <a href="http://www.bioperl.org/wiki/GMOD_2010_Meeting" class="extiw"
-title="bp:GMOD 2010 Meeting">BioPerl</a> | Jason Stajich, Chris Fields | 12:30 | **Lunch** (catered on site) | 1:30 | GMOD tools in the frame of <a href="http://www.gnpannot.org" class="external text"
-
-class="internal" title="Jan2010GnpAnnotURGI.pdf">PDF</a> | 2:15 | <a href="http://www.gusdb.org/wdk" class="external text"
-
-class="external text" rel="nofollow">PPT</a>, <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Meetings/2010/GMODJanuary/Jan2010StrategiesWDK.pdf"
-class="external text" rel="nofollow">PDF</a> | 2:45 | Chado on Rails (<a href="http://rubyonrails.org/" class="external text"
-
-class="external text" rel="nofollow">Slides on Google Docs</a>, <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/fd/Jan2010RubyOnRailsAndChado.ppt"
-class="internal" title="Jan2010RubyOnRailsAndChado.ppt">PPT</a>, <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/8a/Jan2010RubyOnRailsAndChado.pdf"
-class="internal" title="Jan2010RubyOnRailsAndChado.pdf">PDF</a> | 3:15 | **<a href="http://www.cafepress.com/GenericMOD.313463336"
-class="external text" rel="nofollow">Coffee</a> Break** | 3:30 | Using and developing [Bio::Chado::Schema](/wiki/Bio_Chado_Schema), integrating it with other DBIx::Class-based code | Robert Buels | <a
-href="http://search.cpan.org/src/RBUELS/Bio-Chado-Schema-0.05500/doc/slides/intro/slides/start.html"
-class="external text" rel="nofollow">HTML</a> | 4:00 | Using <a href="http://drupal.org" class="external text"
-
-| Time | Topic | Presenter(s) | Links |
+| 10:00 | Introductions and the State of GMOD | Scott Cain | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/2e/Jan2010StateOfGMOD.pdf" | class="internal" title="Jan2010StateOfGMOD.pdf">PDF</a> | 11:00 | Report from the [Help Desk](/wiki/GMOD_Help_Desk) | Dave Clements | <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Meetings/2010/GMODJanuary/Jan2010HelpDesk.ppt" class="external text" rel="nofollow">PPT</a>, [PDF](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/ea/Jan2010HelpDesk.pdf) | 11:30 | Brief status updates: [Satellite Meetings](#Satellite_Meetings) | | [GMOD REST Hackathon](/wiki/GMOD_REST_Hackathon) | Josh Goodman | [GMOD RPC API](/wiki/GMOD_RPC_API) | | <a href="http://www.bioperl.org/wiki/GMOD_2010_Meeting" class="extiw" title="bp:GMOD 2010 Meeting">BioPerl</a> | Jason Stajich, Chris Fields | 12:30 | **Lunch** (catered on site) | 1:30 | GMOD tools in the frame of class="internal" title="Jan2010GnpAnnotURGI.pdf">PDF</a> | 2:15 | class="external text" rel="nofollow">PPT</a>, <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Meetings/2010/GMODJanuary/Jan2010StrategiesWDK.pdf" class="external text" rel="nofollow">PDF</a> | 2:45 | Chado on Rails (class="external text" rel="nofollow">Slides on Google Docs</a>, <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/fd/Jan2010RubyOnRailsAndChado.ppt" class="internal" title="Jan2010RubyOnRailsAndChado.ppt">PPT</a>, <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/8a/Jan2010RubyOnRailsAndChado.pdf" class="internal" title="Jan2010RubyOnRailsAndChado.pdf">PDF</a> | 3:15 | **<a href="http://www.cafepress.com/GenericMOD.313463336" class="external text" rel="nofollow">Coffee</a> Break** | 3:30 | Using and developing [Bio::Chado::Schema](/wiki/Bio_Chado_Schema), integrating it with other DBIx::Class-based code | Robert Buels | <a href="http://search.cpan.org/src/RBUELS/Bio-Chado-Schema-0.05500/doc/slides/intro/slides/start.html" class="external text" rel="nofollow">HTML</a> | 4:00 | Using | Time | Topic | Presenter(s) | Links |
 |----|----|----|----|
-| 9:00 | [Textpresso](/wiki/Textpresso) | Nathan Liles | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0b/Jan2010Testpresso.ppt" |
-class="internal" title="Jan2010Testpresso.ppt">PPT</a>, <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/06/Jan2010Testpresso.pdf"
-class="internal" title="Jan2010Testpresso.pdf">PDF</a> | 9:30 | [TableEdit](/wiki/TableEdit) | Daniel Renfro, Jim Hu | <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Meetings/2010/GMODJanuary/Jan2010TableEdit.ppt"
-class="external text" rel="nofollow">PPT</a>, [PDF](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/81/Jan2010TableEdit.pdf) | 10:00 | Adventures in NOSQL | Brian O'Connor, <a href="http://seqware.sf.net" class="external text"
-
-class="internal" title="20100114 GMOD Dev Meeting v2.odp">ODP</a>, <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c8/20100114_GMOD_Dev_Meeting_v2.pdf"
-class="internal" title="20100114 GMOD Dev Meeting v2.pdf">PDF</a> | 10:30 | **<a href="http://www.cafepress.com/GenericMOD.313463336"
-class="external text" rel="nofollow">Coffee</a> break** | 10:45 | <a href="http://www.neuinfo.org/" class="external text"
-
-class="external text" rel="nofollow">PPT</a>, <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Meetings/2010/GMODJanuary/Jan2010NEUInfo.pdf"
-class="external text" rel="nofollow">PDF</a>, <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Meetings/2010/GMODJanuary/GMOD2.zip"
-class="external text" rel="nofollow">ZIP</a> | 11:30 | NCBO Tools and Web Services | Trish Whetzel | 12:00 | **Lunch** | 1:15 | Providing a biologist-centered interface for running and customizing <a href="/wiki/Ergatis" class="mw-redirect" title="Ergatis">Ergatis</a> pipelines | Chris Hemmerich | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/b9/Jan2010ErgatisForBiologists.ppt"
-class="internal" title="Jan2010ErgatisForBiologists.ppt">PPT</a>, <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/b6/Jan2010ErgatisForBiologists.pdf"
-class="internal" title="Jan2010ErgatisForBiologists.pdf">PDF</a> | 1:45 | Open Mic/Show and Tell | | [JBrowse](/wiki/JBrowse) | Mitch Skinner | [PDF](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/9/9c/PAG2010JBrowse.pdf) | | Openings at | Ben Hitz | RediscoveryDB: Connecting High-Throughput Data with Testable Hypotheses | Dawei Lin | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/63/Jan2010RediscoveryDB.pdf"
-class="internal" title="Jan2010RediscoveryDB.pdf">PDF</a> | | PhaseolusGenes : A Genomics Information Management and Marker Discovery Toolkit For A Non-Model Organism | Dawei Lin | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/bd/Jan2010PhaseolusGenes.pdf"
-class="internal" title="Jan2010PhaseolusGenes.pdf">PDF</a> | | [Tripal](/wiki/Tripal) | Stephen Ficklin | (<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/2b/PAG2010Tripal.pdf" class="internal"
-title="PAG2010Tripal.pdf">PAG 2010 Talk</a>) | | Use of [GBrowse](/wiki/GBrowse) 1.999 in the Cancer Genome Project | Keiran Raine | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c3/Jan2010GBrowseCancerGenome.ppt"
-class="internal" title="Jan2010GBrowseCancerGenome.ppt">PPT</a>, <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/05/Jan2010GBrowseCancerGenome.pdf"
-class="internal" title="Jan2010GBrowseCancerGenome.pdf">PDF</a> | | <a href="http://flybase.org/cgi-bin/gbrowse/dmelrnaseq/"
-class="external text" rel="nofollow">TopoView</a> [GBrowse](/wiki/GBrowse) glyph at | Josh Goodman | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3a/Flybase_topoview.pdf" class="internal"
-title="Flybase topoview.pdf">PDF</a> | | Ceres Genome Browser | Maxim Troukhan | [InterMine](/wiki/InterMine) | Richard Smith | <a href="http://www.intermine.org/wiki/GMODtalk" class="external text"
-
-title="Jan2010InterMine.pdf">PDF</a>, | | A Couple of UI Prototypes | Jonathan Crabtree | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/4d/Jan2010UIPrototypes.odp"
-class="internal" title="Jan2010UIPrototypes.odp">OpenOffice</a>, [PDF](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/52/Jan2010UIPrototypes.pdf) | | <a href="http://webgbrowse.cgb.indiana.edu/" class="external text"
-
-This year (for the first time I believe) there were *satellite* meetings
+| 9:00 | [Textpresso](/wiki/Textpresso) | Nathan Liles | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0b/Jan2010Testpresso.ppt" | class="internal" title="Jan2010Testpresso.ppt">PPT</a>, <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/06/Jan2010Testpresso.pdf" class="internal" title="Jan2010Testpresso.pdf">PDF</a> | 9:30 | [TableEdit](/wiki/TableEdit) | Daniel Renfro, Jim Hu | <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Meetings/2010/GMODJanuary/Jan2010TableEdit.ppt" class="external text" rel="nofollow">PPT</a>, [PDF](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/81/Jan2010TableEdit.pdf) | 10:00 | Adventures in NOSQL | Brian O'Connor, class="internal" title="20100114 GMOD Dev Meeting v2.odp">ODP</a>, <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c8/20100114_GMOD_Dev_Meeting_v2.pdf" class="internal" title="20100114 GMOD Dev Meeting v2.pdf">PDF</a> | 10:30 | **<a href="http://www.cafepress.com/GenericMOD.313463336" class="external text" rel="nofollow">Coffee</a> break** | 10:45 | class="external text" rel="nofollow">PPT</a>, <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Meetings/2010/GMODJanuary/Jan2010NEUInfo.pdf" class="external text" rel="nofollow">PDF</a>, <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Meetings/2010/GMODJanuary/GMOD2.zip" class="external text" rel="nofollow">ZIP</a> | 11:30 | NCBO Tools and Web Services | Trish Whetzel | 12:00 | **Lunch** | 1:15 | Providing a biologist-centered interface for running and customizing <a href="/wiki/Ergatis" class="mw-redirect" title="Ergatis">Ergatis</a> pipelines | Chris Hemmerich | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/b9/Jan2010ErgatisForBiologists.ppt" class="internal" title="Jan2010ErgatisForBiologists.ppt">PPT</a>, <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/b6/Jan2010ErgatisForBiologists.pdf" class="internal" title="Jan2010ErgatisForBiologists.pdf">PDF</a> | 1:45 | Open Mic/Show and Tell | | [JBrowse](/wiki/JBrowse) | Mitch Skinner | [PDF](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/9/9c/PAG2010JBrowse.pdf) | | Openings at | Ben Hitz | RediscoveryDB: Connecting High-Throughput Data with Testable Hypotheses | Dawei Lin | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/63/Jan2010RediscoveryDB.pdf" class="internal" title="Jan2010RediscoveryDB.pdf">PDF</a> | | PhaseolusGenes : A Genomics Information Management and Marker Discovery Toolkit For A Non-Model Organism | Dawei Lin | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/bd/Jan2010PhaseolusGenes.pdf" class="internal" title="Jan2010PhaseolusGenes.pdf">PDF</a> | | [Tripal](/wiki/Tripal) | Stephen Ficklin | (<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/2b/PAG2010Tripal.pdf" class="internal" title="PAG2010Tripal.pdf">PAG 2010 Talk</a>) | | Use of [GBrowse](/wiki/GBrowse) 1.999 in the Cancer Genome Project | Keiran Raine | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c3/Jan2010GBrowseCancerGenome.ppt" class="internal" title="Jan2010GBrowseCancerGenome.ppt">PPT</a>, <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/05/Jan2010GBrowseCancerGenome.pdf" class="internal" title="Jan2010GBrowseCancerGenome.pdf">PDF</a> | | <a href="http://flybase.org/cgi-bin/gbrowse/dmelrnaseq/" class="external text" rel="nofollow">TopoView</a> [GBrowse](/wiki/GBrowse) glyph at | Josh Goodman | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3a/Flybase_topoview.pdf" class="internal" title="Flybase topoview.pdf">PDF</a> | | Ceres Genome Browser | Maxim Troukhan | [InterMine](/wiki/InterMine) | Richard Smith | title="Jan2010InterMine.pdf">PDF</a>, | | A Couple of UI Prototypes | Jonathan Crabtree | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/4d/Jan2010UIPrototypes.odp" class="internal" title="Jan2010UIPrototypes.odp">OpenOffice</a>, [PDF](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/52/Jan2010UIPrototypes.pdf) | | This year (for the first time I believe) there were *satellite* meetings
 in addition to the main meeting. Satellite meetings were about a
 particular topic or work area of interest that people wanted to spend
 more time on then they could during the main meeting.
@@ -156,38 +93,27 @@ more time on then they could during the main meeting.
 <th>Topic</th>
 <th>Organizer(s)</th>
 <th>Comments</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<th><a href="/wiki/GMOD_REST_Hackathon" title="GMOD REST Hackathon">GMOD REST
-Hackathon</a></th>
-<td>Josh Goodman (<a
-href="mailto:jogoodma@indiana.edu" class="external text"
 
-<td>I'd like to do a small <a href="/wiki/GMOD_REST_API" class="mw-redirect"
-title="GMOD REST API">GMOD REST API</a> hackathon with a goal of
+</thead>
+<tr class="odd">
+<th><a href="/wiki/GMOD_REST_Hackathon" title="GMOD REST Hackathon">GMOD REST Hackathon</a></th>
+<td>Josh Goodman (<td>I'd like to do a small <a href="/wiki/GMOD_REST_API" class="mw-redirect" title="GMOD REST API">GMOD REST API</a> hackathon with a goal of
 producing a working prototype at the end. Ideally I'd like to do a solid
 day of coding activities but if you can only come for part of thetime
 that is fine too.
-<p>I've posted a rough schedule and other information on the <a href="/wiki/GMOD_REST_Hackathon" title="GMOD REST Hackathon">GMOD REST
-Hackathon</a> page.</p></td>
-</tr>
+<p>I've posted a rough schedule and other information on the <a href="/wiki/GMOD_REST_Hackathon" title="GMOD REST Hackathon">GMOD REST Hackathon</a> page.</p></td>
+
 <tr class="even">
-<th><a href="http://www.bioperl.org/wiki/GMOD_2010_Meeting"
-class="extiw" title="bp:GMOD 2010 Meeting">BioPerl</a></th>
+<th><a href="http://www.bioperl.org/wiki/GMOD_2010_Meeting" class="extiw" title="bp:GMOD 2010 Meeting">BioPerl</a></th>
 <td>Jason Stajich, Chris Fields</td>
 <td>This will be a meeting (possibly followed by a hackathon) that will
 address BioPerl's current issues, future directions, etc. It is
 anticipated that there will be overlap with other groups and satellite
 meetings.
-<p>Sign up for the meeting and detail specific topics on the <a
-href="http://www.bioperl.org/wiki/GMOD_2010_Meeting" class="extiw"
-title="bp:GMOD 2010 Meeting">main BioPerl website</a>.</p></td>
-</tr>
+<p>Sign up for the meeting and detail specific topics on the <a href="http://www.bioperl.org/wiki/GMOD_2010_Meeting" class="extiw" title="bp:GMOD 2010 Meeting">main BioPerl website</a>.</p></td>
+
 <tr class="odd">
-<th><a href="/wiki/Tripal_Working_Group" title="Tripal Working Group">Tripal
-Working Group</a></th>
+<th><a href="/wiki/Tripal_Working_Group" title="Tripal Working Group">Tripal Working Group</a></th>
 <td>Stephen
 Ficklin</td>
 <td>A discussion of <a href="/wiki/Tripal" title="Tripal">Tripal</a> with an
@@ -195,21 +121,14 @@ emphasis on future development plans. Anyone using Tripal, planning on
 or interested in it, or with an interest in using Drupal as a web front
 end to <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> is
 encouraged to attend.
-<p>If you are interested, please add your name to the <a href="/wiki/Tripal_Working_Group" title="Tripal Working Group">Tripal Working
-Group</a> page. You may also want to subscribe to the <a
-href="https://lists.sourceforge.net/lists/listinfo/gmod-tripal"
-class="external text" rel="nofollow">Tripal mailing list</a>.</p></td>
-</tr>
+<p>If you are interested, please add your name to the <a href="/wiki/Tripal_Working_Group" title="Tripal Working Group">Tripal Working Group</a> page. You may also want to subscribe to the <a href="https://lists.sourceforge.net/lists/listinfo/gmod-tripal" class="external text" rel="nofollow">Tripal mailing list</a>.</p></td>
+
 <tr class="even">
-<th><a href="/wiki/Chado_Natural_Diversity_Module_Working_Group"
-title="Chado Natural Diversity Module Working Group">Chado Natural
-Diversity Module Working Group</a></th>
+<th><a href="/wiki/Chado_Natural_Diversity_Module_Working_Group" title="Chado Natural Diversity Module Working Group">Chado Natural Diversity Module Working Group</a></th>
 <td>Dave Clements</td>
-<td>A discussion of the <a href="/wiki/Chado" class="mw-redirect"
-title="Chado">Chado</a> Natural Diversity Module, currently under
+<td>A discussion of the <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> Natural Diversity Module, currently under
 development.</td>
-</tr>
-</tbody>
+
 </table>
 
 ## Meeting Participants
@@ -218,9 +137,7 @@ development.</td>
 |----|----|----|----|
 | Michael | Alaux | INRA, France | <a href="http://urgi.versailles.inra.fr/" class="external free" |
 
-San Diego</a> | <a href="http://www.neuinfo.org/" class="external text"
-
-## Agenda Proposals
+San Diego</a> | ## Agenda Proposals
 
 If you have something you want to be on the agenda at this meeting
 please add it below.
@@ -228,8 +145,7 @@ please add it below.
 - Using the [2009 GMOD Community
  Survey](/wiki/2009_GMOD_Community_Survey)
  results for guidance -- Dave Clements
-- <a href="/wiki/GMOD_Summer_School" class="mw-redirect"
- title="GMOD Summer School">2010 GMOD Summer Schools</a> -- Dave
+- <a href="/wiki/GMOD_Summer_School" class="mw-redirect" title="GMOD Summer School">2010 GMOD Summer Schools</a> -- Dave
  Clements
 - GMOD tools in the frame of GnpAnnot projects (-- Michael Alaux --
  Joelle Amselem, on the 14th)
@@ -243,8 +159,7 @@ please add it below.
 - Using and developing
  [Bio::Chado::Schema](/wiki/Bio_Chado_Schema),
  integrating it with other
- <a href="http://search.cpan.org/dist/DBIx-Class" class="external text"
- rel="nofollow">DBIx::Class</a>-based code -- Robert
+  rel="nofollow">DBIx::Class</a>-based code -- Robert
  Buels
 - Discussion toward standard website platforms for MOD sites -- Robert
  Buels
@@ -254,8 +169,7 @@ please add it below.
 - [TableEdit](/wiki/TableEdit), Daniel
  Renfro, Jim
  Hu,
- <a href="http://www.mediawiki.org/wiki/Extension:TableEdit"
- class="external text">TableEdit on MediaWiki</a>
+ 
 - Providing a biologist-centered interface for running and customizing
  Ergatis pipelines -- Chris Hemmerich
 - Using Drupal and Flex to Create User-Configurable Interfaces for GMOD
@@ -269,21 +183,14 @@ please add it below.
  (
  to edit this section.)
 
-<a
-href="http://www.bestwesterncalifornia.com/hotels/best-western-seven-seas/"
-rel="nofollow" title="Best Western Seven Seas"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/6/67/BestWestern7Seas.jpg/160px-BestWestern7Seas.jpg"
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/6/67/BestWestern7Seas.jpg/240px-BestWestern7Seas.jpg 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/6/67/BestWestern7Seas.jpg/320px-BestWestern7Seas.jpg 2x"
 width="160" height="120" alt="Best Western Seven Seas" /></a>
 
 ## Venue and Lodging
 
-The meeting was held at the <a
-href="http://www.bestwesterncalifornia.com/hotels/best-western-seven-seas/"
-class="external text" rel="nofollow">Best Western Seven Seas</a>, which
+The meeting was held at the <a href="http://www.bestwesterncalifornia.com/hotels/best-western-seven-seas/" class="external text" rel="nofollow">Best Western Seven Seas</a>, which
 is adjacent to the
-<a href="http://www.towncountry.com" class="external text"
-
 ## Feedback
 
 Attendees were asked to provide feedback at the end of the meeting.

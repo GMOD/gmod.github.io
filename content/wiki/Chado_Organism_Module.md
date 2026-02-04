@@ -47,27 +47,26 @@ represented using the cvterm module or the phylogeny module.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>organism_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>abbreviation</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>genus</td>
 <td>character varying(255)</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>species</td>
@@ -80,20 +79,19 @@ used where it is present, as the common_name column is not always unique
 (e.g. environmental samples). If a particular strain or subspecies is to
 be represented, this is appended onto the species name. Follows standard
 NCBI taxonomy pattern.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>common_name</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>comment</td>
 <td>text</td>
 <td><em></em></td>
-</tr>
-</tbody>
+
 </table>
 
 organism Structure

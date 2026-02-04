@@ -9,8 +9,7 @@ title: "GBrowse syn Database"
 viewer. This page describes the database that GBrowse_syn uses, and how
 to get syntenic data into that database.
 
-- Sample data and configuration files can be downloaded from the <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Courses/2009/SummerSchoolEurope/rice.tar.bz2"
- class="external text" rel="nofollow">GMOD FTP site</a>; the sample
+- Sample data and configuration files can be downloaded from the <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Courses/2009/SummerSchoolEurope/rice.tar.bz2" class="external text" rel="nofollow">GMOD FTP site</a>; the sample
  data are for two rice species (courtesy of Bonnie Hurwitz)
 
  Alignment Data</span>](#Example_Alignment_Data)
@@ -67,18 +66,13 @@ coordinate information
 These example data are in clustalw format. The scripts used to process
 these data will recognize clustalw and other commonly used formats
 recognized by BioPerl's
-<a href="http://www.bioperl.org/wiki/Module:Bio::AlignIO"
-class="external text" rel="nofollow">AlignIO parser</a>. ***This does
+<a href="http://www.bioperl.org/wiki/Module:Bio::AlignIO" class="external text" rel="nofollow">AlignIO parser</a>. ***This does
 not mean that clustalw is the program used to generate the alignment
 data***.
 
 - This particular alignment file in clustalw *format* was generated
- using a part of the <span class="pops"><a
- href="http://feb2006.archive.ensembl.org/info/software/compara/compara_tutorial.html"
- class="external text" rel="nofollow">compara pipeline</a></span>.
-- See <span class="pops"><a
- href="https://www.nescent.org/wg/courses_gmod_09/images/c/cf/WGA_data.png"
- class="external text" rel="nofollow">this generalized hierarchical whole
+ using a part of the <span class="pops"><a href="http://feb2006.archive.ensembl.org/info/software/compara/compara_tutorial.html" class="external text" rel="nofollow">compara pipeline</a></span>.
+- See <span class="pops">
  genome alignment workflow</a></span> for general information on how
  whole genome alignment data can be generated.
 

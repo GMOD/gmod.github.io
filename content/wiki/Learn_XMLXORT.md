@@ -7,11 +7,8 @@ ok, first question is why xmlxort. because many information are not in
 gff3.
 
 second question is how.
-<a href="http://www.acedb.org/" class="external text"
-
 ace classes. the classes are
-<a href="http://wormbase.org/db/misc/database_stats"
-class="external text" rel="nofollow">here</a>. seems to me there are two
+<a href="http://wormbase.org/db/misc/database_stats" class="external text" rel="nofollow">here</a>. seems to me there are two
 strategies: first, for each class in ace set up a procedure to migrate
 its info into chado, this is like gff3 to chado, have to do a 'chain
 reaction' on chado tables; the good news is that we don't need to do
@@ -70,8 +67,7 @@ hoc* reading script needed.
 
 there is a file named chado.ddl in xmlxort/example/, schema/dat/. the
 grammar can be found at
-<a href="http://www.postgresql.org/docs/8.1/static/sql-createtable.html"
-class="external text" rel="nofollow">postgresql create table command</a>.
+<a href="http://www.postgresql.org/docs/8.1/static/sql-createtable.html" class="external text" rel="nofollow">postgresql create table command</a>.
 
 ## chadoxml dtd
 
@@ -124,11 +120,9 @@ in the next several months.
 
 ### mapping wormbase info to chado
 
-<a href="http://www.wormbase.org/db/misc/model?class=Paper"
-class="external text" rel="nofollow">here</a> is the paper class model
+<a href="http://www.wormbase.org/db/misc/model?class=Paper" class="external text" rel="nofollow">here</a> is the paper class model
 in Wormbase.
-<a href="http://search.cpan.org/~lds/AcePerl-1.91/Ace/Object.pm"
-class="external text" rel="nofollow">AcePerl</a> is here. mapping from
+<a href="http://search.cpan.org/~lds/AcePerl-1.91/Ace/Object.pm" class="external text" rel="nofollow">AcePerl</a> is here. mapping from
 Wormbase to chado is as following:
 
 - paper-\>Cgc_name etc. --\> pub_dbxref (CGC/PubMed/Medline)
@@ -263,8 +257,6 @@ this will connect database to validate the xml file
 ## cvterm is most important for chado
 
 the power of chado relies on common and controlled cvterms,
-<a href="http://www.foaf-project.org/" class="external text"
-
 contact properties. Plus some terms from WormBase.
 
 ## strain from wormbase to stock from chado

@@ -10,17 +10,7 @@ This page stores the data that populates the
 Browser \| status = mature \| dev = active \| support = active \| type =
 Genome Visualization & Editing \| platform = web \| logo =
 GBrowseLogo.png \| home =
-<a href="http://gbrowse.org" class="external free"
-
-combination of database and interactive web pages for manipulating and
-displaying annotations on genomes. Features include:
-
-- Simultaneous bird's eye and detailed views of the genome.
-- Scroll, zoom, center.
-- Use a variety of
- <a href="../GBrowse_Configuration_HOWTO#Glyphs_and_Glyph_Options"
- class="mw-redirect" title="GBrowse Configuration HOWTO">premade
- glyphs</a> or create your own.
+<a href="http://gbrowse.org" class="external free" combination of database and interactive web pages for manipulating and displaying annotations on genomes. Features include: - Simultaneous bird's eye and detailed views of the genome. - Scroll, zoom, center. - Use a variety of <a href="../GBrowse_Configuration_HOWTO#Glyphs_and_Glyph_Options" class="mw-redirect" title="GBrowse Configuration HOWTO">premade glyphs</a> or create your own.
 - Attach arbitrary URLs to any annotation.
 - Order and appearance of tracks are customizable by administrator and
  end-user.
@@ -35,8 +25,7 @@ displaying annotations on genomes. Features include:
 - Third-party feature loading.
 - Customizable [plug-in](../GBrowse_Plugins)
  architecture (e.g. run
- <a href="http://en.wikipedia.org/wiki/BLAST" class="extiw"
- title="wp:BLAST">BLAST</a>, dump & import many formats, find
+ <a href="http://en.wikipedia.org/wiki/BLAST" class="extiw" title="wp:BLAST">BLAST</a>, dump & import many formats, find
  oligonucleotides, [design
  primers](../PrimerDesigner.pm), create restriction
  maps, edit features)
@@ -50,27 +39,16 @@ required and a single database is used.
 <a href="../File:GBrowse_screenshot1.png" class="image"></a>
 
 GBrowse running on
-<a href="http://hapmap.ncbi.nlm.nih.gov/downloads/index.html"
-class="external text" rel="nofollow">HapMap.org</a>
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/10/GBrowse_screenshot1.png"
-class="internal" title="GBrowse screenshot1.png">Click to view at full
-resolution</a>
+<a href="http://hapmap.ncbi.nlm.nih.gov/downloads/index.html" <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/10/GBrowse_screenshot1.png" class="internal" title="GBrowse screenshot1.png">Click to view at full resolution</a>
 
-\| public_server = \| dl = \| dl_url = <a
-href="http://sourceforge.net/projects/gmod/files/Generic%20Genome%20Browser/"
-
+\| public_server = \| dl = \| dl_url = 
 \| dl_src = \| dl_src_url = \| dl_dev = GBrowse can also be found on
-<a href="http://search.cpan.org" class="external text"
-
 repository and can be installed via apt-get in Ubuntu 12.04 and later.
 \| dl_dev_url =
-<a href="https://github.com/GMOD/GBrowse" class="external free"
 
 getting_started_preamble = \| req = GBrowse is
 [Perl](../Glossary#Perl)-based and the GBrowse 2.x modules
-are <a href="http://search.cpan.org/dist/GBrowse/" class="external text"
-
-standard Perl module build procedure, or automated using a network-based
+are standard Perl module build procedure, or automated using a network-based
 install script. In order to use the net installer, you will need to have
 Perl 5.8.6 or higher and the Apache web server installed. \| install =
 

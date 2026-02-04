@@ -54,8 +54,7 @@ relations (please comment / add / modify as required).
 ## stock_relationship types
 
 (the following is largely taken from a prior VB
-<a href="http://wiki.vectorbase.org/index.php/Samples_and_relationships"
-class="external text" rel="nofollow">wiki</a> dealing with the same
+<a href="http://wiki.vectorbase.org/index.php/Samples_and_relationships" class="external text" rel="nofollow">wiki</a> dealing with the same
 issue. I've put them here as a conversation starter only - feel free to
 delete / alter / extend as required) Sethnr 13:12,
 11 May 2010 (UTC)

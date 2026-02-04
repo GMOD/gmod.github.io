@@ -31,8 +31,7 @@ Please refer to the following paper when citing GBrowse_syn:
 
 ### Tutorials
 
-<a href="/wiki/GBrowse_syn_Tutorial" class="mw-redirect"
-title="GBrowse syn Tutorial">GBrowse syn Tutorial</a>
+<a href="/wiki/GBrowse_syn_Tutorial" class="mw-redirect" title="GBrowse syn Tutorial">GBrowse syn Tutorial</a>
 Installing and configuring GBrowse_syn; from the [2013 GMOD Summer
 School](/wiki/2013_GMOD_Summer_School)
 

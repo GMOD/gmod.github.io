@@ -23,8 +23,7 @@ workflow and analysis packages.
 
 ## Description
 
-The <a href="http://www.genome.org/cgi/content/full/13/8/1904"
-class="external text" rel="nofollow">Bioperl pipeline framework</a> is a
+The <a href="http://www.genome.org/cgi/content/full/13/8/1904" class="external text" rel="nofollow">Bioperl pipeline framework</a> is a
 flexible workflow system that complements the Bioperl package by
 providing job management facilities for high throughput sequence
 analysis. It also known as Biopipe. This system is heavily inspired by
@@ -47,12 +46,9 @@ the EnsEMBL Pipeline system.
 
 ## Requirements
 
-- <a href="http://www.perl.com/" class="external text" rel="nofollow">Perl
- 5.6 or later</a>
-- <a href="http://www.mysql.com/" class="external text"
- rel="nofollow">MySQL</a>
-- <a href="http://bioperl.org/wiki/Main_Page" class="external text"
- rel="nofollow">Bioperl Packages</a>:
+- <a href="http://www.perl.com/" class="external text" rel="nofollow">Perl 5.6 or later</a>
+-  rel="nofollow">MySQL</a>
+-  rel="nofollow">Bioperl Packages</a>:
  - bioperl-pipeline
  - bioperl-live
  - bioperl-run
@@ -60,20 +56,11 @@ the EnsEMBL Pipeline system.
 ## Getting the Software
 
 You can download the CVS version of bioperl-pipeline from
-<a href="http://code.open-bio.org/cgi/viewcvs.cgi/"
-class="external text" rel="nofollow">Bioperl CVS</a>
 
  cvs -d :pserver:cvs@cvs.open-bio.org:/home/repository/bioperl co bioperl-pipeline
 
 ## Mailing List
 
-<a href="http://bioperl.org/mailman/listinfo/bioperl-pipeline"
-class="external text" rel="nofollow">Mailing list</a>
-
 ## Affiliated projects
-
-<a href="http://www.maizegdb.org/" class="external text"
-
-<a href="http://www.top-registry-cleaner.org/" class="external text"
 
 [ParameciumDB](/wiki/ParameciumDB)

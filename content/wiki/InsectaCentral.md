@@ -23,12 +23,9 @@ height="75" alt="InsectaCentral" /></a>
 
 # Overview
 
-The <a href="http://insectacentral.org" class="external text"
-
-transcriptome database built by GMOD components. The database schema is
+The transcriptome database built by GMOD components. The database schema is
 driven by <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>,
-<a href="http://search.cpan.org/perldoc?Bio::DB::SeqFeature::Store"
-class="external text" rel="nofollow">Bio::DB::SeqFeature::Store</a> and
+<a href="http://search.cpan.org/perldoc?Bio::DB::SeqFeature::Store" class="external text" rel="nofollow">Bio::DB::SeqFeature::Store</a> and
 the [Drupal](/wiki/Drupal) modules of
 <a href="/wiki/GMOD-DBSF" class="mw-redirect" title="GMOD-DBSF">GMOD-DBSF</a>.
 The software developed for this project aim to be species neutral and
@@ -126,4 +123,4 @@ This software is GPLv2+ licensed as part of the Drupal package. It is
 currently supported by Alexie
 Papanicolaou while at CSIRO, the
 Australian Commonwealth Scientific and Research Organization
-(<a href="http://www.csiro.au" class="external free"
+(

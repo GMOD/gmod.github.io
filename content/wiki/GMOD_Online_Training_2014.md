@@ -83,8 +83,6 @@ problems.
 By the end of the course, participants will have hands-on experience of
 setting up and using core components needed for a modern genomics
 project. We will be awarding
-<a href="http://www.openbadges.org/" class="external text"
-
 attendees successfully complete.
 
 Applications for the course have now closed. We hope to run another

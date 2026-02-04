@@ -9,7 +9,6 @@ data-cellpadding="10">
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/2/2f/April2012MeetingLogo.png/300px-April2012MeetingLogo.png"
@@ -17,18 +16,13 @@ srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/ima
 width="300" height="236" alt="April2012MeetingLogo.png" /></td>
 <td style="font-size: 180%; line-height: 120%"><strong>April 2012 <a href="/wiki/Meetings" title="Meetings">GMOD Meeting</a></strong>
 <hr />
-<p>Immediately following <a
-href="http://pir.georgetown.edu/biocuration2012/" class="external text"
+<p>Immediately following April 5-6, Washington, DC, United States</p></td>
 
-April 5-6, Washington, DC, United States</p></td>
-</tr>
-</tbody>
 </table>
 
 The 2012 [GMOD meeting](/wiki/Meetings) was held April 5-6, in
 Washington, DC, immediately following
-<a href="http://pir.georgetown.edu/biocuration2012/"
-class="external text" rel="nofollow">Biocuration 2012</a>.
+<a href="http://pir.georgetown.edu/biocuration2012/" class="external text" rel="nofollow">Biocuration 2012</a>.
 
  Speaker</span>](#Keynote_Speaker)
 - [Location](#Location)
@@ -83,16 +77,7 @@ Toronto.
 Links to slides on SlideShare:
 
 Part 1:
-<a href="http://www.slideshare.net/deanna.church/church-gmod2012-pt1"
-
-Part 2:
-<a href="http://www.slideshare.net/deanna.church/church-gmod2012-pt2"
-
-## Location
-
-The meeting will be held in the <a
-href="http://maps.google.com/maps?q=Reiss+Science+Bldg,+Georgetown+University,+Washington,+District+of+Columbia+20007&amp;hl=en&amp;oe=utf-8&amp;client=firefox-a&amp;geocode=Ff-1UQId2_Nn-w&amp;hnear=Reiss+Science+Bldg,+Washington,+District+of+Columbia,+20007&amp;t=h&amp;z=17"
-class="external text" rel="nofollow">Reiss Science Building</a>, room
+<a href="http://www.slideshare.net/deanna.church/church-gmod2012-pt1" Part 2: <a href="http://www.slideshare.net/deanna.church/church-gmod2012-pt2" ## Location The meeting will be held in the <a href="http://maps.google.com/maps?q=Reiss+Science+Bldg,+Georgetown+University,+Washington,+District+of+Columbia+20007&amp;hl=en&amp;oe=utf-8&amp;client=firefox-a&amp;geocode=Ff-1UQId2_Nn-w&amp;hnear=Reiss+Science+Bldg,+Washington,+District+of+Columbia,+20007&amp;t=h&amp;z=17" class="external text" rel="nofollow">Reiss Science Building</a>, room
 103 (the lecture hall on the first floor) at Georgetown University.
 
 ## Agenda
@@ -102,10 +87,7 @@ change (likely even) until this note goes away.
 
 ### Thursday April 5
 
-| Time | Topic | Presenter(s) | Presentation | ------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ | 9:15 | Introductions | Scott Cain | 9:45 | The State of GMOD | Scott Cain | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/41/State_of_GMOD_2012.pdf" | class="internal" title="State of GMOD 2012.pdf">PDF</a> | 10:15 | Coffee break | 10:30 | <a href="http://www.reactome.org" class="external text" | rel="nofollow">Reactome</a> | Robin Haw | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/34/2012_Reactome_GMOD.pdf" | class="internal" title="2012 Reactome GMOD.pdf">Slides</a> | 11:00 | Keynote: Navigating genomics resources at NCBI | Deanna Church | 12:00 | Lunch | 1:15 | GLEAN and [MAKER](/wiki/MAKER) | Aaron Mackey | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/5a/Aarom_mackey.pptx" class="internal" | title="Aarom mackey.pptx">PPTX</a> | 1:45 | Integration of NGS and Population Data with the Phytozome Plant Comparative Genomics Portal | Richard Hayes | 2:15 | InterMOD | Ben Hitz | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3b/Bhitz_InterMOD_2012.pdf" | class="internal" title="Bhitz InterMOD 2012.pdf">PDF</a> | 2:45 | Coffee break | 3:30 | [JBrowse](/wiki/JBrowse) | Robert | Buels | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/ba/RBuels_JBrowse_apr2012.pdf" | class="internal" title="RBuels JBrowse apr2012.pdf">PDF</a> | | [WebApollo](/wiki/WebApollo) | Ed Lee | Tengcha (A generic middle-ware for retrieving data from Chado databases) | Justin Reese | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/61/JustinReese_April2012.pptx" | class="internal" title="JustinReese April2012.pptx">PPTX</a> | 5:00 | Dinner (on your own) | 7:00 | [Galaxy CloudMan Workshop](#Galaxy_Workshop) | Dave Clements | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a8/April2012GalaxyCloudManWorkshop.pdf" |
-
-class="internal" title="April2012GalaxyCloudManWorkshop.pdf">slides</a>, <a href="http://galaxyproject.org/wiki/Admin/Cloud/Getting%20Started"
-class="external text" rel="nofollow">Hands-on</a> |
+| Time | Topic | Presenter(s) | Presentation | ------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ | 9:15 | Introductions | Scott Cain | 9:45 | The State of GMOD | Scott Cain | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/41/State_of_GMOD_2012.pdf" | class="internal" title="State of GMOD 2012.pdf">PDF</a> | 10:15 | Coffee break | 10:30 | <a href="http://www.reactome.org" class="external text" | rel="nofollow">Reactome</a> | Robin Haw | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/34/2012_Reactome_GMOD.pdf" | class="internal" title="2012 Reactome GMOD.pdf">Slides</a> | 11:00 | Keynote: Navigating genomics resources at NCBI | Deanna Church | 12:00 | Lunch | 1:15 | GLEAN and [MAKER](/wiki/MAKER) | Aaron Mackey | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/5a/Aarom_mackey.pptx" class="internal" | title="Aarom mackey.pptx">PPTX</a> | 1:45 | Integration of NGS and Population Data with the Phytozome Plant Comparative Genomics Portal | Richard Hayes | 2:15 | InterMOD | Ben Hitz | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3b/Bhitz_InterMOD_2012.pdf" | class="internal" title="Bhitz InterMOD 2012.pdf">PDF</a> | 2:45 | Coffee break | 3:30 | [JBrowse](/wiki/JBrowse) | Robert | Buels | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/ba/RBuels_JBrowse_apr2012.pdf" | class="internal" title="RBuels JBrowse apr2012.pdf">PDF</a> | | [WebApollo](/wiki/WebApollo) | Ed Lee | Tengcha (A generic middle-ware for retrieving data from Chado databases) | Justin Reese | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/61/JustinReese_April2012.pptx" | class="internal" title="JustinReese April2012.pptx">PPTX</a> | 5:00 | Dinner (on your own) | 7:00 | [Galaxy CloudMan Workshop](#Galaxy_Workshop) | Dave Clements | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a8/April2012GalaxyCloudManWorkshop.pdf" | class="internal" title="April2012GalaxyCloudManWorkshop.pdf">slides</a>, <a href="http://galaxyproject.org/wiki/Admin/Cloud/Getting%20Started" class="external text" rel="nofollow">Hands-on</a> |
 
 ### Friday April 6
 
@@ -122,134 +104,75 @@ class="external text" rel="nofollow">Hands-on</a> |
 <th>Topic</th>
 <th>Presenter(s)</th>
 <th>Links</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td>9:15</td>
 <td><a href="/wiki/Galaxy" title="Galaxy">Galaxy</a> Update</td>
 <td>Dave Clements</td>
-<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/50/April2012GalaxyUpdate.pdf"
-class="internal" title="April2012GalaxyUpdate.pdf">slides</a>, <a
-href="http://usegalaxy.org/" class="external text" rel="nofollow">Web
-site</a></td>
-</tr>
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/50/April2012GalaxyUpdate.pdf" class="internal" title="April2012GalaxyUpdate.pdf">slides</a>, <a href="http://usegalaxy.org/" class="external text" rel="nofollow">Web site</a></td>
+
 <tr class="even">
 <td>9:45</td>
 <td><a href="/wiki/Tripal" title="Tripal">Tripal</a></td>
 <td>Lacey
 Sanderson</td>
-<td><a
-href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/09/LaceySanderson_Tripal_GMOD2012.ppt"
-class="internal" title="LaceySanderson Tripal GMOD2012.ppt">PPT</a></td>
-</tr>
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/09/LaceySanderson_Tripal_GMOD2012.ppt" class="internal" title="LaceySanderson Tripal GMOD2012.ppt">PPT</a></td>
+
 <tr class="odd">
 <td>10:15</td>
-<td><a href="http://www.abrowse.org/" class="external text"
+<td><td>Kong Lei</td>
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/d1/KongLei_abrowse.pptx" class="internal" title="KongLei abrowse.pptx">PPTX</a></td>
 
-<td>Kong Lei</td>
-<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/d1/KongLei_abrowse.pptx"
-class="internal" title="KongLei abrowse.pptx">PPTX</a></td>
-</tr>
-<tr class="even">
-<td>10:45</td>
-<td>Coffee break</td>
-<td></td>
-<td></td>
-</tr>
 <tr class="odd">
 <td>11:00</td>
-<td><a href="http://epigenomegateway.wustl.edu/" class="external text"
+<td><td>Xin Zhou</td>
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/22/XinZhou.pdf" class="internal" title="XinZhou.pdf">PDF</a></td>
 
-<td>Xin Zhou</td>
-<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/22/XinZhou.pdf" class="internal"
-title="XinZhou.pdf">PDF</a></td>
-</tr>
 <tr class="even">
 <td>11:30</td>
-<td><a href="http://cas-bioinfo.cas.unt.edu/mgsv/" class="external text"
+<td><td><a href="http://cas-bioinfo.cas.unt.edu/group/research.html" class="external text" rel="nofollow">Qunfeng Dong</a></td>
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0f/QunfengDong_April2012.pdf" class="internal" title="QunfengDong April2012.pdf">PDF</a></td>
 
-<td><a href="http://cas-bioinfo.cas.unt.edu/group/research.html"
-class="external text" rel="nofollow">Qunfeng Dong</a></td>
-<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0f/QunfengDong_April2012.pdf"
-class="internal" title="QunfengDong April2012.pdf">PDF</a></td>
-</tr>
-<tr class="odd">
-<td>12:00</td>
-<td>Lunch</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td>1:00</td>
-<td>GMOD's Future: Meetings and Focus, a discussion</td>
-<td>Scott Cain</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td colspan="4" data-bgcolor="#eee"></td>
-</tr>
-<tr class="even">
-<td rowspan="9">1:15</td>
-<td colspan="3">Lightning talks, including an MGI update, an
-introduction to the interaction Chado module, and PolyBrowse</td>
-</tr>
 <tr class="odd">
 <td>MGI Update</td>
 <td>Joel Richardson</td>
-<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/37/April2012_MGIUpdate.pptx"
-class="internal" title="April2012 MGIUpdate.pptx">PPTX</a></td>
-</tr>
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/37/April2012_MGIUpdate.pptx" class="internal" title="April2012 MGIUpdate.pptx">PPTX</a></td>
+
 <tr class="even">
 <td><a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>
 Interaction Module</td>
 <td>Andy Schroeder</td>
-<td><a
-href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/f5/April2012_ChadoInteractionModule.pdf"
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/f5/April2012_ChadoInteractionModule.pdf" title="April2012 ChadoInteractionModule.pdf">PDF</a></td>
 
-title="April2012 ChadoInteractionModule.pdf">PDF</a></td>
-</tr>
 <tr class="odd">
-<td>Using Images from Journals @ <a href="http://xenbase.org"
-class="external text" rel="nofollow">Xenbase</a></td>
+<td>Using Images from Journals @ <a href="http://xenbase.org" class="external text" rel="nofollow">Xenbase</a></td>
 <td>Jeff Bowes</td>
 <td></td>
-</tr>
+
 <tr class="even">
-<td><a href="http://nonb.abcc.ncifcrf.gov/Help/help_feature.php"
-class="external text" rel="nofollow">PolyBrowse</a></td>
+<td><a href="http://nonb.abcc.ncifcrf.gov/Help/help_feature.php" class="external text" rel="nofollow">PolyBrowse</a></td>
 <td>Regina Cer</td>
 <td>
 PDF unavailable</td>
-</tr>
-<tr class="odd">
-<td><a href="http://biodbnet.abcc.ncifcrf.gov/" class="external text"
 
-<td>Uma Mudunuri</td>
+<tr class="odd">
+<td><td>Uma Mudunuri</td>
 <td>
 PDF unavailable</td>
-</tr>
-<tr class="even">
-<td><a href="http://opossumbase.org/" class="external text"
 
-<td>Chris
+<tr class="even">
+<td><td>Chris
 Childers</td>
 <td></td>
-</tr>
-<tr class="odd">
-<td>Google Summer of Code</td>
-<td>Robin Haw</td>
-<td></td>
-</tr>
+
 <tr class="even">
 <td>Community Building, Outreach and Support</td>
 <td>Dave
 Clements<br />
 (+ Robin Haw)</td>
-<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/79/April2012_CommunityBuilding.pdf"
-class="internal" title="April2012 CommunityBuilding.pdf">PDF</a></td>
-</tr>
-</tbody>
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/79/April2012_CommunityBuilding.pdf" class="internal" title="April2012 CommunityBuilding.pdf">PDF</a></td>
+
 </table>
 
 ## Suggested Agenda Items
@@ -267,17 +190,14 @@ class="internal" title="April2012 CommunityBuilding.pdf">PDF</a></td>
  [ISMB](/wiki/ISMB_2010), Genome Informatics, ...?
 - GMOD in the Cloud -- suggested by Dave
  Clements
-- <a href="http://www.abrowse.org/" class="external text"
- rel="nofollow">ABrowse</a> a new genome browser -- Kong Lei
-- <a href="http://reactome.org/" class="external text"
- rel="nofollow">Reactome</a> -- Robin Haw
+-  rel="nofollow">ABrowse</a> a new genome browser -- Kong Lei
+-  rel="nofollow">Reactome</a> -- Robin Haw
 - InterMOD update -- Ben Hitz
 - Integration of NGS and Population Data with the Phytozome Plant
  Comparative Genomics Portal -- Richard
  Hayes
 - BioStudio genome editor -- Sarah Richardson
-- <a href="http://epigenomegateway.wustl.edu/" class="external text"
- rel="nofollow">Epigenome Browser</a> -- Xin Zhou
+-  rel="nofollow">Epigenome Browser</a> -- Xin Zhou
 - Genome synteny viewer for customized data - extending GSV to multiple
  genome pairs -- Qunfeng Dong
 - JBrowse/WebApollo update - Rob Buels/Ed Lee
@@ -292,7 +212,6 @@ class="internal" title="April2012 CommunityBuilding.pdf">PDF</a></td>
 <col style="width: 33%" />
 <col style="width: 33%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td rowspan="2"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/c/c7/GalaxyLogoBigger.png/280px-GalaxyLogoBigger.png"
@@ -301,13 +220,12 @@ width="280" height="99" alt="Galaxy Workshop" /></td>
 <td rowspan="2">   </td>
 <td style="text-align: left; font-size: 140%;">Galaxy CloudMan
 Workshop</td>
-</tr>
+
 <tr class="even">
 <td style="text-align: left; font-size: 120%;">7-9pm, April 5,
 2012<br />
 Reiss Science Building, Georgetown University</td>
-</tr>
-</tbody>
+
 </table>
 
 <a href="http://aws.amazon.com/" rel="nofollow"
@@ -315,22 +233,10 @@ title="Amazon Web Services"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0a/AmazonWebServicesLogo.png" width="200"
 height="102" alt="Amazon Web Services" /></a>
 This workshop is generously supported by an
-<a href="http://aws.amazon.com/education/" class="external text"
-
-A <a href="http://wiki.g2.bx.psu.edu/Admin/Cloud" class="external text"
-
-April 5, after the first day of the meeting. In this hands-on workshop,
+A April 5, after the first day of the meeting. In this hands-on workshop,
 participants will use
-<a href="http://wiki.g2.bx.psu.edu/Admin/Cloud" class="external text"
-
 scalable instance of the [Galaxy](/wiki/Galaxy) data integration
 and analysis framework. The workshop will use
-<a href="http://aws.amazon.com/" class="external text"
-
-<a href="http://aws.amazon.com/ec2/" class="external text"
-
-<a href="http://aws.amazon.com/ebs/" class="external text"
-
 Participants need to bring their own laptops (or partner with someone
 who brings one).
 
@@ -357,21 +263,7 @@ idea.
 
 We haven't reserved a block of rooms anywhere. Rather, I suggest you
 look at the
-<a href="http://pir.georgetown.edu/biocuration2012/hotels.html"
-class="external text" rel="nofollow">Biocurator meeting's hotel page</a>
-for places to stay.
-
-### Getting There
-
-- <a href="http://www.library.georgetown.edu/visiting/transportation"
- class="external text" rel="nofollow">Public Transportation to
- Georgetown</a>
-
-## Feedback
-
-Please **<a
-href="https://docs.google.com/spreadsheet/viewform?formkey=dFFTdmExc0Z1YlhhNS1IV085YWFYUFE6MQ"
-class="external text" rel="nofollow">provide feedback</a>** on your
+<a href="http://pir.georgetown.edu/biocuration2012/hotels.html" for places to stay. ### Getting There - <a href="http://www.library.georgetown.edu/visiting/transportation" ## Feedback Please **<a href="https://docs.google.com/spreadsheet/viewform?formkey=dFFTdmExc0Z1YlhhNS1IV085YWFYUFE6MQ" class="external text" rel="nofollow">provide feedback</a>** on your
 experience at this meeting.
 
 Feedback will be summarized and posted here once we have it.

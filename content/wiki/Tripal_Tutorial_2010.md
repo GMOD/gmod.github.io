@@ -13,16 +13,13 @@ Ficklin at the [2010 GMOD Summer
 School -
 Americas](/wiki/2010_GMOD_Summer_School_-_Americas),
 May 2010. The most recent Tripal tutorial can be found at the
-<a href="/wiki/Tripal_Tutorial" class="mw-redirect"
-title="Tripal Tutorial">Tripal Tutorial</a> page.
+<a href="/wiki/Tripal_Tutorial" class="mw-redirect" title="Tripal Tutorial">Tripal Tutorial</a> page.
 
 This walks you
 through installing and configuring [Tripal](/wiki/Tripal), a web
 front end to <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>
 databases. This tutorial references (and complements) the
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3f/TripalUsersGuideJan2010.pdf"
-class="internal" title="TripalUsersGuideJan2010.pdf">Tripal User's
-Guide, January 2010 edition</a>.
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3f/TripalUsersGuideJan2010.pdf" class="internal" title="TripalUsersGuideJan2010.pdf">Tripal User's Guide, January 2010 edition</a>.
 
  VMware](#VMware)
 - [Caveats](#Caveats)
@@ -145,9 +142,7 @@ and install the start image (below). See VMware for what
 software you need to use a VMware system image and for directions on how
 to get the image up and running on your machine.
 
-Download the <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Courses/2010/SummerSchoolAmericas/GMODCourse2010Day3.vmwarevm.tar.bz2"
-class="external text" rel="nofollow">start image</a> and the <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Courses/2010/SummerSchoolAmericas/GMODCourse2010Final.vmwarevm.tar.bz2"
-class="external text" rel="nofollow">end image</a>.
+Download the <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Courses/2010/SummerSchoolAmericas/GMODCourse2010Day3.vmwarevm.tar.bz2" class="external text" rel="nofollow">start image</a> and the <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Courses/2010/SummerSchoolAmericas/GMODCourse2010Final.vmwarevm.tar.bz2" class="external text" rel="nofollow">end image</a>.
 
 **Logins**:
 
@@ -176,8 +171,7 @@ available.
 4. A publication for Tripal is currently in the works and should be
  submitted this summer.
 5. Data loaded into chado for this course was taken from the
- <a href="http://www.flybase.org/" class="external text"
- rel="nofollow">FlyBase website</a>
+
 6. It's new software. There are still bugs...
 
 ## Pre-Course Setup
@@ -188,16 +182,14 @@ reference.
 
 ## Software Used
 
-- <a href="http://apache.org" class="external text"
- rel="nofollow">Apache</a> Web server
+-  rel="nofollow">Apache</a> Web server
 - PHP (both command-line and web module)
 - [PostgreSQL](/wiki/PostgreSQL) database management system
 - phpPgAdmin (for easy database administration)
 - <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>
 - [BioPerl](/wiki/BioPerl)
 - go-perl
-- <a href="http://drupal.org" class="external text"
- rel="nofollow">Drupal</a>
+-  rel="nofollow">Drupal</a>
 - Tripal
 
 ### Web Prep
@@ -448,9 +440,7 @@ First delete all features from Chado:
 Next, download a GFF file that has been reduced and adjusted for the
 course:
 
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a0/Dmel-4-r5.27.reduced.gff.txt"
-
-title="Dmel-4-r5.27.reduced.gff.txt">Media:Dmel-4-r5.27.reduced.gff.txt</a>
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a0/Dmel-4-r5.27.reduced.gff.txt" title="Dmel-4-r5.27.reduced.gff.txt">Media:Dmel-4-r5.27.reduced.gff.txt</a>
 
 The following changes were made from the original GFF:
 
@@ -709,8 +699,6 @@ The cron will launch this job every 30 minutes.
 Drupal allows for customization for the look-and-feel of the website.
 This is done through use of themes. A list of publicly available themes
 is available on the
-<a href="http://drupal.org/project/Themes" class="external text"
-
 Themes not packaged with Drupal should be installed in a special
 directory. Create the `themes` directory:
 
@@ -721,8 +709,7 @@ directory. Create the `themes` directory:
 ```
 
 For this demonstration we will use the Pixture Reloaded theme
-(<a href="http://drupal.org/node/456520" class="external free"
-
+(
 Simply download and then unpack the downloaded compressed theme file
 into the newly created `themes` directory:
 
@@ -751,24 +738,20 @@ alt="Dmel.png" />
 Availability
 
 - Current package available for download from
- <a href="http://www.genome.clemson.edu/software/tripal"
- class="external text" rel="nofollow">CUGI website</a>.
+ <a href="http://www.genome.clemson.edu/software/tripal" class="external text" rel="nofollow">CUGI website</a>.
 - Active source code available for download from
  <a href="/wiki/SVN" class="mw-redirect" title="SVN">Subversion</a> at the
  GMOD
- <a href="http://gmod.svn.sourceforge.net/gmod/" class="external text"
- rel="nofollow">Sourceforge site</a>.
+  rel="nofollow">Sourceforge site</a>.
 
 Documentation and Helper Scripts
 
 Documentation and helper scripts can be obtained on the
-<a href="http://www.genome.clemson.edu/software/tripal"
-class="external text" rel="nofollow">CUGI website</a>.
+<a href="http://www.genome.clemson.edu/software/tripal" class="external text" rel="nofollow">CUGI website</a>.
 
 Mailing List
 
 Made available through GMOD:
-<a href="https://lists.sourceforge.net/lists/listinfo/gmod-tripal"
 
 ## Tripal Overview
 
@@ -1174,10 +1157,6 @@ First, enable the Blast module navigate to **Administer → Site Building
 Interpro analysis for feature 'FBgn0040037'. Download these results from
 this link and unzip:
 
-<a
-href="http://www.gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/d2/JYalpha.fasta_vs_sprot.zip"
-class="external text" rel="nofollow">JYalpha.fasta_vs_sprot.zip</a>
-
 ``` enter
  cd /home/gmod/Downloads
  unzip JYalpha.fasta_vs_sprot.zip
@@ -1229,11 +1208,9 @@ better. But we want to make the results link out. Navigate to
 next to **Uniprot/SwissProt** and add the following:
 
 1. URL:
- <span class="enter"><a href="http://us.expasy.org/" class="external free"
- rel="nofollow">http://us.expasy.org/</a></span>
+ <span class="enter"><a href="http://us.expasy.org/" class="external free" rel="nofollow">http://us.expasy.org/</a></span>
 2. URL prefix:
- <span class="enter"><a href="http://us.expasy.org/cgi-bin/niceprot.pl" class="external free"
- rel="nofollow">http://us.expasy.org/cgi-bin/niceprot.pl</a>?</span>
+ <span class="enter"><a href="http://us.expasy.org/cgi-bin/niceprot.pl" class="external free" rel="nofollow">http://us.expasy.org/cgi-bin/niceprot.pl</a>?</span>
 
 Now return to the feature page and view the blast results. The match
 names now link to the external database.
@@ -1245,10 +1222,6 @@ Building → Modules** and enable the **Tripal Interpro** module.
 
 Interpro analysis for feature 'FBgn0040037'. Download these results from
 this link and unzip:
-
-<a
-href="http://www.gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/32/JYalpha.fasta.ipr.zip"
-class="external text" rel="nofollow">JYalpha.fasta.ipr.zip</a>
 
 ``` enter
  cd /home/gmod/Downloads
@@ -1361,7 +1334,6 @@ because we only have one organism and few feature types but we'll walk
 through how to do it.
 
 An example of advanced searching with multiple taxonomy terms:
-<a href="http://www.fagaceae.org/search" class="external free"
 
 - First, navigate to the Search page and open the advanced options. It
  provides some default filtering mechanisms.
@@ -1423,7 +1395,7 @@ Add this table row to the code:
  <tr>
  <th>Abbreviation</th>
  <td><?php print $node->abbreviation?></td>
- </tr>
+
 ```
 
 With PHP, CSS and JavaScript abilities the look-and-feel of chado

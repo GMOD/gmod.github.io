@@ -9,7 +9,6 @@ data-cellpadding="10">
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td>
 
@@ -18,25 +17,20 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/e/e2/October2011Logo.png/375px-October2011Logo.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/e/e2/October2011Logo.png/500px-October2011Logo.png 2x"
 width="250" height="225" alt="October2011Logo.png" />
 
-</td>
 <td style="font-size: 180%; line-height: 120%"><strong>October 2011 <a href="/wiki/Meetings" title="Meetings">GMOD Meeting</a></strong>
 <hr />
 <p>12-13 October 2011<br />
-<a href="http://oicr.on.ca/" class="external text"
-
 Toronto, Canada<br />
 <a href="http://oicr.on.ca" rel="nofollow"
 title="Ontario Institute for Cancer Research"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/4c/OICRlogo.png" width="158" height="53"
 alt="Ontario Institute for Cancer Research" /></a></p></td>
-</tr>
-</tbody>
+
 </table>
 
 <span style="font-size: 120%; line-height: 140%;">_Feel the need to
 Tweet?_ Please use the
-<a href="https://twitter.com/#!/search?q=%23gmod11#!/search?q=#gmod11"
-class="external text" rel="nofollow">#gmod11 hashtag</a>.</span>
+<a href="https://twitter.com/#!/search?q=%23gmod11#!/search?q=#gmod11" class="external text" rel="nofollow">#gmod11 hashtag</a>.</span>
 
  Registration](#Registration)
 - [Agenda](#Agenda)
@@ -68,9 +62,7 @@ class="external text" rel="nofollow">#gmod11 hashtag</a>.</span>
  Meeting](#Next_Meeting)
 
 The next [GMOD meeting](/wiki/Meetings) is being held in October
-12-13, 2011 at the <a href="http://oicr.on.ca/" class="external text"
-
-Toronto, Canada. OICR is the home of [GBrowse](/wiki/GBrowse) and
+12-13, 2011 at the Toronto, Canada. OICR is the home of [GBrowse](/wiki/GBrowse) and
 [BioMart](/wiki/BioMart).
 
 If you're curious to see what happens at a [GMOD
@@ -94,7 +86,6 @@ Registration is now closed.
 <colgroup>
 <col style="width: 100%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td data-valign="top">
 <a href="http://baderlab.org/" rel="nofollow" title="Gary D. Bader"><img
@@ -110,12 +101,9 @@ Biomolecular Interaction Network Database (BIND) during his Ph.D. in the
 lab of Christopher Hogue in the Department of Biochemistry at the
 University of Toronto and the Samuel Lunenfeld Research Institute at
 Mount Sinai Hospital in Toronto. He completed a B.Sc. in Biochemistry at
-McGill University in Montreal. See <a href="http://baderlab.org"
-class="external free" rel="nofollow">http://baderlab.org</a> for more
+McGill University in Montreal. See <a href="http://baderlab.org" class="external free" rel="nofollow">http://baderlab.org</a> for more
 information on Gary.</td>
 
-</tr>
-</tbody>
 </table>
 
 ### Michael Brudno
@@ -124,7 +112,6 @@ information on Gary.</td>
 <colgroup>
 <col style="width: 100%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td>
 <a href="http://www.cs.toronto.edu/~brudno/" rel="nofollow"
@@ -148,18 +135,14 @@ was a Visiting Scientist at CSAIL (MIT) before starting as an Assistant
 Professor at the University of Toronto in January 2006. He is the
 recipient of the Alfred P. Sloan Research Fellowship, Ontario Early
 Researcher Award, and a Canada Research Chair in Computational Biology.
-See <a href="http://www.cs.toronto.edu/~brudno/" class="external free"
-
+See 
 information on Mike.</p></td>
-</tr>
-</tbody>
+
 </table>
 
 ## Agenda
 
-The Main meeting (Days 1 and 2) will take place at HL31 in the <a
-href="http://maps.google.com/maps?q=101+College+Street,+Toronto+ON+M5G+1L7&amp;hl=en&amp;sll=37.0625,-95.677068&amp;sspn=48.106236,85.341797&amp;vpsrc=6&amp;hnear=101+College+St,+Toronto,+Ontario+M5G+1L7,+Canada&amp;t=h&amp;z=16"
-class="external text" rel="nofollow">MaRS Centre</a>. Here are the
+The Main meeting (Days 1 and 2) will take place at HL31 in the <a href="http://maps.google.com/maps?q=101+College+Street,+Toronto+ON+M5G+1L7&amp;hl=en&amp;sll=37.0625,-95.677068&amp;sspn=48.106236,85.341797&amp;vpsrc=6&amp;hnear=101+College+St,+Toronto,+Ontario+M5G+1L7,+Canada&amp;t=h&amp;z=16" class="external text" rel="nofollow">MaRS Centre</a>. Here are the
 directions once you are outside the building:
 
 Directions to the HL31 are as follows:
@@ -191,116 +174,68 @@ Directions to the HL31 are as follows:
 <th>Topic</th>
 <th>Presenter(s)</th>
 <th>Links</th>
-</tr>
+
 </thead>
-<tbody>
-<tr class="odd">
-<td>9:15</td>
-<td>Introductions</td>
-<td>Scott Cain</td>
-<td></td>
-</tr>
 <tr class="even">
 <td>9:35</td>
 <td>Welcome to OICR and the State of GMOD</td>
 <td>Scott Cain</td>
-<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/b6/Scott_cain_intro.ppt"
-class="internal" title="Scott cain intro.ppt">slides</a></td>
-</tr>
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/b6/Scott_cain_intro.ppt" class="internal" title="Scott cain intro.ppt">slides</a></td>
+
 <tr class="odd">
 <td>10:10</td>
 <td>Keynote: Network and pathway information for systems biology</td>
 <td>Gary Bader</td>
-<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/af/Gary_bader.pptx" class="internal"
-title="Gary bader.pptx">PPT</a></td>
-</tr>
-<tr class="even">
-<td>11:00</td>
-<td>Coffee break</td>
-<td></td>
-<td></td>
-</tr>
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/af/Gary_bader.pptx" class="internal" title="Gary bader.pptx">PPT</a></td>
+
 <tr class="odd">
 <td>11:30</td>
 <td>GBrowse2: What's New</td>
 <td>Lincoln Stein</td>
-<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/20/Lincoln_stein.ppt"
-class="internal" title="Lincoln stein.ppt">PPT</a></td>
-</tr>
-<tr class="even">
-<td>12:00</td>
-<td>Lunch</td>
-<td></td>
-<td></td>
-</tr>
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/20/Lincoln_stein.ppt" class="internal" title="Lincoln stein.ppt">PPT</a></td>
+
 <tr class="odd">
 <td>1:30</td>
 <td><a href="/wiki/JBrowse" title="JBrowse">JBrowse</a> and <a href="/wiki/WebApollo" title="WebApollo">WebApollo</a></td>
 <td>Mitch
 Skinner</td>
-<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e7/Mitch_skinner.pdf"
-class="internal" title="Mitch skinner.pdf">PDF</a></td>
-</tr>
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e7/Mitch_skinner.pdf" class="internal" title="Mitch skinner.pdf">PDF</a></td>
+
 <tr class="even">
 <td>2:00</td>
 <td>The Mycoplasma Genome Database: marrying microscopy and
 genomics</td>
 <td>Andrew Oberlin</td>
-<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/6e/Andrew_oberlin.pdf"
-class="internal" title="Andrew oberlin.pdf">PDF</a></td>
-</tr>
-<tr class="odd">
-<td>2:30</td>
-<td>Coffee break</td>
-<td></td>
-<td></td>
-</tr>
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/6e/Andrew_oberlin.pdf" class="internal" title="Andrew oberlin.pdf">PDF</a></td>
+
 <tr class="even">
 <td>3:00</td>
 <td><a href="/wiki/MAKER" title="MAKER">MAKER</a></td>
 <td>Carson
 Holt</td>
-<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/1a/Carson_holt.pdf" class="internal"
-title="Carson holt.pdf">PDF</a></td>
-</tr>
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/1a/Carson_holt.pdf" class="internal" title="Carson holt.pdf">PDF</a></td>
+
 <tr class="odd">
 <td>3:30</td>
 <td><a href="/wiki/InterMine" title="InterMine">InterMine</a></td>
 <td>Alex
 Kalderimis<br />
 and/or Richard Smith</td>
-<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/f5/Richard_smith.pdf"
-class="internal" title="Richard smith.pdf">PDF</a></td>
-</tr>
-<tr class="even">
-<td>4:00</td>
-<td>Improving MOD interoperation (A Discussion)</td>
-<td>Josh Goodman</td>
-<td>
-PDF unavailable
-</td>
-</tr>
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/f5/Richard_smith.pdf" class="internal" title="Richard smith.pdf">PDF</a></td>
+
 <tr class="odd">
 <td>4:45</td>
 <td>Wrap up and dinner Mata Hari Grill 39 Baldwin St. Toronto</td>
 <td></td>
-<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/47/Matahari.pdf" class="internal"
-title="Matahari.pdf">PDF</a></td>
-</tr>
-</tbody>
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/47/Matahari.pdf" class="internal" title="Matahari.pdf">PDF</a></td>
+
 </table>
 
 ### Day 2: Thursday
 
 | Time | Topic | Presenter(s) | Links | ---------------------------------- | ---------------------------------------------------------------------------- | ------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------ | 9:15 | Keynote: The Savant Browser and MedSavant | Michael Brudno | PDF unavailable | 10:00 | [Galaxy](/wiki/Galaxy) | Dan Blankenberg | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/8b/2011_10_Galaxy.pdf" class="internal" | title="2011 10 Galaxy.pdf">PDF</a> | 10:30 | [Coffee](/wiki/GMOD_Promotion#Mugs.2C_T-Shirts.2C_Buttons.2C_...) | 11:00 | <a href="http://code.google.com/p/sadi/wiki/SADIforGMOD" |
 
-class="external text" rel="nofollow">SADI for GMOD: An RDF/OWL Interface
-to GMOD Data</a> | Ben Vandervalk | <a
-href="http://prezi.com/sc0jnrbdqu3n/sadi-for-gmod-an-rdfowl-interface-for-gmod/"
-class="external text" rel="nofollow">Prezi</a>, <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/8b/SADIforGMOD.pdf" class="internal"
-title="SADIforGMOD.pdf">PDF</a> | 11:30 | [The Comprehensive Antibiotic Resistance Database](/wiki/News/CARD) | Andrew McArthur | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/02/Andrew_mcarthur.pdf" class="internal"
-title="Andrew mcarthur.pdf">PDF</a>,<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/58/Andrew_mcarthur.ppt" class="internal"
-title="Andrew mcarthur.ppt">PPT</a> | 12:00 | Lunch | 1:30 | Lightning talks <span class="small">(Please feel free to give a 5-10 minute talk on whatever; if you are interested enough to put together a talk, others will likely be interested in the content! :-)</span> | ### Day 3: Friday
+to GMOD Data</a> | Ben Vandervalk | <a href="http://prezi.com/sc0jnrbdqu3n/sadi-for-gmod-an-rdfowl-interface-for-gmod/" class="external text" rel="nofollow">Prezi</a>, <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/8b/SADIforGMOD.pdf" class="internal" title="SADIforGMOD.pdf">PDF</a> | 11:30 | [The Comprehensive Antibiotic Resistance Database](/wiki/News/CARD) | Andrew McArthur | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/02/Andrew_mcarthur.pdf" class="internal" title="Andrew mcarthur.pdf">PDF</a>,<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/58/Andrew_mcarthur.ppt" class="internal" title="Andrew mcarthur.ppt">PPT</a> | 12:00 | Lunch | 1:30 | Lightning talks <span class="small">(Please feel free to give a 5-10 minute talk on whatever; if you are interested enough to put together a talk, others will likely be interested in the content! :-)</span> | ### Day 3: Friday
 
 | Time | Workshop | Location | ---- | ---------------------------- | ------------------------- | 9:00 | [BioMart](#BioMart_Workshop) | OICR, 8th floor Boardroom | 9:00 | [Galaxy](#Galaxy_Workshop) | OICR room HL-31 | 2:30 | [MAKER](#MAKER_Workshop) | OICR, 8th floor Boardroom |
 
@@ -319,8 +254,7 @@ Please feel free to add suggested talks or topics for the meeting.
  [InterMine](/wiki/InterMine) updates - since representatives of
  all those groups will be there (suggested by Dave
  C)
-- <a href="http://code.google.com/p/sadi/wiki/SADIforGMOD"
- class="external text" rel="nofollow">SADI for GMOD: An RDF/OWL Interface
+- 
  to GMOD Data</a> (Ben Vandervalk)
 - Running GBrowse2 without root and without Apache (Todd Harris)
 - [The Comprehensive Antibiotic Resistance
@@ -355,8 +289,6 @@ width="110" height="37" alt="MAKER" /> |
  October 14
 
 You can register for the BioMart, Galaxy, and MAKER Workshops on the
-<a href="http://gmod.eventbrite.com/" class="external text"
-
 the [InterMine development meeting](#InterMine_Development_Meeting),
 please let Richard Smith know.
 
@@ -366,14 +298,9 @@ This workshop will cover an introduction to [Galaxy](/wiki/Galaxy),
 including analyzing data with tools and visualizations, using Galaxy in
 the cloud, and running your own instance and adding new tools. Dan
 Blankenberg of the
-<a href="http://galaxyproject.org/" class="external text"
-
 Galaxy is an open-source analysis and data integration framework that is
 available as a
-<a href="http://usegalaxy" class="external text" rel="nofollow">free
-public service</a> and as
-<a href="http://getgalaxy.org/" class="external text"
-
+<a href="http://usegalaxy" class="external text" rel="nofollow">free public service</a> and as
 locally or on cloud resources. The Galaxy platform empowers transparent
 and reproducible research by providing interactive access to popular
 tools, including those that allow manipulation of raw sequencing reads,
@@ -384,8 +311,6 @@ The Galaxy workshop will be held on Friday, 14 October, from 9am-2pm in
 the Ontario Institute for Cancer Research, room OICR HL-31. Table
 seating is limited to 18 participants, with space for an additional 10
 participants, so please
-<a href="http://gmod.eventbrite.com/" class="external text"
-
 | Workshop Slides | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | [An Introduction to Galaxy](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/d8/GalaxyWorkshop0_2011_10.pdf) | [Using Galaxy for High-throughput Sequencing (HTS) Analysis and Visualization](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/24/GalaxyWorkshop1_2011_10.pdf) | [Running and Enhancing your own Galaxy](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/57/GalaxyWorkshop2_2011_10.pdf) | [Second Half: Running Your Own Instance](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/b6/GalaxyWorkshop3_2011_10.pdf) |
 
 ### [InterMine](/wiki/InterMine) Development Meeting
@@ -406,65 +331,7 @@ more details.
 This workshop will include an introduction to the
 [BioMart](/wiki/BioMart) system, followed by a brief demonstration
 of BioMart applications in the BioMart Central Portal
-(<a href="http://central.biomart.org" class="external free"
-
-Cancer Genome Consortium (ICGC) Data Portal
-(<a href="http://dcc.icgc.org" class="external free"
-
-how to create and configure a local data mart, how to import external
-mart and link it with the local mart, how to deploy the BioMart server
-to provide data access, and how to query BioMart server via web GUI and
-REST API. Junjun Zhang of the
-<a href="http://biomart.org/" class="external text"
-
-Requirements: Parts of the tutorial will be taught using a VirtualBox
-Open Virtualization Appliance (OVA) image file. You will need a laptop
-with the latest version of VirtualBox, VMware Player, or VMware
-Workstation installed and running. VirtualBox is freely available from
-<a href="http://www.virtualbox.org/wiki/Downloads" class="external free"
-
-player for Linux and Windows operating systems is freely available from
-VMware
-(<a href="http://vmware.com/products/player/" class="external free"
-
-use VMware Fusion
-(<a href="http://www.vmware.com/products/fusion/" class="external free"
-
-free trail).
-
-The BioMart workshop will be held on Friday, October 14, from 9-12 in
-the Ontario Institute for Cancer Research, 8th floor NorthEast
-Boardroom.
-
-### [MAKER](/wiki/MAKER) Workshop
-
-The MAKER workshop will include a brief introduction to
-[MAKER](/wiki/MAKER) as well as demonstrations in using the pipeline
-to generate gene annotations, perform downstream analysis of the gene
-models, and ingrate the output into other GMOD tools. To make
-demonstrations as hands on as possible, the web version of MAKER will be
-used to give everyone access to the pipeline
-(<a href="http://www.yandell-lab.org/software/mwas.html"
-
-Examples will include demonstrations of the command line version of
-MAKER as well (but the online examples will be hands on). You can follow
-along online, or you can just watch and take notes.
-
-Requirements for online examples: WiFi capable laptop, a javascript
-enabled web browser, and Java 6 or greater.
-
-The MAKER workshop will be held on Friday, October 14, from 2:30-5:00 in
-the Ontario Institute for Cancer Research, 8th floor NorthEast
-Boardroom.
-
-# Logistics
-
-## Hotel
-
-We don't have a block of rooms reserved due to unfavorable contracts
-offered. We're suggesting staying at
-<a href="http://www.deltahotels.com/en/hotels/ontario/delta-chelsea"
-class="external text" rel="nofollow">Delta Chelsea hotel</a>, as it is
+(<a href="http://central.biomart.org" class="external free" Cancer Genome Consortium (ICGC) Data Portal (<a href="http://dcc.icgc.org" class="external free" how to create and configure a local data mart, how to import external mart and link it with the local mart, how to deploy the BioMart server to provide data access, and how to query BioMart server via web GUI and REST API. Junjun Zhang of the Requirements: Parts of the tutorial will be taught using a VirtualBox Open Virtualization Appliance (OVA) image file. You will need a laptop with the latest version of VirtualBox, VMware Player, or VMware Workstation installed and running. VirtualBox is freely available from <a href="http://www.virtualbox.org/wiki/Downloads" class="external free" player for Linux and Windows operating systems is freely available from VMware (<a href="http://vmware.com/products/player/" class="external free" use VMware Fusion (<a href="http://www.vmware.com/products/fusion/" class="external free" free trail). The BioMart workshop will be held on Friday, October 14, from 9-12 in the Ontario Institute for Cancer Research, 8th floor NorthEast Boardroom. ### [MAKER](/wiki/MAKER) Workshop The MAKER workshop will include a brief introduction to [MAKER](/wiki/MAKER) as well as demonstrations in using the pipeline to generate gene annotations, perform downstream analysis of the gene models, and ingrate the output into other GMOD tools. To make demonstrations as hands on as possible, the web version of MAKER will be used to give everyone access to the pipeline (<a href="http://www.yandell-lab.org/software/mwas.html" Examples will include demonstrations of the command line version of MAKER as well (but the online examples will be hands on). You can follow along online, or you can just watch and take notes. Requirements for online examples: WiFi capable laptop, a javascript enabled web browser, and Java 6 or greater. The MAKER workshop will be held on Friday, October 14, from 2:30-5:00 in the Ontario Institute for Cancer Research, 8th floor NorthEast Boardroom. # Logistics ## Hotel We don't have a block of rooms reserved due to unfavorable contracts offered. We're suggesting staying at <a href="http://www.deltahotels.com/en/hotels/ontario/delta-chelsea" class="external text" rel="nofollow">Delta Chelsea hotel</a>, as it is
 convenient to OICR.
 
 # Next Meeting

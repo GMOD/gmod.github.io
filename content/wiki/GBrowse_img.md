@@ -4,8 +4,7 @@ title: "GBrowse img"
 # GBrowse img
 
 **gbrowse_img** - CGI script to generate genome images via the
-<a href="/wiki/Gbrowse.1" class="mw-redirect" title="Gbrowse">Generic Genome
-Browser</a>
+<a href="/wiki/Gbrowse.1" class="mw-redirect" title="Gbrowse">Generic Genome Browser</a>
 
  Description](#Description)
 - [Examples](#Examples)
@@ -55,15 +54,11 @@ high-resolution images appropriate for publications.
 Gbrowse 2.26 with the *Escherichia coli* K-12 MG1655 genome (from bp
 3923000 to 3950999) has been used to generate the following figures.
 Also note that the URLs have been
-<a href="http://en.wikipedia.org/wiki/Percent-encoding"
-class="external text" rel="nofollow">encoded</a>. Please be aware that
+<a href="http://en.wikipedia.org/wiki/Percent-encoding" class="external text" rel="nofollow">encoded</a>. Please be aware that
 your version of Gbrowse may operate slightly different based on its
 version.
 
 ### Simple Example
-
-<a
-href="http://heptamer.tamu.edu/cgi-bin/gb2/gbrowse_img/MG1655/?name=NC_000913:3923000..3951000;l=Genes%1Elandmarks:overview%1EGenes:region%1Elandmarks:region;width=400;format=GD"
 
 <img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/11/Gbrowse_img_example2.png"
@@ -71,9 +66,6 @@ class="thumbborder" width="490" height="138"
 alt="Gbrowse img example2.png" />
 
 ### More complex
-
-<a
-href="http://heptamer.tamu.edu/cgi-bin/gb2/gbrowse_img/MG1655/?name=NC_000913:3923000..3951000;l=Genes%1EDNA%1ERegulonDBtu%1ESigma70%1Elandmarks:overview%1EGenes:region%1Elandmarks:region;width=800;id=20736090abb824610d9d3bc89c8b4256;format=GD;keystyle=between;grid=1"
 
 <img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/43/Gbrowse_img_example1.png"
@@ -226,8 +218,7 @@ style
 The style argument can be used to control the rendering of additional
 features added with "add". It is a flattened version of the style
 configuration sections described in
-<a href="http://www.wormbase.org/db/seq/gbrowse?help=annotation"
-class="external text" rel="nofollow">this document</a>. For example, if
+<a href="http://www.wormbase.org/db/seq/gbrowse?help=annotation" class="external text" rel="nofollow">this document</a>. For example, if
 you have added a "Blast Hit" annotation, then you can tell the renderer
 to use a red arrow for this glyph in this way:
 
@@ -351,8 +342,7 @@ under the same terms as Perl itself.
 
 ## Mediawiki Extension
 
-The <a href="http://www.mediawiki.org/wiki/GBrowseImage"
-class="external text">GbrowseImage extension</a> for Mediawiki will
+The <a href="http://www.mediawiki.org/wiki/GBrowseImage" class="external text">GbrowseImage extension</a> for Mediawiki will
 display an image (rendered by gbrowse_img) in a wiki-page.
 
 ## See Also

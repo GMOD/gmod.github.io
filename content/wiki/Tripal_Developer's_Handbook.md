@@ -108,15 +108,12 @@ development is required.
 
 If you find details in this document lacking, please subscribe to the
 Tripal
-<a href="https://lists.sourceforge.net/lists/listinfo/gmod-tripal"
-class="external text" rel="nofollow">mailing list</a> and let us know!
+<a href="https://lists.sourceforge.net/lists/listinfo/gmod-tripal" class="external text" rel="nofollow">mailing list</a> and let us know!
 
 ## Using the Drupal Devel Module
 
 Before staring your development work, it is suggested that you download
 and install the
-<a href="https://drupal.org/project/devel" class="external text"
-
 debugging your custom theme or module. A very useful function of this
 module is the **dpm** function. You can use the **dpm** function to
 print to the web page an interactive view of the contents of any
@@ -159,8 +156,7 @@ developer should have the following skills:
 There are a few rules to follow when updating templates
 
 1. All development should follow standard Drupal coding standards:
- <a href="http://drupal.org/coding-standards" class="external free"
- rel="nofollow">http://drupal.org/coding-standards</a>.
+ <a href="http://drupal.org/coding-standards" class="external free" rel="nofollow">http://drupal.org/coding-standards</a>.
 2. Do not use SQL statements inside of the template files. While you
  can do this it makes your templates longer and harder to read.
  Instead always try to use the Tripal API function calls as described
@@ -181,8 +177,6 @@ developers to customize. The Drupal package comes with several themes as
 part of the default offering, however thousands of user-contributed
 themes are available for site-developers to download, install, and
 almost instantly change the look and feel of their sites. A
-<a href="http://drupal.org/project/Themes" class="external text"
-
 user-contributed themes.
 
 Each theme is physically a directory within the Drupal site that
@@ -190,8 +184,6 @@ contains a set of PHP template files, JavaScript and CSS files. Some of
 the files in the theme directory are required and some are named
 according to Drupal naming styles so that Drupal can properly find them.
 For an in-depth overview of theming within Drupal, please see the Drupal
-<a href="http://drupal.org/documentation/theme" class="external text"
-
 ### Introduction to the Tripal Theme
 
 Tripal v0.6x-0.3.1b and later versions comes with a base theme. A base
@@ -201,9 +193,7 @@ default theme. The screen shot below shows the Drupal theme
 administration page (**Administer** → **Site Building** → **Themes**) of
 a demo Tripal installation. As shown in the screen shot below, the
 Tripal theme is enabled, but is not default. In the example screen shot,
-the <a href="http://drupal.org/project/sky" class="external text"
-
-of the site is controlled by the Sky theme, and the Tripal theme only
+the of the site is controlled by the Sky theme, and the Tripal theme only
 provides a look-and-feel for Chado-based content:
 
 <img
@@ -287,17 +277,13 @@ Additionally, several commonly used extension modules have the following
 content type names:
 
 - chado_analysis_blast
- (<a href="http://tripal.sourceforge.net/?q=node/22" class="external text"
- rel="nofollow">Blast Analysis Extension</a>)
+ ( rel="nofollow">Blast Analysis Extension</a>)
 - chado_analysis_interpro
- (<a href="http://tripal.sourceforge.net/?q=node/24" class="external text"
- rel="nofollow">Interpro Analysis Extension</a>)
+ ( rel="nofollow">Interpro Analysis Extension</a>)
 - chado_analysis_kegg
- (<a href="http://tripal.sourceforge.net/?q=node/25" class="external text"
- rel="nofollow">KEGG Analysis Extension</a>)
+ ( rel="nofollow">KEGG Analysis Extension</a>)
 - chado_analysis_unigene
- (<a href="http://tripal.sourceforge.net/?q=node/26" class="external text"
- rel="nofollow">Unigene Analysis Extension</a>)
+ ( rel="nofollow">Unigene Analysis Extension</a>)
 
 For any Tripal content type, either from the base Tripal package or a
 Tripal extension a template file should be available for customization.
@@ -322,9 +308,7 @@ height="48" alt="Have-a-nice-day-icon.png" /> | **Best Practice Tip**. It is bes
 
 Each content type provided by Tripal follows the same layout pattern.
 Below is a screen shot of an organism page (chado_organism content type)
-from the <a href="http://www.citrusgenomedb.org/" class="external text"
-
-<img
+from the <img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/5/54/TripalDevHB-ThemeLayout.png/800px-TripalDevHB-ThemeLayout.png"
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/5/54/TripalDevHB-ThemeLayout.png/1200px-TripalDevHB-ThemeLayout.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/54/TripalDevHB-ThemeLayout.png 2x"
 width="800" height="655" alt="TripalDevHB-ThemeLayout.png" />
@@ -359,7 +343,6 @@ language.
 
 Each content type in Tripal corresponds roughly to a table module in
 Chado. For a listing of Chado modules, see this page:
-<a href="/wiki/Chado_-_Getting_Started#Modules" class="external free"
 
 It is normally easy to identify which Tripal module, and hence which
 content type corresponds to each Chado module as the naming is
@@ -535,7 +518,6 @@ add these links is as follows:
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td data-valign="top"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/d/dc/TripalDevHB-Resources.png/200px-TripalDevHB-Resources.png"
@@ -569,8 +551,7 @@ width="200" height="306" alt="TripalDevHB-Resources.png" /></td>
  &lt;?php } ?&gt;
  &lt;/ul&gt;
 &lt;/div&gt;</code></pre></td>
-</tr>
-</tbody>
+
 </table>
 
 Notice in the example code the link for the genome assembly appears in
@@ -823,15 +804,15 @@ $feature = $variables['node']->feature;
  <tr class="tripal_feature-table-even-row tripal-table-even-row">
  <th>Name</th>
  <td><?php print $feature->name; ?></td>
- </tr>
+
  <tr class="tripal_feature-table-odd-row tripal-table-odd-row">
  <th nowrap>Unique Name</th>
  <td><?php print $feature->uniquename; ?></td>
- </tr>
+
  <tr class="tripal_feature-table-even-row tripal-table-even-row">
  <th>Internal ID</th>
  <td><?php print $feature->feature_id; ?></td>
- </tr>
+
  ...
 ```
 
@@ -1041,9 +1022,7 @@ is 'featurepos'. When the **&block=featurepos** is part of the URL
 Tripal will automatically show the resource div block requested when the
 page refreshes.
 
-To see a working example, visit the Tripal demo site at this page: <a
-href="http://tripal.gmod-dev.oicr.on.ca/1.1/node/3637?block=featurepos&amp;block=featurepos"
-
+To see a working example, visit the Tripal demo site at this page: 
 ##### Accessing Drupal Node Information
 
 In some cases, a record may have a corresponding Drupal page (or node)
@@ -1092,35 +1071,9 @@ help understand the remainder of this document.
 Drupal provides an API for anyone to create new modules to extend the
 functionality of Drupal. Tripal is itself a collection of modules that
 use the Drupal API. The Drupal API can be found at
-<a href="http://api.drupal.org/api/drupal" class="external free"
-
-learned through
-<a href="http://drupal.org/node/300614%7C" class="external text"
-
-|----|----|
-| <img | |
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/27/Have-a-nice-day-icon.png" width="48"
-height="48" alt="Have-a-nice-day-icon.png" /> | **Best Practice Tip**. Before proceeding with Tripal module development, it is recommended to have a general understanding of the Drupal API. It is possible to add functionality to Drupal without strictly using the API. However, inappropriate use of the API can cause problems in the future when integrating with other modules or for upgrading. It is important to become familiar with the coding standards suggested by Drupal to ensure readable, re-usable code. |
-
-### Components of the Tripal API
-
-Tripal provides several major groups of functionality through the API.
-These include the following:
-
-- Materialized Views API
-- Controlled Vocabularies API
-- Jobs Management API
-- Chado API for selects, inserts, updates, deletes, etc
-- Chado Schema API for obtaining Chado table structural information
-- Analyses API for creating new analysis modules
-- Module APIs (e.g. Tripal Feature module API, Tripal DB module API,
- etc).
-- Views API for integrating MViews and Chado tables with the
- <a href="http://www.drupal.org/project/views" class="external text"
- rel="nofollow">Views</a> module
+<a href="http://api.drupal.org/api/drupal" class="external free" learned through |----|----| | <img | | src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/27/Have-a-nice-day-icon.png" width="48" height="48" alt="Have-a-nice-day-icon.png" /> | **Best Practice Tip**. Before proceeding with Tripal module development, it is recommended to have a general understanding of the Drupal API. It is possible to add functionality to Drupal without strictly using the API. However, inappropriate use of the API can cause problems in the future when integrating with other modules or for upgrading. It is important to become familiar with the coding standards suggested by Drupal to ensure readable, re-usable code. | ### Components of the Tripal API Tripal provides several major groups of functionality through the API. These include the following: - Materialized Views API - Controlled Vocabularies API - Jobs Management API - Chado API for selects, inserts, updates, deletes, etc - Chado Schema API for obtaining Chado table structural information - Analyses API for creating new analysis modules - Module APIs (e.g. Tripal Feature module API, Tripal DB module API, etc). - Views API for integrating MViews and Chado tables with the rel="nofollow">Views</a> module
 
 The Tripal API documentation can be found here:
-<a href="http://tripal.sourceforge.net/docs/tripal-0.6x-0.3b/index.html"
 
 #### Materialized Views API
 
@@ -1168,9 +1121,7 @@ the Tripal API. The functions provided by the API for manipulating
 MViews is described below.
 
 A quick link to the functions available in the MViews API can be found
-here: <a
-href="http://tripal.sourceforge.net/docs/tripal-0.6x-0.3b/group__tripal__mviews__api.html"
-
+here: 
 #### Controlled Vocabularies API
 
 Chado makes heavy use of vocabularies. For instance, the **feature**
@@ -1179,12 +1130,6 @@ constraint with the **cvterm** table. The **cvterm** table is where the
 terms from controlled vocabularies and ontologies are stored. This
 **type_id** column is used to specify the type of feature (e.g. gene,
 protein, cDNA, etc.) Examples of publicly curated ontologies include the
-<a href="http://obofoundry.org/ro/" class="external text"
-
-<a href="http://www.sequenceontology.org/" class="external text"
-
-<a href="http://www.geneontology.org/" class="external text"
-
 featureprop, analysisprop, stockprop, etc) use vocabularies. When
 possible a public ontology or vocabulary should be used. Tripal provides
 a mechanism for loading remote and local ontologies to the site
@@ -1193,9 +1138,7 @@ Tripal provides an API for adding custom terms that may be needed by a
 module.
 
 A quick link to the functions available in the Controlled Vocabulary API
-can be found here: <a
-href="http://tripal.sourceforge.net/docs/tripal-0.6x-0.3b/group__tripal__core__cv__api.html"
-
+can be found here: 
 #### Jobs Management API
 
 In many cases it is necessary to execute tasks on the website that may
@@ -1209,9 +1152,7 @@ run on a regular interval. Tripal provides API functions to allow a
 module to add jobs to the queue for execution.
 
 A quick link to the functions available in the Jobs Management API can
-be found here: <a
-href="http://tripal.sourceforge.net/docs/tripal-0.6x-0.3b/group__tripal__jobs__api.html"
-
+be found here: 
 #### Chado API
 
 Usually, developers of a new module will want to access and manipulate
@@ -1232,8 +1173,6 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 height="48" alt="Have-a-nice-day-icon.png" /> | **Best Practice Tip**. Even though it is possible to query Chado without the Tripal API function calls, it is best to use them as it provides a consistent interface with Chado, reduces the amount of coding and makes the code more legible by all Tripal developers. |
 
 A quick link to the functions found in the Chado API can be found here:
-<a
-href="http://tripal.sourceforge.net/docs/tripal-0.6x-0.3b/group__tripal__chado__api.html"
 
 #### Chado Schema API
 
@@ -1245,9 +1184,7 @@ corresponding function, and all table names can be retrieved using the
 **tripal_core_get_chado_tables()** function call.
 
 A quick link to the functions contained in the Chado Schema API can be
-found here: <a
-href="http://tripal.sourceforge.net/docs/tripal-0.6x-0.3b/group__tripal__schema__api.html"
-
+found here: 
 #### Analysis API
 
 There are a myriad of different types of analyses that can be performed
@@ -1276,8 +1213,6 @@ documentation for the functions exposed by each module.
 
 Currently under development is an API that will allow integration of all
 Chado tables and MViews with Drupal
-<a href="http://www.dropal.org/project/views" class="external text"
-
 display mechanism that allows the site administrator to create novel
 queries and views of the data in Chado or a Materialized View without
 using SQL or PHP programming. Filters for such queries can be exposed on
@@ -1354,7 +1289,6 @@ subroutine, but should be enough to get started.
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/27/Have-a-nice-day-icon.png" width="48"
@@ -1369,8 +1303,7 @@ site. (e.g. tripal_example_module).</li>
 your module, how it works and how the end-user can customize the
 content. An example menu item has been provided in the code below.</li>
 </ul></td>
-</tr>
-</tbody>
+
 </table>
 
 The following code creates a new module with the project name

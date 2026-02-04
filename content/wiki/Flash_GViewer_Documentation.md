@@ -48,9 +48,7 @@ and a GViewer-like display is well suited to this. To make a more
 stand-alone solution I rewrote much of the functionality into a Flash
 application that is more adaptable to other organisms and other types of
 data. It requires Macromedia Flash Plugin Version 7, you can download
-the plugin <a
-href="http://www.macromedia.com/shockwave/download/download.cgi?P1_Prod_Version=ShockwaveFlash&amp;promoid=BIOW"
-class="external text" rel="nofollow">here</a>.
+the plugin <a href="http://www.macromedia.com/shockwave/download/download.cgi?P1_Prod_Version=ShockwaveFlash&amp;promoid=BIOW" class="external text" rel="nofollow">here</a>.
 
 ### Current Features (v0.5)
 
@@ -138,8 +136,7 @@ rat genes and QTLs associated with blood pressure:
 (Dont see anything? You need Flash Plugin version 7 for this to work.
 How can you gracefully handle browsers that dont have the plugin or an
 earlier version - I have had good success with Colin Moock's
-<a href="http://www.moock.org/webdesign/flash/detection/moockfpi/"
-class="external text" rel="nofollow">FlashPlayerInspector</a>. His page
+<a href="http://www.moock.org/webdesign/flash/detection/moockfpi/" class="external text" rel="nofollow">FlashPlayerInspector</a>. His page
 has more info on how this works (and when it doesnt), plus you can
 download the appropriate code (javascript) to test for the plugin and
 provide appropriate alternative text/content as required).
@@ -149,18 +146,14 @@ provide appropriate alternative text/content as required).
 Flash/Javascript interaction MouseOver Demos
 
 There is a real live demo at
-<a href="http://blog.gmod.org/nondrupal/FlashGViewer_forWeb"
-class="external text" rel="nofollow">flashGViewer doc page on the GMOD
+
 blog site</a>.
 
 ### Installation
 
-Flash GViewer is available at <a
-href="http://sourceforge.net/project/showfiles.php?group_id=27707&amp;package_id=161280"
-class="external text" rel="nofollow">Sourceforge</a> and all source code
+Flash GViewer is available at <a href="http://sourceforge.net/project/showfiles.php?group_id=27707&amp;package_id=161280" class="external text" rel="nofollow">Sourceforge</a> and all source code
 is available via the
-<a href="http://gmod.cvs.sourceforge.net/gmod/FlashGViewer/"
-class="external text" rel="nofollow">CVS repository</a>.
+<a href="http://gmod.cvs.sourceforge.net/gmod/FlashGViewer/" class="external text" rel="nofollow">CVS repository</a>.
 
 Basic installation is very simple, copy these files/directories to a
 directory on your webserver:
@@ -240,9 +233,8 @@ The `FlashVars` parameters that you can set are as follows:
 <tr class="header">
 <th>Parameter</th>
 <th>description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td>baseMapURL</td>
 <td>The URL of a file or server script that will return the XML
@@ -254,45 +246,7 @@ default the application assumes this is the longest chromosome and
 scales every other chromosome accordingly. If another chromosome is
 actually longer (eg. in C. elegans) then the scaling will be off unless
 this value is set.</p></td>
-</tr>
-<tr class="even">
-<td>annotationURL</td>
-<td>A URL of a file or server script that will provide the annotation
-XML</td>
-</tr>
-<tr class="odd">
-<td>annotationXML</td>
-<td>An embedded annotation XML string that defines the annotation
-directly in the HTML page, rather than the SWF file having to call a
-remote script or file. If the annotationXML parameter is defined it will
-take precedence over the annotation URL - ie it will use the XML
-embedded in the page rather than the remote source.</td>
-</tr>
-<tr class="even">
-<td>dimmedChromosomeAlpha</td>
-<td>The alpha value (transparency) of chromosomes with no annotations.
-Defaults to 100 (no transparency), set to value between 0 (invisible)
-and 100 to dim the chromosomes that have no annotation. Useful to
-highlight the chromosomes with annotation information, values between
-20-40 work well for this effect.</td>
-</tr>
-<tr class="odd">
-<td>bandDisplayColor</td>
-<td>The color of features drawn as bands, eg QTL. Should be set to a
-hexadecimal color using the Flash nomenclature, eg. 0xFF0000 is red, as
-opposed to traditional HTML nomenclature of #FF0000</td>
-</tr>
-<tr class="even">
-<td>wedgeDisplayColor</td>
-<td>The color of features drawn as wedges, eg Genes. Should be set to a
-hexadecimal color using the Flash nomenclature, eg. 0xFF0000 is red, as
-opposed to traditional HTML nomenclature of #FF0000</td>
-</tr>
-<tr class="odd">
-<td>titleBarText</td>
-<td>Text to be shown in the top left right corner of the GViewer - can
-be used to put a title on the display</td>
-</tr>
+
 <tr class="even">
 <td>browserURL</td>
 <td>Optional URL to create link out to genome browser for regions
@@ -302,15 +256,12 @@ this URL so it should be written with that fact in mind. The example
 above shows a valid URL for UCSC Rat genome. If the region sliders are
 used to select 1000 to 5000bp on chromosome 1, the final URL will look
 like:
-<p><a
-href="http://genome.ucsc.edu/cgi-bin/hgTracks?org=Rat%26position=Chr1:1000..5000"
-
+<p>
 <p>The part in purple comes from the browserURL value, the part in bold
 is added to the end of the URL to complete the browser URL. %26 is used
 to escape the ampersand present in the UCSC URL otherwise it interferes
 with the ampersands delimiting the various FlashVars parameters.</p></td>
-</tr>
-</tbody>
+
 </table>
 
 ### The BaseMap
@@ -320,7 +271,6 @@ name, banding pattern and colors. A perl script is provided in the
 scripts directory that takes the cytoBandIdeo files produced by UCSC and
 converts them to the GViewer baseMap XML format. If this data is
 available you can find the appropriate UCSC file by going to
-<a href="http://hgdownload.cse.ucsc.edu/downloads.html"
 
 your organism, find the annotation database and then see if there is a
 cytoBandIdeo.txt.gz file.
@@ -424,9 +374,7 @@ The following base maps are provided in the standard distribution.
 |----|----|----|
 | rat_ideo.xml | Rat genome with cytogenetic bands, created from UCSC cytoBandIdeo file | Yes - <a href="http://genome.ucsc.edu/" class="external text" |
 
-Genome Browser</a> | mouse_ideo.xml | Mouse genome with cytogenetic bands, created from UCSC cytoBandIdeo file | Yes - <a href="http://genome.ucsc.edu/" class="external text"
-
-**Comparative Maps (Synteny data from RGD VCMap SEQBASD v1.0)**
+Genome Browser</a> | mouse_ideo.xml | Mouse genome with cytogenetic bands, created from UCSC cytoBandIdeo file | Yes - **Comparative Maps (Synteny data from RGD VCMap SEQBASD v1.0)**
 
 | Base Map File | Map Description | External Links |
 |----|----|----|
@@ -479,29 +427,8 @@ The annotation XML format looks like this:
 <tr class="header">
 <th>XML Element</th>
 <th>description</th>
-</tr>
+
 </thead>
-<tbody>
-<tr class="odd">
-<td>chromosome</td>
-<td>The chromosome number that this feature belongs to</td>
-</tr>
-<tr class="even">
-<td>start</td>
-<td>start location in appropriate Units (probably basepairs)</td>
-</tr>
-<tr class="odd">
-<td>end</td>
-<td>end location in appropriate Units (probably basepairs)</td>
-</tr>
-<tr class="even">
-<td>type</td>
-<td>feature type, used to determine what glyph to use when rendering the
-feature - currently two types gene and qtl. Gene is displayed as a
-triangle with the point towards the chromosome at the location of the
-feature. QTL is displayed as a bar stretching from the start location to
-the end location.</td>
-</tr>
 <tr class="odd">
 <td>label</td>
 <td>The tooltip text that is displayed when the mouse is placed over the
@@ -510,13 +437,7 @@ chromosome view
 <p>color Flash hex representation of the band color (begins with 0x
 rather than a #), eg. 0xFF0000 would give a red feature. Can be used to
 create a customized color scheme for each individual feature.</p></td>
-</tr>
-<tr class="even">
-<td>link</td>
-<td>URL to link out to if the user clicks on the feature, eg. to go to a
-gene report when they click on a gene</td>
-</tr>
-</tbody>
+
 </table>
 
 ### Web Interface & CGI script
@@ -605,8 +526,7 @@ movie. This allows a higher degree of interactivity between the web
 content and the flash movie itself by allowing javascript to trigger
 actions in the movie without the User having to directly interact with
 the movie itself. This feature uses the
-<a href="http://weblogs.macromedia.com/flashjavascript/"
-class="external text" rel="nofollow">Flash/Javascript Integration
+
 Kit</a> and has been tested on Mac (Safari, Firefox) and windows (IE6)
 using Flash Player 7 and 8. A number of additional flash .swf and
 actionscript files and some javascript files are required, these are

@@ -293,278 +293,7 @@ script.
 You can do this for example by
 
 - downloading the zip file from jbrowse.org, e.g.
- <a href="https://jbrowse.org/releases/JBrowse-1.12.1.zip"
- class="external free"
- rel="nofollow">https://jbrowse.org/releases/JBrowse-1.12.1.zip</a>
-- unzip this file into your web server directory like /var/www/html or
- similar
-- make this directory "owned" by you e.g. \`sudo chown -R myusername
- /var/www/html/jbrowse\` (not strictly necessary)
-- cd into /var/www/html/jbrowse and run the setup.sh script e.g.
- \`./setup.sh\`
-
-Then you should be ready to go. Note that as long as setup.sh completes
-the "Installing Perl pre-requisites" phase of setup.sh you should be
-good to go (the other steps are not strictly needed)
-
-Now open up your website e.g.
-<a href="http://localhost/jbrowse" class="external free"
-
-is is "setup" and you can see
-<a href="http://localhost/jbrowse/?data=sample_data/json/volvox"
-
-has example data
-
-Then you can simply run a small script to get your own genome loaded.
-For example, while you are in /var/www/html/jbrowse folder, then run
-
- bin/prepare-refseqs.pl --fasta your_genome.fa
-
-This will create a folder named "data", and then visiting
-<a href="http://localhost/jbrowse/" class="external free"
-
-this "data" folder and youll see your genome.
-
-Alternatively: you can try the JBrowse Docker container for a
-containerized deployment, or the JBrowse Desktop program to run without
-a web server (similar to IGV)
-
-## How do I load my genome as a FASTA file?
-
-If you have JBrowse installed to your web folder and have run setup.sh,
-then you can download a FASTA file for your genome and run
-
- bin/prepare-refseqs.pl --fasta yourfile.fasta
-
-This will setup a "data" subfolder inside your jbrowse subdirectory with
-your genome prepared to view. You can investigate data/trackList.json
-and other files in this "data" folder to see what it generated.
-
-Then just open up
-"<a href="http://yourserver.com/jbrowse" class="external free"
-
-visible with the reference sequence as a track. By default, visiting
-"<a href="http://yourserver.com/jbrowse" class="external free"
-
-that generated "data" folder. Other configurations are possible, but
-this is the easiest one.
-
-## How do I setup a GFF track?
-
-The most common feature track to use is a GFF file
-
-Using flatfile-to-json.pl is the easiest and most optimal way to load a
-GFF file for jbrowse
-
-You can run
-
- bin/flatfile-to-json.pl --gff myfile.gff --trackLabel trackLabel
-
-Refresh your browser and your GFF file should be visible as a track. You
-may also experiment with adding --trackType CanvasFeatures, which is a
-newer track type that is more flexible to configure, or --type mRNA to
-only load mRNA features from the GFF, or other parameters that are
-listed in flatfile-to-json.pl --help.
-
-## How do I set up a BAM file?
-
-When you set up a BAM file in jbrowse, the best way to do it is as
-follows
-
-1. Put the BAM file and the BAM index (.bai) in your data directory
- (e.g. you downloaded jbrowse, and your did prepare-refseqs.pl, which
- created a data subfolder. Put your BAM file in there)
-2. Then use add-bam-track.pl like this: add-bam-track.pl --label mybam
- --bam_url mybam.bam --in data/trackList.json
-3. This will only create a simple section of configuration in your data
- directory's trackList.json for the BAM file that will look like
- {
- "storeClass" : "JBrowse/Store/SeqFeature/BAM",
- "urlTemplate" : "mybam.bam",
- "label" : "mybam",
- "type" : "JBrowse/View/Track/Alignments2",
- "key" : "mybam"
- }
-
-This basically just instructs JBrowse to fetch "mybam.bam" using the
-class that understands BAM data, "JBrowse/Store/SeqFeature/BAM", and
-display it with the "Alignments2" tracktype. If this does not work
-please post to github or gmod-ajax@lists.sourceforge.net
-
-Other notes
-
-- Don't use bam-to-json.pl, it is old and converting your probably
- humongous next-gen-sequencing BAM into text json is unwieldy
-- Your bam index should just be named the same as your BAM with .bai on
- the end
-- The add-bam-track.pl does NOT copy the bam to your data directory for
- you, you put it there yourself, and specify the --bam_url
- appropriately
-- baiUrlTemplate is unnecessary if your bai file is just your bam file
- with .bai added onto the end, in that case it is found automatically
-
-You can also add your config into a tracks.conf file instead of the
-trackList.json file, but you use a different format, for example
-
- [tracks.mybam]
- type=Alignments2
- urlTemplate=mybam.bam
-
-This is functionally equivalent to the trackList.json entry above
-
-## How do I set up a BigWig file?
-
-When you set up a BigWig file in jbrowse, the best way to do it is as
-follows
-
-1. Put the BigWig file in your data directory and run add-bw-track.pl,
- so if you have data/file.bw, run the command \`add-bw-track.pl
- --label mybw --bam_url file.bw\`
-2. This will update your trackList.json to have something like
- {
- "storeClass" : "JBrowse/Store/SeqFeature/BigWig",
- "urlTemplate" : "file.bw",
- "label" : "mybw",
- "type" : "JBrowse/View/Track/Wiggle/Density",
- "key" : "mybw"
- }
-
-You could also add the --plot argument to add-bw-track.pl to use the
-XYPlot version of the bigwig track.
-
-Alternatively, you can manually add that snippet into trackList.json, or
-add this alternative track conf form into your tracks.conf file
-
- [tracks.mybw]
- storeClass=JBrowse/Store/SeqFeature/BigWig
- urlTemplate=file.bw
- type=JBrowse/View/Track/Wiggle/Density
-
-Notes:
-
-- It is discouraged to use bin/wig-to-json.pl, it is a legacy script
- that converts a wiggle file into a series of pictures using libpng for
- viewing in jbrowse. The direct ability to access bigwig files is much
- better, faster, and does not require any file conversions
-- The urlTemplate is a path relative to your data directory, so if your
- file is in your data directory, it only needs to be the filename of
- the bigwig.
-
-## How do I set up a VCF file?
-
-This is where the training wheels come off
-
-There is no add-vcf-track.pl, so you have to edit trackList.json
-yourself
-
-First bgzip and tabix your vcf file
-
- bgzip myfile.vcf
- tabix -p vcf myfile.vcf.gz
-
-If your VCF isn't sorted for any reason, just use the GNU sort utility
-to sort it by chromosome and coordinate or get vcf-sort from vcftools
-
-Now that your VCF is indexed, follow these steps
-
-1. Put the myfile.vcf.gz and myfile.vcf.gz.tbi in your data directory
-2. Edit data/trackList.json
-3. Put the following in there:
- {
-   "label": "mytrack",
-   "urlTemplate": "myfile.vcf.gz",
-   "storeClass": "JBrowse/Store/SeqFeature/VCFTabix",
- "type": "CanvasVariants"
- }
-
-That isn't too bad right? All that add-bam-track.pl does is automate
-that for your similarly for BAMs, so now that you have edited the config
-file by hand you are ready to take on the world!
-
-Note you could also add your track to tracks.conf
-
- [tracks.mytrack]
- urlTemplate=myfile.vcf.gz
- storeClass=JBrowse/Store/SeqFeature/VCFTabix
- type=CanvasVariants
-
-Both of these configurations represent the same track.
-
-## How do I get IndexedFasta track to work in JBrowse
-
-A short trackList.json with an IndexedFasta reference sequence track
-would look like this
-
- {
- "tracks" : [
- {
- "label" : "refseqs",
- "key": "Reference sequence",
- "storeClass" : "JBrowse/Store/SeqFeature/IndexedFasta",
- "urlTemplate" : "SOAPdenovo-genome.fa",
- "useAsRefSeqStore" : true,
- "type" : "Sequence"
- }
- ],
- "refSeqs" : "SOAPdenovo-genome.fa.fai"
- }
-
-You can see from this that a couple things are needed
-
-- useAsRefSeqStore set to true
-- making label: refseqs is important when the storeClass is not the
- normal SequenceChunks class
-- the refSeqs attribute refers to the FASTA index file (normally it
- points to the refSeqs.json file)
-
-With this setup, you do not need to have run prepare-refseqs.pl on a
-FASTA file. Instead you can simply use the "samtools faidx" program to
-index your fasta file in a data directory, and set trackList.json up in
-this format.
-
-# General information
-
-## What webserver is needed for JBrowse
-
-Most established HTTP servers such as Apache or nginx can work. You can
-just unpack JBrowse into your http web directory (/var/www/html, or
-htdocs, or similar) and follow the setup instructions
-<a href="http://jbrowse.org/code/JBrowse-1.12.1/docs/tutorial/"
-
-Other configuration about your server will depend on your needs, but
-generally no special setup is needed for the http server, and there is
-no "server side" code used by JBrowse (cgi, php, etc).
-
-Note: servers like "SimpleHTTPServer" from Python or "http-server" from
-NPM are generally not full featured enough to run all JBrowse features
-correctly (SimpleHTTPServer does not support Range queries, and
-http-server interprets tabix files incorrectly). RangeHTTPServer does
-pass the test suite for jbrowse though, so it should work for tests
-<a href="https://github.com/danvk/RangeHTTPServer" class="external free"
-
-compressed json files).
-
-Also note: sometimes, people will download JBrowse and double click the
-html file and open up file:///c/myfolder/jbrowse/index.html in the
-webbrowser, however, running JBrowse like this is not recommended. This
-may appear to work for some limited cases but will fail on many others.
-You can use JBrowse Desktop if you want to use jbrowse locally without a
-webserver.
-
-Since 1.12.4: The JBrowse "jb_run" script in 1.12.4 can be used to run
-JBrowse. It uses a custom express.js server tailored to serve all
-content headers directly.
-
-## What is the difference between JBrowse-1.12.1.zip and JBrowse-1.12.1-dev.zip?
-
-Ignoring version numbers here, the difference is that one is a "release"
-version and one is a "development" version. If you are going to be
-modifying source code of JBrowse's codebase, you probably want the
-development version.
-
-The "release" version goes through a build step with
-<a href="https://en.wikipedia.org/wiki/Minification_(programming)"
-class="external text" rel="nofollow">minification</a> so that loading
+ <a href="https://jbrowse.org/releases/JBrowse-1.12.1.zip" class="external text" rel="nofollow">minification</a> so that loading
 the page takes less bandwidth. Different parts of the code go into
 different "layers", but the main layer that includes most JBrowse source
 code and JBrowse libraries goes into src/dojo/dojo.js
@@ -703,15 +432,7 @@ search for things that generate-names.pl indexed here.
 
 Also, the search index can be used to "link" to features, for example,
 if you construct a link such as
-<a href="http://localhost/jbrowse/?loc=GENE1234" class="external free"
-
-Then the search index will resolve the location of that gene and jump to
-it automatically.
-
-## How do I get full text descriptions to be searched?
-
-Try out <a href="https://github.com/cmdcolin/jbrowse_elasticsearch"
-class="external text" rel="nofollow">jbrowse_elasticsearch</a>, it is
+<a href="http://localhost/jbrowse/?loc=GENE1234" class="external free" Then the search index will resolve the location of that gene and jump to it automatically. ## How do I get full text descriptions to be searched? Try out <a href="https://github.com/cmdcolin/jbrowse_elasticsearch" class="external text" rel="nofollow">jbrowse_elasticsearch</a>, it is
 still experimental but it allows this. Or, implement your own JBrowse
 REST names API. The default generate-names.pl is not built for searching
 full text descriptions.
@@ -727,13 +448,7 @@ This enables you to have "multiple data directories".
 Once the data directories are ready then use the URL bar to select which
 data directory to use with ?data=my_data_dir e.g.
 
-<a href="http://mysite.org/jbrowse/?data=data1" class="external free"
-
-<a href="http://mysite.org/jbrowse/?data=data2" class="external free"
-
 Note that with
-<a href="http://genomearchitect.org" class="external text"
-
 given directory and add the directories via the user interface.
 
 You can also setup the "dataset selector" see [\#What is the dataset
@@ -750,8 +465,7 @@ trackList.json or tracks.conf on your data directory, and then in
 jbrowse.conf, add a list of all your datasets with the dataset_ids that
 you listed in the genome's data directory.
 
-See <a href="/wiki/JBrowse_Configuration_Guide#Dataset_Selector"
-
+See 
 ## How do I change the name that is displayed on my features
 
 If you don't like the names in the "Name" or "ID" column of your GFF,
@@ -841,8 +555,7 @@ box, and it can also support HTML, e.g
  "metadata": {"randominfo": "<p style='color:green'>Green text</p>", "otherrandominfo": "<p style='color:red'>Red text</p>"}
 
 You can also use the fmtDetailMeta and fmtFieldMeta callback functions
-to change pre-existing values <a href="/wiki/JBrowse_Configuration_Guide#Additional_customizations_to_the_pop-up_boxes"
-
+to change pre-existing values 
 ## How do I customize the dialog boxes for the features?
 
 There are many ways to do so.
@@ -858,14 +571,12 @@ There are many ways to do so.
  but you can access feature information from this.feature inside the
  callback
 3. Set action: "newWindow" and url:
- "<a href="http://google.com/?q=%7Bname%7D" class="external free"
- rel="nofollow">http://google.com/?q={name}</a>" can redirect to
+ "<a href="http://google.com/?q=%7Bname%7D" class="external free" rel="nofollow">http://google.com/?q={name}</a>" can redirect to
  search google for the feature's name (note: the {name} is a template
  parameter that is automatically filled out when a feature is
  clicked)
 4. Set action: "iframeDialog" and url:
- "<a href="http://google.com?q=%7Bname%7D" class="external free"
- rel="nofollow">http://google.com?q={name}</a>"
+ "<a href="http://google.com?q=%7Bname%7D" class="external free" rel="nofollow">http://google.com?q={name}</a>"
 5. Set onClick-\>action to contentDialog and then set onClick-\>content
  to a string or a functioning returning a string or a "promise". A
  promise can come from calling dojo.xhrGet or similar so it can
@@ -882,20 +593,14 @@ then your popups will have more information.
 ## How do I customize the main menu bar
 
 Typically this is done using a plugin. You can make your plugin add new
-menu items. See the RegexSequenceSearch plugin for an example <a
-href="https://github.com/GMOD/jbrowse/blob/master/plugins/RegexSequenceSearch/js/main.js#L23-L30#L23-L30"
-
+menu items. See the RegexSequenceSearch plugin for an example 
 You can also create a new "menu" i.e. (default says file, view, help)
 and you can extend it to use (file, view, tools, help) or similar. The
-GMOD/Apollo codebase does this <a
-href="https://github.com/GMOD/Apollo/blob/master/client/apollo/js/main.js#L368-L379#L368-L379"
-
+GMOD/Apollo codebase does this 
 ## How do I customize the "track menu" on a track?
 
 In general, you would want to make a new "track type", you can override
-\_trackMenuOptions on your custom track type. See <a
-href="https://github.com/cmdcolin/gccontent/blob/master/js/View/Track/GCContentXY.js"
-
+\_trackMenuOptions on your custom track type. See 
 for example
 
 ## How do I customize the right-click menus on features
@@ -962,7 +667,6 @@ track labels
 
 The easiest way to "embed jbrowse" on another page would be to use an
 iframe to link to the jbrowse instance of choice e.g.
-<a href="/wiki/JBrowse_Configuration_Guide#Embedded_mode"
 
 Note that it is also possible in theory (and sometimes in practice) to
 embed JBrowse without an iframe. For example, you can take the
@@ -1031,8 +735,7 @@ implicitly. The notation for the query start/end and subject start/end
 are shortened as qend, send, sstart, and qstart
 
 We use the addFeatures URL parameter of JBrowse to make the features
-appear. For reference, see <a href="/wiki/JBrowse_Configuration_Guide#Controlling_JBrowse_with_the_URL_Query_String"
-
+appear. For reference, see 
  require 'json'
  module SequenceServer
  module Links
@@ -1208,10 +911,8 @@ subfeatureClasses allows you to create a map e.g.
 ## How do I create a Tabix indexed GFF
 
 The most reliable way to do this is to use gff3sort from
-<a href="https://github.com/billzt/gff3sort" class="external free"
 
-See <a href="http://biorxiv.org/content/early/2017/06/04/145938"
-
+See 
 for a description of their algorithm
 
 Note that you can try and use GNU sort (sort -k1,1 -k4,4n) or
@@ -1262,7 +963,6 @@ open that track while browsing chr1
 ## Can I add a loading bar while JBrowse is starting up?
 
 Yes, you can configure one. See this section
-<a href="/wiki/JBrowse_Configuration_Guide#Configure_a_Loading_Page"
 
 You could also listen for other milestone events to trigger other
 loading events (see DebugEvents plugin for details)
@@ -1433,9 +1133,7 @@ the feature). When you are out of features for the query region, call
 finishCallback.
 
 Check out the genes store class from the myvariantviewer plugin for an
-example of a simple custom adaptor <a
-href="https://github.com/cmdcolin/myvariantviewer/blob/master/js/Store/SeqFeature/Genes.js"
-
+example of a simple custom adaptor 
 ## What is a plugin useful for?
 
 A JBrowse plugin can do a wide variety of things. Some common use-cases
@@ -1449,8 +1147,7 @@ Other things that are extensible include
 
 - accessing custom search backends (the so called "Names API")
 - accessing custom filter functions
- <a href="https://github.com/cmdcolin/filterplugin" class="external free"
- rel="nofollow">https://github.com/cmdcolin/filterplugin</a>
+ 
 - making custom "Save track data" export formats
 
 One cool thing is that when you create a plugin, you can simply
@@ -1460,11 +1157,8 @@ JBrowse will load the "class" from your plugin and initialize it
 ## What background should I have for creating a plugin
 
 Make sure to review this link describing dojo declare, the way dojo
-declares new object types <a
-href="http://dojotoolkit.org/reference-guide/1.10/dojo/_base/declare.html"
-
+declares new object types 
 Also review
-<a href="http://dojotoolkit.org/documentation/tutorials/1.9/modules/"
 
 Understanding "\*dojo declare\*" and \*asynchronous module definition
 (AMD)\* will help you understand the “preamble” on the top of every file
@@ -1570,8 +1264,7 @@ only used in wig-to-json.pl and this is superseded by directly reading
 BigWig files (no conversion step needed)
 
 You can follow these instructions for how to setup a BigWig file if
-needed <a href="/wiki/JBrowse_FAQ#How_do_I_set_up_a_BigWig_file.3F"
-
+needed 
 ## I see a message that says "Congratulations, JBrowse is on the web" but I don't see my genome
 
 This message normally means that jbrowse is setup but a genome hasn't
@@ -1629,7 +1322,6 @@ isn't working. You can try a couple things to fix the error
 
 Note if there are continued troubles, you can try an alternative search
 engine, such as jbrowse_elasticsearch (an experimental plugin)
-<a href="https://github.com/cmdcolin/jbrowse_elasticsearch/"
 
 ## What is this error message "Argument isn't numeric in addition (+)" loading GFF3?
 
@@ -1829,7 +1521,6 @@ If you get the error "Building and installing legacy bam-to-json.pl
 support (superseded by direct BAM tracks) ... failed. See setup.log file
 for error messages. If you really need bam-to-json.pl (most users
 don't), try reading the Bio-SamTools troubleshooting guide at
-<a href="https://metacpan.org/source/LDS/Bio-SamTools-1.33/README"
 
 for help getting Bio::DB::Sam installed."
 
@@ -1908,18 +1599,14 @@ You can use code such as this
  </script>
 
 With this setup, you can pass URL parameters from the URL of the parent
-page e.g. <a
-href="http://localhost/parent_page/?data=mydata&amp;loc=chr1:1..10000"
-
+page e.g. 
 and it will forward those URL params to the jbrowse instance (located at
-<a href="http://localhost/jbrowse" class="external free"
 
 autoupdated when you change locations
 
 ## Can I use JBrowse with phantomJS?
 
-Yes! See <a href="/wiki/JBrowse_Configuration_Guide#Rendering_high_resolution_screenshots_using_PhantomJS"
-
+Yes! See 
 for an example
 
 ## How do I convert GTF to GFF
@@ -1939,7 +1626,6 @@ a .nojekyll file in the root directory.
 
 This bypasses the normal jekyll parser of github and allows jbrowse to
 load
-<a href="https://github.com/blog/572-bypassing-jekyll-on-github-pages"
 
 ## What is the benefit of using biodb-to-json.pl?
 
@@ -1972,7 +1658,6 @@ Yes! Try setting style.featureScale to a very small number like
 ## Can I visualize junctions from RNA-seq data
 
 Yes, try out the SashimiPlot plugin!
-<a href="https://github.com/cmdcolin/sashimiplot" class="external free"
 
 It dynamically calculates the splicing coverage of a track or uses
 junctions.bed files for junctions
@@ -1981,7 +1666,6 @@ junctions.bed files for junctions
 
 Yes, the GCContent plugin will calculate the GCContent from your
 sequence data automatically. See
-<a href="https://github.com/cmdcolin/gccontent" class="external free"
 
 It works fairly well on mid-size genomes. If you have very large
 megabase scale assemblies, then you might consider pre-calculating the
@@ -1990,7 +1674,6 @@ GCContent.
 ## Can I view GWAS results in JBrowse?
 
 Yes, the GWASViewer plugin does this.
-<a href="https://github.com/cmdcolin/gwasviewer/" class="external free"
 
 ## What do the colors mean on the BAM files for JBrowse
 
@@ -2032,7 +1715,6 @@ tracks. This must be enabled manually in the config at the moment.
 
 You can make a custom plugin to do this. The "multibigwig" plugin is an
 example of this
-<a href="https://github.com/cmdcolin/multibigwig" class="external free"
 
 ## How do I get coverage for a BAM file?
 
@@ -2046,7 +1728,6 @@ Also note: with the third option, you can make it so that your BAM track
 has a bigwig when zoomed out, but then shows the reads when zoomed in.
 Any CanvasFeatures track can use a bigwig for summary histograms. The
 Alignments2 volvox-sorted.bam track is an example of this. See
-<a href="/wiki/JBrowse_Configuration_Guide#Configuring_Summary_Histograms"
 
 ## Can I zoom even closer to the base level?
 

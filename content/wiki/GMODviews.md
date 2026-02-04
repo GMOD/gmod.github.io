@@ -13,16 +13,13 @@ construction.</span>
 GMODviews will be presented at [PAG 2011](/wiki/PAG_2011).
 
 GMODviews is built on
-<a href="http://drupal.org" class="external text" rel="nofollow">Drupal
-6</a>, and aims to provide integration with 3 major Drupal modules: CCK,
+<a href="http://drupal.org" class="external text" rel="nofollow">Drupal 6</a>, and aims to provide integration with 3 major Drupal modules: CCK,
 Views, and Panels, so as to full access to advanced Drupal
 functionality. One immediate goal is to provide an intermediate
 integration of these with [Tripal](/wiki/Tripal), which does not
 yet have such integration. GMODviews also provides tools for creating
 generic *data mashups* with data from essentially any external sources,
-such as <a href="http://flybase.org/" class="external text"
-
-be stored in the local Drupal database, to thus create a
+such as be stored in the local Drupal database, to thus create a
 custom-knowledge-base for further data integration and analysis. Views
 integration allows complex [SQL](/wiki/Glossary#SQL) queries to be
 performed and visualized in custom *data mashups* using a wide-variety

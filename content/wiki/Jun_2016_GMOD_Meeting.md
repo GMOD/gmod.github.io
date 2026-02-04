@@ -9,7 +9,6 @@ data-cellpadding="10">
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td>
 
@@ -18,31 +17,21 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e1/GMOD2016ColorsBigLetters_300px.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e1/GMOD2016ColorsBigLetters_300px.png 2x"
 width="300" height="252" alt="GMOD2016ColorsBigLetters 300px.png" />
 
-</td>
 <td style="font-size: 170%; line-height: 120%"><strong>2016 GMOD
 Meeting</strong><br />
 <br />
 June 30 - July 1, 2016<br />
-<a href="http://iu.edu/" class="external text" rel="nofollow">Indiana
-University</a><br />
+<a href="http://iu.edu/" class="external text" rel="nofollow">Indiana University</a><br />
 Bloomington, Indiana, United States<br />
 <br />
 &#10;
 <br />
 <br />
-<a href="https://twitter.com/search?q=%23GMOD2016" class="external text"
 
-href="https://twitter.com/gmodproject" class="external text"
-
-</td>
-</tr>
-</tbody>
 </table>
 
 GMOD will be holding a community meeting on June 30th and July 1st in
 Bloomington, IN, immediately after the
-<a href="https://gcc2016.iu.edu/" class="external text"
-
 Meetings](/wiki/Meetings) are a mix of
 [user](/wiki/GMOD_Membership#Users) and
 [developer](/wiki/GMOD_Membership#Developers) presentations,
@@ -58,8 +47,7 @@ title and abstract.
 
 If you have any suggestions or requests for the meeting, please contact
 the
-<a href="mailto:help@gmod.org" class="external text" rel="nofollow">GMOD
-help desk</a>.
+<a href="mailto:help@gmod.org" class="external text" rel="nofollow">GMOD help desk</a>.
 
  GMOD</span>](#About_GMOD)
 - [Registration](#Registration)
@@ -112,30 +100,17 @@ The registration fee includes lunch on June 30th.
 | Time | Topic | Presenter(s) | Presentation |
 |----|----|----|----|
 | 08:50 | Pre-meeting continental breakfast | 09:15 | Introductions |
-| 09:40 | The State of GMOD | Scott Cain | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3e/GMOD2016_GMOD.pdf" class="internal" |
-title="GMOD2016 GMOD.pdf">Intro</a>, <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/34/GMOD2016_InterMine.pdf"
-class="internal" title="GMOD2016 InterMine.pdf">InterMine</a>, <a
-href="https://www.dropbox.com/s/7i39svwlegfr4rq/MAKER_GMOD_2016.pdf?dl=0"
-class="external text" rel="nofollow">MAKER</a> | 10:10 | Introduction to uMOD | Scott Cain | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/7e/GMOD2016_uMOD.pdf" class="internal"
-title="GMOD2016 uMOD.pdf">Slides</a> | 10:35 | Coffee | 10:50 | GMOD in Action: The Legume Federation Project | Ethalinda Cannon | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/24/LegFed_GMOD2016.pdf" class="internal"
-title="LegFed GMOD2016.pdf">Slides</a> | 11:20 | [JBrowse](/wiki/JBrowse) Update | Eric Yao | <a
-href="https://drive.google.com/a/berkeley.edu/file/d/0BzJAAJpIcu9hVFloS2R6ZUxhcUE/view?usp=sharing"
-class="external text" rel="nofollow">Slides</a> | 11:50 | Lunch | 1:00 | [Apollo](/wiki/Apollo): Collaborative Manual Annotation in the GMOD Workflow | <a href="https://github.com/nathandunn" class="external text"
-
-href="http://arthropods.eugenes.org/EvidentialGene/about/evigenegmod1606iu.pdf"
-class="external text" rel="nofollow">Slides</a> | 3:45 | FlyBase Update and Chado discussion | Josh Goodman ### Friday, July 1
+| 09:40 | The State of GMOD | Scott Cain | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3e/GMOD2016_GMOD.pdf" class="internal" | title="GMOD2016 GMOD.pdf">Intro</a>, <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/34/GMOD2016_InterMine.pdf" class="internal" title="GMOD2016 InterMine.pdf">InterMine</a>, <a href="https://www.dropbox.com/s/7i39svwlegfr4rq/MAKER_GMOD_2016.pdf?dl=0" class="external text" rel="nofollow">MAKER</a> | 10:10 | Introduction to uMOD | Scott Cain | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/7e/GMOD2016_uMOD.pdf" class="internal" title="GMOD2016 uMOD.pdf">Slides</a> | 10:35 | Coffee | 10:50 | GMOD in Action: The Legume Federation Project | Ethalinda Cannon | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/24/LegFed_GMOD2016.pdf" class="internal" title="LegFed GMOD2016.pdf">Slides</a> | 11:20 | [JBrowse](/wiki/JBrowse) Update | Eric Yao | <a href="https://drive.google.com/a/berkeley.edu/file/d/0BzJAAJpIcu9hVFloS2R6ZUxhcUE/view?usp=sharing" class="external text" rel="nofollow">Slides</a> | 11:50 | Lunch | 1:00 | [Apollo](/wiki/Apollo): Collaborative Manual Annotation in the GMOD Workflow | href="http://arthropods.eugenes.org/EvidentialGene/about/evigenegmod1606iu.pdf"
 
 | Time | Topic | Presenter(s) | Presentation |
 |----|----|----|----|
 | 08:50 | Pre-meeting continental breakfast | 09:15 | Tripal Expression module and search |
 | Meg Staton | [Slides](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0b/GMOD_Staton.pdf) | 09:45 | Lightning talks, including Asela Dassanayake, Eric Rasche and Thoba Lose |
-| <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/15/GMOD_Asela.pdf" class="internal" | | | |
-title="GMOD Asela.pdf">Asela/LanzaTech</a> | 11:30 | Lunch (on your own) | 1:00 | Tripal workshop | ## Agenda items
+| <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/15/GMOD_Asela.pdf" class="internal" | | | | title="GMOD Asela.pdf">Asela/LanzaTech</a> | 11:30 | Lunch (on your own) | 1:00 | Tripal workshop | ## Agenda items
 
 More to be added as we confirm more speakers. If you are interested in
 giving a talk please contact the
-<a href="mailto:help@gmod.org" class="external text" rel="nofollow">GMOD
-help desk</a>.
+<a href="mailto:help@gmod.org" class="external text" rel="nofollow">GMOD help desk</a>.
 
 - GMOD project updates, including [Tripal](/wiki/Tripal),
  [Galaxy](/wiki/Galaxy), [JBrowse](/wiki/JBrowse),
@@ -147,8 +122,7 @@ help desk</a>.
 - Tripal update (Lacey Sanderson)
 - Tripal Expression module and search (Ming Chen)
 - EvidentialGene project at
- <a href="http://eugenes.org/EvidentialGene/" class="external free"
- rel="nofollow">http://eugenes.org/EvidentialGene/</a> (Don
+ <a href="http://eugenes.org/EvidentialGene/" class="external free" rel="nofollow">http://eugenes.org/EvidentialGene/</a> (Don
  Gilbert)
 - DictyBase on using and extending GMOD tools (Chado, JBrowse) and new
  infrastructure(docker and possibly kubernetes) (Siddhartha Basu)
@@ -158,23 +132,17 @@ help desk</a>.
 ## Logistics
 
 If you require lodging, we have partnered with the
-<a href="https://gcc2016.iu.edu/" class="external text"
-
 You DO NOT have to register for the GCC2016 conference to utilize
 housing. Just check HOUSING ONLY when registering.
 
 ### Shared Rides
 
-Please put your travel times <a
-href="https://docs.google.com/spreadsheets/d/1sBD74e9DTldNshPgZzRNQspts1f9pASjMww105-m-5s/edit#gid=0#gid=0"
-class="external text" rel="nofollow">here</a>.
+Please put your travel times <a href="https://docs.google.com/spreadsheets/d/1sBD74e9DTldNshPgZzRNQspts1f9pASjMww105-m-5s/edit#gid=0#gid=0" class="external text" rel="nofollow">here</a>.
 
 "It's tempting to see bioinformatics as a collection of potential
 problems. Being at a GMOD meeting helps us see bioinformatics as a
 collection of potential solutions."
 
 Isabelle Phan,
-<a href="http://www.seattlebiomed.org" class="external text"
-
 (Thanks to Dave Clements for the nice
 logo)

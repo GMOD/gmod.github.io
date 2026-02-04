@@ -97,16 +97,7 @@ There are several things to know about this instance:
  tutorial instead of "tutorialpag.jbrowse.org".
 - The easiest way to do the tutorial is with the **ubuntu** user, and
  your instance of JBrowse would then be at
- <a href="http://tutorialpag.jbrowse.org/~ubuntu" class="external free"
- rel="nofollow">http://tutorialpag.jbrowse.org/~ubuntu</a>
-
-## Prerequisites (already installed)
-
-- NodeJS
-
-Installed using the instructions on <a
-href="https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions#debian-and-ubuntu-based-linux-distributions"
-class="external text" rel="nofollow">Nodejs.org</a>:
+ <a href="http://tutorialpag.jbrowse.org/~ubuntu" class="external free" ## Prerequisites (already installed) - NodeJS Installed using the instructions on <a href="https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions#debian-and-ubuntu-based-linux-distributions" class="external text" rel="nofollow">Nodejs.org</a>:
 
  Don't do:
  $ curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash - &&sudo apt-get install -y nodejs
@@ -123,10 +114,8 @@ class="external text" rel="nofollow">Nodejs.org</a>:
 
 - A script to create several users with `public_html` directories
 - Already installed the
- <a href="https://jbrowse.org/jb2/docs/cli/" class="external text"
- rel="nofollow">JBrowse command line interface (CLI)</a> via the
- <a href="https://jbrowse.org/jb2/docs/quickstart_cli/"
- class="external text" rel="nofollow">directions</a> (i.e.,
+  rel="nofollow">JBrowse command line interface (CLI)</a> via the
+ <a href="https://jbrowse.org/jb2/docs/quickstart_cli/" class="external text" rel="nofollow">directions</a> (i.e.,
  `sudo npm install -g @jbrowse/cli`)
 - Installed bgzip, tabix, samtools and minimap2 via apt:
  `sudo apt-get install samtools tabix minimap2`.
@@ -170,7 +159,6 @@ files we are going to use in the tutorial. If we now navigate to the
 tutorial machine's website with the username on the slip provided at the
 beginning, you should see a page indicating that JBrowse was installed
 but not configured:
-<a href="http://tutorialpag.jbrowse.org/~userXX" class="external free"
 
 substitute in your username in the URL)
 
@@ -254,9 +242,7 @@ command line (sort and then pipe the result to bgzip):
  sort -t"`printf '\t'`" -k1,1 -k4,4n c_elegans.genes.gff3 |bgzip > c_elegans.genes.sorted.gff3.gz
 
 Note that this command, while it will work, is perhaps a little over
-simplistic. See the <a
-href="https://jbrowse.org/jb2/docs/quickstart_web/#adding-a-gff3-file-with-gff3tabix#adding-a-gff3-file-with-gff3tabix"
-class="external text" rel="nofollow">JBrowse website for a little more
+simplistic. See the 
 information on preparring GFF3 files</a>.
 
 Then tabix index it:
@@ -287,8 +273,7 @@ in a tooltip.
 
 The `jbrowse` CLI provides tools to create text indexes of many of the
 data sources we used, like tabix indexed files. Note that it does not
-<a href="https://jbrowse.org/jb2/docs/config_guides/text_searching/"
-class="external text" rel="nofollow">index JBrowse 1 (NClist) data</a>;
+<a href="https://jbrowse.org/jb2/docs/config_guides/text_searching/" class="external text" rel="nofollow">index JBrowse 1 (NClist) data</a>;
 that is somewhat more complicated and out of scope for this tutorial. We
 can create a searchable index for the Genes track we created. To do
 that, on the command line in the public_html directory, run the command
@@ -365,8 +350,7 @@ it in the desktop version no matter what.
 ## Adding BAM/CRAM data
 
 The *C. elegans* Natural Diversity Resource
-(<a href="http://elegansvariation.org/" class="external free"
-
+(
 variant data for many strains of *C. elegans* and makes them available
 to the research community. An example of the read data they provide is
 this BAM file for the CB4854 strain. To load a BAM file, we simply
@@ -407,8 +391,7 @@ sorted, bgzipped and tabix indexed in pretty much the same way as GFF
 this case, there is an already indexed file for wild variants of *C.
 elegans* sitting in a Google API share (which already has CORS enabled).
 These data a provided by the *C. elegans* Natural Diversity Resource
-(<a href="http://elegansvariation.org/" class="external free"
-
+(
 very simple, just supplying the URL of the file and a name for the
 track:
 
@@ -715,8 +698,7 @@ selecting SVInspectorView from the menu.
 In the resulting dialog, we can use a Manta-generated set of SV
 predictions comparing a *C. elegans* strain (VC109) to the N2 workhorse
 strain. This experiment was performed by
-<a href="https://doi.org/10.1038/s41598-021-97764-9"
-class="external text" rel="nofollow">Maroilley et al</a> with short
+<a href="https://doi.org/10.1038/s41598-021-97764-9" class="external text" rel="nofollow">Maroilley et al</a> with short
 reads. To start, we can use this url for the Manta VCF file:
 
  https://s3.amazonaws.com/agrjbrowse/MOD-jbrowses/WormBase/static_tracks/modencode-bucket/test/maroilley/candidateSV.vcf.gz
@@ -798,9 +780,7 @@ arc sets" button in the upper left of the frame.
 JBrowse 2 has several tools available for changing the way things look
 (adding plugins, modifying the config.json manually to change things
 like highlight colors, etc) but one easily accessible method is using
-JEXL (<a href="https://github.com/TomFrost/Jexl" class="external text"
-
-JBrowse desktop application or the admin-server, we could make these
+JEXL (JBrowse desktop application or the admin-server, we could make these
 changes directly on the tracks we are creating, but since we are using
 the JBrowse web application as a "normal" user, we can only make changes
 to a personal copies of tracks. The process though is fundamentally the
@@ -931,7 +911,6 @@ width="1000" height="220" alt="Admin-server.png" />
 
 The part we need is the adminKey. In a browser window, enter a URL that
 looks like this:
-<a href="http://tutorialpag.jbrowse.org:9090?adminKey=yourkey"
 
 ## Using the admin-server to add an assembly
 

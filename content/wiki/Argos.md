@@ -31,8 +31,6 @@ Last release: 0.7 (2005)
 
 ## Contact
 
-<a href="mailto:argos@eugenes.org" class="external text"
-
 ## Description
 
 Argos, *a.k.a.* Flybase-NG, *a.k.a.* biodb, is designed to provide
@@ -94,13 +92,9 @@ program has been built.
 Current developers are Don Gilbert,
 Nihar Sheth and Victor Strelets for FlyBase-NG and euGenes uses. We hope
 others will try it and join us in using and developing it. Email us at
-<a href="mailto:argos@eugenes.org" class="external text"
-
-Contents in <a href="http://gmod.svn.sourceforge.net/viewvc/gmod/argos"
-class="external text" rel="nofollow">SourceForge</a> for this project
+Contents in <a href="http://gmod.svn.sourceforge.net/viewvc/gmod/argos" class="external text" rel="nofollow">SourceForge</a> for this project
 are installation and configuration files.
-<a href="/wiki/Subversion" class="mw-redirect"
-title="Subversion">Subversion</a> is not designed for storage and
+<a href="/wiki/Subversion" class="mw-redirect" title="Subversion">Subversion</a> is not designed for storage and
 distribution of bulk data, program binaries, and the many package
 installations included in Argos repositories.
 
@@ -121,8 +115,7 @@ packages.
 ## Demo & Screenshots
 
 A slide set outlines Argos/FlyBase-NG:
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/5b/Flybase-ng-may03.pdf" class="internal"
-title="Flybase-ng-may03.pdf">flybase-ng-may03.pdf</a>
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/5b/Flybase-ng-may03.pdf" class="internal" title="Flybase-ng-may03.pdf">flybase-ng-may03.pdf</a>
 
 ### Flybase Servers
 
@@ -401,35 +394,7 @@ information systems.
 These packages need to be and commonly are preinstalled
 
 - Perl v5.6 or later -
- <a href="http://www.perl.com/" class="external free"
- rel="nofollow">http://www.perl.com/</a>
-- Java v1.3 or later -
- <a href="http://java.sun.com/" class="external free"
- rel="nofollow">http://java.sun.com/</a>
-- rsync v2.5 or later -
- <a href="http://rsync.samba.org/" class="external free"
- rel="nofollow">http://rsync.samba.org/</a>
-
-The Argos system will replicate updates to compiled programs for these
-operating systems, obviating need for any human-attended compiling and
-installation. Unix systems that have binary package support are:
-
-- Apple MacOSX (v10.2 build)
-- Intel Linux (kernel 2.4 build)
-- Sun Solaris (v8 build)
-
-In this alpha 0.3 (june 2003) release, installation of common Argos
-packages uses ~ 200 MB of disk. Installation of a full FlyBase service
-uses ~ 2.5 GB of disk. Installation of a full euGenes service uses ~ 4
-GB of disk.
-
-## Documentation
-
-**Quick start:**
-
-See the <a
-href="http://gmod.svn.sourceforge.net/viewvc/gmod/argos/trunk/install/README.txt?revision=HEAD"
-class="external text" rel="nofollow">Argos README</a> for installation
+ <a href="http://www.perl.com/" class="external free" - Java v1.3 or later - <a href="http://java.sun.com/" class="external free" - rsync v2.5 or later - <a href="http://rsync.samba.org/" class="external free" The Argos system will replicate updates to compiled programs for these operating systems, obviating need for any human-attended compiling and installation. Unix systems that have binary package support are: - Apple MacOSX (v10.2 build) - Intel Linux (kernel 2.4 build) - Sun Solaris (v8 build) In this alpha 0.3 (june 2003) release, installation of common Argos packages uses ~ 200 MB of disk. Installation of a full FlyBase service uses ~ 2.5 GB of disk. Installation of a full euGenes service uses ~ 4 GB of disk. ## Documentation **Quick start:** See the <a href="http://gmod.svn.sourceforge.net/viewvc/gmod/argos/trunk/install/README.txt?revision=HEAD" class="external text" rel="nofollow">Argos README</a> for installation
 instructions.
 
 #### Summary of steps to installation of an Argos server system
@@ -454,11 +419,8 @@ instructions.
 ## Downloads
 
 - Argos-based servers:
- <a href="http://eugenes.org/argos/" class="external free"
- rel="nofollow">http://eugenes.org/argos/</a> for euGenes genome
+ <a href="http://eugenes.org/argos/" class="external free" rel="nofollow">http://eugenes.org/argos/</a> for euGenes genome
  database, and other services in development.
 - Main package distribution: \[rsync://eugenes.org/argos\]
 - With project-specific packages distributed from other servers, as
- specified in the <a
- href="http://cvs.sourceforge.net/cgi-bin/viewcvs.cgi/gmod/argos/install/packages.conf?rev=HEAD"
- class="external text" rel="nofollow">argos/install/packages.conf</a>
+ specified in the 

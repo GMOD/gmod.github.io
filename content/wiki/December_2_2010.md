@@ -21,10 +21,7 @@ title: "December 2 2010"
  - More data types in Trellis, bed-graph, bigwig,
  - AI: Gregg, Chris, and Mitch to list these all, rationale for need,
  and prioritize
- - <a
- href="https://spreadsheets.google.com/ccc?key=0Ag9y46wZI6EVdGFYa0V6WXhQaXRDMmhoQm9GRVBVMEE&amp;hl=en&amp;authkey=CJn73pAB"
- class="external text" rel="nofollow">UCSC genome database: track counts
- by type per genome assembly</a>
+ - 
 - Nomi
  - Working on allowing users to select multiple features and drag all
  at once to create annotation

@@ -9,8 +9,6 @@ in the
 table](/wiki/Chado_Phylogeny_Module#Table:_phylotree).
 This script was contributed by Naama
 Menda at
-<a href="http://www.sgn.cornell.edu/" class="external text"
-
 ## Where to find it
 
 ### gmod 1.1
@@ -38,8 +36,6 @@ For storing phylonodes a new phylotree will be stored with the name
 stored in a tmp table, since each phylonode (except for the root) has a
 parent_phylonode_id, which is an internal foreign key. Next each
 phylonode will get a left and right indexes, which are calculated by
-walking down the entire tree structure (see article by Aaron Mackey: <a
-href="http://www.oreillynet.com/pub/a/network/2002/11/27/bioconf.html?page=2"
-
+walking down the entire tree structure (see article by Aaron Mackey: 
 Only after each phylonode will have calculated indexes, the phylonode
 table will be populated from the tmp table.

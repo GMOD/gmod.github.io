@@ -23,10 +23,8 @@ and later).
 GBrowse_syn, as implemented at WormBase
 
 \| public_server = \| dl = \| dl_url =
-<a href="https://github.com/GMOD/GBrowse" class="external free"
 
 dl_src_url = \| dl_dev = \| dl_dev_url =
-<a href="https://github.com/GMOD/GBrowse" class="external free"
 
 getting_started_preamble = GBrowse_syn has been part of the
 [GBrowse](../GBrowse.1) distribution since version 1.69; we
@@ -71,16 +69,10 @@ to the following paper when citing GBrowse_syn:
  <sup>[\[1\]](#cite_note-PMID:20836076-1)</sup>
 
 \| presentations = \*
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/d4/GBrowse_syn_EBI2009.pdf"
-class="internal" title="GBrowse syn EBI2009.pdf">Challenges in
-Comparative Genome Browsing</a> - Presented by [Sheldon
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/d4/GBrowse_syn_EBI2009.pdf" class="internal" title="GBrowse syn EBI2009.pdf">Challenges in Comparative Genome Browsing</a> - Presented by [Sheldon
 McKay](../User:Mckays) at the
-<a href="http://www.ebi.ac.uk" class="external text"
-
  for notes on further GBrowse_syn development. \| contact_email
-= <a href="mailto:mckays@cshl.edu" class="external text"
-
-The focus of this documentation is the GBrowse_syn application. However,
+= The focus of this documentation is the GBrowse_syn application. However,
 the generation of whole genome alignments and identification of
 orthologous regions are the subject of considerable interest, so some
 background reading is listed below:

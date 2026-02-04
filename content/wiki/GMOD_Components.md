@@ -23,7 +23,6 @@ component](/wiki/GMOD_Membership#Software).
 <col style="width: 33%" />
 <col style="width: 33%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td data-valign="top"><p><strong>Community Annotation</strong></p>
 <p><a href="/wiki/Apollo" title="Apollo">Apollo</a></p>
@@ -83,32 +82,26 @@ Visualization</strong></p>
 <p><a href="/wiki/Pathway_Tools" title="Pathway Tools">Pathway Tools</a></p>
 <p><br />
 <strong>Ontology Visualization</strong></p>
-<p><a href="/wiki/GO_Graphic_Viewer" title="GO Graphic Viewer">Go Graphic
-Viewer</a></p>
+<p><a href="/wiki/GO_Graphic_Viewer" title="GO Graphic Viewer">Go Graphic Viewer</a></p>
 <p><br />
 <strong>Workflow Management</strong></p>
 <p><a href="/wiki/Galaxy" title="Galaxy">Galaxy</a></p>
-<p><a href="/wiki/TIGR-Workflow_/_Ergatis"
-title="TIGR-Workflow / Ergatis">Ergatis</a></p>
+<p><a href="/wiki/TIGR-Workflow_/_Ergatis" title="TIGR-Workflow / Ergatis">Ergatis</a></p>
 <p><a href="/wiki/DIYA" title="DIYA">DIYA</a></p>
 <p><a href="/wiki/ISGA" title="ISGA">ISGA</a></p>
 <p><br />
 <strong>Middleware</strong></p>
 <p><a href="/wiki/Modware" title="Modware">Modware</a></p>
-<p><a href="/wiki/Chado%253A%253AAutoDBI"
-title="Chado%253A%253AAutoDBI">Chado%253A%253AAutoDBI</a></p>
-<p><a href="/wiki/Bio%253A%253AChado%253A%253ASchema"
-title="Bio%253A%253AChado%253A%253ASchema">Bio%253A%253AChado%253A%253ASchema</a></p>
+<p><a href="/wiki/Chado%253A%253AAutoDBI" title="Chado%253A%253AAutoDBI">Chado%253A%253AAutoDBI</a></p>
+<p><a href="/wiki/Bio%253A%253AChado%253A%253ASchema" title="Bio%253A%253AChado%253A%253ASchema">Bio%253A%253AChado%253A%253ASchema</a></p>
 <p><br />
 <strong>Tool Integration</strong></p>
 <p><a href="/wiki/Galaxy" title="Galaxy">Galaxy</a></p>
 <p><br />
 <strong>Sequence Alignment</strong></p>
-<p><a href="/wiki/BLAST_Graphic_Viewer" title="BLAST Graphic Viewer">Blast
-Graphic</a></p>
+<p><a href="/wiki/BLAST_Graphic_Viewer" title="BLAST Graphic Viewer">Blast Graphic</a></p>
 <p><br />
 <strong>Website front end for Chado DB</strong></p>
 <p><a href="/wiki/Tripal" title="Tripal">Tripal</a></p></td>
-</tr>
-</tbody>
+
 </table>

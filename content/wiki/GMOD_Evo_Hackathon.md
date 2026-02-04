@@ -9,19 +9,13 @@ data-cellpadding="10">
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td><a href="http://www.nescent.org/wg_gmodevohackathon/" rel="nofollow"
 title="GMOD Evo Hackathon"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/a8/EvoHackathonLogo.png/200px-EvoHackathonLogo.png"
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/a8/EvoHackathonLogo.png/300px-EvoHackathonLogo.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/a8/EvoHackathonLogo.png/400px-EvoHackathonLogo.png 2x"
 width="200" height="200" alt="GMOD Evo Hackathon" /></a></td>
-<td><span style="font-size: 180%; line-height: 120%"><strong><a
-href="http://www.nescent.org/wg_gmodevohackathon/" class="external text"
-
-November 8-12, 2010<br />
-<a href="http://nescent.org/" class="external text"
-
+<td><span style="font-size: 180%; line-height: 120%"><strong>November 8-12, 2010<br />
 <br />
 <img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/af/EvoHackRoom2010.jpg/290px-EvoHackRoom2010.jpg"
@@ -30,13 +24,10 @@ width="290" height="100" alt="EvoHackRoom2010.jpg" /> <a href="/wiki/File:EvoHa
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/f/f0/EvoHackWhiteboard2010.jpg/149px-EvoHackWhiteboard2010.jpg"
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/f/f0/EvoHackWhiteboard2010.jpg/224px-EvoHackWhiteboard2010.jpg 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/f/f0/EvoHackWhiteboard2010.jpg/298px-EvoHackWhiteboard2010.jpg 2x"
 width="149" height="100" alt="EvoHackWhiteboard2010.jpg" /></a></td>
-</tr>
-</tbody>
+
 </table>
 
 GMOD held a hackathon November 8-12, 2010, at the
-<a href="http://nescent.org" class="external text"
-
 Durham, North Carolina. This hackathon focused on improving GMOD's
 support for .
 
@@ -104,8 +95,6 @@ best to extend or integrate with already existing GMOD components.
 
 *Due to the closure of NESCent, the links below to the hackathon wiki
 originally hosted by NESCent no longer resolve. A
-<a href="http://dx.doi.org/10.5281/zenodo.19020" class="external text"
-
 MediaWiki export is available at Zenodo. To view the content of that
 wiki, one first needs to reinstantiate a MediaWiki instance from the
 export.*
@@ -115,66 +104,18 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/7f/EvoHackLaptops2010.jpg/300px-EvoHackLaptops2010.jpg 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/7f/EvoHackLaptops2010.jpg 2x"
 width="200" height="119" alt="EvoHackLaptops2010.jpg" />
 
-The <a href="https://www.nescent.org/wg_gmodevohackathon/Participants"
-class="external text" rel="nofollow">30 participants</a> self-organized
+The <a href="https://www.nescent.org/wg_gmodevohackathon/Participants" class="external text" rel="nofollow">30 participants</a> self-organized
 into eight groups with at least one group addressing each of the event's
 three
 [objectives](/wiki/GMOD_Evo_Hackathon#Specific_objectives).
 The outcomes for each group are summarized below.
 
-<a href="https://www.nescent.org/wg_gmodevohackathon/GMatchbox"
-class="external text" rel="nofollow">GMatchbox</a>
-Worked on establishing a common database backend and
-[JSON](/wiki/Glossary#JSON)-based API for comparative genomics
-data, using several visualization tools (including
-[JBrowse](/wiki/JBrowse) and
-[GBrowse_syn](/wiki/GBrowse_syn)) as targets. Will enable
-sharing of comparative data in multiple tools from multiple sources.
-<a href="https://www.nescent.org/wg_gmodevohackathon/GBrowse_syn2"
-class="external text" rel="nofollow">GBrowse_syn2</a>
-[GBrowse_syn](/wiki/GBrowse_syn) is built on and takes
-advantage of the [GBrowse](/wiki/GBrowse) genome browser code and
-config files. However, it did not work well with GBrowse2, due to
-significant architectural changes. This group refactored GBrowse2 to
-naturally support GBrowse_syn. This work will also enable several other
-GBrowse1-only applications ([SynView](/wiki/SynView), [Primer
-Designer](/wiki/PrimerDesigner.pm), ...) to be ported to
-GBrowse2 as well. Two participants also became core GBrowse_syn
-developers.
-<a href="https://www.nescent.org/wg_gmodevohackathon/JBrowse_syn"
-class="external text" rel="nofollow">JBrowse_syn</a>
-This group set out to extend [JBrowse](/wiki/JBrowse) to be a
-comparative genomics browser. The group removed the existing "single
-genome" assumption from the code and successfully displayed several
-genomes in parallel. Several participants also became familiar with
-JBrowse code and architecture.
-<a href="https://www.nescent.org/wg_gmodevohackathon/PhyloBox"
-class="external text" rel="nofollow">PhyloBox</a>
-<a href="http://phylobox.appspot.com/" class="external text"
-
-visualization program. At the hackathon the PhyloBox team extended
-PhyloBox in numerous ways to make it a "widget" that can interact with
-other widgets. PhyloBox documentation was also created.
-<a
-href="https://www.nescent.org/wg_gmodevohackathon/Comparative_Genomics_Visualization:Phylobox_JBrowse"
-class="external text" rel="nofollow">Integration PhyloBox JBrowse
-Integration</a>
-The group is the perfect example of the interaction that can happen at a
-hackathon. They worked with the
-<a href="https://www.nescent.org/wg_gmodevohackathon/JBrowse_syn"
-class="external text" rel="nofollow">JBrowse_syn</a>,
-<a href="https://www.nescent.org/wg_gmodevohackathon/PhyloBox"
-class="external text" rel="nofollow">PhyloBox</a> and
-<a href="https://www.nescent.org/wg_gmodevohackathon/GMatchBox"
-class="external text" rel="nofollow">GMatchbox</a> groups to enable
+<a href="https://www.nescent.org/wg_gmodevohackathon/GMatchbox" Worked on establishing a common database backend and [JSON](/wiki/Glossary#JSON)-based API for comparative genomics data, using several visualization tools (including [JBrowse](/wiki/JBrowse) and [GBrowse_syn](/wiki/GBrowse_syn)) as targets. Will enable sharing of comparative data in multiple tools from multiple sources. <a href="https://www.nescent.org/wg_gmodevohackathon/GBrowse_syn2" [GBrowse_syn](/wiki/GBrowse_syn) is built on and takes advantage of the [GBrowse](/wiki/GBrowse) genome browser code and config files. However, it did not work well with GBrowse2, due to significant architectural changes. This group refactored GBrowse2 to naturally support GBrowse_syn. This work will also enable several other GBrowse1-only applications ([SynView](/wiki/SynView), [Primer Designer](/wiki/PrimerDesigner.pm), ...) to be ported to GBrowse2 as well. Two participants also became core GBrowse_syn developers. <a href="https://www.nescent.org/wg_gmodevohackathon/JBrowse_syn" This group set out to extend [JBrowse](/wiki/JBrowse) to be a comparative genomics browser. The group removed the existing "single genome" assumption from the code and successfully displayed several genomes in parallel. Several participants also became familiar with JBrowse code and architecture. <a href="https://www.nescent.org/wg_gmodevohackathon/PhyloBox" visualization program. At the hackathon the PhyloBox team extended PhyloBox in numerous ways to make it a "widget" that can interact with other widgets. PhyloBox documentation was also created. <a href="https://www.nescent.org/wg_gmodevohackathon/Comparative_Genomics_Visualization:Phylobox_JBrowse" The group is the perfect example of the interaction that can happen at a hackathon. They worked with the <a href="https://www.nescent.org/wg_gmodevohackathon/JBrowse_syn" class="external text" rel="nofollow">JBrowse_syn</a>,
+<a href="https://www.nescent.org/wg_gmodevohackathon/PhyloBox" class="external text" rel="nofollow">PhyloBox</a> and
+<a href="https://www.nescent.org/wg_gmodevohackathon/GMatchBox" class="external text" rel="nofollow">GMatchbox</a> groups to enable
 integration of these three technologies. This group was very helpful at
 getting teams to work together.
-<a
-href="https://www.nescent.org/wg_gmodevohackathon/Natural_Diversity_and_Phenotypes_Subgroup"
-class="external text" rel="nofollow">Natural Diversity and Phenotypes in
-Chado</a>
-This group focused on two outcomes, both relating to
-<a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>. The first
+<a href="https://www.nescent.org/wg_gmodevohackathon/Natural_Diversity_and_Phenotypes_Subgroup" This group focused on two outcomes, both relating to <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>. The first
 was a prototype Rails application that provided a web interface to the
 new [Natural
 Diversity](/wiki/Chado_Natural_Diversity_Module)
@@ -182,29 +123,7 @@ module in Chado. This was built on top of the emerging [Chado on
 Rails](/wiki/Chado_on_Rails) project. The second was a better
 understanding, slight refactoring, and updated documentation for Chado's
 phenotype module.
-<a
-href="https://www.nescent.org/wg_gmodevohackathon/Galaxy_and_HyPhy_Subgroup"
-class="external text" rel="nofollow">Galaxy + HyPhy</a>
-[Galaxy](/wiki/Galaxy) is both a workflow system and a means of
-persisting computational pipelines and results. This group worked on
-improving Galaxy's ability to integrate interactive tools, using
-<a href="http://hyphy.org" class="external text"
-
-HyPhy code bases were modified to support this.
-<a
-href="https://www.nescent.org/wg_gmodevohackathon/BioPerl_Enhancements_Subgroup"
-class="external text" rel="nofollow">BioPerl</a>
-This subgroup worked on improving tree handling in
-[BioPerl](/wiki/BioPerl). Specifically, they addressed the handling
-of very large trees or large numbers of small trees. BioPerl now
-supports storing such trees in a lightweight database instead of in
-memory.
-
-## PAG Poster
-
-Robert Buels gave a <a
-href="http://www.nescent.org/wg/gmodevohackathon/images/3/3f/Gmod_evohack_poster.pdf"
-class="external text" rel="nofollow">poster on the hackathon</a> at [PAG
+<a href="https://www.nescent.org/wg_gmodevohackathon/Galaxy_and_HyPhy_Subgroup" [Galaxy](/wiki/Galaxy) is both a workflow system and a means of persisting computational pipelines and results. This group worked on improving Galaxy's ability to integrate interactive tools, using HyPhy code bases were modified to support this. <a href="https://www.nescent.org/wg_gmodevohackathon/BioPerl_Enhancements_Subgroup" This subgroup worked on improving tree handling in [BioPerl](/wiki/BioPerl). Specifically, they addressed the handling of very large trees or large numbers of small trees. BioPerl now supports storing such trees in a lightweight database instead of in memory. ## PAG Poster Robert Buels gave a <a href="http://www.nescent.org/wg/gmodevohackathon/images/3/3f/Gmod_evohack_poster.pdf" class="external text" rel="nofollow">poster on the hackathon</a> at [PAG
 2011](/wiki/PAG_2011).
 
 # Background
@@ -274,8 +193,6 @@ systems. Support for NGS data was identified by the EMS working group as
 a high priority.
 
 In particular, GBrowse_syn lacks support for the
-<a href="http://samtools.sourceforge.net/" class="external text"
-
 storing genome comparisons does not scale beyond a few organisms, and
 the means for tracking the necessary alignment metadata in
 <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> are
@@ -294,17 +211,10 @@ successor of [GBrowse](/wiki/GBrowse)) display multiple sequence
 alignments. GMOD also lacks a phylogenetic tree widget.
 
 Implementing these from scratch would be far beyond a suitable hackathon
-target. However, <a href="http://solgenomics.net" class="external text"
-
-<a href="http://solgenomics.net/tools/align_viewer/"
-class="external text" rel="nofollow">web-based multiple alignment and
+target. However, 
 tree browser</a> that could be extracted from SGN's codebase and
 transformed into a GMOD component, an add-on for JBrowse. Current
 Java-based tree viewers (such as
-<a href="http://www.phylosoft.org/atv/" class="external text"
-
-<a href="http://www.phylowidget.org" class="external text"
-
 JavaScript-based tree viewer (or an applet that can be controlled
 through JavaScript) that integrates with JBrowse.
 
@@ -331,8 +241,6 @@ data adapter for Phenote, GMODs phenotype annotation tool, could be
 generalized to become the data persistence interface for such data.
 
 Aside from the data model deficiencies, the
-<a href="http://aniseed-ibdm.univ-mrs.fr/" class="external text"
-
 sophisticated atlas/image-based web interface for phenotype data, and to
 make it operate on top of Chado. The hackathon could harness this
 synergy to help this effort leap forward, which could ultimately provide
@@ -361,8 +269,7 @@ which they have the most experience or interest.
 ## Deliverables / Event Results
 
 The hackathon will use a
-<a href="http://www.nescent.org/wg_gmodevohackathon/Main_Page"
-class="external text" rel="nofollow">wiki hosted at NESCent</a> during
+<a href="http://www.nescent.org/wg_gmodevohackathon/Main_Page" class="external text" rel="nofollow">wiki hosted at NESCent</a> during
 the event. Once the hackathon is done, relevant content will be copied
 from the NESCent wiki to the [GMOD wiki](/wiki/Main_Page). Each
 working group during the event will typically have its own wiki page,
@@ -371,8 +278,7 @@ and design notes, and provides links to the code and documentation it
 produces. Also, since GMOD and NESCent are both committed to open source
 principles, all code and documentation produced by participants during
 the hackathon must be published under an
-<a href="http://www.opensource.org/licenses/category"
-class="external text" rel="nofollow">OSI-approved open source
+
 license</a>. As contributions to existing GMOD tools, all hackathon
 products will most likely satisfy this requirement automatically.
 
@@ -418,12 +324,8 @@ srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/ima
 width="120" height="111" alt="NESCent" /></a>
 
 This event is sponsored by the
-<a href="http://www.nescent.org/" class="external text"
-
-through its <a href="http://www.nescent.org/informatics/whitepapers.php"
-class="external text" rel="nofollow">Informatics Whitepapers program</a>.
-NESCent <a href="http://www.nescent.org/science/proposals.php"
-class="external text" rel="nofollow">promotes the synthesis of
+through its <a href="http://www.nescent.org/informatics/whitepapers.php" class="external text" rel="nofollow">Informatics Whitepapers program</a>.
+NESCent 
 information, concepts and knowledge</a> to address significant,
 emerging, or novel questions in evolutionary science and its
 applications. NESCent achieves this by supporting research and education

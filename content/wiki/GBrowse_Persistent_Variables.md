@@ -23,13 +23,10 @@ following key-\>value pairs:
  - **lockdir** *\[string\]* - The directory path holding the lock
  information.
  - **locktype** *\[string\]* - The type of lock used.
- - **lockobj** *\[hash\]* - The blessed <a
- href="http://search.cpan.org/~bbb/File-NFSLock-1.20/lib/File/NFSLock.pm"
- class="external text" rel="nofollow">File::NFSLock</a> object,
+ - **lockobj** *\[hash\]* - The blessed <a href="http://search.cpan.org/~bbb/File-NFSLock-1.20/lib/File/NFSLock.pm" class="external text" rel="nofollow">File::NFSLock</a> object,
  containing details of the session.
  - **session** *\[hash\]* - A blessed
- <a href="http://search.cpan.org/~sherzodr/CGI-Session-3.95/Session.pm"
- class="external text" rel="nofollow">CGI::Session</a> object
+ <a href="http://search.cpan.org/~sherzodr/CGI-Session-3.95/Session.pm" class="external text" rel="nofollow">CGI::Session</a> object
  containing the session. The only data we need to worry about is in:
  - **\_DATA** *\[hash\]* - Holds all the stored session data, with
  the data source name as the key.
@@ -175,5 +172,4 @@ subroutine so that the main GBrowse page appears normally.
 # Globals
 
 **\$globals** is essentially an object containing the
-<a href="/wiki/GBrowse_Configuration_HOWTO" class="mw-redirect"
-title="GBrowse Configuration HOWTO">GBrowse.conf</a> file.
+<a href="/wiki/GBrowse_Configuration_HOWTO" class="mw-redirect" title="GBrowse Configuration HOWTO">GBrowse.conf</a> file.

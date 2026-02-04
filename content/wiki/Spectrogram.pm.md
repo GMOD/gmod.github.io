@@ -19,8 +19,7 @@ examples of which are coding DNA and repeat sequences.
 - Repeats have a characteristic ladder like appearance in the
  spectrogram.
 - Follow this link for
- <span class="pops"><a href="http://www.hindawi.com/journals/asp/2004/790248.abs.html"
- class="external text" rel="nofollow">background reading of digital
+ <span class="pops">
  signal processing of DNA</a></span>
 
 <img

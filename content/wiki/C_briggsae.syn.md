@@ -8,8 +8,7 @@ species currently represented in the instance of
 [GBrowse_syn](/wiki/GBrowse_syn) that is installed at
 . The species config
 file con be a normal
-<a href="/wiki/GBrowse_Configuration_HOWTO" class="mw-redirect"
-title="GBrowse Configuration HOWTO">GBrowse config file</a> or can a a
+<a href="/wiki/GBrowse_Configuration_HOWTO" class="mw-redirect" title="GBrowse Configuration HOWTO">GBrowse config file</a> or can a a
 simplified version as shown here.
 
 [return to GBrowse_syn](/wiki/GBrowse_syn)

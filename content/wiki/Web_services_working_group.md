@@ -26,11 +26,9 @@ the various MODs.
 ## Members
 
 - Josh Goodman -
- <a href="http://flybase.org" class="external text"
- rel="nofollow">FlyBase</a>
+
 - Robert Buels -
- <a href="http://www.sgn.cornell.edu/" class="external text"
- rel="nofollow">Sol Genomics Network</a>
+
 - Ben Hitz are being developed in order to bring the full power of
 the semantic web to the rich information that all the model organism
 databases provide.
@@ -38,7 +36,6 @@ databases provide.
 ## Discussions
 
 Please direct discussions about this group to the
-<a href="https://lists.sourceforge.net/lists/listinfo/gmod-devel"
-class="external text" rel="nofollow">GMOD-devel</a> mailing list.
+<a href="https://lists.sourceforge.net/lists/listinfo/gmod-devel" class="external text" rel="nofollow">GMOD-devel</a> mailing list.
 
 ## Links of interest

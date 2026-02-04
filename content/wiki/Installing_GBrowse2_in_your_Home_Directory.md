@@ -8,9 +8,7 @@ is _understanding_. If you don't want to grok Perl, you should be
 talking to your sysadmin right now. Go on... click back right now and go
 get help!
 
-First, install 'local::lib' <a
-href="http://search.cpan.org/~mstrout/local-lib-1.006000/lib/local/lib.pm"
-class="external autonumber" rel="nofollow">[1]</a> (assuming you haven't
+First, install 'local::lib' <a href="http://search.cpan.org/~mstrout/local-lib-1.006000/lib/local/lib.pm" class="external autonumber" rel="nofollow">[1]</a> (assuming you haven't
 done that already). It is important that you understand this step in all
 it's Perlish detail, otherwise you're not going to understand anything
 that follows. We're going to be relying heavily on the 'cpan' installer
@@ -29,13 +27,11 @@ Test that cpan is working for you as a non-root user (install a random
 module or two).
 
 Second, install BioPerl via cpan
-<a href="http://bioperl.org" class="external autonumber"
 
 install all the dependencies first, then install BioPerl.
 
 Third, follow the GBrowse install instructions (using cpan
-again)<a href="/wiki/GBrowse_2.0_HOWTO" class="external autonumber"
-
+again)
 (using cpan).
 
 Finally, the trick is to specify 'user' locations for all the

@@ -35,9 +35,8 @@ GBrowse 2.0
 <th>Options</th>
 <th>Values</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td>autoSubmit</td>
 <td>1 or 0</td>
@@ -52,44 +51,43 @@ focus set to the selected region.</li>
 will be performed on the selected sequence regions. A generic menu is
 supplied by default. The menu can be customized (see below).</li>
 </ul></td>
-</tr>
+
 <tr class="even">
 <td>marginTop</td>
 <td>5px</td>
 <td><p>How far the select area text (indicating the size of the selected
 region) will be placed from the top of the select box. This value must
 be a positive integer, 'px' is mandatory.</p></td>
-</tr>
+
 <tr class="odd">
 <td>background</td>
 <td>web-color or hex</td>
 <td><p>The background color of the select box. Any valid web color name
 or hex code is accepted.</p></td>
-</tr>
+
 <tr class="even">
 <td>opacity</td>
 <td>0-1</td>
 <td><p>The degree of transparency of the select box in all modern web
 browsers except Konqueror. The opacity value should be a float between 0
 and 1, where 1 is opaque.</p></td>
-</tr>
+
 <tr class="odd">
 <td>fontColor</td>
 <td>web-color or hex</td>
 <td><p>The color of the text select area text. Any valid web color name
 or hex code is accepted.</p></td>
-</tr>
+
 <tr class="even">
 <td>border</td>
 <td>'1px solid black'</td>
 <td><p>The select area border style, using CSS syntax.</p></td>
-</tr>
+
 <tr class="odd">
 <td>width</td>
 <td>160px</td>
 <td><p>The width of the menu, if applicable</p></td>
-</tr>
-</tbody>
+
 </table>
 
  # Advanced feature: an example of a customized popup menu for rubber band selection
@@ -101,21 +99,19 @@ or hex code is accepted.</p></td>
  Overview
  </span>
  </th>
- </tr>
+
  <tr>
  <td>
  <span style="color:blue;cursor:pointer" onclick="SelectArea.prototype.clearAndSubmit()">
  Zoom
  </span>
- </td>
- </tr>
+
  <tr>
  <td>
  <span style="color:blue;cursor:pointer" onclick="SelectArea.prototype.cancelRubber()">
  Cancel
  </span>
- </td>
- </tr>
+
  </table>
 
  [DETAIL SELECT MENU]
@@ -129,42 +125,31 @@ or hex code is accepted.</p></td>
  [X]
  </span>
  </th>
- </tr>
+
  <tr>
  <td>
  <span style="color:blue;cursor:pointer" onclick="SelectArea.prototype.clearAndSubmit()">
  Zoom in
  </span>
- </td>
- </tr>
+
  <tr>
  <td>
  <span style="color:blue;cursor:pointer" onclick="SelectArea.prototype.clearAndRecenter()">
  Recenter on this region
  </span>
- </td>
- </tr>
+
  <tr>
  <td onmouseup="SelectArea.prototype.cancelRubber()">
- <a href="/wiki/?plugin=FastaDumper;plugin_action=Go;name=SELECTION" target="_BLANK">
- Dump selection as FASTA
- </a>
- </td>
- </tr>
+ <a href="/wiki/?plugin=FastaDumper;plugin_action=Go;name=SELECTION" target="_BLANK"> Dump selection as FASTA </a>
+
  <tr>
  <td onmouseup="SelectArea.prototype.cancelRubber()">
- <a href="/wiki/?name=SELECTION;plugin=Submitter;plugin_do=Go;Submitter.target=UCSC_BLAT" target="_BLANK">
- Submit selection to UCSC BLAT
- </a>
- </td>
- </tr>
+ <a href="/wiki/?name=SELECTION;plugin=Submitter;plugin_do=Go;Submitter.target=UCSC_BLAT" target="_BLANK"> Submit selection to UCSC BLAT </a>
+
  <tr>
  <td onmouseup="SelectArea.prototype.cancelRubber()">
- <a href="/wiki/?name=SELECTION;plugin=Submitter;plugin_do=Go;Submitter.target=NCBI_BLAST" target="_BLANK">
- Submit selection to NCBI BLAST
- </a>
- </td>
- </tr>
+ <a href="/wiki/?name=SELECTION;plugin=Submitter;plugin_do=Go;Submitter.target=NCBI_BLAST" target="_BLANK"> Submit selection to NCBI BLAST </a>
+
  </table>
 
 Configuration for submitter plugin (used in above menu).

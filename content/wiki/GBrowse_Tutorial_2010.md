@@ -29,9 +29,7 @@ and install the start image (below). See VMware for what
 software you need to use a VMware system image and for directions on how
 to get the image up and running on your machine.
 
-Download the <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Courses/2010/SummerSchoolAmericas/GMODCourse2010Day1.vmwarevm.tar.gz"
-class="external text" rel="nofollow">start image</a> and the <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Courses/2010/SummerSchoolAmericas/GMODCourse2010Day2.vmwarevm.tar.gz"
-class="external text" rel="nofollow">end image</a>.
+Download the <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Courses/2010/SummerSchoolAmericas/GMODCourse2010Day1.vmwarevm.tar.gz" class="external text" rel="nofollow">start image</a> and the <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Courses/2010/SummerSchoolAmericas/GMODCourse2010Day2.vmwarevm.tar.gz" class="external text" rel="nofollow">end image</a>.
 
 **Logins**:
 
@@ -63,12 +61,9 @@ Which gets all of the prereqs that aren't installed on the machine.
 
 ## Tutorial
 
-Go to <a href="http://localhost/gbrowse" class="external free"
+Go to <a href="http://localhost/gbrowse" class="external free" ## Basic <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> Configuration (if we have time)
 
-## Basic <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> Configuration (if we have time)
-
-<a href="http://search.cpan.org/perldoc?Bio::DB::Das::Chado"
-class="external text" rel="nofollow">Bio::DB::Das::Chado</a> was
+<a href="http://search.cpan.org/perldoc?Bio::DB::Das::Chado" class="external text" rel="nofollow">Bio::DB::Das::Chado</a> was
 installed when we created the image, but I've since released a new
 version, so we can install the new version with the cpan shell:
 

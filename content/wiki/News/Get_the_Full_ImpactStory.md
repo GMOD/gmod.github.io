@@ -9,15 +9,11 @@ srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/ima
 width="250" height="46" alt="ImpactstoryLogo.png" /></a>
 
 The GMOD wiki now includes
-<a href="http://impactstory.org" class="external text"
-
 page text. See the [Publications](../Publications) page
 for an example of ImpactStory altmetrics.
 
 For those unfamiliar with the term *altmetrics,* these are measures
 beyond simple paper citations. The
-<a href="http://altmetrics.org/manifesto/" class="external text"
-
 clarification:
 
 > Altmetrics expand our view of what impact looks like, but also of
@@ -35,8 +31,6 @@ clarification:
 ImpactStory collates metrics from numerous online sources to give a more
 complete picture of how an article, data set, piece of software, or
 other research product is being used and discussed. More information is
-available on the <a href="http://impactstory.org/" class="external text"
-
-We hope to add impact metrics for GMOD software soon.
+available on the We hope to add impact metrics for GMOD software soon.
 
 - [News Items](../Category:News_Items)

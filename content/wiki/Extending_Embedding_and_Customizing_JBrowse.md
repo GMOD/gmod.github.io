@@ -7,8 +7,6 @@ Result of discussions at GMOD satellite meeting, March 2011
 
 Potential upcoming changes to JSON format:
 
-<a href="http://biowiki.org/view/JBrowse/JsonFormatStabilization"
-
 TODO/wishlist for JBrowse:
 
 - namespace CSS

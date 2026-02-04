@@ -20,8 +20,7 @@ users.
 See also **[GMOD Meetings](/wiki/Meetings)**.
 
 Please contact the
-<a href="mailto:help@gmod.org" class="external text" rel="nofollow">GMOD
-Help Desk</a> if you have a training and outreach question or request.
+<a href="mailto:help@gmod.org" class="external text" rel="nofollow">GMOD Help Desk</a> if you have a training and outreach question or request.
 
 - [Tutorials](#Online_Tutorials)
 - [GMOD

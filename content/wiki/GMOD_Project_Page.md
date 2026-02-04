@@ -34,8 +34,7 @@ comments and suggestions.
  eukaryotic genomes, has been added to GMOD. *2008/05/13*
  - [DIYA](/wiki/DIYA), a pipeline infrastructure for microbial genome
  annotation (suggested for inclusion) - see the
- <a href="http://sourceforge.net/projects/diyg/" class="external text"
- rel="nofollow">DIY-Genomics</a> project
+  rel="nofollow">DIY-Genomics</a> project
 - database processing of **high throughput genomics analyses** with
  input, output, integration, summarization tools, including genome data
  types such as SNP, tile arrays, expression arrays, interaction data

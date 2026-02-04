@@ -4,8 +4,7 @@ title: "XORT Presentation"
 # XORT Presentation
 
 This Wiki section is an edited version of
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/8e/XORT.pdf" class="internal"
-title="XORT.pdf">Josh Goodman and Pinglei Zhou's presentation</a>.
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/8e/XORT.pdf" class="internal" title="XORT.pdf">Josh Goodman and Pinglei Zhou's presentation</a>.
 
  Introduction](#Introduction)
 - [Chado
@@ -46,14 +45,8 @@ title="XORT.pdf">Josh Goodman and Pinglei Zhou's presentation</a>.
  ChadoXML
 - Written in Perl
 - Required Perl modules:
- - <a href="http://search.cpan.org/perldoc?XML::Parser::PerlSAX"
- class="external text" rel="nofollow">XML::Parser::PerlSAX</a>
- - <a href="http://search.cpan.org/perldoc?Unicode::String"
- class="external text" rel="nofollow">Unicode::String</a>
- - <a href="http://search.cpan.org/perldoc?XML::DOM" class="external text"
- rel="nofollow">XML::DOM</a>
- - <a href="http://search.cpan.org/perldoc?DBI" class="external text"
- rel="nofollow">DBI</a>
+ - <a href="http://search.cpan.org/perldoc?XML::Parser::PerlSAX" - <a href="http://search.cpan.org/perldoc?Unicode::String" -  rel="nofollow">XML::DOM</a>
+ -  rel="nofollow">DBI</a>
 
 ##### Chado XML
 
@@ -124,8 +117,7 @@ power users.
  - Easily readable (with knowledge of Chado structure).
 - All XML transformation steps are done with XSLT v2.
  - Saxon XSLT
- (<a href="http://saxon.sourceforge.net/" class="external free"
- rel="nofollow">http://saxon.sourceforge.net/</a>)
+ (<a href="http://saxon.sourceforge.net/" class="external free" rel="nofollow">http://saxon.sourceforge.net/</a>)
  - ChadoXML is split into individual chunks before XSLT processing to
  accommodate large file sizes.
  - Extremely fast. We can process all data for ~60,000 Drosophila genes
@@ -186,9 +178,7 @@ needed.
 - XORT draft (unpublished)
 - GMOD case demo procedure
  - All in the doc directory of XORT package,
- <a href="http://www.gmod.org" class="external free"
- rel="nofollow">http://www.gmod.org</a>
-
+ 
 ##### Acknowledgements
 
 - Willian Gelbart

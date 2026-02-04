@@ -8,20 +8,17 @@ title: "GFF3 2011 tutorial"
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td><span style="font-size: 160%; line-height: 120%"> GFF3 Session</span><br />
 <br />
-&#10;<p><a href="/wiki/2011_GMOD_Spring_Training"
-title="2011 GMOD Spring Training">2011 GMOD Spring Training</a><br />
+&#10;<p><a href="/wiki/2011_GMOD_Spring_Training" title="2011 GMOD Spring Training">2011 GMOD Spring Training</a><br />
 8-12 March 2011<br />
 Scott Cain</p></td>
 <td style="text-align: right;"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/f/f5/GMODAmericas2011Logo.png/200px-GMODAmericas2011Logo.png"
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/f/f5/GMODAmericas2011Logo.png/300px-GMODAmericas2011Logo.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/f/f5/GMODAmericas2011Logo.png/400px-GMODAmericas2011Logo.png 2x"
 width="200" height="200" alt="GMODAmericas2011Logo.png" /></td>
-</tr>
-</tbody>
+
 </table>
 
 **GFF** is a standard file format for storing genomic features in a text
@@ -79,11 +76,8 @@ GFF and is sometimes referred to as GFF2.5.
 
 # GFF3
 
-The <a href="http://www.sequenceontology.org/gff3.shtml"
-class="external text" rel="nofollow">formal specification of GFF3</a> is
-on the <a href="http://www.sequenceontology.org/" class="external text"
-
-the format, including column definitions, metadata and directives. It
+The <a href="http://www.sequenceontology.org/gff3.shtml" class="external text" rel="nofollow">formal specification of GFF3</a> is
+on the the format, including column definitions, metadata and directives. It
 also contains lengthy sections explaining how to represent different
 situations in GFF3, including:
 
@@ -100,8 +94,7 @@ situations in GFF3, including:
 
 Some of these cases are covered on this page as well. If you want the
 full and definitive explanation of GFF3 then see
-<a href="http://www.sequenceontology.org/gff3.shtml"
-class="external text" rel="nofollow">the standard</a>.
+<a href="http://www.sequenceontology.org/gff3.shtml" class="external text" rel="nofollow">the standard</a>.
 
 ## GFF3 Annotation Section
 
@@ -139,8 +132,7 @@ unescaped "\>".
 To escape a character in this, or any of the other GFF3 fields, replace
 it with the percent sign followed by its hexadecimal representation. For
 example, "\>" becomes "%E3". See
-<a href="http://www.blooberry.com/indexdot/html/topics/urlencoding.htm"
-class="external text" rel="nofollow">URL Encoding (or: 'What are those
+
 "%20" codes in URLs?')</a> for details.
 
 **Column 2:** "source"
@@ -243,30 +235,23 @@ escape %20.
 Gap
 The alignment of the feature to the target if the two are not collinear
 (e.g. contain gaps). The alignment format is taken from the CIGAR format
-described in the Exonerate documentation. <a
-href="http://cvsweb.sanger.ac.uk/cgi-bin/cvsweb.cgi/exonerate?cvsroot=Ensembl"
-
-See the <a href="http://www.sequenceontology.org/gff3.shtml"
-class="external text" rel="nofollow">GFF3 specification</a> for more
+described in the Exonerate documentation. <a href="http://cvsweb.sanger.ac.uk/cgi-bin/cvsweb.cgi/exonerate?cvsroot=Ensembl" See the <a href="http://www.sequenceontology.org/gff3.shtml" class="external text" rel="nofollow">GFF3 specification</a> for more
 information.
 Derives_from
 Used to disambiguate the relationship between one feature and another
 when the relationship is a temporal one rather than a purely structural
 "part of" one. This is needed for polycistronic genes. See the
-<a href="http://www.sequenceontology.org/gff3.shtml"
-class="external text" rel="nofollow">GFF3 specification</a> for more
+<a href="http://www.sequenceontology.org/gff3.shtml" class="external text" rel="nofollow">GFF3 specification</a> for more
 information.
 Note
 A free text note.
 Dbxref
 A database cross reference. See the
-<a href="http://www.sequenceontology.org/gff3.shtml"
-class="external text" rel="nofollow">GFF3 specification</a> for more
+<a href="http://www.sequenceontology.org/gff3.shtml" class="external text" rel="nofollow">GFF3 specification</a> for more
 information.
 Ontology_term
 A cross reference to an ontology term. See the
-<a href="http://www.sequenceontology.org/gff3.shtml"
-class="external text" rel="nofollow">GFF3 specification</a> for more
+<a href="http://www.sequenceontology.org/gff3.shtml" class="external text" rel="nofollow">GFF3 specification</a> for more
 information.
 
 Multiple attributes of the same type are indicated by separating the
@@ -423,10 +408,7 @@ describe how the CDS is translated into protein. See the description of
 phase at the beginning of this section.
 
 There are other ways of representing genes. Please see
-<a href="http://www.sequenceontology.org/gff3.shtml"
-class="external text" rel="nofollow">the GFF3 Specification</a> and <a
-href="http://gmod.svn.sourceforge.net/viewvc/gmod/Generic-Genome-Browser/branches/stable/docs/tutorial/tutorial.html?content-type=text%2Fhtml"
-class="external text" rel="nofollow">The GBrowse Administration
+<a href="http://www.sequenceontology.org/gff3.shtml" class="external text" rel="nofollow">the GFF3 Specification</a> and 
 Tutorial</a> for more information.
 
 ### Alignments
@@ -462,8 +444,7 @@ sequence of the ESTs as well as of the contig, and
 [GBrowse](/wiki/GBrowse) will display the DNA and/or protein
 sequences in the appropriate contexts.
 
-See the <a href="http://www.sequenceontology.org/gff3.shtml"
-class="external text" rel="nofollow">GFF3 specification</a> for
+See the <a href="http://www.sequenceontology.org/gff3.shtml" class="external text" rel="nofollow">GFF3 specification</a> for
 instructions on how to represent gapped alignments.
 
 ### Quantitative Data
@@ -499,9 +480,7 @@ single line per experiment like this one:
 
 The .wig file is created and managed using a script called
 `wiggle2gff3.pl` that comes with [GBrowse](/wiki/GBrowse).
-Instructions on how to use this script is described in the <a
-href="http://gmod.cvs.sourceforge.net/*checkout*/gmod/Generic-Genome-Browser/docs/tutorial/tutorial.html?pathrev=stable"
-class="external text" rel="nofollow">GBrowse Administration Tutorial</a>.
+Instructions on how to use this script is described in the <a href="http://gmod.cvs.sourceforge.net/*checkout*/gmod/Generic-Genome-Browser/docs/tutorial/tutorial.html?pathrev=stable" class="external text" rel="nofollow">GBrowse Administration Tutorial</a>.
 
 ## GFF3 Sequence Section
 
@@ -549,17 +528,11 @@ this format.
 
 # GTF
 
-<a href="http://mblab.wustl.edu/GTF2.html" class="external text"
-rel="nofollow"><em>GTF</em></a>, is another file format that is very
 similar to GFF2 and is
 sometimes referred to as GFF2.5. GTF is not a supported format in GMOD
 so if you have a GTF file you'll need to convert it to [GFF3](#GFF3).
-The <a
-href="http://song.cvs.sourceforge.net/song/software/scripts/gtf2gff3/"
-class="external text" rel="nofollow"><code>gft2gff3</code></a> script
+The 
 does this conversion, with some caveats. See also
-<a href="http://www.nabble.com/Hi-td17810093.html" class="external text"
-
 # GFF in GMOD
 
 A number of GMOD

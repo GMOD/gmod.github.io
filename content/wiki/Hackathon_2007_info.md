@@ -92,9 +92,6 @@ Center For Genetic Medicine Northwestern University Chicago Campus
 in **Downtown Chicago**, IL
 Lurie Building Room 6-127 (6th floor)
 303 E Superior St
-<a
-href="http://maps.google.com/maps?f=q&amp;hl=en&amp;geocode=&amp;q=303+E.+Superior+St.+Chicago,+IL&amp;sll=37.0625,-95.677068&amp;sspn=53.300127,102.919922&amp;ie=UTF8&amp;z=16&amp;iwloc=addr&amp;om=1"
-class="external text" rel="nofollow">Google Map of Location</a>
 
 Elevators are located on the south side of the lobby. There is a
 security guard who may stop you on the way to the elevator, you will
@@ -110,44 +107,27 @@ DOWNTOWN CHICAGO**, not to be confused with the main campus in Evanston
 There are two major airports in Chicago: Midway and O'Hare. Both are
 about equally convenient to Northwestern's Chicago Campus
 
-- <a
- href="http://www.northwestern.edu/visiting/chicago/transportation/ohare/"
- class="external text" rel="nofollow">Directions from O'Hare</a>
-- <a
- href="http://www.northwestern.edu/visiting/chicago/transportation/midway/"
- class="external text" rel="nofollow">Directions from Midway</a>
-
+- 
+- 
 ### Driving
 
-- <a href="http://www.northwestern.edu/visiting/chicago/north/"
- class="external text" rel="nofollow">Driving from the North</a>
-- <a href="http://www.northwestern.edu/visiting/chicago/south/"
- class="external text" rel="nofollow">Driving from the South</a>
-- <a href="http://www.northwestern.edu/visiting/chicago/east/"
- class="external text" rel="nofollow">Driving from the East</a>
-- <a href="http://www.northwestern.edu/visiting/chicago/west/"
- class="external text" rel="nofollow">Driving from the West</a>
-
+- 
+- 
+- 
+- 
 Be aware that above driving directions for South and East travel take
 you through I-90/94. This stretch of interstate is currently undergoing
 major construction and you might encounter significant delays. See
-<a href="http://www.danryanexpressway.com/" class="external free"
 
 information and suggested alternate routes.
 
 ### Public Transportation
 
 If you are taking the Chicago CTA (a.k.a the 'El') the closest stop is
-Chicago Ave. on the RED LINE. <a
-href="http://maps.google.com/maps?saddr=Chicago%2FState+Station+%4041.896671,-87.628176&amp;geocode=&amp;daddr=303+E+Superior+St,+Chicago,+IL+60611&amp;f=d&amp;hl=en&amp;sll=41.895776,-87.62028&amp;sspn=0.012363,0.025127&amp;ie=UTF8&amp;z=17&amp;om=1"
-class="external text" rel="nofollow">Google map of route from Red line
-to Hackathon Location</a>
-
+Chicago Ave. on the RED LINE. 
 ## Lodging
 
-There is a room block **at the <a
-href="http://www.redroof.com/reservations/inn_details.asp?innNumber=281"
-class="external text" rel="nofollow">Red Roof Inn Chicago - (312)
+There is a room block **at the 
 787-3580</a>** for August 22nd checking out on the 25th. This one of the
 least expensive hotels in the area, but it is clean, secure, and very
 close to the Hackathon venue. We blocked 5 doubles (so people can room
@@ -158,23 +138,7 @@ order to get our group rate.** (code:b281hack)
 If you are interested in other hotels, there are a couple of very
 conveniently located hotels:
 
-- <a
- href="http://www.marriott.com/hotels/travel/chimm-courtyard-chicago-downtown-magnificent-mile/"
- class="external text" rel="nofollow">Courtyard by Mariott</a>
-- <a href="http://www.wyndham.com/hotels/ORDDT/main.wnt"
- class="external text" rel="nofollow">The Wyndham hotel</a>
-- <a href="http://www.omnihotels.com/FindAHotel/Chicago.aspx"
- class="external text" rel="nofollow">The Omni hotel</a>
-
-Lastly, because of Chicago's public transportation system, anywhere that
-is relatively near an 'El' stop is convenient!
-
-# Goal
-
-Several people have expressed interest in tuning the Apollo ↔ Chado
-interaction. With that in mind, I would like to propose this goal: to
-produce a VMware image that has
-<a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> and
+- <a href="http://www.marriott.com/hotels/travel/chimm-courtyard-chicago-downtown-magnificent-mile/" - <a href="http://www.wyndham.com/hotels/ORDDT/main.wnt" - <a href="http://www.omnihotels.com/FindAHotel/Chicago.aspx" Lastly, because of Chicago's public transportation system, anywhere that is relatively near an 'El' stop is convenient! # Goal Several people have expressed interest in tuning the Apollo ↔ Chado interaction. With that in mind, I would like to propose this goal: to produce a VMware image that has <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> and
 associated tools, [Apollo](/wiki/Apollo), and MediaWiki with
 [TableEdit](/wiki/TableEdit), with the point of producing a
 server that could be picked up and used for a nascent model organism
@@ -228,7 +192,6 @@ More specific subgoals:
 
 All of this should be saved in the schema cvs, in the hackathon_2007
 directory:
-<a href="http://gmod.cvs.sourceforge.net/gmod/schema/hackathon_2007/"
 
 ## Possible Goals considered
 
@@ -276,9 +239,7 @@ coming:
 - A VMWare instance with Chado already installed and some sample data
  (what to use? a few chromosomes of worm, or a few chromosomes of fly,
  something else? Perhaps a 'younger' organism that someone attending
- works on?) (Eric already created a vmware appliance with <a
- href="http://wiki.dictybase.org/dictywiki/index.php/Getting_Started_With_Modware_using_Vmware_appliance"
- class="external text" rel="nofollow">Chado populated with Dicty data</a>--I'll
+ works on?) (Eric already created a vmware appliance with <a href="http://wiki.dictybase.org/dictywiki/index.php/Getting_Started_With_Modware_using_Vmware_appliance" class="external text" rel="nofollow">Chado populated with Dicty data</a>--I'll
  probably use that.)
 - Also in the vmware instance: ~~phpmyadmin, phppgadmin,~~ mediawiki all
  configured and ready to use.
@@ -309,8 +270,7 @@ coming:
 - Mark Gibson, Apollo, Berkeley?
 - Josh Goodman, FlyBase, IndianaU
 - Mike Wong, SFSU, Center for Computing for Life Science (CCLS,
- <a href="http://ccls.lab.sfsu.edu" class="external free"
- rel="nofollow">http://ccls.lab.sfsu.edu</a>)
+ <a href="http://ccls.lab.sfsu.edu" class="external free" rel="nofollow">http://ccls.lab.sfsu.edu</a>)
 - Brian O'Connor, UCLA, biopackages.net
 - Ben Faga, CSHL
 - Debra Burhans, CSHL, Dolan Center
@@ -319,19 +279,5 @@ coming:
 - Barry Wanner, Purdue University
 - Colonel Ghiban, CSHL, Dolan Center
 - David Sigfredo Angulo, DePaul University
- - <a href="http://IllinoisBioGrid.org" class="external free"
- rel="nofollow">http://IllinoisBioGrid.org</a>
- - <a href="http://facweb.cs.depaul.edu/bioinformatics/"
- class="external free"
- rel="nofollow">http://facweb.cs.depaul.edu/bioinformatics/</a>
- - <a href="http://gridweb.cti.depaul.edu/twiki/bin/view/IBG/WebHome"
- class="external free"
- rel="nofollow">http://gridweb.cti.depaul.edu/twiki/bin/view/IBG/WebHome</a>
-
-Possible:
-
-- Emmanuelle Morin, Sea urchin, CalTech
-- Kris Khamvongsa, Sea urchin, CalTech
-- Dave Emmert, FlyBase, Harvard
-- Jonathan Crabtree, Apollo, The institute that was TIGR
-- Justin Reese, Georgetown U. (via Skype)
+ - 
+ - 

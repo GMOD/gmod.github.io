@@ -9,23 +9,18 @@ data-cellpadding="10">
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td><a href="/wiki/GMOD_Evo_Hackathon" title="GMOD Evo Hackathon"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/a8/EvoHackathonLogo.png/200px-EvoHackathonLogo.png"
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/a8/EvoHackathonLogo.png/300px-EvoHackathonLogo.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/a8/EvoHackathonLogo.png/400px-EvoHackathonLogo.png 2x"
 width="200" height="200" alt="GMOD Evo Hackathon" /></a></td>
-<td><span style="font-size: 200%; line-height: 120%"><strong><a href="/wiki/GMOD_Evo_Hackathon" title="GMOD Evo Hackathon">Tools for
-Evolutionary Biology Hackathon</a></strong><br />
+<td><span style="font-size: 200%; line-height: 120%"><strong><a href="/wiki/GMOD_Evo_Hackathon" title="GMOD Evo Hackathon">Tools for Evolutionary Biology Hackathon</a></strong><br />
 November 8-12, 2010<br />
-<a href="http://nescent.org/" class="external text"
-
 <br />
 </span>
 <p><strong>Open Call for Participation:</strong> August 1-25,
 2010</p></td>
-</tr>
-</tbody>
+
 </table>
 
  Apply</span>](#How_To_Apply)
@@ -47,8 +42,7 @@ November 8-12, 2010<br />
 We are seeking participants for the [GMOD Tools for Evolutionary Biology
 Hackathon](/wiki/GMOD_Evo_Hackathon), held November 8-12,
 2010 at the
-<a href="http://nescent.org/" class="external text" rel="nofollow">US
-National Evolutionary Synthesis Center (NESCent)</a> in Durham, NC.
+<a href="http://nescent.org/" class="external text" rel="nofollow">US National Evolutionary Synthesis Center (NESCent)</a> in Durham, NC.
 
 This hackathon targets three critical gaps in the capabilities of the
 GMOD toolbox that currently limit its utility for evolutionary research:
@@ -98,22 +92,17 @@ Committee (and project affiliations as relevant):
 
 - Nicole Washington, Chair
  (Lawrence Berkeley National Laboratory;
- <a href="http://www.modencode.org" class="external text"
- rel="nofollow">modENCODE</a>, [Phenote](/wiki/Phenote))
+  rel="nofollow">modENCODE</a>, [Phenote](/wiki/Phenote))
 - Robert Buels
- (<a href="http://solgenomics.net/" class="external text"
- rel="nofollow">Solanaceae Genomics Network (SGN)</a>, Chado NatDiv)
+ ( rel="nofollow">Solanaceae Genomics Network (SGN)</a>, Chado NatDiv)
 - Scott Cain (Ontario Institute for Cancer
  Research, GMOD)
 - Dave Clements
- (<a href="http://www.nescent.org" class="external text"
- rel="nofollow">NESCent</a>, GMOD)
+ ( rel="nofollow">NESCent</a>, GMOD)
 - Hilmar Lapp
- (<a href="http://www.nescent.org" class="external text"
- rel="nofollow">NESCent</a>, Phenoscape, Chado NatDiv)
+ ( rel="nofollow">NESCent</a>, Phenoscape, Chado NatDiv)
 - Sheldon McKay (University of Arizona;
- <a href="http://www.iplantcollaborative.org/" class="external text"
- rel="nofollow">iPlant</a>, [GBrowse_syn](/wiki/GBrowse_syn))
+  rel="nofollow">iPlant</a>, [GBrowse_syn](/wiki/GBrowse_syn))
 
 ## About the [GMOD Evo Hackathon](/wiki/GMOD_Evo_Hackathon)
 
@@ -171,25 +160,12 @@ license. As contributions to existing GMOD tools, all hackathon products
 will most likely satisfy this requirement automatically. NESCent
 
 This event is sponsored by the
-<a href="http://www.nescent.org" class="external text" rel="nofollow">US
-National Evolutionary Synthesis Center (NESCent)</a> through its
-<a href="http://www.nescent.org/informatics/whitepapers.php"
-class="external text" rel="nofollow">Informatics Whitepapers program</a>.
+<a href="http://www.nescent.org" class="external text" rel="nofollow">US National Evolutionary Synthesis Center (NESCent)</a> through its
+<a href="http://www.nescent.org/informatics/whitepapers.php" class="external text" rel="nofollow">Informatics Whitepapers program</a>.
 NESCent promotes the synthesis of information, concepts and knowledge to
 address significant, emerging, or novel questions in evolutionary
 science and its applications. NESCent achieves this by
-<a href="http://www.nescent.org/science/proposals.php"
-class="external text" rel="nofollow">supporting research and
-education</a> across disciplinary, institutional, geographic, and
-demographic boundaries.
-
-## Links
-
-- [Main GMOD EvoHack page](/wiki/GMOD_Evo_Hackathon)
-- <a href="http://www.nescent.org" class="external text"
- rel="nofollow">NESCent</a>
+<a href="http://www.nescent.org/science/proposals.php" education</a> across disciplinary, institutional, geographic, and demographic boundaries. ## Links - [Main GMOD EvoHack page](/wiki/GMOD_Evo_Hackathon) -  rel="nofollow">NESCent</a>
 - [GMOD](/wiki/Main_Page)
-- <a href="http://www.uninstallersoftware.net/" class="external text"
- rel="nofollow">uninstall google toolbar</a>
-- <a href="http://hackathon.nescent.org/" class="external text"
- rel="nofollow">Similar past NESCent events</a>
+-  rel="nofollow">uninstall google toolbar</a>
+-  rel="nofollow">Similar past NESCent events</a>

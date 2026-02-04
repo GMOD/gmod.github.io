@@ -8,15 +8,12 @@ data-cellpadding="10">
 <colgroup>
 <col style="width: 100%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td>
 
 <a href="http://www.abrf2010.org/" rel="nofollow" title="ABRF 2010">
 
 You have your own JBrowse instance on the server:
-
-<a href="http://abrf2010.jbrowse.org/~profilename/"
 
 SSH into the ABRF jbrowse machine:
 <span style="font-size: large; font-family: monospace">abrf2010.jbrowse.org</span>

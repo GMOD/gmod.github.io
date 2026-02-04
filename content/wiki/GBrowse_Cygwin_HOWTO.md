@@ -27,14 +27,11 @@ not been tested or tried on any Windows server.
 
 ## Installing Cygwin
 
-<a href="http://cygwin.com" class="external text"
-
 does not partition your drive or require a dual boot. It does however
 provide a shell and GNU tools.
 
 To install Cygwin, go to the
-<a href="http://cygwin.com" class="external text" rel="nofollow">Cygwin
-homepage</a> and click the "install or update now" link and save the
+<a href="http://cygwin.com" class="external text" rel="nofollow">Cygwin homepage</a> and click the "install or update now" link and save the
 file to your hard drive. Now double click the setup installer for
 Cygwin; this will start the installation process. When presented with
 the "Choose a Download Source" option, select "Install from Internet".

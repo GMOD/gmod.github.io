@@ -27,9 +27,7 @@ This HOWTO provides several sample SQL queries to view basic genome data
 from a Chado database. Some of these are drawn from the
 [GMODTools](/wiki/GMODTools) configuration file
 GMODTools/conf/bulkfiles/chadofeatsql.xml Example output of some of
-these is shown in the tables at <a
-href="http://insects.eugenes.org/genome/Drosophila_melanogaster/current/tables/"
-
+these is shown in the tables at 
 # PostgreSQL queries
 
 The simplest way to test contents of a Chado database is with the
@@ -326,8 +324,6 @@ for a well studied gene from FlyBase chado release 5.
 # More Information
 
 Please send questions to the GMOD developers list:
-
-<a href="mailto:gmod-devel@lists.sourceforge.net" class="external text"
 
 # Authors
 

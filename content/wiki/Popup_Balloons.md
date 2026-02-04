@@ -11,10 +11,8 @@ height="105" alt="Sample ballon.png" />
 known as popup balloons, bubble tooltips, rollover tooltips, etc. It is
 maintained by <span class="pops">Sheldon
 McKay</span>, a scientist at the
-<span class="pops"><a href="http://dnalc.org" class="external text" rel="nofollow">DNA
-Learning center</a></span>,
-<span class="pops"><a href="http://www.cshl.edu" class="external text" rel="nofollow">Cold
-Spring Harbor Laboratory</a>.</span>
+<span class="pops"><a href="http://dnalc.org" class="external text" rel="nofollow">DNA Learning center</a></span>,
+<span class="pops"><a href="http://www.cshl.edu" class="external text" rel="nofollow">Cold Spring Harbor Laboratory</a>.</span>
 
 balloon.js is generic and should work in most web sites.
 
@@ -23,8 +21,7 @@ balloon.js is generic and should work in most web sites.
  naughty_** of you to remove the copyright notice from the top of the
  balloon.js file.
 - If you find this software useful, please drop me a line
- (<a href="mailto:Sheldon.McKay@gmail.com" class="external text"
- rel="nofollow">Sheldon.McKay@gmail.com</a>). I am curious to see how
+ ( rel="nofollow">Sheldon.McKay@gmail.com</a>). I am curious to see how
  it works for you and how you are using it.
 - **Note:** If you have installed this package on your web server as
  described below and it does not work, you have likely made an error.
@@ -165,52 +162,29 @@ balloon.js is generic and should work in most web sites.
 # Example Implementations
 
 **Example 1:** See the balloons in action:
-<a href="http://mckay.cshl.edu/balloons.html" class="external text"
-
 # Availability
 
 - You can download the package
- <a href="http://mckay.cshl.edu/downloads/balloons.tar.gz"
- class="external text" rel="nofollow">here</a>
-- You can also browse the complete package, at the <a
- href="https://gmod.svn.sourceforge.net/svnroot/gmod/balloon-tooltips/trunk/"
- class="external text" rel="nofollow">GMOD SVN site</a>.
+ <a href="http://mckay.cshl.edu/downloads/balloons.tar.gz" - You can also browse the complete package, at the <a href="https://gmod.svn.sourceforge.net/svnroot/gmod/balloon-tooltips/trunk/" class="external text" rel="nofollow">GMOD SVN site</a>.
 
 # Installation
 
 ## Required components
 
-- <a
- href="https://gmod.svn.sourceforge.net/svnroot/gmod/balloon-tooltips/trunk/htdocs/js/balloon.js"
- class="external text" rel="nofollow">balloon.js</a> - balloon tooltip
+- <a href="https://gmod.svn.sourceforge.net/svnroot/gmod/balloon-tooltips/trunk/htdocs/js/balloon.js" class="external text" rel="nofollow">balloon.js</a> - balloon tooltip
  library by Sheldon McKay
-- <a href="https://mckays.cshl.edu/js/box.js" class="external text"
- rel="nofollow">box.js</a> - optional subclass to draw lighter-weight
+-  rel="nofollow">box.js</a> - optional subclass to draw lighter-weight
  boxes rather than bubbles
-- <a href="https://mckays.cshl.edu/js/balloon.config.js"
- class="external text" rel="nofollow">balloon.config.js</a> -
+- <a href="https://mckays.cshl.edu/js/balloon.config.js" class="external text" rel="nofollow">balloon.config.js</a> -
  configuration file for the above
-- <a href="http://prototypejs.org" class="external text"
- rel="nofollow">prototype.js</a> - Prototype is a JavaScript Framework
+-  rel="nofollow">prototype.js</a> - Prototype is a JavaScript Framework
  that aims to ease development of dynamic web applications.
-- <a href="http://mckay.cshl.edu/images/balloons/balloons.tar.gz"
- class="external text" rel="nofollow">Balloon images</a> - Some balloon
+- <a href="http://mckay.cshl.edu/images/balloons/balloons.tar.gz" class="external text" rel="nofollow">Balloon images</a> - Some balloon
  images. You can use these or make your own (see below for details).
 
 Download all of the above:
-<a href="http://mckay.cshl.edu/downloads/balloons.tar.gz"
-class="external text" rel="nofollow">tarball</a> or
-<a href="http:///mckay.cshl.edu/downloads/balloons.zip"
-class="external text" rel="nofollow">zip archive</a>
-
-## Put the required files on your web server
-
-- Copy the above javascript libraries to your web server, for example in
- document_root/js
-
-NOTE: <a
-href="http://www.solucorp.qc.ca/linuxconf/help.files/apache/apache-5.html"
-class="external text" rel="nofollow">document root</a> is the root
+<a href="http://mckay.cshl.edu/downloads/balloons.tar.gz" class="external text" rel="nofollow">tarball</a> or
+<a href="http:///mckay.cshl.edu/downloads/balloons.zip" ## Put the required files on your web server - Copy the above javascript libraries to your web server, for example in document_root/js NOTE: <a href="http://www.solucorp.qc.ca/linuxconf/help.files/apache/apache-5.html" class="external text" rel="nofollow">document root</a> is the root
 folder for your web server. It will vary by system architecture.
 Depending on your web server, this may be:
 
@@ -291,9 +265,7 @@ page header.
 - Not counting the stem, the balloon has four parts, one for each
  corner. The size of the balloon is stretched to fit the content.
 - Each of these four parts is a \ element that uses the same
- image, the <a
- href="http://gmod.cvs.sourceforge.net/*checkout*/gmod/balloon-tooltips/htdocs/images/balloon.png"
- class="external text" rel="nofollow">balloon body</a> , as it's
+ image, the <a href="http://gmod.cvs.sourceforge.net/*checkout*/gmod/balloon-tooltips/htdocs/images/balloon.png" class="external text" rel="nofollow">balloon body</a> , as it's
  background image. The actual balloon body image is much larger that
  the visible portion, to allow the balloon to be resized to a maximum
  width of 1000px (but don't do that).
@@ -320,11 +292,8 @@ alt="Howitworks.png" />
 #### Default images
 
 - Default balloon images are provided with the
- <a href="http://mckay.cshl.edu/downloads/balloons.tar.gz"
- class="external text" rel="nofollow">downloaded package</a>.
+ <a href="http://mckay.cshl.edu/downloads/balloons.tar.gz" class="external text" rel="nofollow">downloaded package</a>.
 - These images were created and/or edited with
- <a href="http://http://www.gimp.org" class="external text"
- rel="nofollow">The GIMP</a>
 
 #### Design your own images
 
@@ -451,12 +420,9 @@ height="115" alt="Padding defect.png" />
 - A CGI script is available for interactive drawing of balloon images
  and accompanying javascript code.
 - The script is hosted at
- <span class="pops"><a href="http://mckay.cshl.edu/balloon" class="external free"
- rel="nofollow">http://mckay.cshl.edu/balloon</a></span> and can also
+ <span class="pops"><a href="http://mckay.cshl.edu/balloon" class="external free" rel="nofollow">http://mckay.cshl.edu/balloon</a></span> and can also
  be obtained as part of the
- <a href="http://gmod.cvs.sourceforge.net/gmod/balloon-tooltips/"
- class="external text" rel="nofollow">balloon.js package</a>
-
+ 
 Below is an example of the input form that can be used to experiment
 with different balloon options.
 
@@ -490,9 +456,7 @@ Tooltips](/wiki/GBrowse_Configuration/Balloons).
 - The balloon.js library offers default configuration settings that
  should work "out of the box", as long as the components are installed
  in the specified locations relative to your document root.
-- Configuration is contained in the file <a
- href="http://gmod.cvs.sourceforge.net/*checkout*/gmod/balloon-tooltips/htdocs/js/balloon.config.js"
- class="external text" rel="nofollow">balloon.config.js</a>. This is
+- Configuration is contained in the file <a href="http://gmod.cvs.sourceforge.net/*checkout*/gmod/balloon-tooltips/htdocs/js/balloon.config.js" class="external text" rel="nofollow">balloon.config.js</a>. This is
  the file to edit if you wish to change the default balloon behavior
  and appearance.
  - Note: if you do not install your balloon images in the default
@@ -714,9 +678,7 @@ height="343" alt="The GBox style" />
 
 - Default balloon style options are configured in the file
  balloon.config.js, which comes with the distribution.
-- Follow <span class="pops"><a
- href="http://gmod.cvs.sourceforge.net/viewvc/*checkout*/gmod/balloon-tooltips/htdocs/js/balloon.config.js"
- class="external text" rel="nofollow">this link</a></span> to see the
+- Follow <span class="pops"><a href="http://gmod.cvs.sourceforge.net/viewvc/*checkout*/gmod/balloon-tooltips/htdocs/js/balloon.config.js" class="external text" rel="nofollow">this link</a></span> to see the
  complete balloon.config.js file
 
 Below is the syntax for default configuration for the three styles above
@@ -918,8 +880,7 @@ and the contents are retrieved using the syntax below:
 
 NOTE: For special characters, do not use HTML escape characters (eg
 &amp; for &) URI escape codes such as those described
-<span class="pops"><a href="http://www.december.com/html/spec/esccodes.html"
-class="external text" rel="nofollow">here</a></span>.
+<span class="pops"><a href="http://www.december.com/html/spec/esccodes.html" class="external text" rel="nofollow">here</a></span>.
 
 If you have URI encoding that you do not want to be unencoded inside the
 balloon, for example:
@@ -954,11 +915,7 @@ populate the balloon.
 
 ### The AJAX handling script and its behavior are the responsibility of the implementer.
 
-**An example:** <a
-href="http://brebiou.cshl.edu/viewcvs/wormbase-site/cgi-perl/misc/help?rev=1.7&amp;content-type=text/vnd.viewcvs-markup"
-class="external text" rel="nofollow">the AJAX handler used by
-wormbase</a>
-
+**An example:** 
 - If you do not intend to use this functionality, make sure the helpUrl
  variable is not defined.
 - 'contents2' will then be interpreted as the literal balloon contents:
@@ -1140,51 +1097,7 @@ be serving most of its Web pages.
 
 For example: If you set the document root to /home/httpd/html, then
 accesses to
-<a href="http://your.webserver.com/index.html" class="external free"
-
-file /home/httpd/html/index.html. An access to
-![gazonk.gif](http://your.webserver.com/foo/gazonk.gif) would return
-/home/httpd/html/foo/gazonk.gif.
-
-For URLs used by your web browser, the document root is '/'. If you
-create subdirectories, 'test' for example, the URL for path for the
-contents of 'test' would be /test/\*, e.g. '/test/images', '/test/js',
-etc.
-
-library locations
-Your web browser needs to know where the javascript files are. Make sure
-the \<script src=... lines in your page header point to the actual
-location of the javascript files on your web server. If you do not put
-them in /js (relative to the document root), you must change the header
-lines in your HTML accordingly. For example, lets say you put the whole
-works under /test relative to your web servers document root. The the
-correct URL for your js files is '/test/js'.
-
-image locations
-Your web browser needs to know where the image files are. By default,
-image files are located in /images/balloons (relative to the document
-root) under GBubble, GPlain, etc. This is specified in the
-balloon.config.js file. If you move the image files somewhere else on
-your web server's files system, edit balloon.config.js accordingly. For
-example, lets say you put the whole works under /test relative to your
-web servers document root. The the correct URL for your js files is
-'/test/images/balloons'
-
-typos
-These take many forms but almost all are fatal. JavaScript is
-case-sensitive and bear in mind that you are editing Javascript code,
-which will only work if it is **exactly** right. For example:
- var balloon = new Balloon();
-
-**is NOT the same as:**
-
- var balloon = new balloon();
-
-### This package is NOT a desktop application
-
-- There is a working demonstration at
- <a href="http://mckay.cshl.edu/balloons.html" class="external free"
- rel="nofollow">http://mckay.cshl.edu/balloons.html</a> for your test
+<a href="http://your.webserver.com/index.html" class="external free" file /home/httpd/html/index.html. An access to ![gazonk.gif](http://your.webserver.com/foo/gazonk.gif) would return /home/httpd/html/foo/gazonk.gif. For URLs used by your web browser, the document root is '/'. If you create subdirectories, 'test' for example, the URL for path for the contents of 'test' would be /test/\*, e.g. '/test/images', '/test/js', etc. library locations Your web browser needs to know where the javascript files are. Make sure the \<script src=... lines in your page header point to the actual location of the javascript files on your web server. If you do not put them in /js (relative to the document root), you must change the header lines in your HTML accordingly. For example, lets say you put the whole works under /test relative to your web servers document root. The the correct URL for your js files is '/test/js'. image locations Your web browser needs to know where the image files are. By default, image files are located in /images/balloons (relative to the document root) under GBubble, GPlain, etc. This is specified in the balloon.config.js file. If you move the image files somewhere else on your web server's files system, edit balloon.config.js accordingly. For example, lets say you put the whole works under /test relative to your web servers document root. The the correct URL for your js files is '/test/images/balloons' typos These take many forms but almost all are fatal. JavaScript is case-sensitive and bear in mind that you are editing Javascript code, which will only work if it is **exactly** right. For example: var balloon = new Balloon(); **is NOT the same as:** var balloon = new balloon(); ### This package is NOT a desktop application - There is a working demonstration at <a href="http://mckay.cshl.edu/balloons.html" class="external free" rel="nofollow">http://mckay.cshl.edu/balloons.html</a> for your test
  drive.
 - balloon.js is for web servers, not your personal desktop computer
  (unless you use it as a web server).
@@ -1200,8 +1113,7 @@ package installed on local desktop computers
 ## Reporting errors
 
 - If you send an
- <a href="mailto:Sheldon.McKay@gmail.com" class="external text"
- rel="nofollow">email asking for help</a>, you can save a lot of time
+  rel="nofollow">email asking for help</a>, you can save a lot of time
  by providing detailed information. The author can not diagnose the
  problem based on "It does not work..."
 - Report the URL of your implementation or HTML code samples, which

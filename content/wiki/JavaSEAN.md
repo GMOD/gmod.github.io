@@ -34,19 +34,3 @@ haiyan@morgan.harvard.edu
 
 ## Downloads
 
-<a href="http://cvs.sourceforge.net/cgi-bin/viewcvs.cgi/gmod/javaSean/"
-class="external text" rel="nofollow">From CVS</a>
-
-<a href="http://www.gmod.org/files/Architecture.gif"
-class="external text" rel="nofollow">Architecture.gif</a>
-<a href="http://www.gmod.org/files/Architecture.txt"
-class="external text" rel="nofollow">Architecture.txt</a>
-<a href="http://www.gmod.org/files/Description.txt"
-class="external text" rel="nofollow">Description.txt</a>
-<a href="http://www.gmod.org/files/javaSeanScreen.jpg"
-class="external text" rel="nofollow">javaSeanScreen.jpg</a>
-<a href="http://www.gmod.org/files/mapfile-sample.rpt"
-class="external text" rel="nofollow">mapfile-sample.rpt</a>
-<a href="http://www.gmod.org/files/Requirements.txt"
-class="external text" rel="nofollow">Requirements.txt</a>
-<a href="http://www.gmod.org/files/Setup.txt" class="external text"

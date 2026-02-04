@@ -23,23 +23,15 @@ GenBank format files into
 thorough discussion of this topic, including all the files that will
 allow you to set up a complete test environment see:
 
-<a href="http://eugenes.org/gmod/genbank2chado/" class="external free"
-
-## Summary
-
-- Install prerequisites: latest versions of
- <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> and
+<a href="http://eugenes.org/gmod/genbank2chado/" class="external free" ## Summary - Install prerequisites: latest versions of <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> and
  [GBrowse](/wiki/GBrowse)
 - Fetch Genbank genome/chromosomes
-- Run <a
- href="http://code.open-bio.org/svnweb/index.cgi/bioperl/view/bioperl-live/trunk/scripts/Bio-DB-GFF/genbank2gff3.PLS"
+- Run 
  class="external text" rel="nofollow"><code>genbank2gff3</code></a>
  script from [BioPerl](/wiki/BioPerl) (Important: use a version of
  the script created April 2007 or later)
 - Run `gmod_bulk_load_gff3.pl` script (from GMOD)
-- View genome(s) with [GBrowse](/wiki/GBrowse) (see an <a
- href="http://server3.eugenes.org/cgi-bin/gmod01/gbrowse/dev_chado_ggb/"
- class="external text" rel="nofollow">example at eugenes.org</a>).
+- View genome(s) with [GBrowse](/wiki/GBrowse) (see an <a href="http://server3.eugenes.org/cgi-bin/gmod01/gbrowse/dev_chado_ggb/" class="external text" rel="nofollow">example at eugenes.org</a>).
 
 In summary, to load *Saccharomyces* chromosome X to Chado database
 'mychado', from a Unix command-line, do:
@@ -51,31 +43,7 @@ In summary, to load *Saccharomyces* chromosome X to Chado database
 ## Fetch Genbank Genome Files
 
 Genbank genome data is available from NCBI genomes section,
-<a href="/wiki/ftp://ftp.ncbi.nih.gov/genomes" class="external free"
-
-mirror at <a href="/wiki/ftp://bio-mirror.net/biomirror/ncbigenomes/"
-
- mkdir data; cd data
-
-Fetch from NCBI, or this Indiana mirror
-
- curl ftp://bio-mirror.net/biomirror/ncbigenomes/
- curl -RO ftp://bio-mirror.net/biomirror/ncbigenomes/Saccharomyces_cerevisiae/CHR_X/NC_001142.gbk.gz
-
-Other sample genomes of interest:
-
-- `Drosophila_melanogaster/CHR_4/NC_004353.gbk.gz`
-- `Caenorhabditis_elegans/CHR_III/NC_003281.gbk.gz`
-- `Arabidopsis_thaliana/CHR_IV/NC_003075.gbk.gz`
-- `M_musculus/CHR_19/mm_ref_chr19.gbk.gz`
-- `H_sapiens/CHR_19/hs_ref_chr19.gbk.gz`
-
-## Create GFF3 from the Genbank Files
-
-The [BioPerl](/wiki/BioPerl) script `bp_genbank2gff3.pl`
-(`scripts/Bio-DB-GFF/genbank2gff3.PLS`) will convert to
-[GFF3](/wiki/GFF3) suited to
-<a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> loading.
+<a href="/wiki/ftp://ftp.ncbi.nih.gov/genomes" class="external free" mirror at <a href="/wiki/ftp://bio-mirror.net/biomirror/ncbigenomes/" mkdir data; cd data Fetch from NCBI, or this Indiana mirror curl ftp://bio-mirror.net/biomirror/ncbigenomes/ curl -RO ftp://bio-mirror.net/biomirror/ncbigenomes/Saccharomyces_cerevisiae/CHR_X/NC_001142.gbk.gz Other sample genomes of interest: - `Drosophila_melanogaster/CHR_4/NC_004353.gbk.gz` - `Caenorhabditis_elegans/CHR_III/NC_003281.gbk.gz` - `Arabidopsis_thaliana/CHR_IV/NC_003075.gbk.gz` - `M_musculus/CHR_19/mm_ref_chr19.gbk.gz` - `H_sapiens/CHR_19/hs_ref_chr19.gbk.gz` ## Create GFF3 from the Genbank Files The [BioPerl](/wiki/BioPerl) script `bp_genbank2gff3.pl` (`scripts/Bio-DB-GFF/genbank2gff3.PLS`) will convert to [GFF3](/wiki/GFF3) suited to <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> loading.
 **Important**: use a version of the script created April 2007 or later.
 
 The new `-noCDS` flag is required for this. Use `-s` flag to summarize
@@ -127,8 +95,6 @@ Solution: This error message will be followed by
 [SQL](/wiki/Glossary#SQL) statements that insert the term in the
 correct way - execute them. By the way, one explanation for this error
 is that the source sequence was curated but not with terms from the
-<a href="http://sequenceontology.org" class="external text"
-
 **DBD::Pg::db pg_endcopy failed: ERROR: duplicate key violates unique
 constraint "featureprop_c1"**
 **CONTEXT: COPY featureprop, line ...**
@@ -141,5 +107,4 @@ these errors by hand and reload.
 ## Authors
 
 - Don Gilbert
-- <a href="http://www.bioperl.org/wiki/Brian_Osborne" class="extiw"
- title="bp:Brian Osborne">Brian Osborne</a>
+- <a href="http://www.bioperl.org/wiki/Brian_Osborne" class="extiw" title="bp:Brian Osborne">Brian Osborne</a>

@@ -8,8 +8,7 @@ Attendees: Gregg, Nomi, Chris C., Ed, Jay
 ## Agenda items
 
 - New day and time for weekly meeting? (Poll:
- <a href="http://doodle.com/amc9itwv62bihzdh" class="external free"
- rel="nofollow">http://doodle.com/amc9itwv62bihzdh</a>)
+ <a href="http://doodle.com/amc9itwv62bihzdh" class="external free" rel="nofollow">http://doodle.com/amc9itwv62bihzdh</a>)
  - We're going to try 1:30pm on Mondays.
  - Once a month (the last Monday of the month) we'll meet at 9am so
  Justin can attend. (If Suzi objects (she has a meeting at 9 every

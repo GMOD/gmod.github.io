@@ -49,14 +49,9 @@ self-motivation are great traits for open-source programmers.
  Additionally, we anticipate the generation of novel biologically
  significant insights.
 - *Project Home Page URL:*
- <a href="https://reactome.org" class="external text"
- rel="nofollow">Reactome</a>
- <a href="https://github.com/OICR/mp-biopath" class="external text"
- rel="nofollow">MP-BioPath</a>
+
 - *Project paper reference and URL:*
- <a href="https://doi.org/10.1093%2Fdatabase%2Fbaac009"
- class="external text" rel="nofollow">"Evaluating the predictive accuracy
- of curated biological pathways in a public knowledgebase"</a>
+ 
 - *Knowledge prerequisites:* Python, R, Julia
 - *Skill level:* Medium
 - *Project Time:* 175-hour approximately 8 weeks
@@ -78,8 +73,7 @@ self-motivation are great traits for open-source programmers.
  reasoning capabilities powered by the LLM, thereby providing more
  insightful and comprehensive responses tailored to each user's inquiry
 - *Project Home Page URL:*
- <a href="https://reactome.org" class="external text"
- rel="nofollow">Reactome</a>
+
 - *Project paper reference and URL:*
 - *Knowledge prerequisites:* Python, RAG
 - *Skill level:* Medium

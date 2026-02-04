@@ -79,7 +79,6 @@ Description of the type of coordinate, such as "Chromosome" or "Contig"
 
 BuildAuthority (optional)
 The group that maintains the coordinate system. See
-<a href="http://www.dasregistry.org/help_coordsys.jsp"
 
 list of codes.
 

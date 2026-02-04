@@ -5,12 +5,9 @@ title: "JBrowse Tutorial PAG 2016"
 
 This [JBrowse](/wiki/JBrowse) tutorial was presented by Scott
 Cain at the
-<a href="/wiki/PAG" class="mw-redirect" title="PAG">Plant and Animal Genomes
-Meeting</a> in January 2016 using JBrowse 1.12.0.
+<a href="/wiki/PAG" class="mw-redirect" title="PAG">Plant and Animal Genomes Meeting</a> in January 2016 using JBrowse 1.12.0.
 
-This tutorial assumes an Ubuntu 15.04 <a
-href="https://s3.amazonaws.com/jbrowse-tutorials/JBrowse+2016+tutorial.ova.bz2"
-class="external text" rel="nofollow">VirtualBox appliance</a> (2.7 GB)
+This tutorial assumes an Ubuntu 15.04 <a href="https://s3.amazonaws.com/jbrowse-tutorials/JBrowse+2016+tutorial.ova.bz2" class="external text" rel="nofollow">VirtualBox appliance</a> (2.7 GB)
 that was distributed before the course.
 
  Prerequisites](#Prerequisites)
@@ -94,11 +91,7 @@ console, click the "gear" icon (settings) and check the box labeled
 How and why [JBrowse](/wiki/JBrowse) is different from most other
 web-based genome browsers, including [GBrowse](/wiki/GBrowse).
 
-More detail: <a href="http://genome.cshlp.org/content/19/9/1630.full"
-class="external text" rel="nofollow">paper</a>
-
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/bd/JBrowse_PAG_2016.pdf" class="internal"
-title="JBrowse PAG 2016.pdf">JBrowse presentation</a>
+More detail: <a href="http://genome.cshlp.org/content/19/9/1630.full" <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/bd/JBrowse_PAG_2016.pdf" class="internal" title="JBrowse PAG 2016.pdf">JBrowse presentation</a>
 
 ## Setting up JBrowse
 
@@ -142,13 +135,8 @@ to [that page](/wiki/GFF) to talk about it a bit.
 ### Features from a directory of files
 
 Here, we'll use the
-<a href="http://search.cpan.org/perldoc?Bio::DB::SeqFeature::Store"
-class="external text" rel="nofollow">Bio::DB::SeqFeature::Store</a>
-adaptor in "memory" mode to read a directory of files. There are
-adaptors available for use with many other databases, such as
-<a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> and
-<a href="http://search.cpan.org/perldoc?Bio::DB::GFF"
-class="external text" rel="nofollow">Bio::DB::GFF</a>.
+<a href="http://search.cpan.org/perldoc?Bio::DB::SeqFeature::Store" adaptor in "memory" mode to read a directory of files. There are adaptors available for use with many other databases, such as <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> and
+<a href="http://search.cpan.org/perldoc?Bio::DB::GFF" class="external text" rel="nofollow">Bio::DB::GFF</a>.
 
 Config file: `pythium-1.conf`
 
@@ -611,6 +599,4 @@ from the old JBrowse directory into the new JBrowse directory.
 
 - Config file ref: [JBrowse Configuration
  Guide](/wiki/JBrowse_Configuration_Guide)
-- DIV test: <a href="http://jbrowse.org/test/boatdiv/boat.html"
- class="external free"
- rel="nofollow">http://jbrowse.org/test/boatdiv/boat.html</a>
+- DIV test: 

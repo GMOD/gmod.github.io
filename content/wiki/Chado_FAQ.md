@@ -44,14 +44,12 @@ title: "Chado FAQ"
 It is the list of Frequently Asked Questions about
 <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>. It
 summarises the questions that have come up on the Chado
-<a href="/wiki/Mailing_list" class="mw-redirect" title="Mailing list">mailing
-list</a>.
+<a href="/wiki/Mailing_list" class="mw-redirect" title="Mailing list">mailing list</a>.
 
 ### How is it maintained?
 
 It is now maintained as a
-<a href="http://en.wikipedia.org/wiki/Wiki" class="extiw"
-title="wp:Wiki">Wiki</a> on this site. You can help maintain it by
+<a href="http://en.wikipedia.org/wiki/Wiki" class="extiw" title="wp:Wiki">Wiki</a> on this site. You can help maintain it by
 adding questions and answers.
 
 ## Chado Questions
@@ -59,8 +57,7 @@ adding questions and answers.
 ### How do you pronounce *chado*?
 
 *Chado* is usually pronounced
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e4/Chado.mp3" class="internal"
-title="Chado.mp3">like this</a>.
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e4/Chado.mp3" class="internal" title="Chado.mp3">like this</a>.
 
 ### How does one represent BLAST results in Chado? or alignments? or...
 

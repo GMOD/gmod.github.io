@@ -9,29 +9,17 @@ Status
 - **Active** development
 - **Active** support
 
-- <a href="http://isga.cgb.indiana.edu/" class="external text"
- rel="nofollow">Home Page</a>
+-  rel="nofollow">Home Page</a>
 - <a href="/wiki/Ergatis" class="mw-redirect" title="Ergatis">Ergatis</a>
-- <a href="http://isga.cgb.indiana.edu/Help/Tutorial"
- class="external text" rel="nofollow">Tutorials</a>
-- <a href="http://isga.cgb.indiana.edu/Help/FAQ" class="external text"
- rel="nofollow">FAQ</a>
+- <a href="http://isga.cgb.indiana.edu/Help/Tutorial" -  rel="nofollow">FAQ</a>
 - [Mailing List](/wiki/ISGA#Mailing_List)
-- <a
- href="http://bioinformatics.oxfordjournals.org/cgi/content/abstract/26/8/1122"
- class="external text" rel="nofollow">Paper</a>
-- <a href="http://cgb.indiana.edu/downloads/6" class="external text"
- rel="nofollow">Download</a>
-- <a href="http://sourceforge.net/projects/isga/develop"
- class="external text" rel="nofollow">Source</a>
-
+- <a href="http://bioinformatics.oxfordjournals.org/cgi/content/abstract/26/8/1122" -  rel="nofollow">Download</a>
+- 
 <a href="http://isga.cgb.indiana.edu/" rel="nofollow"
 title="ISGA at the Center for Genomics and Bioinformatics"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/52/ISGAHomePageThumb.png" width="202"
 height="143"
 alt="ISGA at the Center for Genomics and Bioinformatics" /></a>
-
-<a href="http://isga.cgb.indiana.edu/" class="external text"
 
 bioinformatics pipeline service software package based on
 <a href="/wiki/Ergatis" class="mw-redirect" title="Ergatis">Ergatis</a>. ISGA
@@ -47,26 +35,15 @@ back to the Ergatis community and other Ergatis pipelines can be adapted
 to use ISGA.
 
 ISGA (pronounced "I-S-G-A") was created at
-<a href="http://cgb.indiana.edu/" class="external text"
-
-<a href="http://isga.cgb.indiana.edu/" class="external text"
-
 used for prokarytic annotation and assembly.
 
 ## Documentation
 
-- <a href="http://isga.cgb.indiana.edu/" class="external text"
- rel="nofollow">Home Page</a>
-- <a href="http://isga.cgb.indiana.edu/Help/Tutorial"
- class="external text" rel="nofollow">Tutorials</a>
-- <a href="http://isga.cgb.indiana.edu/Help/FAQ" class="external text"
- rel="nofollow">FAQ</a>
-- <a
- href="http://bioinformatics.oxfordjournals.org/cgi/content/abstract/26/8/1122"
- class="external text" rel="nofollow">"An Ergatis-based prokaryotic
+-  rel="nofollow">Home Page</a>
+- <a href="http://isga.cgb.indiana.edu/Help/Tutorial" -  rel="nofollow">FAQ</a>
+- 
  genome annotation web server"</a> in
- *<a href="http://bioinformatics.oxfordjournals.org/"
- class="external text" rel="nofollow">Bioinformatics</a>*
+ *<a href="http://bioinformatics.oxfordjournals.org/" class="external text" rel="nofollow">Bioinformatics</a>*
 - and
 
  - [Automated Annotation of NGS Transcriptome Data using ISGA and
@@ -91,6 +68,4 @@ used for prokarytic annotation and assembly.
 |
 |----|----|----|----|
 | | Mailing List Link | Description | Archive(s) |
-| **ISGA** | <a href="https://lists.sourceforge.net/lists/listinfo/isga-users" | | |
-class="external text" rel="nofollow">isga-users</a> | **ISGA** support, development, and announcements mailing list | <a href="http://gmod.827538.n3.nabble.com/ISGA-Users-f1031703.html"
-class="external text" rel="nofollow">Nabble</a> |
+| **ISGA** | <a href="https://lists.sourceforge.net/lists/listinfo/isga-users" | | | class="external text" rel="nofollow">isga-users</a> | **ISGA** support, development, and announcements mailing list | <a href="http://gmod.827538.n3.nabble.com/ISGA-Users-f1031703.html" class="external text" rel="nofollow">Nabble</a> |

@@ -149,14 +149,11 @@ currently in the proposal stage and have no been implemented at any
 ## Members
 
 - Josh Goodman -
- <a href="http://flybase.org" class="external text"
- rel="nofollow">FlyBase</a>
+
 - Robert Buels -
- <a href="http://www.sgn.cornell.edu/" class="external text"
- rel="nofollow">Sol Genomics Network</a>
+
 - Richard Smith -
- <a href="http://www.intermine.org" class="external text"
- rel="nofollow">InterMine</a>
+
 - Giles Velarde
 
 ## Services

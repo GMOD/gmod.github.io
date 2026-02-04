@@ -5,10 +5,8 @@ title: "November 2007 GMOD Meeting"
 
 GMOD's November 2007 meeting was held November 5, 1:30PM to November 7,
 12:00PM at
-<a href="http://www.cshl.edu/" class="external text" rel="nofollow">Cold
-Spring Harbor Laboratory</a> following the
-<a href="http://meetings.cshl.edu/meetings/info07.shtml"
-class="external text" rel="nofollow">Genome Informatics</a> meeting.
+<a href="http://www.cshl.edu/" class="external text" rel="nofollow">Cold Spring Harbor Laboratory</a> following the
+<a href="http://meetings.cshl.edu/meetings/info07.shtml" class="external text" rel="nofollow">Genome Informatics</a> meeting.
 
  Information</span>](#Pre-Meeting_Information)
  - [Possible
@@ -110,8 +108,7 @@ A list of suggested topics, raised in advance by GMOD community members.
 - Chado standard on ortholog/paralog/synteny storage.
 - The state of [GFF](/wiki/GFF) tools in [BioPerl](/wiki/BioPerl).
  Some of the auditing and examples are on a
- <a href="http://bioperl.org/wiki/GFF_code_audit" class="external text"
- rel="nofollow">Bioperl wiki page</a>.
+  rel="nofollow">Bioperl wiki page</a>.
 - GMOD releases and packaging
  - How hard would it be to heap together specific releases of popular
  GMOD components into a named/numbered release that has gone through
@@ -123,15 +120,10 @@ A list of suggested topics, raised in advance by GMOD community members.
 
 There was a \$25 registration fee to cover meals and other costs
 associated with the meeting. Please contact Scott Cain
-<a href="mailto:cain@cshl.edu" class="external text"
-
 ### Location
 
 The meeting was held at
-<a href="http://www.cshl.edu/" class="external text" rel="nofollow">Cold
-Spring Harbor Laboratory's</a> at the <a
-href="http://maps.google.com/maps?f=q&amp;hl=en&amp;geocode=&amp;time=&amp;date=&amp;ttype=&amp;q=500+Sunnyside+Boulevard,+Woodbury+NY&amp;sll=40.800589,-73.468398&amp;sspn=0.007407,0.009849&amp;ie=UTF8&amp;ll=40.800556,-73.468881&amp;spn=0.007407,0.009849&amp;t=h&amp;z=16&amp;iwloc=addr&amp;om=1"
-class="external text" rel="nofollow">Woodbury building</a>, which is not
+<a href="http://www.cshl.edu/" class="external text" rel="nofollow">Cold Spring Harbor Laboratory's</a> at the <a href="http://maps.google.com/maps?f=q&amp;hl=en&amp;geocode=&amp;time=&amp;date=&amp;ttype=&amp;q=500+Sunnyside+Boulevard,+Woodbury+NY&amp;sll=40.800589,-73.468398&amp;sspn=0.007407,0.009849&amp;ie=UTF8&amp;ll=40.800556,-73.468881&amp;spn=0.007407,0.009849&amp;t=h&amp;z=16&amp;iwloc=addr&amp;om=1" class="external text" rel="nofollow">Woodbury building</a>, which is not
 on the main CSHL campus.
 
 ## Attendees
@@ -143,18 +135,14 @@ on the main CSHL campus.
 - Mike Caudy, CSHL
 - Dave Clements, [GMOD Help
  Desk](/wiki/GMOD_Help_Desk),
- <a href="http://nescent.org" class="external text"
- rel="nofollow">NESCent</a>
+
 - Norie de la Cruz, WormBase
 - Quenfen Dong, Indiana University
-- Dave Emmert, <a href="http://flybase.org" class="external text"
- rel="nofollow">FlyBase</a>
+- Dave Emmert,  rel="nofollow">FlyBase</a>
 - Ben Faga, CSHL
-- Kathleen Falls, <a href="http://flybase.org" class="external text"
- rel="nofollow">FlyBase</a>
+- Kathleen Falls,  rel="nofollow">FlyBase</a>
 - Steve Fischer,
- <a href="http://apidb.org" class="external text"
- rel="nofollow">ApiDB</a>
+
 - Don Gilbert
 - Josh Goodman, FlyBase - Indiana
  University
@@ -165,42 +153,30 @@ on the main CSHL campus.
 - Kevin Galens, JCVI
 - Gregg Helt, DAS/2
 - Chris Hemmerich,
- <a href="http://flybase.org" class="external text"
- rel="nofollow">FlyBase</a>
-- Hideya Kiwaji, <a href="http://www.riken.go.jp/" class="external text"
- rel="nofollow">Riken</a>
+
+- Hideya Kiwaji,  rel="nofollow">Riken</a>
 - Ed Lee, Lawrence Berkeley Labs
-- Suzi Lewis, <a href="http://bioontology.org/" class="external text"
- rel="nofollow">National Center for Biomedical Ontology</a>
+- Suzi Lewis,  rel="nofollow">National Center for Biomedical Ontology</a>
 - Sheldon McKay, WormBase/modENCODE - Cold
  Spring Harbor Laboratory
 - Lukas Mueller,
- <a href="http://soldb.cit.cornell.edu/" class="external text"
- rel="nofollow">Sol Genomics Network</a>
+
 - Joshua Orvis, University of Maryland
  Medical Center
-- Suzanne Paley, <a href="http://ecocyc.org" class="external text"
- rel="nofollow">EcoCyc</a>
+- Suzanne Paley,  rel="nofollow">EcoCyc</a>
 - Chinmay Patel, GeneDB, Sanger Institute
 - David Riley, University of Maryland Medical Center
-- Andy Schroeder, <a href="http://flybase.org" class="external text"
- rel="nofollow">FlyBase</a>
-- Taner Sen, <a href="http://maizegdb.org" class="external text"
- rel="nofollow">MaizeGDB</a>
+- Andy Schroeder,  rel="nofollow">FlyBase</a>
+- Taner Sen,  rel="nofollow">MaizeGDB</a>
 - Linda Sperling,
  [ParameciumDB](/wiki/ParameciumDB) - CNRS
 - Jason Stajich
 - Lincoln Stein, CSHL
-- Victor Strelets, <a href="http://flybase.org" class="external text"
- rel="nofollow">FlyBase</a>
-- Haiming Wang <a href="http://apidb.org" class="external text"
- rel="nofollow">ApiDB.org</a>
-- Robert Wilson, <a href="http://flybase.org" class="external text"
- rel="nofollow">FlyBase</a>
-- Haiyan Zhang, <a href="http://flybase.org" class="external text"
- rel="nofollow">FlyBase</a>
-- Pinglei Zhou, <a href="http://flybase.org" class="external text"
- rel="nofollow">FlyBase</a>
+- Victor Strelets,  rel="nofollow">FlyBase</a>
+- Haiming Wang  rel="nofollow">ApiDB.org</a>
+- Robert Wilson,  rel="nofollow">FlyBase</a>
+- Haiyan Zhang,  rel="nofollow">FlyBase</a>
+- Pinglei Zhou,  rel="nofollow">FlyBase</a>
 
 ## Agenda
 
@@ -235,8 +211,7 @@ agenda.
  <a href="/wiki/Ergatis" class="mw-redirect" title="Ergatis">Ergatis</a>,
  ...)
  - Lightweight annotation
- <a href="http://www.yandell-lab.org/maker/index.html"
- class="external text" rel="nofollow">MAKER pipeline</a> from Mark
+ <a href="http://www.yandell-lab.org/maker/index.html" class="external text" rel="nofollow">MAKER pipeline</a> from Mark
  Yandell
  (*2008/05/13: [MAKER](/wiki/MAKER) has since been folded in to
  GMOD.*)
@@ -303,38 +278,17 @@ agenda.
 
 ## Presentations
 
-- <a href="http://eugenes.org/gmod/docs/gmod-update-07nov.ppt"
- class="external text" rel="nofollow">GMOD Indiana update</a> slides,
+- <a href="http://eugenes.org/gmod/docs/gmod-update-07nov.ppt" class="external text" rel="nofollow">GMOD Indiana update</a> slides,
  Don Gilbert
 - WormBase update, Todd Harris; Slides:
- <a
- href="http://dev.wormbase.org/presentations/2007/2007.11-GMOD-WormBase/2007.11-GMOD-WormBase.key.tgz"
- class="external text" rel="nofollow">Keynote</a>, <a
- href="http://dev.wormbase.org/presentations/2007/2007.11-GMOD-WormBase/2007.11-GMOD-WormBase.ppt"
- class="external text" rel="nofollow">Powerpoint</a>, <a
- href="http://dev.wormbase.org/presentations/2007/2007.11-GMOD-WormBase/2007.11-GMOD-WormBase.pdf"
- class="external text" rel="nofollow">PDF</a>, <a
- href="http://dev.wormbase.org/presentations/2007/2007.11-GMOD-WormBase/2007.11-GMOD-WormBase.mov"
- class="external text" rel="nofollow">Mov</a>
-- <a
- href="http://mango.ctegd.uga.edu/jkissingLab/presentations/GMOD_Nov_2007.ppt"
- class="external text" rel="nofollow">ApiDB GBrowse update</a> slides,
+ <a href="http://dev.wormbase.org/presentations/2007/2007.11-GMOD-WormBase/2007.11-GMOD-WormBase.key.tgz" class="external text" rel="nofollow">Keynote</a>, <a href="http://dev.wormbase.org/presentations/2007/2007.11-GMOD-WormBase/2007.11-GMOD-WormBase.ppt" class="external text" rel="nofollow">Powerpoint</a>, <a href="http://dev.wormbase.org/presentations/2007/2007.11-GMOD-WormBase/2007.11-GMOD-WormBase.pdf" class="external text" rel="nofollow">PDF</a>, <a href="http://dev.wormbase.org/presentations/2007/2007.11-GMOD-WormBase/2007.11-GMOD-WormBase.mov" - <a href="http://mango.ctegd.uga.edu/jkissingLab/presentations/GMOD_Nov_2007.ppt" class="external text" rel="nofollow">ApiDB GBrowse update</a> slides,
  Haiming Wang
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/38/2007_11_05_CMap_GMOD.ppt"
- class="internal" title="2007 11 05 CMap GMOD.ppt">CMap/CMAE Progress
- Report</a>, Ben Faga
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/58/Gbrowse_syn.pdf" class="internal"
- title="Gbrowse syn.pdf">Gbrowse_syn</a> Sheldon McKay
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/ac/CommunityAnnotationNov2007.pdf"
- class="internal" title="CommunityAnnotationNov2007.pdf">Community
- Annotation</a> Linda Sperling
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/be/Workshop.pdf" class="internal"
- title="Workshop.pdf">Community Annotation</a> Chinmay Patel
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/19/SyntenyModeling.pdf" class="internal"
- title="SyntenyModeling.pdf">Modeling and Displaying Synteny w/
- SynView</a> Steve Fischer
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c8/GMOD-Nov-2007.ppt" class="internal"
- title="GMOD-Nov-2007.ppt">Recent Developments in Pathway Tools</a>,
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/38/2007_11_05_CMap_GMOD.ppt" class="internal" title="2007 11 05 CMap GMOD.ppt">CMap/CMAE Progress Report</a>, Ben Faga
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/58/Gbrowse_syn.pdf" class="internal" title="Gbrowse syn.pdf">Gbrowse_syn</a> Sheldon McKay
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/ac/CommunityAnnotationNov2007.pdf" class="internal" title="CommunityAnnotationNov2007.pdf">Community Annotation</a> Linda Sperling
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/be/Workshop.pdf" class="internal" title="Workshop.pdf">Community Annotation</a> Chinmay Patel
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/19/SyntenyModeling.pdf" class="internal" title="SyntenyModeling.pdf">Modeling and Displaying Synteny w/ SynView</a> Steve Fischer
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c8/GMOD-Nov-2007.ppt" class="internal" title="GMOD-Nov-2007.ppt">Recent Developments in Pathway Tools</a>,
  Suzanne Paley
 
 ## Meeting Minutes
@@ -540,9 +494,7 @@ Some bits:
 #### CMap
 
 **Presentation:**
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/38/2007_11_05_CMap_GMOD.ppt"
-class="internal" title="2007 11 05 CMap GMOD.ppt">CMap Progress
-Report</a>, Ben Faga
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/38/2007_11_05_CMap_GMOD.ppt" class="internal" title="2007 11 05 CMap GMOD.ppt">CMap Progress Report</a>, Ben Faga
 
 New CMap release (1.0) is on its way. Will have an assembly editor.
 Includes a dot plot, new glyphs, and an install script based on the
@@ -559,9 +511,7 @@ This was a popular motif in the meeting.
 ##### Community Annotation at ParameciumDB
 
 **Presentation:**
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/ac/CommunityAnnotationNov2007.pdf"
-class="internal" title="CommunityAnnotationNov2007.pdf">Community
-Annotation</a>, Linda Sperling
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/ac/CommunityAnnotationNov2007.pdf" class="internal" title="CommunityAnnotationNov2007.pdf">Community Annotation</a>, Linda Sperling
 
 Linda Sperling discussed ParameciumDB. Paramecium is a small community
 with few resources and no dedicated curators.
@@ -727,8 +677,7 @@ Genome Browsers Birds-of-a-Feather meeting at Genome Informatics.
 #### Genome Grid
 
 **Presentation:**
-<a href="http://eugenes.org/gmod/docs/gmod-update-07nov.ppt"
-class="external text" rel="nofollow">GMOD Indiana update</a> slides, Don
+<a href="http://eugenes.org/gmod/docs/gmod-update-07nov.ppt" class="external text" rel="nofollow">GMOD Indiana update</a> slides, Don
 Gilbert
 
 Don Gilbert spoke about [Genome grid](/wiki/Genome_grid).
@@ -751,8 +700,7 @@ page](/wiki/Main_Page).
 #### Pathway Tools
 
 **Presentation:**
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c8/GMOD-Nov-2007.ppt" class="internal"
-title="GMOD-Nov-2007.ppt">Recent Developments in Pathway Tools</a>
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c8/GMOD-Nov-2007.ppt" class="internal" title="GMOD-Nov-2007.ppt">Recent Developments in Pathway Tools</a>
 
 Suzanne Paley talked about recent developments in [Pathway
 Tools](/wiki/Pathway_Tools), including:
@@ -766,15 +714,11 @@ Tools](/wiki/Pathway_Tools), including:
 #### SynView
 
 **Presentation:**
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/19/SyntenyModeling.pdf" class="internal"
-title="SyntenyModeling.pdf">Modeling and Displaying Synteny w/
-SynView</a>, Steve Fischer
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/19/SyntenyModeling.pdf" class="internal" title="SyntenyModeling.pdf">Modeling and Displaying Synteny w/ SynView</a>, Steve Fischer
 
 Steve Fischer of ApiDB (see below) spoke
 about SynView. SynView is a synteny browser based on GBrowse. It is
-described in a <a
-href="http://bioinformatics.oxfordjournals.org/cgi/content/full/22/18/2308"
-class="external text" rel="nofollow">Bioinformatics paper</a>.
+described in a <a href="http://bioinformatics.oxfordjournals.org/cgi/content/full/22/18/2308" class="external text" rel="nofollow">Bioinformatics paper</a>.
 
 His talked raised a number of issues that have come up with recent
 extensions to SynView.
@@ -813,9 +757,7 @@ A number of organizations talked about their recent work.
 
 #### ApiDB
 
-**Presentation:** <a
-href="http://mango.ctegd.uga.edu/jkissingLab/presentations/GMOD_Nov_2007.ppt"
-class="external text" rel="nofollow">ApiDB GBrowse update</a>, Haiming
+**Presentation:** <a href="http://mango.ctegd.uga.edu/jkissingLab/presentations/GMOD_Nov_2007.ppt" class="external text" rel="nofollow">ApiDB GBrowse update</a>, Haiming
 Wang
 
 Steve Fischer talked about ApiDB. ApiDB
@@ -874,8 +816,7 @@ visualizing gene interactions. It does not run directly off of the
 #### GeneDB, Sanger
 
 **Presentation:**
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/be/Workshop.pdf" class="internal"
-title="Workshop.pdf">Community Annotation</a>, Chinmay Patel
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/be/Workshop.pdf" class="internal" title="Workshop.pdf">Community Annotation</a>, Chinmay Patel
 
 Chinmay Patel spoke about a week-long annotation project at Sanger
 involving 40 people all annotating the same genome.
@@ -910,9 +851,7 @@ considering using GBrowse.
 #### ParameciumDB
 
 **Presentation:**
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/ac/CommunityAnnotationNov2007.pdf"
-class="internal" title="CommunityAnnotationNov2007.pdf">Community
-Annotation</a>, Linda Sperling
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/ac/CommunityAnnotationNov2007.pdf" class="internal" title="CommunityAnnotationNov2007.pdf">Community Annotation</a>, Linda Sperling
 
 Use GMOD for almost everything:
 
@@ -950,15 +889,7 @@ and are a mix of [PostgreSQL](/wiki/PostgreSQL) and Oracle.
 
 #### WormBase / CSHL
 
-**Presentation:** <a
-href="http://dev.wormbase.org/presentations/2007/2007.11-GMOD-WormBase/2007.11-GMOD-WormBase.key.tgz"
-class="external text" rel="nofollow">Keynote</a>, <a
-href="http://dev.wormbase.org/presentations/2007/2007.11-GMOD-WormBase/2007.11-GMOD-WormBase.ppt"
-class="external text" rel="nofollow">Powerpoint</a>, <a
-href="http://dev.wormbase.org/presentations/2007/2007.11-GMOD-WormBase/2007.11-GMOD-WormBase.pdf"
-class="external text" rel="nofollow">PDF</a>, <a
-href="http://dev.wormbase.org/presentations/2007/2007.11-GMOD-WormBase/2007.11-GMOD-WormBase.mov"
-class="external text" rel="nofollow">Mov</a>, Todd
+**Presentation:** <a href="http://dev.wormbase.org/presentations/2007/2007.11-GMOD-WormBase/2007.11-GMOD-WormBase.key.tgz" class="external text" rel="nofollow">Keynote</a>, <a href="http://dev.wormbase.org/presentations/2007/2007.11-GMOD-WormBase/2007.11-GMOD-WormBase.ppt" class="external text" rel="nofollow">Powerpoint</a>, <a href="http://dev.wormbase.org/presentations/2007/2007.11-GMOD-WormBase/2007.11-GMOD-WormBase.pdf" class="external text" rel="nofollow">PDF</a>, <a href="http://dev.wormbase.org/presentations/2007/2007.11-GMOD-WormBase/2007.11-GMOD-WormBase.mov" class="external text" rel="nofollow">Mov</a>, Todd
 Harris
 
 Wormbase is migrating to Chado slowly. There is currently very little
@@ -967,8 +898,7 @@ Chado there.
 ##### GBrowse_Syn
 
 **Presentation:**
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/58/Gbrowse_syn.pdf" class="internal"
-title="Gbrowse syn.pdf">Gbrowse_syn</a>, Sheldon
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/58/Gbrowse_syn.pdf" class="internal" title="Gbrowse syn.pdf">Gbrowse_syn</a>, Sheldon
 McKay
 
 Sheldon McKay talked about [GBrowse_syn](/wiki/GBrowse_syn), a

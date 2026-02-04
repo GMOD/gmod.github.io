@@ -9,13 +9,10 @@ data-cellpadding="10">
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td>
 
 </a>
 
 We would like to thank the
-<a href="http://www.molbiol.ox.ac.uk/" class="external text"
-
 University of Oxford for hosting and sponsoring this event.

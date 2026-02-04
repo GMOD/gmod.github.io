@@ -24,8 +24,7 @@ There is no mandatory registration process, and you don't have to meet
 any set of requirements. *GMOD is open to everyone.*
 
 You are *encouraged* to sign up to the (low-volume)
-<a href="https://lists.sourceforge.net/lists/listinfo/gmod-announce"
-class="external text" rel="nofollow">GMOD Announce mailing list</a>, and
+<a href="https://lists.sourceforge.net/lists/listinfo/gmod-announce" class="external text" rel="nofollow">GMOD Announce mailing list</a>, and
 to the [mailing list(s)](/wiki/GMOD_Mailing_Lists) for
 the components that you use. You can also subscribe to the [GMOD News
 RSS feed](/wiki/GMOD_News). These will help keep you up to date on
@@ -57,11 +56,7 @@ There are several ways to become a developer:
  GMOD. See [Software](#Software) below for how to do that.
 
 Developers are also encouraged to sign up for the
-<a href="https://lists.sourceforge.net/lists/listinfo/gmod-devel"
-class="external text" rel="nofollow">GMOD Developer mailing list</a>
-(and maybe
-<a href="https://lists.sourceforge.net/lists/listinfo/gmod-architecture"
-class="external text" rel="nofollow">GMOD Architecture</a> as well).
+<a href="https://lists.sourceforge.net/lists/listinfo/gmod-devel" (and maybe <a href="https://lists.sourceforge.net/lists/listinfo/gmod-architecture" class="external text" rel="nofollow">GMOD Architecture</a> as well).
 
 ## Software
 
@@ -77,8 +72,7 @@ staff. New components also arise from within the community.
 examples of software becoming a part of GMOD.
 
 Please contact the
-<a href="mailto:help@gmod.org" class="external text" rel="nofollow">GMOD
-Help Desk</a> if you would like to nominate a new component. You can
+<a href="mailto:help@gmod.org" class="external text" rel="nofollow">GMOD Help Desk</a> if you would like to nominate a new component. You can
 also nominate a component by posting to the [GMOD Mailing
 Lists](/wiki/GMOD_Mailing_Lists) that are most relevant
 to the tool.
@@ -113,8 +107,7 @@ First, the program must meet a common need in biological research. A
 tool that is only useful with organisms that are two-dimensional (think
 butterfly wings), is probably not a good match for GMOD. Tools must be
 useful across a wide range of biology, and meet a widespread need. Tools
-that support <a href="/wiki/Next_generation_sequencing" class="mw-redirect"
-title="Next generation sequencing">next generation sequencing</a>, ,
+that support <a href="/wiki/Next_generation_sequencing" class="mw-redirect" title="Next generation sequencing">next generation sequencing</a>, ,
 , or [comparative
 genomics](/wiki/Comparative_Genomics) are good examples
 of broadly applicable tools.
@@ -137,11 +130,7 @@ users can write plugins/extensions for tasks such as input/output using
 custom/local data sources and formats.
 Open Source License for All Users
 New GMOD software must have an
-<a href="http://www.opensource.org/licenses" class="external text"
-
 that license must be free to all users. The GMOD project is committed to
-<a href="http://www.opensource.org/docs/osd" class="external text"
-
 Interoperable With Other [GMOD Components](/wiki/GMOD_Components)
 New GMOD software must be interoperable with other [GMOD
 Components](/wiki/GMOD_Components). Usually this means that
@@ -200,4 +189,3 @@ These [Software Membership Requirements](#Software) change over time.
 | 2.0 | December 2010 | \- | Added publicly archived mailing list, and publicly accessible source code archive requirements. These revisions were [discussed at the September 2010 GMOD Meeting](/wiki/September_2010_GMOD_Meeting#GMOD_Membership_Requirements), and on the [GMOD Mailing Lists](/wiki/GMOD_Mailing_Lists) in December 2010. The proposed changes were favorably received at the meeting and on the mailing lists. The Version 2.0 membership standard became official on 2010/12/21. |
 | <a | | | |
 href="http://gmod.org/w/index.php?title=GMOD_Membership&amp;oldid=15465"
-class="external text" rel="nofollow">1.0</a> | February 2010 | December 2010 | Formalized the nomination process and the previously informal membership requirements. | Informal | Conception | February 2010 | The list of requirements evolved and grew over time, eventually resulting in Version 1. |

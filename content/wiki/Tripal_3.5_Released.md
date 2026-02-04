@@ -3,9 +3,7 @@ title: "Tripal 3.5 Released"
 ---
 # Tripal 3.5 Released
 
-This <a href="http://tripal.info" class="external text"
-
-improvements including an improved and blazing fast GFF3 loader. Follow
+This improvements including an improved and blazing fast GFF3 loader. Follow
 standard Drupal updating procedures to update. Changes in this version:
 
 1. Performance improvements to the Cross References, Relationships, and

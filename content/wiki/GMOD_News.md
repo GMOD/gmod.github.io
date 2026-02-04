@@ -3,8 +3,7 @@ title: "GMOD News"
 ---
 # GMOD News
 
-<a href="https://twitter.com/gmodproject" class="twitter-timeline"
-data-widget-id="268391087838728192">Tweets by gmodproject</a>
+<a href="https://twitter.com/gmodproject" class="twitter-timeline" data-widget-id="268391087838728192">Tweets by gmodproject</a>
 
 this is a snapshot of the news page from right before MW was shutdown.
 
@@ -30,23 +29,14 @@ Calendar and Events List](/wiki/Calendar).
 <colgroup>
 <col style="width: 100%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td data-valign="top" style="width: 95%">
-<h3 id="prospecting-for-proposals-for-gsoc-2024"><a href="/wiki/News/Prospecting_for_Proposals_for_GSoC_2024">Prospecting for
-Proposals for GSoC 2024</a></h3>
+<h3 id="prospecting-for-proposals-for-gsoc-2024"><a href="/wiki/News/Prospecting_for_Proposals_for_GSoC_2024">Prospecting for Proposals for GSoC 2024</a></h3>
 
-<a href="/wiki/GSoC"
-title="GSoC">&lt;img alt="GoogleSummer 2016logo.jpg"
-src="http://gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/5/5d/GoogleSummer_2016logo.jpg/272px-GoogleSummer_2016logo.jpg.png"
-width="272" height="272"
-srcsethttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/5d/GoogleSummer_2016logo.jpg 1.5x,
-/mediawiki/images/5/5d/GoogleSummer_2016logo.jpg 2x" /&gt;</a>
+<a href="/wiki/GSoC" title="GSoC">&lt;img alt="GoogleSummer 2016logo.jpg" src="http://gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/5/5d/GoogleSummer_2016logo.jpg/272px-GoogleSummer_2016logo.jpg.png" width="272" height="272" srcsethttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/5d/GoogleSummer_2016logo.jpg 1.5x, /mediawiki/images/5/5d/GoogleSummer_2016logo.jpg 2x" /&gt;</a>
 
 <p>The Open Genome Informatics group and GMOD has submitted an
-application for <a
-href="https://summerofcode.withgoogle.com/"
-class="external text" rel="nofollow">Google Summer of Code (GSoC)</a>
+application for 
 this year, and we are soliciting project ideas from people and groups
 involved in the GMOD project.</p>
 <p>GSoC is a global program run by Google to encourage students to get
@@ -55,26 +45,17 @@ work on a project over the summer months and receive a stipend from
 Google for participating. Thousands of organizations of different sizes
 participate in GSoC, with the common factor being that they must produce
 open-source code.</p>
-<p>Please take a look at the <a href="/wiki/GSoC"
-title="GSoC">GSoC wiki page</a> and think about any projects that might
+<p>Please take a look at the <a href="/wiki/GSoC" title="GSoC">GSoC wiki page</a> and think about any projects that might
 work well for a GSoC student, and add them to the wiki. If you are
 interested in being a mentor, don't hesitate to get in touch with us at
-<a href="mailto:rhaw@oicr.on.ca"
-class="external text" rel="nofollow">robin.haw@oicr.on.ca</a> <a
-href="mailto:help@gmod.org"
-class="external text" rel="nofollow">help@gmod.org</a>.</p>
+<a href="mailto:rhaw@oicr.on.ca" class="external text" rel="nofollow">robin.haw@oicr.on.ca</a> <a href="mailto:help@gmod.org" class="external text" rel="nofollow">help@gmod.org</a>.</p>
 <p>If you have any questions--e.g. what constitutes an appropriate
 project; whether your idea is sufficiently GMOD-related--please feel
-free to email <a
-href="mailto:robin.haw@oicr.on.ca"
-class="external text" rel="nofollow">rhaw@oicr.on.ca</a> and <a
-href="mailto:help@gmod.org"
-class="external text" rel="nofollow">help@gmod.org</a> for advice!</p>
+free to email <a href="mailto:robin.haw@oicr.on.ca" class="external text" rel="nofollow">rhaw@oicr.on.ca</a> and <a href="mailto:help@gmod.org" class="external text" rel="nofollow">help@gmod.org</a> for advice!</p>
 <p><br />
 </p>
 
-<em>Posted to the <a href="/wiki/GMOD_News"
-title="GMOD News">GMOD News</a> on 2024/02/12</em>
+<em>Posted to the <a href="/wiki/GMOD_News" title="GMOD News">GMOD News</a> on 2024/02/12</em>
 
 <h3 id="jbrowse2-v1.1.0-released"><a href="/wiki/News/JBrowse2_v1.1.0_Released">JBrowse2 v1.1.0 Released</a></h3>
 
@@ -118,9 +99,7 @@ class="toctext">Committers: 6</span></span></li>
 id="We.27re_pleased_to_announce_a_new_release_of_JBrowse_Web.21"
 class="mw-headline">We're pleased to announce a new release of JBrowse
 Web!</span></h2>
-<p>(Reposted by permission from <a
-href="https://jbrowse.org/jb2/blog/2021/03/29/v1.1.0-release"
-
+<p>(Reposted by permission from 
 <h3 id="changed-callbacks-language-from-javascript-to-jexl"><span
 id="Changed_callbacks_language_from_JavaScript_to_Jexl"
 class="mw-headline">Changed callbacks language from JavaScript to
@@ -129,9 +108,7 @@ Jexl</span></h3>
 in sessions, we now use Jexl to express configuration callbacks. Note
 that this is a breaking change, function()-style callbacks will no
 longer work.</p>
-<p>For details, see the <a
-href="https://jbrowse.org/jb2/docs/config_guide#configuration-callbacks"
-class="external text" rel="nofollow">callbacks section of our
+<p>For details, see the 
 configuration guide</a>.</p>
 <h3 id="fetch-intron-and-upstreamdownstream-sequences"><span
 id="Fetch_intron_and_upstream.2Fdownstream_sequences"
@@ -139,14 +116,7 @@ class="mw-headline">Fetch intron and upstream/downstream
 sequences</span></h3>
 <p>We also have several other improvements including the ability to get
 intron and upstream/downstream sequence in the feature details</p>
-<p><a href="/wiki/File:Upstream_downstream.png"
-class="image">&lt;img alt="Upstream downstream.png"
-src="http://gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/76/Upstream_downstream.png/700px-Upstream_downstream.png"
-width="700" height="248"
-srcsethttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/76/Upstream_downstream.png/1050px-Upstream_downstream.png
-1.5x,
-/mediawiki/images/thumb/7/76/Upstream_downstream.png/1400px-Upstream_downstream.png
-2x" /&gt;</a></p>
+<p><a href="/wiki/File:Upstream_downstream.png" class="image">&lt;img alt="Upstream downstream.png" src="http://gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/76/Upstream_downstream.png/700px-Upstream_downstream.png" width="700" height="248" srcsethttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/76/Upstream_downstream.png/1050px-Upstream_downstream.png 1.5x, /mediawiki/images/thumb/7/76/Upstream_downstream.png/1400px-Upstream_downstream.png 2x" /&gt;</a></p>
 <h3 id="interactive-documentation-using-storybook"><span
 id="Interactive_documentation_using_Storybook"
 class="mw-headline">Interactive documentation using
@@ -154,9 +124,7 @@ Storybook</span></h3>
 <p>Another new update is the first release of our interactive Storybook
 docs for the embeddable React Linear Genome View. The docs contain live
 examples of how the LGV component can be used, along with source-code
-examples. The site can be found <a
-href="https://jbrowse.org/storybook/lgv/v1.1.0"
-class="external text" rel="nofollow">here</a>.</p>
+examples. The site can be found <a href="https://jbrowse.org/storybook/lgv/v1.1.0" class="external text" rel="nofollow">here</a>.</p>
 <h3 id="enhanced-navigation-to-drawer-widget-stack"><span
 id="Enhanced_navigation_to_drawer_widget_stack"
 class="mw-headline">Enhanced navigation to drawer widget
@@ -165,17 +133,12 @@ stack</span></h3>
 active widgets. The update also adds a minimize button to allow quick
 access to full screen JBrowse web.</p>
 <p>See below for demos of the new navigation UI.</p>
-<p><a href="/wiki/File:Minimize_button_demo.gif"
-class="image">&lt;img alt="Minimize button demo.gif"
-src="http://gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0f/Minimize_button_demo.gif"
-width="480" height="414" /&gt;</a></p>
+<p><a href="/wiki/File:Minimize_button_demo.gif" class="image">&lt;img alt="Minimize button demo.gif" src="http://gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0f/Minimize_button_demo.gif" width="480" height="414" /&gt;</a></p>
 <p>Demo of using the minimize button in the drawer</p>
 <h3 id="downloads"><span id="Downloads"
 class="mw-headline">Downloads</span></h3>
 <ul>
-<li><a
-href="https://github.com/GMOD/jbrowse-components/releases/tag/v1.1.0"
-class="external text" rel="nofollow">v1.1.0</a></li>
+<li><a href="https://github.com/GMOD/jbrowse-components/releases/tag/v1.1.0" class="external text" rel="nofollow">v1.1.0</a></li>
 </ul>
 <p>To install JBrowse 2 for the web, you can download the link above, or
 you can use the JBrowse CLI to automatically download the latest
@@ -266,23 +229,14 @@ class="mw-headline">Committers: 6</span></h4>
 <p><br />
 </p>
 
-<em>Posted to the <a href="/wiki/GMOD_News"
-title="GMOD News">GMOD News</a> on 2021/03/30</em>
+<em>Posted to the <a href="/wiki/GMOD_News" title="GMOD News">GMOD News</a> on 2021/03/30</em>
 
-<h3 id="prospecting-for-proposals-for-gsoc-2021"><a href="/wiki/News/Prospecting_for_Proposals_for_GSoC_2021">Prospecting for
-Proposals for GSoC 2021</a></h3>
+<h3 id="prospecting-for-proposals-for-gsoc-2021"><a href="/wiki/News/Prospecting_for_Proposals_for_GSoC_2021">Prospecting for Proposals for GSoC 2021</a></h3>
 
-<a href="/wiki/GSoC"
-title="GSoC">&lt;img alt="GoogleSummer 2016logo.jpg"
-src="http://gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/5/5d/GoogleSummer_2016logo.jpg/272px-GoogleSummer_2016logo.jpg.png"
-width="272" height="272"
-srcsethttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/5d/GoogleSummer_2016logo.jpg 1.5x,
-/mediawiki/images/5/5d/GoogleSummer_2016logo.jpg 2x" /&gt;</a>
+<a href="/wiki/GSoC" title="GSoC">&lt;img alt="GoogleSummer 2016logo.jpg" src="http://gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/5/5d/GoogleSummer_2016logo.jpg/272px-GoogleSummer_2016logo.jpg.png" width="272" height="272" srcsethttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/5d/GoogleSummer_2016logo.jpg 1.5x, /mediawiki/images/5/5d/GoogleSummer_2016logo.jpg 2x" /&gt;</a>
 
 <p>The Genome Informatics group and GMOD will be submitting an
-application for <a
-href="https://summerofcode.withgoogle.com/"
-class="external text" rel="nofollow">Google Summer of Code (GSoC)</a>
+application for 
 this year, and we are soliciting project ideas from people and groups
 involved in the GMOD project.</p>
 <p>GSoC is a global program run by Google to encourage students to get
@@ -291,134 +245,60 @@ work on a project over the summer months and receive a stipend from
 Google for participating. Thousands of organizations of many different
 sizes take part in GSoC, with the common factor being that they must
 produce open-source code.</p>
-<p>Please take a look at the <a href="/wiki/GSoC"
-title="GSoC">GSoC wiki page</a> and think about any projects that might
+<p>Please take a look at the <a href="/wiki/GSoC" title="GSoC">GSoC wiki page</a> and think about any projects that might
 work well for a GSoC student, and add them to the wiki. If you are
-interested in being a mentor, please contact us at <a
-href="mailto:robin.haw@oicr.on.ca"
-class="external text" rel="nofollow">robin.haw@oicr.on.ca</a> <a
-href="mailto:help@gmod.org"
-class="external text" rel="nofollow">help@gmod.org</a>.</p>
+interested in being a mentor, please contact us at <a href="mailto:robin.haw@oicr.on.ca" class="external text" rel="nofollow">robin.haw@oicr.on.ca</a> <a href="mailto:help@gmod.org" class="external text" rel="nofollow">help@gmod.org</a>.</p>
 <p>If you have any questions--e.g. what constitutes an appropriate
 project; whether your idea is sufficiently GMOD-related--please feel
-free to email <a
-href="mailto:robin.haw@oicr.on.ca"
-class="external text" rel="nofollow">robin.haw@oicr.on.ca</a> and <a
-href="mailto:help@gmod.org"
-class="external text" rel="nofollow">help@gmod.org</a> for advice!</p>
+free to email <a href="mailto:robin.haw@oicr.on.ca" class="external text" rel="nofollow">robin.haw@oicr.on.ca</a> and <a href="mailto:help@gmod.org" class="external text" rel="nofollow">help@gmod.org</a> for advice!</p>
 <p><br />
 </p>
 
-<em>Posted to the <a href="/wiki/GMOD_News"
-title="GMOD News">GMOD News</a> on 2021/02/16</em>
+<em>Posted to the <a href="/wiki/GMOD_News" title="GMOD News">GMOD News</a> on 2021/02/16</em>
 
 <h3 id="codefest-2020"><a href="/wiki/Codefest_2020">Codefest 2020</a></h3>
 
-<a href="/wiki/File:Palms.jpg"
-class="image">&lt;img alt="Palms.jpg"
-src="http://gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/df/Palms.jpg" width="1052"
-height="218" /&gt;</a>
+<a href="/wiki/File:Palms.jpg" class="image">&lt;img alt="Palms.jpg" src="http://gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/df/Palms.jpg" width="1052" height="218" /&gt;</a>
 
 <p><br />
 </p>
 <strong></strong>
-<p><a
-href="https://sd.handlery.com/"
-class="external text" rel="nofollow">Handlery Hotel in the Balboa
+<p>
 room</a><br />
 (down the street from the Town and Country Hotel)<br />
 San Diego, California<br />
 January 9-10, 2020 &lt;/strong&gt;</p>
-<p>Immediately before <a
-href="https://www.intlpag.org/2020/"
-class="external text" rel="nofollow">Plant and Animal Genome XXVIII (PAG
+<p>Immediately before 
 2020)</a></p>
 <p>&lt;/center&gt;</p>
-<p><strong><a
-href="https://docs.google.com/spreadsheets/d/1Kp-fGI0U88PtsbryP1j-BUGA4cduYvC2ojW9Mk0jwxU/edit#gid=0"
-class="external text" rel="nofollow">Participant list now
+<p><strong>
 available</a></strong></p>
 <p><br />
 </p>
 <p>There will be a GMOD codefest occurring before the Plant and Animal
 Genomes meeting in San Diego. The codefest will be at the Town and
 Country hotel on January 9 and 10. If you would like to suggest a
-problem or project to address, add it to this <a
-href="https://docs.google.com/document/d/1_CnUW_W4tNyl7lSlihCwZDKT45VQQxcI3I-VgjnC2Dc/edit?usp=sharing"
-class="external text" rel="nofollow">Google Doc</a>. The codefest is
+problem or project to address, add it to this <a href="https://docs.google.com/document/d/1_CnUW_W4tNyl7lSlihCwZDKT45VQQxcI3I-VgjnC2Dc/edit?usp=sharing" class="external text" rel="nofollow">Google Doc</a>. The codefest is
 open to anyone who'd like to work on any GMOD project (or, better yet,
 any combination of GMOD projects), including but not limited to</p>
 
-<a href="/wiki/File:EvoHackLaptops2010.jpg"
-class="image" title="GMOD Hackathon">&lt;img alt="GMOD Hackathon"
-src="http://gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/7f/EvoHackLaptops2010.jpg/200px-EvoHackLaptops2010.jpg"
-width="200" height="119"
-srcsethttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/7f/EvoHackLaptops2010.jpg/300px-EvoHackLaptops2010.jpg
-1.5xhttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/7f/EvoHackLaptops2010.jpg 2x" /&gt;</a>
+<a href="/wiki/File:EvoHackLaptops2010.jpg" class="image" title="GMOD Hackathon">&lt;img alt="GMOD Hackathon" src="http://gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/7f/EvoHackLaptops2010.jpg/200px-EvoHackLaptops2010.jpg" width="200" height="119" srcsethttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/7f/EvoHackLaptops2010.jpg/300px-EvoHackLaptops2010.jpg 1.5xhttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/7f/EvoHackLaptops2010.jpg 2x" /&gt;</a>
 
 <ul>
-<li><a href="/wiki/Tripal"
-title="Tripal">Tripal</a></li>
-<li><a href="/wiki/Chado"
-class="mw-redirect" title="Chado">Chado</a></li>
-<li><a href="/wiki/JBrowse"
-title="JBrowse">JBrowse</a> (1 and 2)</li>
-<li><a href="/wiki/Apollo"
-title="Apollo">Apollo</a></li>
-<li><a href="/wiki/Galaxy"
-title="Galaxy">Galaxy</a></li>
-<li><a href="/wiki/InterMine"
-title="InterMine">InterMine</a></li>
+<li><a href="/wiki/Tripal" title="Tripal">Tripal</a></li>
+<li><a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a></li>
+<li><a href="/wiki/JBrowse" title="JBrowse">JBrowse</a> (1 and 2)</li>
+<li><a href="/wiki/Apollo" title="Apollo">Apollo</a></li>
+<li><a href="/wiki/Galaxy" title="Galaxy">Galaxy</a></li>
+<li><a href="/wiki/InterMine" title="InterMine">InterMine</a></li>
 </ul>
 <p>We already know that there will be Tripal, Chado, Apollo and JBrowse
 developers present.</p>
 <h2 id="agenda">Agenda</h2>
 <p>Thursday:</p>
-<table class="wikitable">
-<tbody>
-<tr class="odd">
-<td>9:00-10:00</td>
-<td>Introduction and working group organization</td>
-</tr>
-<tr class="even">
-<td>10:00-12:00</td>
-<td>Working groups</td>
-</tr>
-<tr class="odd">
-<td>12:00-1:30</td>
-<td>Lunch (on your own)</td>
-</tr>
-<tr class="even">
-<td>1:30-4:00</td>
-<td>Working groups</td>
-</tr>
-<tr class="odd">
-<td>4:00-5:00</td>
-<td>Report on progress</td>
-</tr>
-</tbody>
-</table>
+
 <p>Friday:</p>
-<table class="wikitable">
-<tbody>
-<tr class="odd">
-<td>9:00-12:00</td>
-<td>Working groups</td>
-</tr>
-<tr class="even">
-<td>12:00-1:30</td>
-<td>Lunch (on your own)</td>
-</tr>
-<tr class="odd">
-<td>1:30-3:00</td>
-<td>Working groups</td>
-</tr>
-<tr class="even">
-<td>3:00-3:45</td>
-<td>Report on progress</td>
-</tr>
-</tbody>
-</table>
+
 <ul>
 <li>Note: the Tripal steering committee will meet on Friday from 12:00 -
 3:00 pm at the Postcard Bistro in the Handlery.</li>
@@ -426,14 +306,10 @@ developers present.</p>
 <p><br />
 </p>
 
-<em>Posted to the <a href="/wiki/GMOD_News"
-title="GMOD News">GMOD News</a> on 2020/01/08</em>
+<em>Posted to the <a href="/wiki/GMOD_News" title="GMOD News">GMOD News</a> on 2020/01/08</em>
 
-<h3 id="tripal-3.5-released"><a href="/wiki/Tripal_3.5_Released">Tripal 3.5
-Released</a></h3>
-<p>This <a
-href="http://tripal.info"
-class="external text" rel="nofollow">Tripal</a> release includes major
+<h3 id="tripal-3.5-released"><a href="/wiki/Tripal_3.5_Released">Tripal 3.5 Released</a></h3>
+<p>This <a href="http://tripal.info" class="external text" rel="nofollow">Tripal</a> release includes major
 performance improvements including an improved and blazing fast GFF3
 loader. Follow standard Drupal updating procedures to update. Changes in
 this version:</p>
@@ -452,25 +328,11 @@ now have more informative definition lines for FASTA sequences.</li>
 <p><br />
 </p>
 
-<em>Posted to the <a href="/wiki/GMOD_News"
-title="GMOD News">GMOD News</a> on 2021/02/08</em>
+<em>Posted to the <a href="/wiki/GMOD_News" title="GMOD News">GMOD News</a> on 2021/02/08</em>
 
-<h3 id="jbrowse-2-release"><a href="/wiki/News/JBrowse_2_release">JBrowse 2
-release</a></h3>
+<h3 id="jbrowse-2-release"><a href="/wiki/News/JBrowse_2_release">JBrowse 2 release</a></h3>
 
-<a
-href="https://jbrowse.org/jb2/"
-rel="nofollow" title="JBrowse">&lt;img alt="JBrowse"
-src="http://gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/5/5a/Jbrowse2_logo.png/200px-Jbrowse2_logo.png"
-width="200" height="67"
-srcsethttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/5/5a/Jbrowse2_logo.png/300px-Jbrowse2_logo.png
-1.5x,
-/mediawiki/images/thumb/5/5a/Jbrowse2_logo.png/400px-Jbrowse2_logo.png
-2x" /&gt;</a>
-
-<p>We are pleased to announce the first public release of <a
-href="https://jbrowse.org/jb2/"
-class="external text" rel="nofollow">JBrowse 2</a>!</p>
+<p>We are pleased to announce the first public release of <a href="https://jbrowse.org/jb2/" class="external text" rel="nofollow">JBrowse 2</a>!</p>
 <p>JBrowse 2 is the successor to JBrowse, but is a completely new
 application written with modern web standards and frameworks.</p>
 <p>Some of the features new to JBrowse 2 include:</p>
@@ -480,35 +342,20 @@ views</li>
 <li>Graphical configuration editing</li>
 <li>Connections to resources such as UCSC Track Hubs</li>
 </ul>
-<p>You can see some demos of JBrowse 2 in action <a
-href="https://jbrowse.org/jb2/demos/"
-class="external text" rel="nofollow">here</a>. To get started using
-JBrowse 2, visit our quickstart guide <a
-href="https://jbrowse.org/jb2/docs/quickstart_web/"
-class="external text" rel="nofollow">here</a>.</p>
+<p>You can see some demos of JBrowse 2 in action <a href="https://jbrowse.org/jb2/demos/" class="external text" rel="nofollow">here</a>. To get started using
+JBrowse 2, visit our quickstart guide <a href="https://jbrowse.org/jb2/docs/quickstart_web/" class="external text" rel="nofollow">here</a>.</p>
 <p>We'd love to hear what you think! You can find information about how
-to contact us <a
-href="https://jbrowse.org/jb2/contact/"
-class="external text" rel="nofollow">here</a>.</p>
+to contact us <a href="https://jbrowse.org/jb2/contact/" class="external text" rel="nofollow">here</a>.</p>
 <p>The JBrowse Team</p>
 
-<em>Posted to the <a href="/wiki/GMOD_News"
-title="GMOD News">GMOD News</a> on 2020/11/09</em>
+<em>Posted to the <a href="/wiki/GMOD_News" title="GMOD News">GMOD News</a> on 2020/11/09</em>
 
-<h3 id="prospecting-for-proposals-for-gsoc-2020"><a href="/wiki/News/Prospecting_for_Proposals_for_GSoC_2020">Prospecting for
-Proposals for GSoC 2020</a></h3>
+<h3 id="prospecting-for-proposals-for-gsoc-2020"><a href="/wiki/News/Prospecting_for_Proposals_for_GSoC_2020">Prospecting for Proposals for GSoC 2020</a></h3>
 
-<a href="/wiki/GSoC"
-title="GSoC">&lt;img alt="GoogleSummer 2016logo.jpg"
-src="http://gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/5/5d/GoogleSummer_2016logo.jpg/272px-GoogleSummer_2016logo.jpg.png"
-width="272" height="272"
-srcsethttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/5d/GoogleSummer_2016logo.jpg 1.5x,
-/mediawiki/images/5/5d/GoogleSummer_2016logo.jpg 2x" /&gt;</a>
+<a href="/wiki/GSoC" title="GSoC">&lt;img alt="GoogleSummer 2016logo.jpg" src="http://gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/5/5d/GoogleSummer_2016logo.jpg/272px-GoogleSummer_2016logo.jpg.png" width="272" height="272" srcsethttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/5d/GoogleSummer_2016logo.jpg 1.5x, /mediawiki/images/5/5d/GoogleSummer_2016logo.jpg 2x" /&gt;</a>
 
 <p>The Genome Informatics group and GMOD will be submitting an
-application for <a
-href="https://summerofcode.withgoogle.com/"
-class="external text" rel="nofollow">Google Summer of Code (GSoC)</a>
+application for 
 this year, and we are soliciting project ideas from people and groups
 involved in the GMOD project.</p>
 <p>GSoC is a global program run by Google to encourage students to get
@@ -517,54 +364,35 @@ work on a project over the summer months and receive a stipend from
 Google for participating. Thousands of organizations of many different
 sizes take part in GSoC, with the common factor being that they must
 produce open-source code.</p>
-<p>Please take a look at the <a href="/wiki/GSoC"
-title="GSoC">GSoC wiki page</a> and think about any projects that might
+<p>Please take a look at the <a href="/wiki/GSoC" title="GSoC">GSoC wiki page</a> and think about any projects that might
 work well for a GSoC student, and add them to the wiki. If you are
-interested in being a mentor, please contact us at <a
-href="mailto:robin.haw@oicr.on.ca"
-class="external text" rel="nofollow">robin.haw@oicr.on.ca</a> <a
-href="mailto:help@gmod.org"
-class="external text" rel="nofollow">help@gmod.org</a>.</p>
+interested in being a mentor, please contact us at <a href="mailto:robin.haw@oicr.on.ca" class="external text" rel="nofollow">robin.haw@oicr.on.ca</a> <a href="mailto:help@gmod.org" class="external text" rel="nofollow">help@gmod.org</a>.</p>
 <p>If you have any questions--e.g. what constitutes an appropriate
 project; whether your idea is sufficiently GMOD-related--please feel
-free to email <a
-href="mailto:robin.haw@oicr.on.ca"
-class="external text" rel="nofollow">robin.haw@oicr.on.ca</a> and <a
-href="mailto:help@gmod.org"
-class="external text" rel="nofollow">help@gmod.org</a> for advice!</p>
+free to email <a href="mailto:robin.haw@oicr.on.ca" class="external text" rel="nofollow">robin.haw@oicr.on.ca</a> and <a href="mailto:help@gmod.org" class="external text" rel="nofollow">help@gmod.org</a> for advice!</p>
 <p><br />
 </p>
 
-<em>Posted to the <a href="/wiki/GMOD_News"
-title="GMOD News">GMOD News</a> on 2020/02/03</em>
+<em>Posted to the <a href="/wiki/GMOD_News" title="GMOD News">GMOD News</a> on 2020/02/03</em>
 
 <h3 id="call-for-pag-abstracts"><a href="/wiki/News/Call_for_PAG_Abstracts">Call for PAG Abstracts</a></h3>
 <h2 id="call-for-pag-abstracts-1"><span id="Call_for_PAG_Abstracts"
 class="mw-headline">Call for PAG Abstracts</span></h2>
 <p>Time is short!</p>
-<p>If you want to attend <a
-href="http://www.intlpag.org/"
-class="external text" rel="nofollow">PAG</a> and would like to present
+<p>If you want to attend <a href="http://www.intlpag.org/" class="external text" rel="nofollow">PAG</a> and would like to present
 on a topic that would be of interest to the GMOD community, please send
-an abstract or at least a descriptive title to <a
-href="mailto:help@gmod.org"
-class="external text" rel="nofollow">help@gmod.org</a>. Types of talks
+an abstract or at least a descriptive title to <a href="mailto:help@gmod.org" class="external text" rel="nofollow">help@gmod.org</a>. Types of talks
 typically include updates on GMOD software projects, usage stories for
 successful sites, proposals for new GMOD projects and descriptions of
-plugins for existing GMOD software projects like <a href="/wiki/Tripal"
-title="Tripal">Tripal</a>, <a href="/wiki/JBrowse"
-title="JBrowse">JBrowse</a> and <a href="/wiki/Galaxy"
-title="Galaxy">Galaxy</a>.</p>
+plugins for existing GMOD software projects like <a href="/wiki/Tripal" title="Tripal">Tripal</a>, <a href="/wiki/JBrowse" title="JBrowse">JBrowse</a> and <a href="/wiki/Galaxy" title="Galaxy">Galaxy</a>.</p>
 <p>Please consider giving a talk and sharing your experience and
 ideas!</p>
 <p><br />
 </p>
 
-<em>Posted to the <a href="/wiki/GMOD_News"
-title="GMOD News">GMOD News</a> on 2016/11/04</em>
+<em>Posted to the <a href="/wiki/GMOD_News" title="GMOD News">GMOD News</a> on 2016/11/04</em>
 
-<h3 id="new-gmod-server"><a href="/wiki/News/New_GMOD_Server">New GMOD
-Server</a></h3>
+<h3 id="new-gmod-server"><a href="/wiki/News/New_GMOD_Server">New GMOD Server</a></h3>
 <h2 id="gmod.org-has-a-new-home"><span id="GMOD.org_has_a_new_home"
 class="mw-headline">GMOD.org has a new home</span></h2>
 <p>Due to a old server being retired, gmod.org has a new home. In the
@@ -575,8 +403,7 @@ what's going on.</p>
 <p><br />
 </p>
 
-<em>Posted to the <a href="/wiki/GMOD_News"
-title="GMOD News">GMOD News</a> on 2016/09/29</em>
+<em>Posted to the <a href="/wiki/GMOD_News" title="GMOD News">GMOD News</a> on 2016/09/29</em>
 
 <h3 id="gmod-jbrowse-2016-survey"><a href="/wiki/News/GMOD-JBrowse_2016_Survey">GMOD-JBrowse 2016 Survey</a></h3>
 <p>Hello Genome Informaticians,</p>
@@ -586,163 +413,87 @@ directly inform the priorities for renewal of the R01 that funds JBrowse
 software development and the GMOD helpdesk.</p>
 <p>We know surveys are thankless and dull. Your time in filling out this
 one is GREATLY appreciated.</p>
-<p><a
-href="https://goo.gl/forms/1bKIuAMjGKrS0hUi1"
-
+<p>
 <p>Thanks &amp; best wishes,</p>
 <p>The JBrowse team</p>
 <p><br />
 </p>
 
-<em>Posted to the <a href="/wiki/GMOD_News"
-title="GMOD News">GMOD News</a> on 2016/09/23</em>
+<em>Posted to the <a href="/wiki/GMOD_News" title="GMOD News">GMOD News</a> on 2016/09/23</em>
 
 <h3 id="gcc2016"><a href="/wiki/News/GCC2016">GCC2016</a></h3>
 
-<a
-href="https://gcc2016.iu.edu/"
-rel="nofollow" title="2016 Galaxy Community Conference">&lt;img
-alt="2016 Galaxy Community Conference"
-src="http://gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/1/1c/GCC2016Logo.png/250px-GCC2016Logo.png"
-width="250" height="167" srcsethttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/1c/GCC2016Logo.png
-1.5xhttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/1c/GCC2016Logo.png 2x" /&gt;</a>
+<a href="https://gcc2016.iu.edu/" <a href="/wiki/Jun_2016_GMOD_Meeting" title="Jun 2016 GMOD Meeting">&lt;img alt="GMOD2016ColorsBigLetters 300px.png" src="http://gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/e/e1/GMOD2016ColorsBigLetters_300px.png/150px-GMOD2016ColorsBigLetters_300px.png" width="150" height="126" srcsethttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/e/e1/GMOD2016ColorsBigLetters_300px.png/225px-GMOD2016ColorsBigLetters_300px.png 1.5x, /mediawiki/images/thumb/e/e1/GMOD2016ColorsBigLetters_300px.png/300px-GMOD2016ColorsBigLetters_300px.png 2x" /&gt;</a>
 
-<a href="/wiki/Jun_2016_GMOD_Meeting"
-title="Jun 2016 GMOD Meeting">&lt;img alt="GMOD2016ColorsBigLetters
-300px.png"
-src="http://gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/e/e1/GMOD2016ColorsBigLetters_300px.png/150px-GMOD2016ColorsBigLetters_300px.png"
-width="150" height="126"
-srcsethttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/e/e1/GMOD2016ColorsBigLetters_300px.png/225px-GMOD2016ColorsBigLetters_300px.png
-1.5x,
-/mediawiki/images/thumb/e/e1/GMOD2016ColorsBigLetters_300px.png/300px-GMOD2016ColorsBigLetters_300px.png
-2x" /&gt;</a>
-
-<p><strong>The <a
-href="https://gcc2016.iu.edu/"
-class="external text" rel="nofollow">2016 Galaxy Community Conference
-(GCC2016)</a> will be held June 25-29, at <a
-href="https://gcc2016.iu.edu/location/"
-class="external text" rel="nofollow">Indiana University</a> in
-Bloomington, Indiana, United states, immediately before the <a href="/wiki/Jun_2016_GMOD_Meeting"
-title="Jun 2016 GMOD Meeting">June 2016 GMOD Meeting</a>, also in
-Bloomington.</strong> <a href="/wiki/Galaxy"
-title="Galaxy">Galaxy</a> is a GMOD Component which interacts with many
-other <a href="/wiki/GMOD_Components"
-title="GMOD Components">GMOD Components</a>, including:</p>
+<p><strong>The 
+(GCC2016)</a> will be held June 25-29, at <a href="https://gcc2016.iu.edu/location/" class="external text" rel="nofollow">Indiana University</a> in
+Bloomington, Indiana, United states, immediately before the <a href="/wiki/Jun_2016_GMOD_Meeting" title="Jun 2016 GMOD Meeting">June 2016 GMOD Meeting</a>, also in
+Bloomington.</strong> <a href="/wiki/Galaxy" title="Galaxy">Galaxy</a> is a GMOD Component which interacts with many
+other <a href="/wiki/GMOD_Components" title="GMOD Components">GMOD Components</a>, including:</p>
 <ul>
-<li><a href="/wiki/Tripal"
-title="Tripal">Tripal</a>: A web front end for <a href="/wiki/Chado"
-class="mw-redirect" title="Chado">Chado</a> databases. Galaxy is working
+<li><a href="/wiki/Tripal" title="Tripal">Tripal</a>: A web front end for <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> databases. Galaxy is working
 with the Tripal project to make Galaxy be Tripal's analysis engine.</li>
-<li><a href="/wiki/JBrowse"
-title="JBrowse">JBrowse</a>: A client-side genome browser and successor
-to the venerable <a href="/wiki/GBrowse"
-title="GBrowse">GBrowse</a>. <a
-href="http://gcc2015.tsl.ac.uk/Lightning/#JBrowse_as_a_Galaxy_Tool"
-class="external text" rel="nofollow">JBrowse as a Galaxy Tool</a> was
-presented by Helena Rasche at <a
-href="http://gcc2015.tsl.ac.uk/"
-class="external text" rel="nofollow">GCC2015</a>. Ian Holmes, the
+<li><a href="/wiki/JBrowse" title="JBrowse">JBrowse</a>: A client-side genome browser and successor
+to the venerable <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a>. <a href="http://gcc2015.tsl.ac.uk/Lightning/#JBrowse_as_a_Galaxy_Tool" class="external text" rel="nofollow">JBrowse as a Galaxy Tool</a> was
+presented by Helena Rasche at <a href="http://gcc2015.tsl.ac.uk/" class="external text" rel="nofollow">GCC2015</a>. Ian Holmes, the
 JBrowse PI, has put JBrowse-Galaxy integration at "top of the list" for
 JBrowse's infrastructure upcoming infrastructure work.</li>
-<li><a href="/wiki/MAKER"
-title="MAKER">MAKER</a>: A genome annotation pipeline that integrates
+<li><a href="/wiki/MAKER" title="MAKER">MAKER</a>: A genome annotation pipeline that integrates
 several gene annotation engines, and combines them to produce annotation
-that is better than any individual tool produces. A <a
-href="https://wiki.galaxyproject.org/Documents/Posters?action=AttachFile&amp;do=view&amp;target=ISMB2014_Kandalaft_GenomeAnnotation.pdf"
-class="external text" rel="nofollow">MAKER-Galaxy</a> by Agriculture and
+that is better than any individual tool produces. A <a href="https://wiki.galaxyproject.org/Documents/Posters?action=AttachFile&amp;do=view&amp;target=ISMB2014_Kandalaft_GenomeAnnotation.pdf" class="external text" rel="nofollow">MAKER-Galaxy</a> by Agriculture and
 Agri-Food Canada was presented at ISMB 2014.</li>
-<li><a href="/wiki/InterMine"
-title="InterMine">InterMine</a> and <a href="/wiki/BioMart"
-title="BioMart">BioMart</a>: These are both popular data sources that
+<li><a href="/wiki/InterMine" title="InterMine">InterMine</a> and <a href="/wiki/BioMart" title="BioMart">BioMart</a>: These are both popular data sources that
 are integrated with Galaxy.</li>
 </ul>
 <p>Galaxy Community Conferences are an opportunity to participate in
 presentations, discussions, poster sessions, lightning talks and
 breakouts, all about high-throughput biology and the tools that support
-it.  The conference also includes <a
-href="https://gcc2016.iu.edu/training"
-class="external text" rel="nofollow">two days of training</a> offering
-in-depth topic coverage across several concurrent sessions, and <a
-href="https://gcc2016.iu.edu/hacks/"
-class="external text" rel="nofollow">two days of hackathons</a>.</p>
-<p><strong><a
-href="https://gcc2016.iu.edu/abstracts/"
-class="external text" rel="nofollow">Oral presentation abstract
-submission</a> closes April 8; <a
-href="https://gcc2016.iu.edu/abstracts/"
-class="external text" rel="nofollow">poster and demo abstract
-submission</a> close May 20; and <a
-href="https://wiki.galaxyproject.org/News/GCC2016Scholarships"
-class="external text" rel="nofollow">scholarship applications</a> close
+it.  The conference also includes <a href="https://gcc2016.iu.edu/training" class="external text" rel="nofollow">two days of training</a> offering
+in-depth topic coverage across several concurrent sessions, and <a href="https://gcc2016.iu.edu/hacks/" class="external text" rel="nofollow">two days of hackathons</a>.</p>
+<p><strong>
+submission</a> closes April 8; 
+submission</a> close May 20; and <a href="https://wiki.galaxyproject.org/News/GCC2016Scholarships" class="external text" rel="nofollow">scholarship applications</a> close
 May 1.</strong></p>
 <p><br />
 </p>
 
-<em>Posted to the <a href="/wiki/GMOD_News"
-title="GMOD News">GMOD News</a> on 2016/04/04</em>
+<em>Posted to the <a href="/wiki/GMOD_News" title="GMOD News">GMOD News</a> on 2016/04/04</em>
 
-<h3 id="gmod-meeting"><a href="/wiki/News/2016_GMOD_Meeting">2016 GMOD
-Meeting</a></h3>
+<h3 id="gmod-meeting"><a href="/wiki/News/2016_GMOD_Meeting">2016 GMOD Meeting</a></h3>
 
-<a href="/wiki/Jun_2016_GMOD_Meeting"
-title="Jun 2016 GMOD Meeting">&lt;img alt="GMOD2016ColorsBigLetters
-300px.png"
-src="http://gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/e/e1/GMOD2016ColorsBigLetters_300px.png/260px-GMOD2016ColorsBigLetters_300px.png"
-width="260" height="218"
-srcsethttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e1/GMOD2016ColorsBigLetters_300px.png 1.5x,
-/mediawiki/images/e/e1/GMOD2016ColorsBigLetters_300px.png 2x" /&gt;</a>
+<a href="/wiki/Jun_2016_GMOD_Meeting" title="Jun 2016 GMOD Meeting">&lt;img alt="GMOD2016ColorsBigLetters 300px.png" src="http://gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/e/e1/GMOD2016ColorsBigLetters_300px.png/260px-GMOD2016ColorsBigLetters_300px.png" width="260" height="218" srcsethttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e1/GMOD2016ColorsBigLetters_300px.png 1.5x, /mediawiki/images/e/e1/GMOD2016ColorsBigLetters_300px.png 2x" /&gt;</a>
 
-<p><strong>The <a href="/wiki/Jun_2016_GMOD_Meeting"
-title="Jun 2016 GMOD Meeting">next GMOD Community Meeting</a> will be
+<p><strong>The <a href="/wiki/Jun_2016_GMOD_Meeting" title="Jun 2016 GMOD Meeting">next GMOD Community Meeting</a> will be
 held at Indiana University in Bloomington, Indiana, United States, June
-30-July 1, directly after the <a
-href="https://gcc2016.iu.edu/"
-class="external text" rel="nofollow">2016 Galaxy Community Conference
-(GCC2016)</a></strong>. <a href="/wiki/Meetings"
-title="Meetings">GMOD Meetings</a> are a mix of <a href="/wiki/GMOD_Membership#Users"
-title="GMOD Membership">user</a> and <a href="/wiki/GMOD_Membership#Developers"
-title="GMOD Membership">developer</a> presentations, and are a great
+30-July 1, directly after the 
+(GCC2016)</a></strong>. <a href="/wiki/Meetings" title="Meetings">GMOD Meetings</a> are a mix of <a href="/wiki/GMOD_Membership#Users" title="GMOD Membership">user</a> and <a href="/wiki/GMOD_Membership#Developers" title="GMOD Membership">developer</a> presentations, and are a great
 place to find out what is happening in the project, what's coming up,
 and what others are doing.</p>
 <p><br />
 </p>
-<p><strong><a
-href="https://gmod2016.eventbrite.com"
-class="external text" rel="nofollow">Please register online at
+<p><strong>
 Eventbrite by June 20th 2016</a>.</strong> Early bird registration ends
 May 21.</p>
 <p>For those who would like to present a talk or poster, the meeting
 registration form includes a section for submitting the presentation
 title and abstract.</p>
 <p>If you have any suggestions or requests for the meeting, please
-contact the <a
-href="mailto:help@gmod.org"
-class="external text" rel="nofollow">GMOD help desk</a>.</p>
+contact the <a href="mailto:help@gmod.org" class="external text" rel="nofollow">GMOD help desk</a>.</p>
 <p><br />
 </p>
 
-<em>Posted to the <a href="/wiki/GMOD_News"
-title="GMOD News">GMOD News</a> on 2016/04/04</em>
+<em>Posted to the <a href="/wiki/GMOD_News" title="GMOD News">GMOD News</a> on 2016/04/04</em>
 
 <h3 id="please-support-ecocyc"><a href="/wiki/News/Please_Support_EcoCyc">Please Support EcoCyc</a></h3>
 
-<a href="http://ecocyc.org"
-
-<p><a href="http://ecocyc.org"
-class="external text" rel="nofollow">EcoCyc, the <em>E. coli</em>
-information resource</a> and one of the resources offered by the <a href="/wiki/Pathway_Tools"
-title="Pathway Tools">Pathway Tools</a> group, is in need of letters of
+<p>
+information resource</a> and one of the resources offered by the <a href="/wiki/Pathway_Tools" title="Pathway Tools">Pathway Tools</a> group, is in need of letters of
 support from the community after receiving a poor grant review, which
 could result in a complete loss of funding on July 1st, 2014. If you are
-a user of EcoCyc, please consider <a
-href="http://brg.ai.sri.com/ptools/ecocyc-letters-of-support.shtml"
-class="external text" rel="nofollow">writing a short letter in support
+a user of EcoCyc, please consider 
 of this vital resource</a>. The deadline for letters is <strong>May
 26th, 2014</strong>.</p>
-<p>From the <a
-href="http://brg.ai.sri.com/ptools/ecocyc-letters-of-support.shtml"
-class="external text" rel="nofollow">Pathway Tools website</a></p>
+<p>From the <a href="http://brg.ai.sri.com/ptools/ecocyc-letters-of-support.shtml" class="external text" rel="nofollow">Pathway Tools website</a></p>
 <blockquote>
 <p><strong>ECOCYC FUNDING CRISIS -- DEADLINE MAY 26</strong></p>
 <p>EcoCyc received a very unfavorable grant review in February 2014. We
@@ -770,32 +521,22 @@ than two minutes of your time. Students and post-docs, please ask your
 lab head to submit in addition to your submission.</p>
 </blockquote>
 <p>More information on what to write and where to submit letters is
-available at <a
-href="http://brg.ai.sri.com/ptools/ecocyc-letters-of-support.shtml"
-class="external text" rel="nofollow">the Pathway Tools website</a>.</p>
+available at <a href="http://brg.ai.sri.com/ptools/ecocyc-letters-of-support.shtml" class="external text" rel="nofollow">the Pathway Tools website</a>.</p>
 <p><br />
 </p>
 
-<em>Posted to the <a href="/wiki/GMOD_News"
-title="GMOD News">GMOD News</a> on 2014/05/21</em>
+<em>Posted to the <a href="/wiki/GMOD_News" title="GMOD News">GMOD News</a> on 2014/05/21</em>
 
-<h3 id="june-2014-webapollo-hackathon"><a href="/wiki/News/June_2014_WebApollo_Hackathon">June 2014 WebApollo
-Hackathon</a></h3>
+<h3 id="june-2014-webapollo-hackathon"><a href="/wiki/News/June_2014_WebApollo_Hackathon">June 2014 WebApollo Hackathon</a></h3>
 <p>Berkeley Bioinformatics Open-Source Projects (BBOP) invites you to
-join us this summer for a <strong><a
-href="http://genomearchitect.org/developers_hackathon_2014"
-class="external text" rel="nofollow">WebApollo Hackathon</a></strong> at
-<a href="http://lbl.gov"
-class="external text" rel="nofollow">Lawrence Berkeley National
+join us this summer for a <strong><a href="http://genomearchitect.org/developers_hackathon_2014" class="external text" rel="nofollow">WebApollo Hackathon</a></strong> at
+
 Laboratory, California</a>.</p>
 <p><strong>When</strong>: Monday, June 2 - 6, 2014</p>
-<p><strong>Where</strong>: <a
-href="http://www.lbl.gov/LBL-Work/lab-site-map.html"
-class="external text" rel="nofollow">Lawrence Berkeley National
+<p><strong>Where</strong>: 
 Laboratory. Building 74 (B74)</a>, Room 104. 1 Cyclotron Rd, Berkeley,
 CA 94720</p>
-<p><strong>What</strong>: five days of intensive, collaborative <a href="/wiki/WebApollo"
-title="WebApollo">WebApollo</a> development!</p>
+<p><strong>What</strong>: five days of intensive, collaborative <a href="/wiki/WebApollo" title="WebApollo">WebApollo</a> development!</p>
 <p>For five days developers will work on new features of interest to
 their research communities, improve existing features, and collaborate
 on developing features of interest to other colleagues.</p>
@@ -809,71 +550,38 @@ Berkeley, including Postgres, Tomcat, etc.</li>
 Send your suggestions for feature development, your questions, and any
 additional comments to apollo [dash] dev [at] lists [dot] lbl [dot]
 gov</p>
-<p>Registration is free of charge, but tickets are required. <a
-href="https://www.eventbrite.com/e/web-apollo-developers-hackathon-tickets-11263235641"
-class="external text" rel="nofollow">Register online!</a></p>
+<p>Registration is free of charge, but tickets are required. <a href="https://www.eventbrite.com/e/web-apollo-developers-hackathon-tickets-11263235641" class="external text" rel="nofollow">Register online!</a></p>
 <p>Participants are responsible for arranging travel and accommodation
 on their own.</p>
-<p>More details: <a
-href="http://genomearchitect.org/developers_hackathon_2014"
-class="external text" rel="nofollow">WebApollo Hackathon
+<p>More details: 
 information</a></p>
 <p><em>via Monica Munoz-Torres</em></p>
 <p><br />
 </p>
 
-<em>Posted to the <a href="/wiki/GMOD_News"
-title="GMOD News">GMOD News</a> on 2014-04-22</em>
+<em>Posted to the <a href="/wiki/GMOD_News" title="GMOD News">GMOD News</a> on 2014-04-22</em>
 
-<h3 id="applications-open-for-gmod-online-training"><a href="/wiki/News/Applications_Open_for_GMOD_Online_Training">Applications Open
-for GMOD Online Training</a></h3>
+<h3 id="applications-open-for-gmod-online-training"><a href="/wiki/News/Applications_Open_for_GMOD_Online_Training">Applications Open for GMOD Online Training</a></h3>
 <p>GMOD will be holding its first online training course for those
 interested in the set up and use of GMOD components.</p>
 <p>The course will be held from <strong>Monday 19th May to Friday 23rd
-May 2014</strong>, and will cover core GMOD software, including <a href="/wiki/GBrowse"
-title="GBrowse">GBrowse</a> and <a href="/wiki/JBrowse"
-title="JBrowse">JBrowse</a>, <a href="/wiki/Galaxy"
-title="Galaxy">Galaxy</a>, <a href="/wiki/MAKER"
-title="MAKER">MAKER</a>, <a href="/wiki/Tripal"
-title="Tripal">Tripal</a>, <a href="/wiki/WebApollo"
-title="WebApollo">WebApollo</a>, <a href="/wiki/Canto"
-title="Canto">Canto</a>, and the <a href="/wiki/Chado"
-class="mw-redirect" title="Chado">Chado</a> database.</p>
-<p>If you are interested in attending, please see <a href="/wiki/GMOD_Online_Training_2014"
-title="GMOD Online Training 2014">GMOD Online Training 2014</a> for more
+May 2014</strong>, and will cover core GMOD software, including <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a> and <a href="/wiki/JBrowse" title="JBrowse">JBrowse</a>, <a href="/wiki/Galaxy" title="Galaxy">Galaxy</a>, <a href="/wiki/MAKER" title="MAKER">MAKER</a>, <a href="/wiki/Tripal" title="Tripal">Tripal</a>, <a href="/wiki/WebApollo" title="WebApollo">WebApollo</a>, <a href="/wiki/Canto" title="Canto">Canto</a>, and the <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> database.</p>
+<p>If you are interested in attending, please see <a href="/wiki/GMOD_Online_Training_2014" title="GMOD Online Training 2014">GMOD Online Training 2014</a> for more
 information and to submit your application.</p>
 <p><br />
 </p>
 
-<em>Posted to the <a href="/wiki/GMOD_News"
-title="GMOD News">GMOD News</a> on 2014-03-31</em>
+<em>Posted to the <a href="/wiki/GMOD_News" title="GMOD News">GMOD News</a> on 2014-03-31</em>
 
-<h3 id="canto-workshop-at-biocuration-2014"><a href="/wiki/News/Canto_Workshop_at_Biocuration_2014">Canto Workshop at
-Biocuration 2014</a></h3>
+<h3 id="canto-workshop-at-biocuration-2014"><a href="/wiki/News/Canto_Workshop_at_Biocuration_2014">Canto Workshop at Biocuration 2014</a></h3>
 
-<a href="/wiki/Canto"
-title="Canto">&lt;img alt="CantoTextLogo.png"
-src="http://gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/7e/CantoTextLogo.png/240px-CantoTextLogo.png"
-width="240" height="59"
-srcsethttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/7e/CantoTextLogo.png/360px-CantoTextLogo.png
-1.5x,
-/mediawiki/images/thumb/7/7e/CantoTextLogo.png/480px-CantoTextLogo.png
-2x" /&gt;</a>
+<a href="/wiki/Canto" title="Canto">&lt;img alt="CantoTextLogo.png" src="http://gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/7e/CantoTextLogo.png/240px-CantoTextLogo.png" width="240" height="59" srcsethttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/7e/CantoTextLogo.png/360px-CantoTextLogo.png 1.5x, /mediawiki/images/thumb/7/7e/CantoTextLogo.png/480px-CantoTextLogo.png 2x" /&gt;</a>
 
-<a
-href="http://biocuration2014.events.oicr.on.ca/"
-
-<p>GMOD will be running a workshop at <a
-href="http://biocuration2014.events.oicr.on.ca/"
-class="external text" rel="nofollow">Biocuration 2014</a> to demonstrate
-the use of <a href="/wiki/Canto"
-title="Canto">Canto</a>, on Wednesday 9th April in the afternoon. Canto
+<p>GMOD will be running a workshop at <a href="http://biocuration2014.events.oicr.on.ca/" class="external text" rel="nofollow">Biocuration 2014</a> to demonstrate
+the use of <a href="/wiki/Canto" title="Canto">Canto</a>, on Wednesday 9th April in the afternoon. Canto
 is a literature curation tool that allows users to create functional
-annotations for genes and gene products using <a
-href="http://www.obofoundry.org/"
-class="external text" rel="nofollow">OBO (ontology) terms</a>. Canto
-will soon be added to <a href="/wiki/Cloud"
-title="Cloud">GMOD in the Cloud</a>, and this workshop will show
+annotations for genes and gene products using <a href="http://www.obofoundry.org/" class="external text" rel="nofollow">OBO (ontology) terms</a>. Canto
+will soon be added to <a href="/wiki/Cloud" title="Cloud">GMOD in the Cloud</a>, and this workshop will show
 participants how to get a GMOD in the Cloud instance up and running--it
 takes less than ten minutes!--and how to use Canto for literature
 curation.</p>
@@ -881,11 +589,9 @@ curation.</p>
 <p><br />
 </p>
 
-<em>Posted to the <a href="/wiki/GMOD_News"
-title="GMOD News">GMOD News</a> on 2014/03/25</em>
+<em>Posted to the <a href="/wiki/GMOD_News" title="GMOD News">GMOD News</a> on 2014/03/25</em>
 
-<h3 id="tripal-2.0a-released"><a href="/wiki/News/Tripal_2.0a_released">Tripal
-2.0a released</a></h3>
+<h3 id="tripal-2.0a-released"><a href="/wiki/News/Tripal_2.0a_released">Tripal 2.0a released</a></h3>
 <p>The Tripal Development Team is pleased to announce an alpha release
 of Tripal 2.0 for Drupal 7. This release is expected to have bugs and
 there is some functionality still under development. However, this
@@ -904,22 +610,14 @@ loading of organisms and features.</p>
 <p><br />
 </p>
 
-<em>Posted to the <a href="/wiki/GMOD_News"
-title="GMOD News">GMOD News</a> on 2014/02/27</em>
+<em>Posted to the <a href="/wiki/GMOD_News" title="GMOD News">GMOD News</a> on 2014/02/27</em>
 
-<h3 id="precompiled-ontologies-in-chado"><a href="/wiki/News/Precompiled_Ontologies_in_Chado">Precompiled Ontologies in
-Chado</a></h3>
-<p>Helena Rasche and the <a
-href="https://cpt.tamu.edu/"
-class="external text" rel="nofollow">Center for Phage Technology at
-Texas A&amp;M University</a> are making <a
-href="https://cpt.tamu.edu/~docs/chado/"
-class="external text" rel="nofollow">Chado database dumps of precompiled
+<h3 id="precompiled-ontologies-in-chado"><a href="/wiki/News/Precompiled_Ontologies_in_Chado">Precompiled Ontologies in Chado</a></h3>
+<p>Helena Rasche and the 
+Texas A&amp;M University</a> are making 
 ontologies publicly available</a> to save other Chado users the time and
 hassle of downloading and compiling the ontologies themselves.</p>
-<p>Go to the <a
-href="https://cpt.tamu.edu/~docs/chado/"
-class="external text" rel="nofollow">download site</a>.</p>
+<p>Go to the <a href="https://cpt.tamu.edu/~docs/chado/" class="external text" rel="nofollow">download site</a>.</p>
 <p>The ontologies currently available are:</p>
 <ul>
 <li>Chado Feature Properties</li>
@@ -936,9 +634,7 @@ class="external text" rel="nofollow">download site</a>.</p>
 <li>dump database as SQL</li>
 <li>upload to a publicly accessible webserver</li>
 </ul>
-<p>Please <a
-href="mailto:rasche.eric@yandex.ru"
-class="external text" rel="nofollow">contact Helena</a> if you are
+<p>Please <a href="mailto:rasche.eric@yandex.ru" class="external text" rel="nofollow">contact Helena</a> if you are
 interested in having other ontologies added to the dumps, other builds
 with different (sub)sets of ontologies, or archived copies of schemas
 over time.</p>
@@ -949,82 +645,32 @@ is not a problem.</p>
 <p><br />
 </p>
 
-<em>Posted to the <a href="/wiki/GMOD_News"
-title="GMOD News">GMOD News</a> on 2014/02/20</em>
+<em>Posted to the <a href="/wiki/GMOD_News" title="GMOD News">GMOD News</a> on 2014/02/20</em>
 
-<h3 id="gcc2014-registration-is-open"><a href="/wiki/News/GCC2014_Registration_is_Open">GCC2014 Registration is
-Open</a></h3>
+<h3 id="gcc2014-registration-is-open"><a href="/wiki/News/GCC2014_Registration_is_Open">GCC2014 Registration is Open</a></h3>
 
-<a
-href="http://wiki.galaxyproject.org/Events/GCC2014"
+<a href="http://wiki.galaxyproject.org/Events/GCC2014" title="2014 Galaxy Community Conference (GCC2014)">&lt;img alt="2014 Galaxy Community Conference (GCC2014)" src="http://gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/a4/GCC2014Logo.png/300px-GCC2014Logo.png" width="300" height="126" srcsethttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/a4/GCC2014Logo.png/450px-GCC2014Logo.png 1.5xhttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/a4/GCC2014Logo.png/600px-GCC2014Logo.png 2x" /&gt;</a>
 
-title="2014 Galaxy Community Conference (GCC2014)">&lt;img alt="2014
-Galaxy Community Conference (GCC2014)"
-src="http://gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/a4/GCC2014Logo.png/300px-GCC2014Logo.png"
-width="300" height="126"
-srcsethttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/a4/GCC2014Logo.png/450px-GCC2014Logo.png
-1.5xhttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/a4/GCC2014Logo.png/600px-GCC2014Logo.png
-2x" /&gt;</a>
-
-<a
-href="http://wiki.galaxyproject.org/Events/GCC2014/TrainingDay"
-rel="nofollow" title="GCC2014 Training Day">&lt;img alt="GCC2014
-Training Day"
-src="http://gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/4/43/GCC2014TDLogo.png/80px-GCC2014TDLogo.png"
-width="80" height="120"
-srcsethttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/4/43/GCC2014TDLogo.png/120px-GCC2014TDLogo.png
-1.5x,
-/mediawiki/images/thumb/4/43/GCC2014TDLogo.png/160px-GCC2014TDLogo.png
-2x" /&gt;</a>
-
-<p><strong>We are pleased to announce that <a
-href="https://wiki.galaxyproject.org/Events/GCC2014/Register"
-class="external text" rel="nofollow">Early Registration</a> and <a
-href="https://wiki.galaxyproject.org/Events/GCC2014/Abstracts"
-class="external text" rel="nofollow">Talk and Poster Abstract
-Submission</a> are now open for the <a
-href="https://wiki.galaxyproject.org/Events/GCC2014"
-class="external text" rel="nofollow">2014 Galaxy Community Conference
+<p><strong>We are pleased to announce that <a href="https://wiki.galaxyproject.org/Events/GCC2014/Register" class="external text" rel="nofollow">Early Registration</a> and 
+Submission</a> are now open for the 
 (GCC2014)</a>.</strong></p>
-<p><a
-href="https://wiki.galaxyproject.org/Events/GCC2014"
-class="external text" rel="nofollow">GCC2014</a> will be held at the <a
-href="http://webapps.jhu.edu/jhuniverse/information_about_hopkins/campuses/homewood_campus/"
-class="external text" rel="nofollow">Homewood Campus</a> of <a
-href="http://jhu.edu"
-class="external text" rel="nofollow">Johns Hopkins University</a>, in <a
-href="http://visitors.baltimorecity.gov/"
-class="external text" rel="nofollow">Baltimore, Maryland</a>, United
-States, from June 30 through July 2, 2014. <a
-href="https://wiki.galaxyproject.org/Events/GCC2014"
-class="external text" rel="nofollow">GCC2014</a> starts with a <a
-href="https://wiki.galaxyproject.org/Events/GCC2014/TrainingDay"
-class="external text" rel="nofollow">Training Day</a> featuring
+<p><a href="https://wiki.galaxyproject.org/Events/GCC2014" class="external text" rel="nofollow">GCC2014</a> will be held at the <a href="http://webapps.jhu.edu/jhuniverse/information_about_hopkins/campuses/homewood_campus/" class="external text" rel="nofollow">Homewood Campus</a> of <a href="http://jhu.edu" class="external text" rel="nofollow">Johns Hopkins University</a>, in <a href="http://visitors.baltimorecity.gov/" class="external text" rel="nofollow">Baltimore, Maryland</a>, United
+States, from June 30 through July 2, 2014. <a href="https://wiki.galaxyproject.org/Events/GCC2014" class="external text" rel="nofollow">GCC2014</a> starts with a <a href="https://wiki.galaxyproject.org/Events/GCC2014/TrainingDay" class="external text" rel="nofollow">Training Day</a> featuring
 <em>five</em> parallel tracks, each with three, two and half hour long
 workshops. There are 13 different topics spanning the full Galactic
-spectrum of topics. <a
-href="https://wiki.galaxyproject.org/Events/GCC2014/TrainingDay"
-class="external text" rel="nofollow">Take a look!</a></p>
-<p><strong><a
-href="https://wiki.galaxyproject.org/Events/GCC2014/Register"
-class="external text" rel="nofollow">Early registration</a></strong> is
+spectrum of topics. <a href="https://wiki.galaxyproject.org/Events/GCC2014/TrainingDay" class="external text" rel="nofollow">Take a look!</a></p>
+<p><strong><a href="https://wiki.galaxyproject.org/Events/GCC2014/Register" class="external text" rel="nofollow">Early registration</a></strong> is
 now open. Register early and <em>avoid paying 70% more for regular
 registration costs.</em>  Early registration is very affordable, with
-combined registration (<a
-href="https://wiki.galaxyproject.org/Events/GCC2014/TrainingDay"
-class="external text" rel="nofollow">Training Day</a> + main meeting)
+combined registration (<a href="https://wiki.galaxyproject.org/Events/GCC2014/TrainingDay" class="external text" rel="nofollow">Training Day</a> + main meeting)
 starting at $140 for post-docs and students. Registration is capped this
 year at 250 participants, <em>and we expect to hit that limit</em>.
 Registering early assures you a place at the conference and also a spot
 in the Training Day workshops you want to attend.</p>
 <p>You can also book affordable conference housing at the same time you
-register. See the conference <a
-href="https://wiki.galaxyproject.org/Events/GCC2014/Logistics"
-class="external text" rel="nofollow">Logistics page</a> for details on
+register. See the conference <a href="https://wiki.galaxyproject.org/Events/GCC2014/Logistics" class="external text" rel="nofollow">Logistics page</a> for details on
 this and other housing options.</p>
-<p><strong><a
-href="https://wiki.galaxyproject.org/Events/GCC2014/Abstracts"
-class="external text" rel="nofollow">Abstract submission</a></strong>
+<p><strong><a href="https://wiki.galaxyproject.org/Events/GCC2014/Abstracts" class="external text" rel="nofollow">Abstract submission</a></strong>
 for both oral presentations and posters is also open.  Abstract
 submission for oral presentations closes April 4, while poster
 submission closes April 25. Poster authors will be notified of
@@ -1033,56 +679,31 @@ authors will be notified no later than May2.  <em>Please consider
 presenting your work. If you are dealing with big biological data, then
 this meeting wants to hear about your work.</em></p>
 
-<a
-href="http://www.gigasciencejournal.com/"
-rel="nofollow" title="GigaScience Journal">&lt;img alt="GigaScience
-Journal"
-src="http://gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/c/c5/GigaScienceLogo250.png/120px-GigaScienceLogo250.png"
-width="120" height="39"
-srcsethttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/c/c5/GigaScienceLogo250.png/180px-GigaScienceLogo250.png
-1.5x,
-/mediawiki/images/thumb/c/c5/GigaScienceLogo250.png/240px-GigaScienceLogo250.png
-2x" /&gt;</a>
-
-<p>The <em><a
-href="http://www.gigasciencejournal.com/"
-class="external text" rel="nofollow">GigaScience</a></em> "Galaxy: Data
+<p>The <em><a href="http://www.gigasciencejournal.com/" class="external text" rel="nofollow">GigaScience</a></em> "Galaxy: Data
 Intensive and Reproducible Research" series announced for the last
-conference has published its <a
-href="http://www.gigasciencejournal.com/series/Galaxy"
-class="external text" rel="nofollow">first papers</a>, <em>and is
+conference has published its <a href="http://www.gigasciencejournal.com/series/Galaxy" class="external text" rel="nofollow">first papers</a>, <em>and is
 continuing to take submissions for this year's meeting and beyond</em>.
 BGI is also continuing to cover the article processing charges until the
-end of the year, and for more information see their <a
-href="http://blogs.biomedcentral.com/gigablog/2014/02/06/rewarding-reproducibility-first-papers-in-our-galaxy-series-utilizing-our-gigagalaxy-platform/"
-class="external text" rel="nofollow">latest update</a>.</p>
+end of the year, and for more information see their <a href="http://blogs.biomedcentral.com/gigablog/2014/02/06/rewarding-reproducibility-first-papers-in-our-galaxy-series-utilizing-our-gigagalaxy-platform/" class="external text" rel="nofollow">latest update</a>.</p>
 <p>Thanks, and hope to see you in Baltimore!</p>
-<p>The http:<a
-href="https://wiki.galaxyproject.org/Events/GCC2014/Organizers"
-class="external text" rel="nofollow">GCC2014 Organizing
+<p>The http:
 Committee</a></p>
 <p><br />
 </p>
 
-<em>Posted to the <a href="/wiki/GMOD_News"
-title="GMOD News">GMOD News</a> on 2014/02/14</em>
+<em>Posted to the <a href="/wiki/GMOD_News" title="GMOD News">GMOD News</a> on 2014/02/14</em>
 
-<h3 id="gmod-paper-cuts-feb-10th-2014"><a href="/wiki/News/GMOD_Paper_Cuts,_Feb_10th,_2014">GMOD Paper Cuts, Feb 10th,
-2014</a></h3>
+<h3 id="gmod-paper-cuts-feb-10th-2014"><a href="/wiki/News/GMOD_Paper_Cuts,_Feb_10th,_2014">GMOD Paper Cuts, Feb 10th, 2014</a></h3>
 <p>__NOFACTBOX__</p>
 <p><strong>GMOD Paper Cuts is a periodic selection of choice cuts from
 the scientific literature featuring interesting, exciting, or otherwise
 eye-catching GMOD-related work.</strong></p>
 <p>If you would like a paper to appear in GMOD Paper Cuts, please email
-the details to <a
-href="mailto:help@gmod.org"
-class="external text" rel="nofollow">the GMOD helpdesk</a>. Ideally the
+the details to <a href="mailto:help@gmod.org" class="external text" rel="nofollow">the GMOD helpdesk</a>. Ideally the
 paper should be in an open-access publication so that anyone can read
 it.</p>
 <p>For more GMOD and GMOD-related papers, and to contribute your own
-GMOD-related publications, <a
-href="http://mnd.ly/WwRe8F"
-class="external text" rel="nofollow">join our Mendeley group</a>.</p>
+GMOD-related publications, <a href="http://mnd.ly/WwRe8F" class="external text" rel="nofollow">join our Mendeley group</a>.</p>
 <p><br />
 </p>
 <p><strong>Finding the missing honey bee genes: lessons learned from a
@@ -1099,9 +720,7 @@ genome, published in 2006, was noted for its bimodal GC content
 distribution that affected the quality of the assembly in some regions
 and for fewer genes in the initial gene set (OGSv1.0) compared to what
 would be expected based on other sequenced insect genomes.</p>
-<p>Here, we report an improved <a
-href="http://hymenopteragenome.org:8080/Amel_4.5/jbrowse/"
-class="external text" rel="nofollow">honey bee genome assembly
+<p>Here, we report an improved 
 (Amel_4.5)</a> with a new gene annotation set (OGSv3.2), and show that
 the honey bee genome contains a number of genes similar to that of other
 insect genomes, contrary to what was suggested in OGSv1.0. The new
@@ -1118,14 +737,7 @@ pollination.</p>
 </blockquote>
 <p>Interesting findings from the new assembly of the honey bee genome,
 including many more genes than were found in the initial assembly. The
-<a
-href="http://hymenopteragenome.org"
-class="external text" rel="nofollow">Hymenoptera Genome Database</a>
-uses numerous GMOD resources, including <a href="/wiki/MAKER"
-title="MAKER">MAKER</a> for automated genome annotation, <a href="/wiki/JBrowse"
-title="JBrowse">JBrowse</a> and <a href="/wiki/GBrowse"
-title="GBrowse">GBrowse</a> for sequence browsing, and <a href="/wiki/WebApollo"
-title="WebApollo">WebApollo</a> for community genome annotation.</p>
+<a href="http://hymenopteragenome.org" uses numerous GMOD resources, including <a href="/wiki/MAKER" title="MAKER">MAKER</a> for automated genome annotation, <a href="/wiki/JBrowse" title="JBrowse">JBrowse</a> and <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a> for sequence browsing, and <a href="/wiki/WebApollo" title="WebApollo">WebApollo</a> for community genome annotation.</p>
 <p><br />
 </p>
 <p><strong>Highly Specific and Efficient CRISPR/Cas9-Catalyzed
@@ -1161,9 +773,7 @@ expands the utility of CRISPR technology for Drosophila research.</p>
 <p><strong>CRISPR</strong> is one of the most exciting recent
 technological advancements of the past couple of years. This paper
 reports new techniques and tools for using the CRISPR/Cas9 system for
-complex genome engineering. For more information, see the <a
-href="http://flycrispr.molbio.wisc.edu/"
-class="external text" rel="nofollow">flyCRISPR website</a>.</p>
+complex genome engineering. For more information, see the <a href="http://flycrispr.molbio.wisc.edu/" class="external text" rel="nofollow">flyCRISPR website</a>.</p>
 <p><br />
 </p>
 <p><strong>Analysis of Global Gene Expression in <em>Brachypodium
@@ -1190,12 +800,7 @@ ontology GO categories. This study provides genomics resources and
 improves our understanding of abiotic stress responses of
 Brachypodium.</p>
 </blockquote>
-<p>Check out the JBrowse-powered <a
-href="http://jbrowse.brachypodium.org"
-class="external text" rel="nofollow">Brachypodium web genome browser</a>
-and other resources on the new <a
-href="http://brachypodium.org"
-class="external text" rel="nofollow">Brachypodium website</a>!</p>
+<p>Check out the JBrowse-powered <a href="http://jbrowse.brachypodium.org" and other resources on the new <a href="http://brachypodium.org" class="external text" rel="nofollow">Brachypodium website</a>!</p>
 <p><br />
 </p>
 <p><strong>Analyses of Hypomethylated Oil Palm Gene
@@ -1230,19 +835,13 @@ Apetala2. The E. guineensis and E. oleifera hypomethylated sequences
 provide an important resource to understand the molecular mechanisms
 associated with important agronomic traits in oil palm.</p>
 </blockquote>
-<p>The newly-sequenced <a
-href="http://genomsawit.mpob.gov.my/genomsawit/"
-class="external text" rel="nofollow">oil palm genome</a> used the <a href="/wiki/MAKER"
-title="MAKER">MAKER</a> automated annotation pipeline. The oil palm is
+<p>The newly-sequenced <a href="http://genomsawit.mpob.gov.my/genomsawit/" class="external text" rel="nofollow">oil palm genome</a> used the <a href="/wiki/MAKER" title="MAKER">MAKER</a> automated annotation pipeline. The oil palm is
 one of a number of genomics projects taking off in Malaysia at the
-moment. Perfect timing for a <a href="/wiki/GMOD_Malaysia_2014"
-title="GMOD Malaysia 2014">GMOD workshop</a>!</p>
+moment. Perfect timing for a <a href="/wiki/GMOD_Malaysia_2014" title="GMOD Malaysia 2014">GMOD workshop</a>!</p>
 <p><br />
 </p>
 <p><strong>Production of a reference transcriptome and transcriptomic
-database (<a
-href="http://cnidarians.bu.edu/EdwardBase/cgi-bin/index.cgi"
-class="external text" rel="nofollow">EdwardsiellaBase</a>) for the lined
+database (<a href="http://cnidarians.bu.edu/EdwardBase/cgi-bin/index.cgi" class="external text" rel="nofollow">EdwardsiellaBase</a>) for the lined
 sea anemone, <em>Edwardsiella lineata</em>, a parasitic
 cnidarian</strong> <sup><span>[5]</span></sup></p>
 <blockquote>
@@ -1266,13 +865,10 @@ transcriptome based on high-throughput sequencing data obtained from a
 “non-model system.”</p>
 </blockquote>
 <p>Information and resources for the newly-sequenced cnidarian <em>E.
-lineata</em>; all genomic data is publicly available at <a
-href="http://cnidarians.bu.edu/EdwardBase/cgi-bin/index.cgi"
-class="external text" rel="nofollow">EdwardsiellaBase</a>, and can be
+lineata</em>; all genomic data is publicly available at <a href="http://cnidarians.bu.edu/EdwardBase/cgi-bin/index.cgi" class="external text" rel="nofollow">EdwardsiellaBase</a>, and can be
 searched according to contig ID, gene ontology, protein family motif
 (Pfam), enzyme commission number, and BLAST. The alignment of the raw
-reads to the contigs can also be visualized via <a href="/wiki/JBrowse"
-title="JBrowse">JBrowse</a>.</p>
+reads to the contigs can also be visualized via <a href="/wiki/JBrowse" title="JBrowse">JBrowse</a>.</p>
 <p><br />
 </p>
 <p>Happy reading!</p>
@@ -1312,12 +908,8 @@ the GMOD project.
 <p><br />
 </p>
 
-<em>Posted to the <a href="/wiki/GMOD_News"
-title="GMOD News">GMOD News</a> on 2014/02/10</em>
+<em>Posted to the <a href="/wiki/GMOD_News" title="GMOD News">GMOD News</a> on 2014/02/10</em>
 
-</td>
-</tr>
-</tbody>
 </table>
 
 ## [News Archives](/wiki/GMOD_News_Archives)
@@ -1329,8 +921,7 @@ all news items since autumn 2007.
 
 **Note:** If you don't want to do this yourself, please send the item to
 the
-<a href="mailto:help@gmod.org" class="external text" rel="nofollow">GMOD
-Help Desk</a> and we will post it for you.
+<a href="mailto:help@gmod.org" class="external text" rel="nofollow">GMOD Help Desk</a> and we will post it for you.
 
 GMOD news items are wiki pages with the prefix "News/". Creating a news
 item will automatically add it to the RSS feed, which appears on the

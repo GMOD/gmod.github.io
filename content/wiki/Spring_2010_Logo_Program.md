@@ -7,9 +7,6 @@ title: "Spring 2010 Logo Program"
 title="Linn-Benton Community College">
 jess.hodgson@gmail.com
 
-</td>
-</tr>
-</tbody>
 </table>
 
 ## Logistics

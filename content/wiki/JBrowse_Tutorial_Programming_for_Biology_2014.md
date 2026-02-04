@@ -93,14 +93,7 @@ console, click the "gear" icon (settings) and check the box labeled
 How and why [JBrowse](/wiki/JBrowse) is different from most other
 web-based genome browsers, including [GBrowse](/wiki/GBrowse).
 
-More detail: <a href="http://genome.cshlp.org/content/19/9/1630.full"
-class="external text" rel="nofollow">paper</a>
-
-<a
-href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/2d/JBrowse_programming_for_biology_2014.pdf"
-
-title="JBrowse programming for biology 2014.pdf">JBrowse
-presentation</a>
+More detail: <a href="http://genome.cshlp.org/content/19/9/1630.full" <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/2d/JBrowse_programming_for_biology_2014.pdf" title="JBrowse programming for biology 2014.pdf">JBrowse presentation</a>
 
 ## Setting up JBrowse
 
@@ -142,13 +135,8 @@ There are four basic steps to setting up an instance of JBrowse:
 ### Features from a directory of files
 
 Here, we'll use the
-<a href="http://search.cpan.org/perldoc?Bio::DB::SeqFeature::Store"
-class="external text" rel="nofollow">Bio::DB::SeqFeature::Store</a>
-adaptor in "memory" mode to read a directory of files. There are
-adaptors available for use with many other databases, such as
-<a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> and
-<a href="http://search.cpan.org/perldoc?Bio::DB::GFF"
-class="external text" rel="nofollow">Bio::DB::GFF</a>.
+<a href="http://search.cpan.org/perldoc?Bio::DB::SeqFeature::Store" adaptor in "memory" mode to read a directory of files. There are adaptors available for use with many other databases, such as <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> and
+<a href="http://search.cpan.org/perldoc?Bio::DB::GFF" class="external text" rel="nofollow">Bio::DB::GFF</a>.
 
 Config file: `pythium-1.conf`
 
@@ -461,17 +449,9 @@ from the old JBrowse directory into the new JBrowse directory.
 ## Future JBrowse Plans
 
 See the
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/9/90/JBrowse_gmod_summerschool_jul2013.pdf"
-
-title="JBrowse gmod summerschool jul2013.pdf">accompanying slides
-(PDF)</a>
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/9/90/JBrowse_gmod_summerschool_jul2013.pdf" title="JBrowse gmod summerschool jul2013.pdf">accompanying slides (PDF)</a>
 
 ## Other links
 
 - Config file ref:
- <a href="http://jbrowse.org/code/jbrowse-master/docs/config.html"
- class="external free"
- rel="nofollow">http://jbrowse.org/code/jbrowse-master/docs/config.html</a>
-- DIV test: <a href="http://jbrowse.org/test/boatdiv/boat.html"
- class="external free"
- rel="nofollow">http://jbrowse.org/test/boatdiv/boat.html</a>
+ 

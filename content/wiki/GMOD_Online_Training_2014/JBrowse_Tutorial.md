@@ -68,34 +68,7 @@ Optional, for BAM files (`setup.sh` tries to install these for you in
 the JBrowse directory):
 
 - samtools, and its dependency libncurses5-dev
-- perl module: <a href="http://search.cpan.org/perldoc?Bio::DB::SAM"
- class="external text" rel="nofollow">Bio::DB::SAM</a>
-
-Other prerequisites are installed by JBrowse automatically.
-
-This is how they were installed: **(don't do this yourself)**
-
-``` dont
- sudo apt-get install libpng12-0 libpng12-dev build-essential libncurses5-dev
-```
-
-Make sure you can copy/paste from the wiki.
-
-It's also very useful to know how to tab-complete in the shell.
-
-## JBrowse Introduction
-
-How and why [JBrowse](../JBrowse.1) is different from most
-other web-based genome browsers, including
-[GBrowse](../GBrowse.1).
-
-More detail: <a href="http://genome.cshlp.org/content/19/9/1630.full"
-class="external text" rel="nofollow">paper</a>
-
-<a
-href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/9/90/JBrowse_gmod_summerschool_jul2013.pdf"
-class="internal" title="JBrowse gmod summerschool jul2013.pdf">JBrowse
-presentation</a>
+- perl module: <a href="http://search.cpan.org/perldoc?Bio::DB::SAM" Other prerequisites are installed by JBrowse automatically. This is how they were installed: **(don't do this yourself)** ``` dont sudo apt-get install libpng12-0 libpng12-dev build-essential libncurses5-dev ``` Make sure you can copy/paste from the wiki. It's also very useful to know how to tab-complete in the shell. ## JBrowse Introduction How and why [JBrowse](../JBrowse.1) is different from most other web-based genome browsers, including [GBrowse](../GBrowse.1). More detail: <a href="http://genome.cshlp.org/content/19/9/1630.full" <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/9/90/JBrowse_gmod_summerschool_jul2013.pdf" class="internal" title="JBrowse gmod summerschool jul2013.pdf">JBrowse presentation</a>
 
 ## Setting up JBrowse
 
@@ -138,13 +111,8 @@ There are four basic steps to setting up an instance of JBrowse:
 ### Features from a directory of files
 
 Here, we'll use the
-<a href="http://search.cpan.org/perldoc?Bio::DB::SeqFeature::Store"
-class="external text" rel="nofollow">Bio::DB::SeqFeature::Store</a>
-adaptor in "memory" mode to read a directory of files. There are
-adaptors available for use with many other databases, such as
-<a href="../Chado" class="mw-redirect" title="Chado">Chado</a> and
-<a href="http://search.cpan.org/perldoc?Bio::DB::GFF"
-class="external text" rel="nofollow">Bio::DB::GFF</a>.
+<a href="http://search.cpan.org/perldoc?Bio::DB::SeqFeature::Store" adaptor in "memory" mode to read a directory of files. There are adaptors available for use with many other databases, such as <a href="../Chado" class="mw-redirect" title="Chado">Chado</a> and
+<a href="http://search.cpan.org/perldoc?Bio::DB::GFF" class="external text" rel="nofollow">Bio::DB::GFF</a>.
 
 Config file: `pythium-1.conf`
 
@@ -456,18 +424,9 @@ from the old JBrowse directory into the new JBrowse directory.
 
 ## Future JBrowse Plans
 
-See the <a
-href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/9/90/JBrowse_gmod_summerschool_jul2013.pdf"
-
-title="JBrowse gmod summerschool jul2013.pdf">accompanying slides
-(PDF)</a>
+See the <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/9/90/JBrowse_gmod_summerschool_jul2013.pdf" title="JBrowse gmod summerschool jul2013.pdf">accompanying slides (PDF)</a>
 
 ## Other links
 
 - Config file ref:
- <a href="http://jbrowse.org/code/jbrowse-master/docs/config.html"
- class="external free"
- rel="nofollow">http://jbrowse.org/code/jbrowse-master/docs/config.html</a>
-- DIV test: <a href="http://jbrowse.org/test/boatdiv/boat.html"
- class="external free"
- rel="nofollow">http://jbrowse.org/test/boatdiv/boat.html</a>
+ 

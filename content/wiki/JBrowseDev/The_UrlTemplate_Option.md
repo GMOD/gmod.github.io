@@ -70,7 +70,6 @@ any of the other columns, e.g.:
 
 # See also
 
-- <a href="/wiki/General_Usage" class="mw-redirect"
- title="JBrowseDev/General Usage">General Usage Notes</a>
+- <a href="/wiki/General_Usage" class="mw-redirect" title="JBrowseDev/General Usage">General Usage Notes</a>
 
 - [JBrowse](../Category:JBrowse)

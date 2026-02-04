@@ -43,15 +43,14 @@ communication.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>pub_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>title</td>
@@ -59,7 +58,7 @@ communication.
 <td><em></em><br />
 <br />
 Descriptive general heading.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>volumetitle</td>
@@ -67,13 +66,13 @@ Descriptive general heading.</td>
 <td><em></em><br />
 <br />
 Title of part if one of a series.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>volume</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>series_name</td>
@@ -81,19 +80,19 @@ Title of part if one of a series.</td>
 <td><em></em><br />
 <br />
 Full name of (journal) series.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>issue</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>pyear</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>pages</td>
@@ -101,53 +100,47 @@ Full name of (journal) series.</td>
 <td><em></em><br />
 <br />
 Page number range[s], e.g. 457--459, viii + 664pp, lv--lvii.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>miniref</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>uniquename</td>
 <td>text</td>
 <td><em>UNIQUE NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>type_id</td>
 <td>integer</td>
 <td><em>NOT NULL</em><br />
 <br />
 The type of the publication (book, journal, poem, graffiti, etc). Uses
-pub cv. See <a
-href="http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=FBcv"
-class="external text" rel="nofollow">FBcv</a> for publication
-descriptor, or <a
-href="http://obo.cvs.sourceforge.net/obo/obo/ontology/vocabularies/flybase_controlled_vocabulary.obo"
-class="external text" rel="nofollow">FBcv.obo</a></td>
-</tr>
+pub cv. See <a href="http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=FBcv" class="external text" rel="nofollow">FBcv</a> for publication
+descriptor, or <a href="http://obo.cvs.sourceforge.net/obo/obo/ontology/vocabularies/flybase_controlled_vocabulary.obo" class="external text" rel="nofollow">FBcv.obo</a></td>
+
 <tr class="even tr1">
 <td></td>
 <td>is_obsolete</td>
 <td>boolean</td>
 <td><em>DEFAULT false</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>publisher</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>pubplace</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
-</tbody>
+
 </table>
 
 pub Structure
@@ -241,22 +234,20 @@ assign IDs to authors.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>pubauthor_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_pub"
-title="Chado Tables">pub</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_pub" title="Chado Tables">pub</a></p></td>
 <td>pub_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>rank</td>
@@ -264,7 +255,7 @@ title="Chado Tables">pub</a></p></td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
 <br />
 Order of author in author list for this pub - order is important.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>editor</td>
@@ -274,13 +265,13 @@ Order of author in author list for this pub - order is important.</td>
 Indicates whether the author is an editor for linked publication. Note:
 this is a boolean field but does not follow the normal chado convention
 for naming booleans.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>surname</td>
 <td>character varying(100)</td>
 <td><em>NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>givennames</td>
@@ -288,7 +279,7 @@ for naming booleans.</td>
 <td><em></em><br />
 <br />
 First name, initials</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>suffix</td>
@@ -296,8 +287,7 @@ First name, initials</td>
 <td><em></em><br />
 <br />
 Jr., Sr., etc</td>
-</tr>
-</tbody>
+
 </table>
 
 pubauthor Structure

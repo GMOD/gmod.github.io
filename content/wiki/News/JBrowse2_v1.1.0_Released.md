@@ -32,7 +32,6 @@ title: "News/JBrowse2 v1.1.0 Released"
 ## We're pleased to announce a new release of JBrowse Web!
 
 (Reposted by permission from
-<a href="https://jbrowse.org/jb2/blog/2021/03/29/v1.1.0-release"
 
 ### Changed callbacks language from JavaScript to Jexl
 
@@ -41,9 +40,7 @@ sessions, we now use Jexl to express configuration callbacks. Note that
 this is a breaking change, function()-style callbacks will no longer
 work.
 
-For details, see the <a
-href="https://jbrowse.org/jb2/docs/config_guide#configuration-callbacks#configuration-callbacks"
-class="external text" rel="nofollow">callbacks section of our
+For details, see the 
 configuration guide</a>.
 
 ### Fetch intron and upstream/downstream sequences
@@ -62,8 +59,6 @@ Another new update is the first release of our interactive Storybook
 docs for the embeddable React Linear Genome View. The docs contain live
 examples of how the LGV component can be used, along with source-code
 examples. The site can be found
-<a href="https://jbrowse.org/storybook/lgv/v1.1.0" class="external text"
-
 ### Enhanced navigation to drawer widget stack
 
 We have added a dropdown to enhance navigation between stack of active
@@ -80,9 +75,7 @@ Demo of using the minimize button in the drawer
 
 ### Downloads
 
-- <a href="https://github.com/GMOD/jbrowse-components/releases/tag/v1.1.0"
- class="external text" rel="nofollow">v1.1.0</a>
-
+- 
 To install JBrowse 2 for the web, you can download the link above, or
 you can use the JBrowse CLI to automatically download the latest
 version. See the JBrowse web quick start for more details.

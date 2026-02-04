@@ -13,8 +13,7 @@ Skinner at the [2010 GMOD Summer
 School -
 Americas](/wiki/2010_GMOD_Summer_School_-_Americas),
 May 2010. The most recent JBrowse tutorial can be found at the
-<a href="/wiki/JBrowse_Tutorial" class="mw-redirect"
-title="JBrowse Tutorial">JBrowse Tutorial</a> page.
+<a href="/wiki/JBrowse_Tutorial" class="mw-redirect" title="JBrowse Tutorial">JBrowse Tutorial</a> page.
 
 This walks you
 through setting up and running a [JBrowse](/wiki/JBrowse) server.
@@ -78,10 +77,8 @@ These have **already been set up** on the VM image.
 Perl:
 
 - [BioPerl 1.6](/wiki/BioPerl)
-- <a href="http://search.cpan.org/perldoc?JSON" class="external text"
- rel="nofollow">JSON</a>
-- <a href="http://search.cpan.org/perldoc?JSON::XS" class="external text"
- rel="nofollow">JSON::XS</a> (optional, for speed)
+-  rel="nofollow">JSON</a>
+-  rel="nofollow">JSON::XS</a> (optional, for speed)
 
 System packages:
 
@@ -91,9 +88,7 @@ System packages:
 Optional, for BAM files:
 
 - samtools, and its dependency libncurses5-dev
-- perl module: <a href="http://search.cpan.org/perldoc?Bio::DB::SAM"
- class="external text" rel="nofollow">Bio::DB::SAM</a>
-
+- perl module: 
 And this is how they were installed: **(don't do this, this has already
 been done in the VM)**
 
@@ -121,12 +116,7 @@ Shell tricks:
 How and why [JBrowse](/wiki/JBrowse) is different from most other
 web-based genome browsers, including [GBrowse](/wiki/GBrowse).
 
-More detail: <a href="http://genome.cshlp.org/content/19/9/1630.full"
-class="external text" rel="nofollow">paper</a>
-
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/02/GMODCourse2010-JBrowseIntro.pdf"
-
-title="GMODCourse2010-JBrowseIntro.pdf">Media:GMODCourse2010-JBrowseIntro.pdf</a>
+More detail: <a href="http://genome.cshlp.org/content/19/9/1630.full" <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/02/GMODCourse2010-JBrowseIntro.pdf" title="GMODCourse2010-JBrowseIntro.pdf">Media:GMODCourse2010-JBrowseIntro.pdf</a>
 
 ## JBrowse arch
 
@@ -159,31 +149,10 @@ $ git checkout lazyfeatures
 Visit in web browser:
 
 - if your web browser is in the VM:
- <a href="http://localhost/jbrowse/" class="external free"
- rel="nofollow">http://localhost/jbrowse/</a>
-- if your web browser is outside the VM, use your VM's IP address
- instead of "localhost"
-
-You should see just a blank white page.
-
-### Basic Steps
-
-Setting up a JBrowse instance with feature data goes in three basic
-steps:
-
-1. Specify reference sequences
-2. Load feature data
-3. Collect feature names
-
-### Data from a database
-
-Here, we'll use the
-<a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> adapter;
+ <a href="http://localhost/jbrowse/" class="external free" - if your web browser is outside the VM, use your VM's IP address instead of "localhost" You should see just a blank white page. ### Basic Steps Setting up a JBrowse instance with feature data goes in three basic steps: 1. Specify reference sequences 2. Load feature data 3. Collect feature names ### Data from a database Here, we'll use the <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> adapter;
 other common database adapters are
-<a href="http://search.cpan.org/perldoc?Bio::DB::SeqFeature::Store"
-class="external text" rel="nofollow">Bio::DB::SeqFeature::Store</a> and
-<a href="http://search.cpan.org/perldoc?Bio::DB::GFF"
-class="external text" rel="nofollow">Bio::DB::GFF</a>.
+<a href="http://search.cpan.org/perldoc?Bio::DB::SeqFeature::Store" class="external text" rel="nofollow">Bio::DB::SeqFeature::Store</a> and
+<a href="http://search.cpan.org/perldoc?Bio::DB::GFF" class="external text" rel="nofollow">Bio::DB::GFF</a>.
 
 Starting config file: `~/Documents/Data/jbrowse/first-config.json`
 
@@ -335,8 +304,7 @@ Visit in web browser; you should see a second reference sequence.
 
 To get feature data from flat files into JBrowse, use
 `flatfile-to-json.pl`. We'll use some more of the data from the
-<a href="/wiki/MAKER_Tutorial" class="mw-redirect"
-title="MAKER Tutorial">MAKER session</a>:
+<a href="/wiki/MAKER_Tutorial" class="mw-redirect" title="MAKER Tutorial">MAKER session</a>:
 
  $ bin/flatfile-to-json.pl \
  --gff /home/gmod/Documents/Data/maker/example2_pyu/finished.maker.output/finished_datastore/scf1117875582023/scf1117875582023.gff \
@@ -370,19 +338,9 @@ Visit in web browser
 
 ## See also
 
-- Documentation: <a href="/wiki/JBrowseDev/Main" class="mw-redirect"
- title="JBrowseDev/Main">JBrowseDev/Main</a>
+- Documentation: <a href="/wiki/JBrowseDev/Main" class="mw-redirect" title="JBrowseDev/Main">JBrowseDev/Main</a>
 
 ## Other links
 
 - Config file ref:
- <a href="http://jbrowse.org/code/jbrowse-master/docs/config.html"
- class="external free"
- rel="nofollow">http://jbrowse.org/code/jbrowse-master/docs/config.html</a>
-- Misc images:
- <a href="http://www.getdropbox.com/gallery/580036/1/gmod-eu?h=e103e0"
- class="external free"
- rel="nofollow">http://www.getdropbox.com/gallery/580036/1/gmod-eu?h=e103e0</a>
-- DIV test: <a href="http://jbrowse.org/test/boatdiv/boat.html"
- class="external free"
- rel="nofollow">http://jbrowse.org/test/boatdiv/boat.html</a>
+ 

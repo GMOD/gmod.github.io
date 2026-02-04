@@ -26,8 +26,6 @@ The Audit module is not a module in the same sense as the other Chado
 modules. It is a set of recommendations on how one might implement audit
 trail logging in Chado. This documentation describes an example of such
 an implementation which is in use at
-<a href="http://flybase.org" class="external text"
-
 `chado/modules/audit/audit_tables.sql`.
 
 ### Audit Policy

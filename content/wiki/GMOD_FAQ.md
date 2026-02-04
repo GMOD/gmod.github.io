@@ -32,8 +32,7 @@ It is the list of Frequently Asked Questions about GMOD.
 ### How is it maintained?
 
 It is now maintained as a
-<a href="http://en.wikipedia.org/wiki/Wiki" class="extiw"
-title="wp:Wiki">Wiki</a> on this site. You can help maintain it by
+<a href="http://en.wikipedia.org/wiki/Wiki" class="extiw" title="wp:Wiki">Wiki</a> on this site. You can help maintain it by
 adding questions and answers.
 
 ## About GMOD

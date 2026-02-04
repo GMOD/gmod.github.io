@@ -3,8 +3,6 @@ title: "MySQL"
 ---
 # MySQL
 
-<a href="http://mysql.com" class="external text"
-
 system](/wiki/Glossary#Database_Management_System) (DBMS). It's
 generally considered to be the easiest of all relational database
 management systems to install (Unix or Windows). It's not always viewed
@@ -35,21 +33,8 @@ Some things that make me wary:
 - The ability to either have or not have transactional integrity (and
  look out if you accidentally forget to declare one of your tables as
  INNODB). See
- <a href="http://sql-info.de/en/mysql/transaction-innodb-table.html"
- class="external free"
- rel="nofollow">http://sql-info.de/en/mysql/transaction-innodb-table.html</a>,
- <a href="http://sql-info.de/en/mysql/database-definition.html#2_3#2_3"
- class="external free"
- rel="nofollow">http://sql-info.de/en/mysql/database-definition.html#2_3</a>
- and
- <a href="http://sql-info.de/en/mysql/database-definition.html#2_4#2_4"
- class="external free"
- rel="nofollow">http://sql-info.de/en/mysql/database-definition.html#2_4</a>
-- Silent dropping or truncation of data (To me, this is a VERY BIG DEAL
- if you care about your data.) See
- <a href="http://sql-info.de/mysql/gotchas.html#1_13#1_13"
- class="external free"
- rel="nofollow">http://sql-info.de/mysql/gotchas.html#1_13</a> for a
+ <a href="http://sql-info.de/en/mysql/transaction-innodb-table.html" rel="nofollow">http://sql-info.de/en/mysql/transaction-innodb-table.html</a>,
+ <a href="http://sql-info.de/en/mysql/database-definition.html#2_3#2_3" rel="nofollow">http://sql-info.de/mysql/gotchas.html#1_13</a> for a
  simple example that is still broken on MySQL 5.0.45.
  - See the story below about silently throwing away data when inserting
  it; while MySQL 5 doesn't appear to be affected by this, you might
@@ -68,8 +53,7 @@ Some things that make me wary:
 
 When I started working on GMOD in 2002, the first project I tackled was
 to write a port of the [GBrowse](/wiki/GBrowse) /
-<a href="/wiki/GBrowse_adaptors" class="mw-redirect"
-title="GBrowse adaptors">Bio::DB::GFF adaptor</a> to
+<a href="/wiki/GBrowse_adaptors" class="mw-redirect" title="GBrowse adaptors">Bio::DB::GFF adaptor</a> to
 [PostgreSQL](/wiki/PostgreSQL). I did a perfect job the first
 time through (not really, but pretend it's true for the moment). When I
 went to load some test data, the load failed and PostgreSQL barfed with

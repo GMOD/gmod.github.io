@@ -8,12 +8,8 @@ title: "News/Call for PAG Abstracts"
 Time is short!
 
 If you want to attend
-<a href="http://www.intlpag.org/" class="external text"
-
 be of interest to the GMOD community, please send an abstract or at
 least a descriptive title to
-<a href="mailto:help@gmod.org" class="external text"
-
 updates on GMOD software projects, usage stories for successful sites,
 proposals for new GMOD projects and descriptions of plugins for existing
 GMOD software projects like [Tripal](../Tripal.1),

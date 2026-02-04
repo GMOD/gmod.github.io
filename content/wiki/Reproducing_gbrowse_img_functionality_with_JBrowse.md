@@ -6,9 +6,7 @@ title: "Reproducing gbrowse img functionality with JBrowse"
 That is, "Reproducing gbrowse_img functionality with JBrowse"
 (underscores don't survive the Mediawiki page naming process). A current
 implementation of this can be seen at the WormBase staging site for the
-<a
-href="https://staging.wormbase.org/species/c_elegans/gene/WBGene00001340#09--10#09--10"
-class="external text" rel="nofollow">etr-1 gene</a>, which has quite a
+<a href="https://staging.wormbase.org/species/c_elegans/gene/WBGene00001340#09--10#09--10" class="external text" rel="nofollow">etr-1 gene</a>, which has quite a
 few transcripts and so needs a "tall" JBrowse image.
 
  needed</span>](#Why_this_is_needed)

@@ -8,11 +8,9 @@ comes pre-installed with Drupal, Chado and Tripal, as well as several
 dependencies and Drupal modules.
 
 You can download the Tripal virtual image from the Tripal website
-(<a href="http://tripal.sourceforge.net/?q=download"
-
+(
 this virtual machine, you need to download and install the Oracle
 VirtualBox software at
-<a href="http://www.virtualbox.org/" class="external free"
 
 for installing the Tripal v0.3.1b virtual machine:
 
@@ -59,17 +57,12 @@ The virtual machine comes pre-installed with the Apache webserver,
 PostgreSQL database server, Drupal, Tripal and Chado. It is not
 necessary to perform these tasks, but it recommend to review these steps
 for familiarity. You can find the full tutorial here:
-<a href="http://www.gmod.org/wiki/Tripal_Tutorial_%28v0.3.1b%29"
 
-At a minimum, please review from the point that Tripal is installed: <a
-href="http://www.gmod.org/wiki/Tripal_Tutorial_%28v0.3.1b%29#Tripal_Installation#Tripal_Installation"
-
+At a minimum, please review from the point that Tripal is installed: 
 Step 2
 Perform the "Theme Configuration" section of the tutorial at this link
 (only do this section):
-<a href="/wiki/Tripal_Tutorial_(v0.3.1b)#Theme_Configuration"
 
 Step 3
 Start using Tripal by following all remaining sections of the tutorial
-from this point: <a
-href="http://www.gmod.org/wiki/Tripal_Tutorial_%28v0.3.1b%29#Creating_Organism_Pages#Creating_Organism_Pages"
+from this point: 

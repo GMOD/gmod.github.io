@@ -18,117 +18,73 @@ Here are some upcoming meeting possibilities for the WebApollo team.
 <th>Date</th>
 <th>Location</th>
 <th>Comments</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><a href="http://www.entsoc.org/entomology2011" class="external text"
 
-<td>November 13-16, 2011</td>
+</thead>
+<tr class="odd">
+<td><td>November 13-16, 2011</td>
 <td>Reno</td>
 <td>WebApollo demo/tutorial with honeybee annotators</td>
-</tr>
-<tr class="even">
-<td><a href="http://www.intl-pag.org/" class="external text"
 
-<td>January 14-18, 2012</td>
+<tr class="even">
+<td><td>January 14-18, 2012</td>
 <td>San Diego</td>
 <td>Some Georgetown people will be there. Probably not necessary to send
 Berkeley people.</td>
-</tr>
+
 <tr class="odd">
-<td>Hackathon in Healdsburg</td>
-<td>January 19-22, 2012</td>
-<td>Healdsburg</td>
-<td>Hackathon + opportunity for rapid-cycle testing with Georgetown
-users. All the Berkeley people plus some of the Georgetown people (who
-can come up from San Diego after PAG): Justin and Chris C.</td>
-</tr>
-<tr class="even">
-<td>Hackathon at Georgetown</td>
-<td>March 28-31, 2012</td>
-<td>Washington DC</td>
-<td>Ed, Gregg, Chris C., Justin</td>
-</tr>
-<tr class="odd">
-<td><a href="http://pir.georgetown.edu/biocuration2012/"
-class="external text" rel="nofollow">Biocuration 2012</a></td>
+<td><a href="http://pir.georgetown.edu/biocuration2012/" class="external text" rel="nofollow">Biocuration 2012</a></td>
 <td>April 2-4, 2012</td>
 <td>Washington DC</td>
 <td>Some of the Georgetown group will go, and some of the Berkeley group
 (Gregg and Ed)</td>
-</tr>
+
 <tr class="even">
-<td><a href="http://gmod.org/wiki/April_2012_GMOD_Meeting/"
-class="external text" rel="nofollow">GMOD Meeting</a></td>
+<td><a href="http://gmod.org/wiki/April_2012_GMOD_Meeting/" class="external text" rel="nofollow">GMOD Meeting</a></td>
 <td>April 5-6, 2012</td>
 <td>Washington DC</td>
 <td>Georgetown group (Justin, Chris C, Chris E, Moni) will be there, as
 well as Gregg, Ed, and Suzi.</td>
-</tr>
-<tr class="odd">
-<td><a href="http://www.k-state.edu/agc/symp2012/" class="external text"
 
-<td>May 30 - June 2, 2012</td>
+<tr class="odd">
+<td><td>May 30 - June 2, 2012</td>
 <td>Kansas City, MO</td>
 <td>Chris E., Moni, Gregg, and Ed will be there. WebApollo
 tutorial/workshop at i5K. Poster+interactive demo at Arthropod
 Genomics.</td>
-</tr>
-<tr class="even">
-<td>Howard Hughes tutorial for teachers (of undergrads)--"Students and
-Scientists Partnerships in Genomics"</td>
-<td>June 15-16, 2012</td>
-<td>Washington, DC</td>
-<td>Suzi is presenting. They are interested in seeing WebApollo. They're
-working on Drosophila data.</td>
-</tr>
-<tr class="odd">
-<td><a href="http://www.iscb.org/about-ismb" class="external text"
 
-<td>July 13-14 and 15-17, 2012</td>
+<tr class="odd">
+<td><td>July 13-14 and 15-17, 2012</td>
 <td>Long Beach, CA (near Los Angeles)</td>
 <td>Berkeley people should plan to attend BOSC. Can meet with other
 JBrowse developers there.
 <p>Rob Buels and Ian Holmes will give a talk about JBrowse at
 BOSC.</p></td>
-</tr>
+
 <tr class="even">
-<td><a
-href="https://registration.hinxton.wellcome.ac.uk/display_info.asp?id=296"
-class="external text" rel="nofollow">Genome Informatics 2012</a></td>
+<td><a href="https://registration.hinxton.wellcome.ac.uk/display_info.asp?id=296" class="external text" rel="nofollow">Genome Informatics 2012</a></td>
 <td>September 6-9, 2012</td>
 <td>Cambridge, UK</td>
 <td>Abstract deadline: July 12, 2012</td>
-</tr>
-<tr class="odd">
-<td><a href="http://www.icgamericas.org/" class="external text"
 
-<td>September 27-28, 2012</td>
+<tr class="odd">
+<td><td>September 27-28, 2012</td>
 <td>Philadelphia</td>
 <td>Abstract deadline: July 15, 2012</td>
-</tr>
-<tr class="even">
-<td><a href="http://www.beyond-the-genome.com/" class="external text"
 
-<td>September 27-29, 2012</td>
+<tr class="even">
+<td><td>September 27-29, 2012</td>
 <td>Boston, MA</td>
 <td>Abstract deadline July 19, 2012.</td>
-</tr>
-<tr class="odd">
-<td><a href="http://www.intl-pag.org/" class="external text"
 
-<td>December 6-8, 2012</td>
+<tr class="odd">
+<td><td>December 6-8, 2012</td>
 <td>Aspen, CO</td>
 <td>Sponsored by ICSB</td>
-</tr>
-<tr class="even">
-<td><a href="http://www.intl-pag.org/" class="external text"
 
-<td>January 12-16, 2013</td>
+<tr class="even">
+<td><td>January 12-16, 2013</td>
 <td>San Diego</td>
 <td>Poster submission deadline is November 9, 2012; computer demo
 submission deadline is November 1, 2012</td>
-</tr>
-</tbody>
+
 </table>

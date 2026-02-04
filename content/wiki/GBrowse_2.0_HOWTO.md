@@ -167,10 +167,6 @@ The easiest way to get started using GBrowse2 is to use one of the
 pre-packaged virtual machines with all libraries, tools and other
 dependencies preinstalled. There are two standard GBrowse VMs, one for
 running on your desktop using
-<a href="http://www.virtualbox.org" class="external text"
-
-<a href="http://aws.amazon.com" class="external text"
-
 Please see [GBrowse2 VMs](/wiki/GBrowse2_VMs) for a list of the
 VMs that are available to use, plus a quick start guide to using these
 virtual machines.
@@ -194,8 +190,6 @@ In Debian and Debian-related systems, run the following command:
  >aptitude install gbrowse gbrowse_data
 
 You might also wish to browse the
-<a href="http://packages.debian.org/source/sid/gbrowse"
-class="external text" rel="nofollow">GBrowse Debian package pages.</a>
 
 The current version in the Debian package is 2.39, which is a bit old
 but quite stable. The package will be updated at some point in the
@@ -208,58 +202,13 @@ In Debian and Debian-related systems, run the following command:
 \>aptitude install gbrowse gbrowse-data gbrowse-calign
 
 You might also wish to browse the
-<a href="http://packages.debian.org/source/wheezy/gbrowse"
-class="external text" rel="nofollow">GBrowse Debian package pages.</a>
-
-## Installation on Older Ubuntu and Debian Systems
-
-First install prerequisites following the instructions at
-[GBrowse_2.0_Prerequisites#DEB Systems
-(apt)](/wiki/GBrowse_2.0_Prerequisites#DEB_Systems_.28apt.29).
-Then perform the last steps manually as described in
-[GBrowse_2.0_Install_HOWTO#Installing_via_the_CPAN_Shell](/wiki/GBrowse_2.0_Install_HOWTO#Installing_via_the_CPAN_Shell).
-
-## Installation on RedHat, CentOS and other RPM Systems
-
-First install prerequisites following the instructions at
-[GBrowse_2.0_Prerequisites#RPM Systems
-(yum)](/wiki/GBrowse_2.0_Prerequisites#RPM_Systems_.28yum.29).
-Then perform the last steps using the CPAN shell as described in
-[GBrowse_2.0_Install_HOWTO#Installing_via_the_CPAN_Shell](/wiki/GBrowse_2.0_Install_HOWTO#Installing_via_the_CPAN_Shell).
-
-## Installation on MacOSX Systems
-
-Install the prerequisites following the instructions at
-[GBrowse_2.0_Prerequisites#MacOSX](/wiki/GBrowse_2.0_Prerequisites#MacOSX).
-Then perform the last steps using the CPAN shell as described in
-[GBrowse_2.0_Install_HOWTO#Installing_via_the_CPAN_Shell](/wiki/GBrowse_2.0_Install_HOWTO#Installing_via_the_CPAN_Shell)
-and
-[GBrowse_2.0_Install_HOWTO#Configure_in_Mac_OS_X_10.6.6](/wiki/GBrowse_2.0_Install_HOWTO#Configure_in_Mac_OS_X_10.6.6).
-
-## Installation from Source Code
-
-Installation from source code is described in
-[GBrowse_2.0_Install_HOWTO#Installing_Manually](/wiki/GBrowse_2.0_Install_HOWTO#Installing_Manually).
-
-## Users of GBrowse 1.X
-
-GBrowse 2.0 is largely backward compatible with GBrowse 1.X, but you
-will need to do some modest work in order to port existing sources to
-the new system. Please see [Migrating from GBrowse 1.X to
-2.X](/wiki/Migrating_from_GBrowse_1.X_to_2.X)
-for a guide to the process.
-
-For GBrowse 1.X configuration, see:
-<a href="/wiki/GBrowse_Configuration_HOWTO" class="mw-redirect"
-title="GBrowse Configuration HOWTO">GBrowse Configuration HOWTO</a>.
+<a href="http://packages.debian.org/source/wheezy/gbrowse" ## Installation on Older Ubuntu and Debian Systems First install prerequisites following the instructions at [GBrowse_2.0_Prerequisites#DEB Systems (apt)](/wiki/GBrowse_2.0_Prerequisites#DEB_Systems_.28apt.29). Then perform the last steps manually as described in [GBrowse_2.0_Install_HOWTO#Installing_via_the_CPAN_Shell](/wiki/GBrowse_2.0_Install_HOWTO#Installing_via_the_CPAN_Shell). ## Installation on RedHat, CentOS and other RPM Systems First install prerequisites following the instructions at [GBrowse_2.0_Prerequisites#RPM Systems (yum)](/wiki/GBrowse_2.0_Prerequisites#RPM_Systems_.28yum.29). Then perform the last steps using the CPAN shell as described in [GBrowse_2.0_Install_HOWTO#Installing_via_the_CPAN_Shell](/wiki/GBrowse_2.0_Install_HOWTO#Installing_via_the_CPAN_Shell). ## Installation on MacOSX Systems Install the prerequisites following the instructions at [GBrowse_2.0_Prerequisites#MacOSX](/wiki/GBrowse_2.0_Prerequisites#MacOSX). Then perform the last steps using the CPAN shell as described in [GBrowse_2.0_Install_HOWTO#Installing_via_the_CPAN_Shell](/wiki/GBrowse_2.0_Install_HOWTO#Installing_via_the_CPAN_Shell) and [GBrowse_2.0_Install_HOWTO#Configure_in_Mac_OS_X_10.6.6](/wiki/GBrowse_2.0_Install_HOWTO#Configure_in_Mac_OS_X_10.6.6). ## Installation from Source Code Installation from source code is described in [GBrowse_2.0_Install_HOWTO#Installing_Manually](/wiki/GBrowse_2.0_Install_HOWTO#Installing_Manually). ## Users of GBrowse 1.X GBrowse 2.0 is largely backward compatible with GBrowse 1.X, but you will need to do some modest work in order to port existing sources to the new system. Please see [Migrating from GBrowse 1.X to 2.X](/wiki/Migrating_from_GBrowse_1.X_to_2.X) for a guide to the process. For GBrowse 1.X configuration, see: <a href="/wiki/GBrowse_Configuration_HOWTO" class="mw-redirect" title="GBrowse Configuration HOWTO">GBrowse Configuration HOWTO</a>.
 
 # Configuring GBrowse
 
 GBrowse is controlled by a set of text configuration files. You will log
 into the web server machine and edit these files using a text editor.
 Alternatively you can use
-<a href="http://webgbrowse.cgb.indiana.edu" class="external text"
-
 initializing, configuring and customizing GBrowse databases. It is an
 add-on to GBrowse and should only be installed after GBrowse is up and
 running.
@@ -497,8 +446,6 @@ plugin_path, language_path, templates_path, moby_path
 These configuration options specify where
 [plugins](/wiki/GBrowse_Plugins), language translation
 files, templates and
-<a href="http://www.biomoby.org" class="external text"
-
 paths are given here, they are taken relative to the **config_base**.
 The default is to place them in subdirectories of **config_base**.
 
@@ -507,11 +454,9 @@ The default is to place them in subdirectories of **config_base**.
 session driver, session args
 
 These two options pass settings to the
-<a href="http://search.cpan.org/perldoc?CGI::Session"
-class="external text" rel="nofollow">CGI::Session</a> module, which is
+<a href="http://search.cpan.org/perldoc?CGI::Session" class="external text" rel="nofollow">CGI::Session</a> module, which is
 responsible for GBrowse's persistent user settings. As described in the
-<a href="http://search.cpan.org/perldoc?CGI::Session"
-class="external text" rel="nofollow">CGI::Session</a> documentation,
+<a href="http://search.cpan.org/perldoc?CGI::Session" class="external text" rel="nofollow">CGI::Session</a> documentation,
 **session driver** selects the driver to be used for storing and
 retrieving user session information, and **session args** passes
 additional arguments to the selected driver. The default is to use the
@@ -535,8 +480,7 @@ shared NFS filesystem.
 nfs
 Use the File::NFSLock module for locking. This is fast and works across
 NFS, but requires you to install the
-<a href="http://search.cpan.org/perldoc?File::NFSLock"
-class="external text" rel="nofollow">File::NFSLock</a> module from CPAN.
+<a href="http://search.cpan.org/perldoc?File::NFSLock" class="external text" rel="nofollow">File::NFSLock</a> module from CPAN.
 mysql
 Use the locking in the [MySQL](/wiki/MySQL) database. It is handy if
 you already have a MySQL database up and running. The full format of
@@ -579,8 +523,7 @@ allow remote callbacks
 If this option is set to a true (non-zero) value, then uploaded and
 remote track files will be able to contain configuration stanzas with
 Perl callbacks. The callbacks will be executed if and only if the Perl
-<a href="http://search.cpan.org/perldoc?Safe::World"
-class="external text" rel="nofollow">Safe::World</a> module is installed
+<a href="http://search.cpan.org/perldoc?Safe::World" class="external text" rel="nofollow">Safe::World</a> module is installed
 on your server. This module provides a restricted execution environment
 that mitigates (but does not eliminate) the risk from untrusted code
 accessing local files and other sensitive content. *Note that
@@ -812,12 +755,10 @@ Which database backend to use for custom tracks. Valid options are
 "DBI::SQLite", "DBI::mysql", "berkeleydb" and "memory". The SQLite
 database backend combines great performance with little or no
 maintenance, but does require the perl
-<a href="http://search.cpan.org/perldoc?DBI::SQLite"
-class="external text" rel="nofollow">DBI::SQLite</a> module to be
+<a href="http://search.cpan.org/perldoc?DBI::SQLite" class="external text" rel="nofollow">DBI::SQLite</a> module to be
 installed. The memory backend requires no additional Perl modules, but
 is only appropriate for very small uploads (less than 10,000 features).
-The <a href="http://search.cpan.org/perldoc?DBI::mysql"
-class="external text" rel="nofollow">DBI::mysql</a> backend has the best
+The <a href="http://search.cpan.org/perldoc?DBI::mysql" class="external text" rel="nofollow">DBI::mysql</a> backend has the best
 performance, but needs additional configuration in order to make it
 possible for GBrowse to create and drop databases dynamically.
 upload_db_host
@@ -857,8 +798,7 @@ debug_external
 This turns on messages concerning the uploading and processing of
 user-supplied tracks, as well as tracks fetched from remote sources via
 the
-<a href="http://www.biodas.org" class="external text" rel="nofollow">DAS
-protocol</a>.
+<a href="http://www.biodas.org" class="external text" rel="nofollow">DAS protocol</a>.
 debug_plugins
 This turns on debugging messages concerning the operation of GBrowse's
 user-contributed [plugins](/wiki/GBrowse_Plugins).
@@ -962,10 +902,8 @@ and return "blue" if it is an exon, "orange" otherwise:
 ```
 
 See the manual page for
-<a href="http://search.cpan.org/perldoc?Bio::Graphics::Feature"
-class="external text" rel="nofollow">Bio::Graphics::Feature</a> and
-<a href="http://search.cpan.org/perldoc?Bio::SeqFeature::Lite"
-class="external text" rel="nofollow">Bio::SeqFeature::Lite</a> for
+<a href="http://search.cpan.org/perldoc?Bio::Graphics::Feature" class="external text" rel="nofollow">Bio::Graphics::Feature</a> and
+<a href="http://search.cpan.org/perldoc?Bio::SeqFeature::Lite" class="external text" rel="nofollow">Bio::SeqFeature::Lite</a> for
 information on how to interrogate the feature object.
 
 For special effects, such as coloring the first and last exons
@@ -1266,8 +1204,6 @@ will described the data in a structured way. This in turn can be used by
 automated scripts to discover the species, genomic build, the name of
 the maintainer, and other descriptive information about the data source.
 The information is compatible with the
-<a href="http://www.dasregistry.org/" class="external text"
-
 release will allow GBrowse instances to automatically register
 themselves so that users and automated scripts can easily find and
 extract information from the browser.
@@ -1313,8 +1249,7 @@ above, therefore, the build is described as WS180. For greatest power,
 you can use **-coordinates** to provide a DAS registry coordinate system
 URL so that software that uses the DAS system can reliably combine
 tracks from different data sources. Many coordinate systems are already
-registered <a href="http://www.dasregistry.org/help_coordsys.jsp"
-class="external text" rel="nofollow">at the DAS registry</a>; you may
+registered <a href="http://www.dasregistry.org/help_coordsys.jsp" class="external text" rel="nofollow">at the DAS registry</a>; you may
 register a new one if needed.
 
 **-source**
@@ -1326,8 +1261,6 @@ This provides an example range for new users to look at.
 
 **-species**,**-taxid**
 These indicate the species name (in long binomial format) and the
-<a href="http://www.ncbi.nlm.nih.gov/Taxonomy/" class="external text"
-
 Note that the support for automatic registration and discovery of
 GBrowse data sources is not available in the 2.00 release, but is
 expected to be added in a subsequent point release.

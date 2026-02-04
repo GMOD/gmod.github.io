@@ -6,8 +6,7 @@ title: "GBrowse 1 Configuration HOWTO"
 This document provides information on configuring version 1 of the
 [Generic Genome Browser (GBrowse)](/wiki/GBrowse), part of the
 [GMOD Project](/wiki/Main_Page). For version 2, see
-<a href="/wiki/GBrowse_2_Configuration_HOWTO" class="mw-redirect"
-title="GBrowse 2 Configuration HOWTO">GBrowse 2 Configuration HOWTO</a>.
+<a href="/wiki/GBrowse_2_Configuration_HOWTO" class="mw-redirect" title="GBrowse 2 Configuration HOWTO">GBrowse 2 Configuration HOWTO</a>.
 
  Databases From Scratch</span>](#Creating_Databases_From_Scratch)
 - [Adding and
@@ -167,9 +166,7 @@ settings that are applicable to the entire application. Other sections
 define tracks to
 
 You should begin with one of the example configuration files provided
-with the distribution (for example, the <span class="pops"> <a
-href="http://gmod.svn.sourceforge.net/viewvc/gmod/Generic-Genome-Browser/trunk/conf/yeast_chr1%2B2.conf"
-class="external text" rel="nofollow">yeast configuration file</a>
+with the distribution (for example, the <span class="pops"> 
 </span>) and modify it to suit your needs.
 
 ## Configuration File layout
@@ -271,8 +268,7 @@ To use the Oracle version of Bio::DB::GFF, use these arguments:
 
 Where `db_description` should be replaced with the name of the desired
 database service definition. See the documentation for the Perl
-<a href="http://search.cpan.org/perldoc?DBD::Oracle"
-class="external text" rel="nofollow">DBD::Oracle</a> database driver for
+<a href="http://search.cpan.org/perldoc?DBD::Oracle" class="external text" rel="nofollow">DBD::Oracle</a> database driver for
 more information about the `-dsn` format.
 
 To use the in-memory version of Bio::DB::GFF, use these arguments:
@@ -438,8 +434,7 @@ Example:
  <table width="100%">
  <TR>
  <TD align="LEFT" class="databody">
- For the source code for this browser, see the <a href="http://gmod.org">
- Generic Model Organism Database Project.</a> For other questions, send
+ For the source code for this browser, see the <a href="http://gmod.org"> Generic Model Organism Database Project.</a> For other questions, send
  mail to <a href="mailto:lstein@cshl.org">lstein@cshl.org</a>.
  </TD>
  </TR>
@@ -492,8 +487,7 @@ Additional category tables can be specified using continuation lines:
  category tables = 'ArrayExpts' 'strain-A strain-B strain-C' 'temperature anaerobic aerobic'
  'CHiP-Chip' 'TFX1 ONE-CUT PHA4' '16-cell-stage 320-cell-stage adult'
 
-See the <a href="http://cloud.gmod.org/gbrowse2/tutorial/tutorial.html"
-class="external text" rel="nofollow">GBrowse2 Admin Tutorial</a> for
+See the <a href="http://cloud.gmod.org/gbrowse2/tutorial/tutorial.html" class="external text" rel="nofollow">GBrowse2 Admin Tutorial</a> for
 more details.
 
 instructions section, search section, overview section, region section,
@@ -552,19 +546,16 @@ provided by Marc Logghe:
  <td align="left" colspan="3" />
  <b>Dump:</b><input type="button" value="Assembly" onclick="window.open('gbrowse?plugin=AssemblyDumper;plugin_action=$go');">
  <input type="button" value="Reads" onclick="window.open('gbrowse?plugin=ReadDumper;plugin_action=$go');">
- </td>
- </tr>
+
  </table>
  );
  }
 
 If you use a coderef for the html options, the subroutine is passed two
 arguments. The first argument is a
-<a href="http://bioperl.org/wiki/Module:Bio::Das::SegmentI"
-class="external text" rel="nofollow">Bio::Das::SegmentI</a> object (see
+<a href="http://bioperl.org/wiki/Module:Bio::Das::SegmentI" class="external text" rel="nofollow">Bio::Das::SegmentI</a> object (see
 the manual page for
-<a href="http://bioperl.org/wiki/Module:Bio::DB::GFF::RelSegment"
-class="external text" rel="nofollow">Bio::DB::GFF::RelSegment</a> for
+<a href="http://bioperl.org/wiki/Module:Bio::DB::GFF::RelSegment" class="external text" rel="nofollow">Bio::DB::GFF::RelSegment</a> for
 details). The second argument is a hashref containing the user's
 settings for the current page.
 
@@ -598,18 +589,14 @@ the panel to show gaps in the assembly. Either option accepts either the
 path to a graphics file to be tiled onto the background, or a callback
 subroutine. In the case of the latter the callback will passed a two
 argument list consisting of the GD::Image object and the
-<a href="http://search.cpan.org/perldoc?Bio::Graphics::Panel"
-class="external text" rel="nofollow">Bio::Graphics::Panel</a> object.
+<a href="http://search.cpan.org/perldoc?Bio::Graphics::Panel" class="external text" rel="nofollow">Bio::Graphics::Panel</a> object.
 This gives the callback a chance to draw on top of the background using
-<a href="http://search.cpan.org/perldoc?GD" class="external text"
-
 The only difference between the two options is the time that they are
 applied relative to the grid that shows base pair coordinates. The
 background option is invoked before the grid is drawn so that the grid
 appears on top of it. The postgrid option is invoked after the grid is
 drawn, so that anything the option draws appears on top of the grid. See
-<a href="http://sourceforge.net/mailarchive/message.php?msg_id=12116755"
-class="external text" rel="nofollow">this email</a> for an example of
+<a href="http://sourceforge.net/mailarchive/message.php?msg_id=12116755" class="external text" rel="nofollow">this email</a> for an example of
 using this feature to show assembly gaps as vertical gray regions.
 
 For a clever example of how to use postgrid calls, see the
@@ -618,9 +605,7 @@ For a clever example of how to use postgrid calls, see the
 browser in the `contrib` directory of the GBrowse distribution. It uses
 a standard GBrowse configuration file with postgrid calls to draw
 trapezoids between glyphs to show synteny. For an example of how this
-looks, see <a
-href="http://plasmodb.org/cgi-bin/gbrowse/plasmodb/?name=Pf3D7_11:1278854..1310722;label=AnnotatedGenes-SyntenySpansVivaxMC-SyntenyGenesVivaxMC-SyntenySpansYoeliiMC-SyntenyGenesYoeliiMC-SyntenySpansChabaudiMC-SyntenyGenesChabaudiMC-SyntenySpansKnowlesiMC-SyntenyGenesKnowlesiMC-SyntenySpansBergheiMC-SyntenyGenesBergheiMC;h_feat=PF11_0344@yellow"
-class="external text" rel="nofollow">PlasmoDB</a>.
+looks, see <a href="http://plasmodb.org/cgi-bin/gbrowse/plasmodb/?name=Pf3D7_11:1278854..1310722;label=AnnotatedGenes-SyntenySpansVivaxMC-SyntenyGenesVivaxMC-SyntenySpansYoeliiMC-SyntenyGenesYoeliiMC-SyntenySpansChabaudiMC-SyntenyGenesChabaudiMC-SyntenySpansKnowlesiMC-SyntenyGenesKnowlesiMC-SyntenySpansBergheiMC-SyntenyGenesBergheiMC;h_feat=PF11_0344@yellow" class="external text" rel="nofollow">PlasmoDB</a>.
 
 image_padding = 25, pad_left = 50, pad_right = 30
 
@@ -669,15 +654,13 @@ To activate the default aggregators of `transcript`, `clone`, and
  # aggregators =
 
 Do not use aggregators with the
-<a href="http://bioperl.org/wiki/Module:Bio::DB::SeqFeature::Store"
-class="external text" rel="nofollow">Bio::DB::SeqFeature::Store</a>,
+<a href="http://bioperl.org/wiki/Module:Bio::DB::SeqFeature::Store" class="external text" rel="nofollow">Bio::DB::SeqFeature::Store</a>,
 BioSQL, or Chado [adaptors](/wiki/GBrowse_Adaptors).
 
 reference class
 
 **Note:** This option is used only with the
-<a href="http://bioperl.org/wiki/Module:Bio::DB::GFF"
-class="external text" rel="nofollow">Bio::DB::GFF</a>
+
 ([GFF2](/wiki/GFF2)) adaptor.
 
 GBrowse needs to know the class of the reference sequences that other
@@ -804,14 +787,12 @@ Symbol, Gene and Clone. The search stops when the first match is found.
 Otherwise, the browser will proceed to a full text search of all the
 comment fields.
 
-search attributes (<a href="http://bioperl.org/wiki/Module:Bio::DB::SeqFeature::Store"
-class="external text" rel="nofollow">Bio::DB::SeqFeature::Store</a> [adaptor](/wiki/GBrowse_Adaptors) only)
+search attributes (<a href="http://bioperl.org/wiki/Module:Bio::DB::SeqFeature::Store" class="external text" rel="nofollow">Bio::DB::SeqFeature::Store</a> [adaptor](/wiki/GBrowse_Adaptors) only)
 When the browser has searched the name and alias of features without
 success, it will do a whole database keyword search by calling the
 database's `search_notes()` method. By default this will search the text
 of all attributes, including such things as protein sequence. The
-<a href="http://bioperl.org/wiki/Module:Bio::DB::SeqFeature::Store"
-class="external text" rel="nofollow">Bio::DB::SeqFeature::Store</a>
+
 database is a bit smarter about searching, and will only, by default,
 search attributes named "Note". You can expand the search by giving a
 list of attribute names to the `search attributes` option.
@@ -837,9 +818,7 @@ indicates that the database should be made available as a
 <a href="/wiki/DAS" class="mw-redirect" title="DAS">DAS</a> source. The
 value of the option corresponds to the URL of the DAS reference server
 for this data source, or `SELF` if this database is its own reference
-server. (See <a href="http://www.biodas.org/" class="external text"
-
-reference servers are.)
+server. (See reference servers are.)
 
 Please see DAS_HOWTO for more information on using
 <a href="/wiki/DAS" class="mw-redirect" title="DAS">DAS</a> with
@@ -863,8 +842,7 @@ session driver, session args
 
 These options fine-tune how GBrowse manages its state-maintaining
 sessions. GBrowse uses
-<a href="http://search.cpan.org/perldoc?CGI::Session"
-class="external text" rel="nofollow">CGI::Session</a> to store session
+<a href="http://search.cpan.org/perldoc?CGI::Session" class="external text" rel="nofollow">CGI::Session</a> to store session
 data on the server. By default (if neither of these options is present),
 it uses CGI::Session's `file` driver and `default` serializer. The
 session files are stored in the `sessions` directory underneath the
@@ -887,14 +865,12 @@ the Storable module:
  session args = DataSource test
  TableName gbrowse_sessions
 
-See the <a href="http://search.cpan.org/perldoc?CGI::Session"
-class="external text" rel="nofollow">CGI::Session</a> documentation for
+See the <a href="http://search.cpan.org/perldoc?CGI::Session" class="external text" rel="nofollow">CGI::Session</a> documentation for
 information about setting up the MySQL table and appropriate
 permissions.
 
 You might also want to read about
-<a href="http://search.cpan.org/perldoc?CGI::Session::ID::salted_md5"
-class="external text" rel="nofollow">CGI::Session::ID::salted_md5</a>
+
 for an ID generation algorithm that should be more secure (but slightly
 slower) than the default one.
 
@@ -1058,8 +1034,6 @@ option to work, the Safe::World module must be installed from CPAN.
 - **galaxy outgoing**
 
 If you would like GBrowse to be able to send data to the
-<a href="http://main.g2.bx.psu.edu/" class="external text"
-
 option to the URL for the Galaxy server you would like to use. A good
 default is:
 
@@ -1454,8 +1428,7 @@ appropriate dimensions. Tracks will be placed into the table in
 column-major format: you should first list stanzas for all rows of
 column 1, then all rows of column 2, etc.
 
-See the <a href="http://cloud.gmod.org/gbrowse2/tutorial/tutorial.html"
-class="external text" rel="nofollow">GBrowse2 Admin Tutorial</a> for
+See the <a href="http://cloud.gmod.org/gbrowse2/tutorial/tutorial.html" class="external text" rel="nofollow">GBrowse2 Admin Tutorial</a> for
 more details.
 
 das category, das landmark, das flatten, das subparts, das superparts, das glyph, das type
@@ -2116,15 +2089,7 @@ proper permissions to delete the files in this directory.
 For further information, bug reports, etc, please consult the [GMOD
 Mailing Lists](/wiki/GMOD_Mailing_Lists). The main
 mailing list for gbrowse support is
-<a href="mailto:gmod-gbrowse@lists.sourceforge.net"
-
-also get help on the GMOD
-<a href="http://en.wikipedia.org/wiki/Internet_Relay_Chat"
-class="external text" rel="nofollow">IRC</a> channel on
-<a href="http://freenode.net/" class="external text"
-
-<a href="/wiki/irc://irc.freenode.net/#gmod" class="external free"
+<a href="mailto:gmod-gbrowse@lists.sourceforge.net" also get help on the GMOD <a href="http://en.wikipedia.org/wiki/Internet_Relay_Chat" class="external text" rel="nofollow">IRC</a> channel on
 
 Have fun!
 
-<a href="mailto:lstein@cshl.edu" class="external text"

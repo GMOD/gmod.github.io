@@ -10,40 +10,33 @@ data-cellpadding="10">
 <col style="width: 33%" />
 <col style="width: 33%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td>
-<a href="/wiki/September_2010_GMOD_Meeting"
+
 title="Part of the September 2010 GMOD Meeting"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/4/40/Sept2010MtgLogo300.png/200px-Sept2010MtgLogo300.png"
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/40/Sept2010MtgLogo300.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/40/Sept2010MtgLogo300.png 2x"
 width="200" height="171"
 alt="Part of the September 2010 GMOD Meeting" /></a>
-</td>
+
 <td>
 <strong>Post Reference Genome Tools<br />
-<a href="/wiki/Satellite_Meetings_-_GMOD_Europe_2010"
-title="Satellite Meetings - GMOD Europe 2010">Satellite Meeting</a></strong><br />
+<a href="/wiki/Satellite_Meetings_-_GMOD_Europe_2010" title="Satellite Meetings - GMOD Europe 2010">Satellite Meeting</a></strong><br />
 <br />
 &#10;
 
-<a href="/wiki/September_2010_GMOD_Meeting"
-title="September 2010 GMOD Meeting">September 2010 GMOD
-Meeting</a><br />
+<a href="/wiki/September_2010_GMOD_Meeting" title="September 2010 GMOD Meeting">September 2010 GMOD Meeting</a><br />
 15 September 2010<br />
 Cambridge, UK
-</td>
-<td style="text-align: center;"><a href="/wiki/GMOD_Europe_2010"
+
+<td style="text-align: center;">
 title="Part of GMOD Europe 2010"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/d/d6/GMOD2010Europe300.png/200px-GMOD2010Europe300.png"
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/d6/GMOD2010Europe300.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/d6/GMOD2010Europe300.png 2x"
 width="200" height="171" alt="Part of GMOD Europe 2010" /></a>
 
-<a href="/wiki/GMOD_Europe_2010" title="GMOD Europe 2010">Part of GMOD Europe
-2010</a>
-</td>
-</tr>
-</tbody>
+<a href="/wiki/GMOD_Europe_2010" title="GMOD Europe 2010">Part of GMOD Europe 2010</a>
+
 </table>
 
 How are we going to visualize and exploit (or even cope with) the world
@@ -232,8 +225,6 @@ Imagine a TopoView glyph with the ability to reorder data.
 with subtracks.
 
 One participant suggested using a
-<a href="http://prezi.com" class="external text"
-
 regions. Another suggested gaining inspiration from current network
 tools such as Cytoscape or [Pathway
 Tools](/wiki/Pathway_Tools). Muave, a comparative genomics
@@ -260,8 +251,6 @@ differences, and be able to identify where a single species reference
 helps and where it may not, which a clade database can help with.
 
 This is shows my approach w/
-<a href="http://arthropods.eugenes.org/" class="external text"
-
 The basics are similar to Ensembl's and others in collecting related
 species genes, doing orthology analysis and grouping genes with some
 consensus annotation, to serve as a reference for new genomes. The
@@ -274,6 +263,3 @@ examples for post-reference genome informatics.
 ## See Also
 
 There is a nice
-<a href="http://blog.openhelix.eu/?p=5551" class="external text"
-
-<a href="http://blog.openhelix.eu/" class="external text"

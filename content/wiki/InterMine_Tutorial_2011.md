@@ -141,25 +141,12 @@ title: "InterMine Tutorial 2011"
 
 # Introduction
 
-<a href="http://db.tt/yCxyJnx" class="external text"
-
 InterMine is a project that aims to make creating, running, and
 maintaining massive data warehouses of integrated genomics data fast and
 flexible. It provides a back end database solution, a front end
 web-application, and a fully capable webservice API to access the data
 you host. InterMine already powers several websites, including
-<a href="http://www.flymine.org" class="external text"
-
-<a href="http://intermine.modencode.org/" class="external text"
-
-<a href="http://ratmine.mcw.edu/" class="external text"
-
-<a href="http://yeastmine.yeastgenome.org" class="external text"
-
-<a href="http://www.metabolicmine.org/beta/begin.do"
-class="external text" rel="nofollow">metabolicMine</a> and
-<a href="http://zmine.zfin.org/zfinmine/" class="external text"
-
+<a href="http://www.metabolicmine.org/beta/begin.do" class="external text" rel="nofollow">metabolicMine</a> and
 InterMine is fundamentally data agnostic, and can host any data you
 like, but we have been funded to develop genomics tools, and you will
 find a wide range of utilities that make dealing with different
@@ -307,8 +294,6 @@ The next section of the MineManager handles adding sources to a project:
 
 A source here refers to the combination of a datasource and a parser
 that reads the data into the database. We supply a
-<a href="http://intermine.org/wiki/BioSources" class="external text"
-
 reading in data from common biological formats (including
 <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>,
 [GFF3](/wiki/GFF3)), and we supply the tools for writing your own
@@ -457,8 +442,7 @@ using the Perl data loading API.
  scaffold.
 - **Perl** - data is loaded in a two stage process, by first using a set
  of Perl modules to convert your data into our
- <a href="http://intermine.org/wiki/ItemsXmlFormat" class="external text"
- rel="nofollow">XML format</a>, which is then loaded into the database
+  rel="nofollow">XML format</a>, which is then loaded into the database
  using a core dataloader.
 
 #### Installing the Perl tool-chain
@@ -487,7 +471,6 @@ client by installing `InterMine::Item`. eg:
 
 First let's look at the data we will be adding to the database. In this
 tutorial we will use data from the
-<a href="http://www.genome.jp/kegg/pathway.html" class="external text"
 
 > "*KEGG PATHWAY mapping is the process to map molecular datasets,
 > especially large-scale datasets in genomics, transcriptomics,
@@ -778,7 +761,6 @@ with this command:
 ```
 
 Visit the Tomcat manager at
-<a href="http://localhost:8080/" class="external free"
 
 required to access the manager are **manager** and **manager**
 
@@ -798,7 +780,6 @@ hurt to include it, and remove-webapp is only really required when you
 have previously released before).
 
 Visit your newly minted mine:
-<a href="http://localhost:8080/malariamine" class="external free"
 
 # Accessing Your Data Through the Webapp
 
@@ -1004,8 +985,6 @@ webservice that exposes an external, scriptable programmatic API to the
 data (although this can be turned off at deployment). The webservice
 takes the form of a RESTful(*-ish*) set of resource paths, that accept
 either GET or POST HTTP requests (for further details see
-<a href="http://www.intermine.org/wiki/WebService" class="external text"
-
 ## Raw URLs
 
 Anything you can do with the webservice ultimately boils down to
@@ -1016,8 +995,6 @@ websevice url is:
  http://preview.flymine.org/preview/service/template/results?name=Gene_Protein&constraint1=Gene&op1=LOOKUP&value1=big&extra1=&size=10&format=jsonobjects
 
 Here the different parts are:
-
-<a href="http://preview.flymine.org/preview/service"
 
 The base url for this service
 
@@ -1057,8 +1034,6 @@ Webservice client modules are installed)
 
 Queries are represented in the webservice as XML strings, and rather
 than having to write them yourself (although you
-<a href="http://www.intermine.org/wiki/QueryXML" class="external text"
-
 if you want. Just select **Query XML** at the bottom of the page:
 
 <img
@@ -1132,7 +1107,6 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 height="365" alt="Template-form.png" />
 
 Additional help is provided at the CPAN:
-<a href="http://search.cpan.org/perldoc?Webservice::InterMine"
 
 or though the use of the `perldoc` command:
 
@@ -1374,7 +1348,6 @@ As above, but comma separated, and double quoted
 
 jsonrows
 Row based json format:
-<a href="http://intermine.org/wiki/JSONRowFormat" class="external free"
 
 xml
 Structured data format with the structure
@@ -1388,7 +1361,6 @@ Structured data format with the structure
 We have one format (**jsonobjects**) that treats records as the unit of
 the query, returning an object with arbitrarily deep nesting of
 references and collections: see
-<a href="http://intermine.org/wiki/JSONRowFormat" class="external free"
 
 can see an example of the results in this format below:
 
@@ -1436,8 +1408,7 @@ Set the format to **count**
 ## Access From Within the Browser
 
 We have a javascript client as well, called IMBedding
-(<a href="http://www.intermine.org/imbedding" class="external free"
-
+(
 queries to any Mine webservice from any browser, and display tables of
 data inline. Please look at the imbedding tutorial to see more, but an
 example is included below as a demonstration:

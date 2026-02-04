@@ -5,8 +5,6 @@ title: "BioSQL"
 
 ## Description
 
-<a href="http://www.biosql.org" class="external free"
-
 BioSQL is a generic unifying [relational
 schema](/wiki/Glossary#Schema) for storing sequences and sequence
 annotations from different sources, for instance Genbank or Swissprot.
@@ -15,14 +13,6 @@ trees.
 
 BioSQL is meant to be a common data storage layer supported by all the
 different Bio\* projects,
-<a href="http://bioperl.org" class="external text"
-
-<a href="http://biojava.org" class="external text"
-
-<a href="http://biopython.org" class="external text"
-
-<a href="http://bioruby.org" class="external text"
-
 written in, say, Bioperl could be retrieved by another written in
 Biojava.
 

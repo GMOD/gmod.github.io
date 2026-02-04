@@ -7,8 +7,6 @@ title: "BioPerl"
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/5d/BioPerl_logo.jpg" width="128" height="171"
 alt="BioPerl" /></a>
 
-<a href="http://www.bioperl.org/" class="external text"
-
 bioinformatics programming in
 programs. BioPerl is used extensively by several GMOD components. You
 will need to install it before you can use those components.
@@ -16,8 +14,6 @@ will need to install it before you can use those components.
 This is a one page summary of BioPerl that introduces several high level
 concepts and some points that are specifically important for GMOD. If
 you have a detailed question about BioPerl, see the
-<a href="http://www.bioperl.org/" class="external text"
-
  Frequently Given Answer in
  GMOD</span>](#The_Most_Frequently_Given_Answer_in_GMOD)
 - [BioPerl
@@ -63,11 +59,7 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/4/48/FLOSSWeekly.jpg/90px-FLOSSWeekly.jpg 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/4/48/FLOSSWeekly.jpg/120px-FLOSSWeekly.jpg 2x"
 width="60" height="60" alt="FLOSS Weekly BioPerl Podcast" /></a>
 
-A <a href="http://twit.tv/floss96" class="external text"
-
-<a href="http://twit.tv/FLOSS" class="external text"
-
-introduction to the **BioPerl** project. The podcast is an interview
+A introduction to the **BioPerl** project. The podcast is an interview
 with BioPerl heavy hitters Chris Fields
 and Jason Stajich.
 
@@ -75,8 +67,7 @@ and Jason Stajich.
 
 BioPerl is an enormous project. To make it more manageable it has been
 divided into several
-<a href="http://www.bioperl.org/wiki/Getting_BioPerl" class="extiw"
-title="bp:Getting BioPerl">packages</a>. The most popular package, and
+<a href="http://www.bioperl.org/wiki/Getting_BioPerl" class="extiw" title="bp:Getting BioPerl">packages</a>. The most popular package, and
 the one most frequently used by GMOD components is the **Core** package.
 Each GMOD component will tell you which BioPerl packages are required
 for it to work.
@@ -88,15 +79,10 @@ greatest updates to BioPerl.
 ### BioPerl Releases
 
 At any point in time there will be 2 or 3 BioPerl
-<a href="http://www.bioperl.org/wiki/Getting_BioPerl" class="extiw"
-title="bp:Getting BioPerl">releases</a>.
+<a href="http://www.bioperl.org/wiki/Getting_BioPerl" class="extiw" title="bp:Getting BioPerl">releases</a>.
 
 | Release | Description | Use in GMOD? |
 |----|----|----|
-
-class="external text" rel="nofollow">1.6.1</a>)** | *Stable* releases have gone through more testing than the other types of releases. The most recent stable release was 1.6.1 in September 2009. | Yes | **Developer** | There hasn't been a developer release since the 1.6.x releases started coming out. | N/A | **BioPerl-live** | *BioPerl-live* (and its cousins) is not a release *per se*, but is rather a copy of what is in BioPerl's Git repository for the **core** module on the day you get the files. This is the most up to date version of BioPerl you can get. You may need to use *BioPerl-live* if it has functionality you need that is not in the stable release. See BioPerl's <a href="http://www.bioperl.org/wiki/Using_Git" class="extiw"
-title="bp:Using Git">Using Git</a> and <a href="http://www.bioperl.org/wiki/Getting_BioPerl" class="extiw"
-title="bp:Getting BioPerl">Getting BioPerl</a> pages for how to get the latest copy of *BioPerl-live*. | Yes<sup>[\[1\]](#cite_note-1)</sup> |
 
 1. <span id="cite_note-1"><span class="mw-cite-backlink">[↑](#cite_ref-1)</span>
  <span class="reference-text">Getting the latest code from Git may
@@ -135,19 +121,16 @@ distribution. These may also already be installed on your system.
 
 There are also a few Perl modules that you should install before
 installing BioPerl. These are listed on BioPerl's
-<a href="http://www.bioperl.org/wiki/Installing_BioPerl" class="extiw"
-title="bp:Installing BioPerl">installation pages</a>.
+<a href="http://www.bioperl.org/wiki/Installing_BioPerl" class="extiw" title="bp:Installing BioPerl">installation pages</a>.
 
 ### Install
 
 BioPerl has an
-<a href="http://www.bioperl.org/wiki/Installing_BioPerl" class="extiw"
-title="bp:Installing BioPerl">Installing BioPerl</a> page that includes
+<a href="http://www.bioperl.org/wiki/Installing_BioPerl" class="extiw" title="bp:Installing BioPerl">Installing BioPerl</a> page that includes
 pointers to specific platform installation pages. That page lists 4
 different ways to install a BioPerl module. However, since you need to
 install from Git only one of those methods applies. See BioPerl's
-<a href="http://www.bioperl.org/wiki/Using_Git" class="extiw"
-title="bp:Using Git">Using Git</a> page for how to get the latest
+<a href="http://www.bioperl.org/wiki/Using_Git" class="extiw" title="bp:Using Git">Using Git</a> page for how to get the latest
 version and how to use it.
 
 #### Answering Questions During the Install

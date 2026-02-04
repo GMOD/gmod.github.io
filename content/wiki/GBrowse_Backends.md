@@ -39,8 +39,7 @@ databases.
 
 An increasing number of model organism databases are distributing genome
 annotation in [GFF3](/wiki/GFF3) format. An example of this format can
-be found at <a href="/wiki/ftp://genome-ftp.stanford.edu/pub/yeast/chromosomal_feature/saccharomyces_verevisiae.gff"
-class="external text" rel="nofollow">SGD</a>.
+be found at <a href="/wiki/ftp://genome-ftp.stanford.edu/pub/yeast/chromosomal_feature/saccharomyces_verevisiae.gff" class="external text" rel="nofollow">SGD</a>.
 
 ## Using Bio::DB::SeqFeature::Store with Flat Files
 
@@ -235,17 +234,12 @@ three-frame translation and GC content features of the browser. Because
 of its size, the file containing the complete yeast genome is
 distributed separately and can be downloaded from:
 
-<a
-href="http://prdownloads.sourceforge.net/gmod/yeast.fasta.gz?download"
-
 Load the file with this command:
 
  bp_load_gff.pl -d yeast -fasta yeast.fasta.gz
 
 You should now be able to browse the yeast genome. Type the following
 URL into your favorite browser:
-
-<a href="http://name.of.your.host/cgi-bin/gbrowse/yeast"
 
 This will display the genome browser instructions and a search field.
 Type in "III" to start searching chromosome III, or search for "glucose"

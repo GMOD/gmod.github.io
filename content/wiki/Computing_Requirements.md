@@ -157,8 +157,6 @@ in-house hardware. Whilst the software will still have to be installed
 and set up, the computing resources (storage space, processing power,
 input/output rates) can be adjusted as required, and much of the hassle
 and worry of maintaining expensive computer hardware is eliminated.
-<a href="http://wormbase.org" class="external text"
-
 cloud, and [GMOD in the Cloud](/wiki/Cloud) is a great way to get
 started with GMOD software without the bother of installation.
 Cost-wise, cloud computing compares very favourably to hosting your own
@@ -200,16 +198,7 @@ the GMOD community can potentially help you with your problem. This is
 much less true if you are running on a different operating system.
 Which Linux?
 The official
-<a href="http://en.wikipedia.org/wiki/Linux_distribution" class="extiw"
-title="wp:Linux distribution">Linux distributions</a> of GMOD are
-<a href="http://www.centos.org" class="external text"
-
-<a href="http://ubuntu.com" class="external text"
-
-<a href="http://www.redhat.com/rhel/server/" class="external text"
-
-<a href="http://www.debian.org" class="external text"
-
+<a href="http://en.wikipedia.org/wiki/Linux_distribution" class="extiw" title="wp:Linux distribution">Linux distributions</a> of GMOD are
 variants are compatible with GMOD.
 
 If you don't already have Linux up and running then you are encouraged
@@ -218,13 +207,7 @@ find Ubuntu easier to use. If you already have another version of Linux
 running and you don't want to switch then you can probably use that
 distribution without problems.
 Mac OS
-<a href="http://www.apple.com/macosx/" class="external text"
-
-<a href="http://www.apple.com" class="external text"
-
 however, is not a Linux variant. Mac OS is built on the
-<a href="http://www.freebsd.org" class="external text"
-
 roots, the difference between MacOS and a typical Linux distribution is
 greater than the difference between any two Linux distributions. If you
 run GMOD on Apples, you will need to do more work to set things up then
@@ -240,12 +223,8 @@ involves more work than Linux.
 #### Windows
 
 While Mac OS and other Unix operating systems are fairly close to Linux,
-<a href="http://microsoft.com" class="external text"
-
 entirely different code base and set of principles than are Unix-based
 systems, to avoid errors - optimize
-<a href="http://www.top5optimizers.com/" class="external text"
-
 on Windows machines, but there are relatively few of them. Running GMOD
 on Windows means significantly more work up front and greatly reduces
 the part of the GMOD community that can help you if you encounter

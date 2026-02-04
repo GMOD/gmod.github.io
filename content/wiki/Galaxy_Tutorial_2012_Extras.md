@@ -50,10 +50,7 @@ informative.
 
 ## Defining Genomes to Trackster
 
-From the <a
-href="https://wiki.galaxyproject.org/Learn/Visualization#Setup_for_Local_Instances#Setup_for_Local_Instances"
-class="external text" rel="nofollow">Learn/Visualization wiki page</a>
-
+From the 
 Trackster needs chrom/contig length information for builds to be able to
 be visualized, either in the form of `.len` files or custom user builds.
 The former option allows all users to be able to use the build.
@@ -107,9 +104,7 @@ This year I switched the time to cover the Galaxy Tool Shed instead.
 However, this is such a nice example that I couldn't delete it
 altogether. *Dave C.*
 
-The <a href="http://samtools.sourceforge.net/" class="external text"
-
-the read and the position it maps to, followed by a variable number of
+The the read and the position it maps to, followed by a variable number of
 optional fields of the form *`CODE:TYPE:VALUE`*. Suppose we want to
 filter by these optional fields. We can whip up a quick command line
 tool in Python (or perl, or awk, or...) to do this.
@@ -291,8 +286,6 @@ this easier).
 
 Suppose we'd like to analyze some Illumina datasets. We see that the
 **Map with BWA** tool requires us to install
-<a href="http://bio-bwa.sourceforge.net/" class="external text"
-
 compiled on the AMI, so let's copy it to a location on the `PATH`:
 
  $ sudo cp /home/ubuntu/Galaxy/BWA/bwa-0.6.2/bwa /usr/local/bin

@@ -12,8 +12,7 @@ presented by Robin Houston,
 Tim Carver and Giles
 Velarde at the 2009 GMOD Summer School -
 Europe, August 2009. The most recent Artemis tutorial can be found at
-the <a href="/wiki/Artemis_Tutorial" class="mw-redirect"
-title="Artemis Tutorial">Artemis Tutorial</a> page.
+the <a href="/wiki/Artemis_Tutorial" class="mw-redirect" title="Artemis Tutorial">Artemis Tutorial</a> page.
 
 This walks you
 through how to use the Artemis annotation editor with a
@@ -90,18 +89,10 @@ Try running:
 ## Mailing List
 
 There is an Artemis mailing list:
-<a href="http://lists.sanger.ac.uk/mailman/listinfo/artemis-users"
-class="external text" rel="nofollow">artemis-user</a>.
+<a href="http://lists.sanger.ac.uk/mailman/listinfo/artemis-users" class="external text" rel="nofollow">artemis-user</a>.
 
 ## References
 
-- <a href="http://www.sanger.ac.uk/Software/Artemis/"
- class="external text" rel="nofollow">Artemis home page</a>
-- <a href="http://www.sanger.ac.uk/Software/ACT/" class="external text"
- rel="nofollow">ACT home page</a>
-- <a href="http://www.sanger.ac.uk/Software/Artemis/v11/chado/"
- class="external text" rel="nofollow">Artemis Connecting to Chado
- Databases</a>
-- <a
- href="http://www.sanger.ac.uk/Software/Artemis/v11/database/chado.practical.guide.pdf"
- class="external text" rel="nofollow">User Practical Guide</a>
+- <a href="http://www.sanger.ac.uk/Software/Artemis/" -  rel="nofollow">ACT home page</a>
+- 
+- 

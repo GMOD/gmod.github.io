@@ -58,14 +58,12 @@ the question to both the Chado and the component lists.
 
 For applications that don't have a dedicated mailing list, you can post
 your question to the
-<a href="http://lists.sourceforge.net/mailman/listinfo/gmod-devel"
-class="external text" rel="nofollow">general GMOD developers mailing
+
 list</a> which is fairly low traffic but there is a good chance that you
 would at least get directed to the right person to ask a question.
 
 If you are interested in mailing lists for component developers, see
-<a href="http://sourceforge.net/mail/?group_id=27707"
-class="external text" rel="nofollow">SourceForge</a>.
+<a href="http://sourceforge.net/mail/?group_id=27707" class="external text" rel="nofollow">SourceForge</a>.
 
 If it is not clear where to send your question you can send it to the
 [GMOD Help Desk](/wiki/GMOD_Help_Desk).

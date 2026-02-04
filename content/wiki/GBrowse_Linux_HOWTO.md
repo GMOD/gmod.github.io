@@ -5,58 +5,7 @@ title: "GBrowse Install HOWTO"
 few notable sites are:
 
 WormBase (C. elegans and related nematodes)
-<a href="/wiki/ftp://ftp.wormbase.org/pub/wormbase/species/c_elegans/gff/c_elegans.current.annotations.gff2.gz"
-
-SGD (S. cerevisiae)
-<a href="/wiki/ftp://genome-ftp.stanford.edu/pub/yeast/chromosomal_feature/"
-
-FlyBase (D. melanogaster)
-<a href="/wiki/ftp://ftp.flybase.net/genomes/Drosophila_melanogaster/current/gff/"
-
-*Other MODs - please feel free to add your download URLs here*
-
-In addition, the `bin/` subdirectory of the GBrowse distribution
-contains a series of scripts to convert annotation files in various
-formats into GFF3 (or [GFF2](/wiki/GFF2)) format. For example, the
-`ucsc_genes2gff.pl` script will convert gene models in Table Browser
-format files from
-<a href="http://www.genome.ucsc.edu" class="external free"
-
-format. `load_genbank.pl` will download and load sequence annotation
-files in GenBank format from NCBI. The sample configuration file
-`08.genbank.conf` (located in `contrib/conf_files`) is appropriate for
-data loaded with `load_genbank.pl`.
-
-# Loading DNA
-
-To display the DNA sequence and to run sequence-dependent glyphs such as
-the three-frame translation, you will need to load the DNA as well as
-the annotations. The DNA must be formatted as a series of one or more
-FASTA-format files in which each entry in the file corresponds to a
-top-level sequence such as a chromosome pseudomolecule. You can then run
-the bp_load_gff.pl or bp_bulk_load_gff.pl script using the -fasta
-argument. For example, if the yeast genome is contained in a FASTA file
-named yeast.fa, you would run the command:
-
- bp_bulk_load_gff.pl -d yeast -fasta yeast.fa sample/yeast_data.gff
-
-Alternatively, you may put several FASTA files into a directory, and
-provide the directory name as the argument to -fasta. (The yeast DNA is
-too large to be included in this distribution, but you can get a copy of
-it from
-<a href="/wiki/ftp://genome-ftp.stanford.edu/pub/yeast/" class="external free"
-
-Run `bp_bulk_load_gff.pl -h` to see usage instructions.
-
-[GFF3](/wiki/GFF3) allow you to include FASTA sequence at the bottom of
-the file, following the sequence annotations. If you are loading one of
-these GFF files, the DNA will be recognized automatically and loaded by
-any of the loaders.
-
-# Creating your own Genome Database
-
-See the <a href="/wiki/GBrowse_Configuration_HOWTO" class="mw-redirect"
-title="GBrowse Configuration HOWTO">GBrowse Configuration HOWTO</a> for
+<a href="/wiki/ftp://ftp.wormbase.org/pub/wormbase/species/c_elegans/gff/c_elegans.current.annotations.gff2.gz" SGD (S. cerevisiae) <a href="/wiki/ftp://genome-ftp.stanford.edu/pub/yeast/chromosomal_feature/" FlyBase (D. melanogaster) <a href="/wiki/ftp://ftp.flybase.net/genomes/Drosophila_melanogaster/current/gff/" *Other MODs - please feel free to add your download URLs here* In addition, the `bin/` subdirectory of the GBrowse distribution contains a series of scripts to convert annotation files in various formats into GFF3 (or [GFF2](/wiki/GFF2)) format. For example, the `ucsc_genes2gff.pl` script will convert gene models in Table Browser format files from <a href="http://www.genome.ucsc.edu" class="external free" format. `load_genbank.pl` will download and load sequence annotation files in GenBank format from NCBI. The sample configuration file `08.genbank.conf` (located in `contrib/conf_files`) is appropriate for data loaded with `load_genbank.pl`. # Loading DNA To display the DNA sequence and to run sequence-dependent glyphs such as the three-frame translation, you will need to load the DNA as well as the annotations. The DNA must be formatted as a series of one or more FASTA-format files in which each entry in the file corresponds to a top-level sequence such as a chromosome pseudomolecule. You can then run the bp_load_gff.pl or bp_bulk_load_gff.pl script using the -fasta argument. For example, if the yeast genome is contained in a FASTA file named yeast.fa, you would run the command: bp_bulk_load_gff.pl -d yeast -fasta yeast.fa sample/yeast_data.gff Alternatively, you may put several FASTA files into a directory, and provide the directory name as the argument to -fasta. (The yeast DNA is too large to be included in this distribution, but you can get a copy of it from <a href="/wiki/ftp://genome-ftp.stanford.edu/pub/yeast/" class="external free" Run `bp_bulk_load_gff.pl -h` to see usage instructions. [GFF3](/wiki/GFF3) allow you to include FASTA sequence at the bottom of the file, following the sequence annotations. If you are loading one of these GFF files, the DNA will be recognized automatically and loaded by any of the loaders. # Creating your own Genome Database See the <a href="/wiki/GBrowse_Configuration_HOWTO" class="mw-redirect" title="GBrowse Configuration HOWTO">GBrowse Configuration HOWTO</a> for
 information on how to create new databases from scratch, add new browser
 tracks, and how to get the browser to dump the DNA from the region
 currently under display.
@@ -73,8 +22,7 @@ load a gbrowse page:
  objects for rendering.
 
 To improve (1), I recommend that you install the mod_perl module for
-Apache.(<a href="http://perl.apache.org" class="external free"
-
+Apache.(
 Apache::Registry directory and placing gbrowse inside it (rather than in
 the default cgi-bin directory). The overhead for loading Perl and its
 libraries are eliminated, thereby increasing the performance of the
@@ -150,51 +98,7 @@ BLAST hits) on the existing genome features.
 
 If the script is called without CGI arguments, it will generate usage
 instructions. Select
-<a href="http://your.host/cgi-bin/gbrowse_img" class="external free"
-
-internal documentation.
-
-# Plugins
-
-Gbrowse has a plugin architecture which makes it easy for third-party
-developers to expand its functionality. The plugins are Perl .pm files
-located in the directory gbrowse.conf/plugins/. To install plugins,
-simply copy them into this directory. To uninstall, remove them.
-
-If you wish to install your own or third party plugins, it is suggested
-that you create a separate directory outside the gbrowse.conf/ hierarchy
-in which to store them and then to indicate the location of these
-plugins using the plugin_path setting:
-
- plugin_path = /usr/local/gbrowse_plugins
-
-This setting should be somewhere in the \[GENERAL\] section of the
-relevant gbrowse configuration file.
-
-# The Genbank/EMBL Proxy
-
-Sample configuration number 5 ("05.embl.conf") corresponds to a
-pass-through proxy for Genbank. At least in theory, if you enter a
-landmark that isn't recognized, gbrowse will go to EMBL using the
-bioperl BioFetch facility, parse the record, and enter it into the local
-database. This allows you to browse arbitrary Genbank/EMBL/Refseq
-entries.
-
-This functionality is not well supported, nor widely used, but here is a
-recipe for giving it a try:
-
-1. Create a local database named "embl" and initialize it this way:
-2. Set up permissions for this database so that "nobody@localhost" has
- SELECT, INSERT, UPDATE and DELETE privileges
-3. Initialize the database for use with this command:
-  % bp_load_gff.pl -c -d embl
-
-4. If you need to use a proxy to access remote web sites, uncomment the
- -proxy line in the conf file, and adjust the URL of the proxy as
- appropriate.
-5. Go to
- <a href="http://localhost/cgi-bin/gbrowse/embl" class="external free"
- rel="nofollow">http://localhost/cgi-bin/gbrowse/embl</a>. Search for
+<a href="http://your.host/cgi-bin/gbrowse_img" class="external free" internal documentation. # Plugins Gbrowse has a plugin architecture which makes it easy for third-party developers to expand its functionality. The plugins are Perl .pm files located in the directory gbrowse.conf/plugins/. To install plugins, simply copy them into this directory. To uninstall, remove them. If you wish to install your own or third party plugins, it is suggested that you create a separate directory outside the gbrowse.conf/ hierarchy in which to store them and then to indicate the location of these plugins using the plugin_path setting: plugin_path = /usr/local/gbrowse_plugins This setting should be somewhere in the \[GENERAL\] section of the relevant gbrowse configuration file. # The Genbank/EMBL Proxy Sample configuration number 5 ("05.embl.conf") corresponds to a pass-through proxy for Genbank. At least in theory, if you enter a landmark that isn't recognized, gbrowse will go to EMBL using the bioperl BioFetch facility, parse the record, and enter it into the local database. This allows you to browse arbitrary Genbank/EMBL/Refseq entries. This functionality is not well supported, nor widely used, but here is a recipe for giving it a try: 1. Create a local database named "embl" and initialize it this way: 2. Set up permissions for this database so that "nobody@localhost" has SELECT, INSERT, UPDATE and DELETE privileges 3. Initialize the database for use with this command: % bp_load_gff.pl -c -d embl 4. If you need to use a proxy to access remote web sites, uncomment the -proxy line in the conf file, and adjust the URL of the proxy as appropriate. 5. Go to <a href="http://localhost/cgi-bin/gbrowse/embl" class="external free" rel="nofollow">http://localhost/cgi-bin/gbrowse/embl</a>. Search for
  a Genbank or embl accession number, such as CEF58D5
 
 # Removing Out-of-Date Image Files
@@ -218,10 +122,8 @@ install it in root's cron script.
 # Bug Reports and Support Requests
 
 Please report bugs to the
-<a href="http://sourceforge.net/tracker/?group_id=27707&amp;atid=391291"
-class="external text" rel="nofollow">GMOD project bug tracking
+
 system</a>. Email support is available by sending requests for help to
-<a href="mailto:gmod-gbrowse@lists.sourceforge.net"
 
 Have fun!
 

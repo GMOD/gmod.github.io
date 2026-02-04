@@ -9,7 +9,6 @@ data-cellpadding="10">
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td>
 
@@ -18,20 +17,13 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/a8/EvoHackathonLogo.png/300px-EvoHackathonLogo.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/a8/EvoHackathonLogo.png/400px-EvoHackathonLogo.png 2x"
 width="200" height="200" alt="EvoHackathonLogo.png" />
 
-</td>
-<td><span style="font-size: 200%; line-height: 120%"><strong><a href="/wiki/GMOD_Evo_Hackathon" title="GMOD Evo Hackathon">Tools for
-Evolutionary Biology Hackathon</a> Proposal</strong><br />
+<td><span style="font-size: 200%; line-height: 120%"><strong><a href="/wiki/GMOD_Evo_Hackathon" title="GMOD Evo Hackathon">Tools for Evolutionary Biology Hackathon</a> Proposal</strong><br />
 November 8-12, 2010<br />
-<a href="http://nescent.org/" class="external text"
 
-</tr>
-</tbody>
 </table>
 
 This proposal was submitted to, and then approved and
 [funded](/wiki/GMOD_Evo_Hackathon#Sponsorship) by
-<a href="http://nescent.org" class="external text"
-
 the hackathon, see the [hackathon's home
 page](/wiki/GMOD_Evo_Hackathon).**
 
@@ -133,8 +125,7 @@ Organizers have identified the following broad themes for focusing work
 at the event. These are based on the organizers' experience,
 interactions with others in the GMOD and evolution communities, and
 insights gained by the recent
-<a href="http://www.nescent.org/cal/calendar_detail.php?id=530"
-class="external text" rel="nofollow"><em>Tools for Emerging Model
+
 Systems</em> working group (EMS WG)</a> at NESCent.
 
 Before and at the hackathon, the participants will refine and distill
@@ -157,8 +148,6 @@ and emerging model systems. Support for NGS data was identified by the
 EMS working group as a high priority.
 
 In particular, GBrowse_syn lacks support for the
-<a href="http://samtools.sourceforge.net/" class="external text"
-
 storing genome comparisons does not scale beyond a few organisms, and
 the means for tracking the necessary alignment metadata in Chado are
 insufficient.
@@ -176,17 +165,10 @@ genome browser (the designated successor of
 GMOD also lacks a phylogenetic tree widget.
 
 Implementing these from scratch would be far beyond a suitable hackathon
-target. However, <a href="http://solgenomics.net" class="external text"
-
-<a href="http://solgenomics.net/tools/align_viewer/"
-class="external text" rel="nofollow">web-based multiple alignment and
+target. However, 
 tree browser</a> that could be extracted from SGN's codebase and
 transformed into a GMOD component, an add-on for JBrowse. Current
 Java-based tree viewers (such as
-<a href="http://www.phylosoft.org/atv/" class="external text"
-
-<a href="http://www.phylowidget.org" class="external text"
-
 JavaScript-based tree viewer (or an applet that can be controlled
 through JavaScript) that integrates with JBrowse.
 
@@ -213,8 +195,6 @@ data adapter for Phenote, GMODs phenotype annotation tool, could be
 generalized to become the data persistence interface for such data.
 
 Aside from the data model deficiencies, the
-<a href="http://aniseed-ibdm.univ-mrs.fr/" class="external text"
-
 sophisticated atlas/image-based web interface for phenotype data, and to
 make it operate on top of Chado. The hackathon could harness this
 synergy to help this effort leap forward, which could ultimately provide
@@ -235,24 +215,10 @@ The objective for direct invitations is to ensure that critical
 developers for each of the three themes are present. Self-nominations of
 participants will be solicited through a variety of channels, including
 GMOD mailing lists, the
-<a href="http://www.gmod.org" class="external text" rel="nofollow">GMOD
-web site</a>, and
-<a href="http://life.biology.mcmaster.ca/~brian/evoldir.html"
-class="external text" rel="nofollow">EvolDir</a>. In addition, the
+<a href="http://www.gmod.org" class="external text" rel="nofollow">GMOD web site</a>, and
+<a href="http://life.biology.mcmaster.ca/~brian/evoldir.html" class="external text" rel="nofollow">EvolDir</a>. In addition, the
 organizers will announce Calls for Participation at conferences they
 attend, such as
-<a href="http://www.k-state.edu/agc/symp2010" class="external text"
-
-<a href="http://www.evolutionsociety.org/SSE2010/" class="external text"
-
-<a href="http://ievobio.org/" class="external text"
-
-<a href="http://www.open-bio.org/wiki/BOSC_2010" class="external text"
-
-<a href="http://www.iscb.org/ismb2010" class="external text"
-
-<a href="http://www.nescent.org/eog/AboutEOG.php" class="external text"
-
 The organizing committee will select participants from the applicant
 pool to create a group with balanced, complementary, and diverse sets of
 expertise, background, and interests, using a number of criteria:
@@ -268,8 +234,7 @@ expertise, background, and interests, using a number of criteria:
 A hackathon is a working meeting and concentrates on writing code. All
 code and documentation will be made available immediately and freely to
 the community under an
-<a href="http://www.opensource.org/licenses/alphabetical"
-class="external text" rel="nofollow">OSI-approved</a> open source
+<a href="http://www.opensource.org/licenses/alphabetical" class="external text" rel="nofollow">OSI-approved</a> open source
 license.
 
 ## Organization and Agenda
@@ -278,24 +243,19 @@ The following people comprise the organizing committee:
 
 - Nicole Washington, Chair
  (Lawrence Berkeley National Laboratory;
- <a href="http://www.modencode.org" class="external text"
- rel="nofollow">modENCODE</a> and developer of
+  rel="nofollow">modENCODE</a> and developer of
  [Phenote](/wiki/Phenote))
 - Sheldon McKay (University of Arizona;
- <a href="http://www.iplantcollaborative.org/" class="external text"
- rel="nofollow">The iPlant collaborative</a> and developer of
+  rel="nofollow">The iPlant collaborative</a> and developer of
  [GBrowse_syn](/wiki/GBrowse_syn))
 - Robert Buels (Cornell
- University; <a href="http://solgenomics.net/" class="external text"
- rel="nofollow">Solanaceae Genomics Network (SGN)</a>)
+ University;  rel="nofollow">Solanaceae Genomics Network (SGN)</a>)
 - Scott Cain (Ontario Institute for Cancer
  Research; GMOD Program Coordinator)
 - Hilmar Lapp
- (<a href="http://www.nescent.org" class="external text"
- rel="nofollow">NESCent</a>)
+ ( rel="nofollow">NESCent</a>)
 - Dave Clements
- (<a href="http://www.nescent.org" class="external text"
- rel="nofollow">NESCent</a>; [GMOD Help
+ ( rel="nofollow">NESCent</a>; [GMOD Help
  Desk](/wiki/GMOD_Help_Desk))
 
 The actual agenda will be determined by the participants. At the event,

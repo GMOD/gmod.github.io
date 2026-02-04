@@ -102,94 +102,7 @@ not be two GOs.
 
 See the following for background:
 
-- <a href="http://en.wikipedia.org/wiki/Uniform_Resource_Identifier"
- class="external free"
- rel="nofollow">http://en.wikipedia.org/wiki/Uniform_Resource_Identifier</a>
-- <a href="http://en.wikipedia.org/wiki/URL" class="external free"
- rel="nofollow">http://en.wikipedia.org/wiki/URL</a>
-
-Basically, a URI is an addressing scheme. The form of URI most people
-are familiar with are URLs; but not all URIs are URLs. Another URI
-addressing scheme is the URN; for example, LSIDs use URNs.
-
-People often expect URLs to be resolvable using standard technology
-(e.g. a web browser) to a resource intended for humans, but this isn’t
-always the case. URNs may require other software to resolve them; e.g.
-an LSID resolver.
-
-This column is nullable, so it is possible to defer decision on what the
-unique URI for a particular authority is if this information is not
-known up-front. See below for mechanisms for assigning URIs to DBs and
-ensuring uniqueness.
-
-Note that it is perfectly acceptable for the db.name column to be the
-same as the url column (provided it is a valid URI). However, it is
-encouraged that a short form is used as the db.name.
-
-### About URL
-
-A W3C compliant URL with the address of a website containing information
-about the DB or authority. For example,
-<a href="http://www.ﬂybase.org" class="external free"
-
-<a href="http://www.geneontology.org" class="external free"
-
-humans rather than software agents.
-
-### About URI
-
-A W3C compliant URI that contains a unique namespace for the
-DB/authority. Some ID schemes (e.g. LSID) require this. The URI is
-intended for software agents rather than humans. It does not need to be
-a resolvable URL. However, certain DBs may prefer the URI to be a
-resolvable URL that has human-readable information on the other end.
-Other DBs may provide URNs (e.g. LSID URNs) that require software agents
-to be resolved.
-
-### To Do
-
-**The [db table](#Table:_db) probably should have columns for both URL
-and URI.** The former is intended just to go to a website like the
-FlyBase or GO home page. The latter is intended as a globally unique
-addressing scheme that should be interoperable with other schemes. For
-example GO may be a unique identiﬁer for the Gene Ontology ID space by
-ﬁat within the bioinformatics community, but not outside. Although Chado
-only cares about the former, it may have to interoperate with schemes
-that care about truly global uniqueness, hence URIs.
-
-## Identiﬁers and Interoperability between Chado Instances
-
-# Tables
-
-## Table: db
-
-The db table contains one row per database authority, that is, one row
-per curator/creator of bioinformatic data collections. Typical databases
-in bioinformatics are FlyBase, GO, UniProt, NCBI, MGI, etc. The
-authority is generally known by this shortened form, which is unique
-within the bioinformatics and biomedical realm. To Do - add support for
-URIs, URNs (e.g. LSIDs). We can do this by treating the URL as a URI -
-however, some applications may expect this to be resolvable - to be
-decided.
-
-| F-Key | Name | Type | Description | ----- | ----------- | ---------------------- | ----------------- | | db_id | serial | _PRIMARY KEY_ | | name | character varying(255) | _UNIQUE NOT NULL_ | | description | character varying(255) | urlprefix | character varying(255) | url | character varying(255) db Structure
-
-Tables referencing this one via Foreign Key Constraints:
-
-- [dbxref](/wiki/Chado_Tables#Table:_dbxref)
-
----
-
-## Table: dbxref
-
-The dbxref table contains one row per version per collection of
-bioinformatic data, one row per Chado "database". The table provides a
-unique, global, public, stable identifier that can be used to reference
-a database version. Not necessarily an external reference - can
-reference data items inside the particular chado instance being used.
-Typically a row in a table can be uniquely identified with a primary
-identifier (called dbxref_id); a table may also have secondary
-identifiers (in a linking table \<T\>\_dbxref). A dbxref is generally
+- 
 written as \<DB\>:\<ACCESSION\> or as \<DB\>:\<ACCESSION\>:\<VERSION\>.
 
 <table data-border="1" data-cellpadding="3">
@@ -206,22 +119,20 @@ written as \<DB\>:\<ACCESSION\> or as \<DB\>:\<ACCESSION\>:\<VERSION\>.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>dbxref_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_db"
-title="Chado Tables">db</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_db" title="Chado Tables">db</a></p></td>
 <td>db_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>accession</td>
@@ -230,20 +141,19 @@ title="Chado Tables">db</a></p></td>
 <br />
 The local part of the identifier. Guaranteed by the db authority to be
 unique for that db.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>version</td>
 <td>character varying(255)</td>
 <td><em>UNIQUE#1 NOT NULL DEFAULT ''::character varying</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>description</td>
 <td>text</td>
 <td><em></em></td>
-</tr>
-</tbody>
+
 </table>
 
 dbxref Structure

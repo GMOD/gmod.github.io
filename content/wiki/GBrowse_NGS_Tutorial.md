@@ -19,8 +19,6 @@ through how to configure the [GBrowse](/wiki/GBrowse) genome
 browser to display Next Generation
 Sequencing
 (NGS) data using the
-<a href="http://samtools.sourceforge.net" class="external text"
-
  VMware](#VMware)
 - [Caveats](#Caveats)
 - [Introduction](#Introduction)
@@ -105,17 +103,14 @@ See below for what was added to the starting image for this tutorial.
 <thead>
 <tr class="header">
 <th style="text-align: center;">Download</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
-<td style="text-align: center;"><a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Meetings/2009/BA/GBrowseNGS.vmware.tar.gz"
-class="external text" rel="nofollow">Starting Image</a><br />
+<td style="text-align: center;"><a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Meetings/2009/BA/GBrowseNGS.vmware.tar.gz" class="external text" rel="nofollow">Starting Image</a><br />
 &#10;<hr />
 <p>Username: gmod<br />
 Password: gmod</p></td>
-</tr>
-</tbody>
+
 </table>
 
 ## Caveats
@@ -134,8 +129,6 @@ available.
 The tutorial will show how to display next generation
 sequence (NGS)
 data in using
-<a href="http://samtools.sourceforge.net" class="external text"
-
 with SAMtools to do that. First we'll load the reference sequence and
 some gene models.
 
@@ -297,7 +290,6 @@ And the rest are optional prereqs.
  sudo ./Build install
 
 Test it at
-<a href="http://172.16.108.129/gbrowse2/" class="external free"
 
 GBrowse 2 is installed and the default datasources appear to work.
 
@@ -318,16 +310,14 @@ The INSTALL file says:
 System Requirements
 
 SAMtools depends on the zlib library
-\<<a href="http://www.zlib.net" class="external free"
-
+\<
 preferred and with the latest version you can compile razip and use it
 to compress a FASTA file. SAMtools' faidx is able to index a
 razip-compressed FASTA file to save diskspace. Older zlib also works
 with SAMtools, but razip cannot be compiled.
 
 The text-based viewer (tview) requires the GNU ncurses library
-\<<a href="http://www.gnu.org/software/ncurses/" class="external free"
-
+\<
 with Mac OS X and most of the modern Linux/Unix distributions. If you do
 not have this library installed, you can still compile the rest of
 SAMtools by manually modifying one line in Makefile.
@@ -485,8 +475,6 @@ default GBrowse instances.
 
 We are going to use that data to demonstrate how GBrowse visualizes
 short read data using
-<a href="http://samtools.sourceforge.net" class="external text"
-
 ### Getting Human Data
 
 **Note:** The FASTA and GFF3 files described here have already been
@@ -500,185 +488,11 @@ GFF3 with gene models, and FASTA for the sequence. We can do that.
 
 At UCSC, build 36.1 is available by chromosome:
 
-- <a href="http://hgdownload.cse.ucsc.edu/goldenPath/hg18/chromosomes/"
- class="external free"
- rel="nofollow">http://hgdownload.cse.ucsc.edu/goldenPath/hg18/chromosomes/</a>
-- <a
- href="http://hgdownload.cse.ucsc.edu/goldenPath/hg18/chromosomes/chr2.fa.gz"
- class="external free"
- rel="nofollow">http://hgdownload.cse.ucsc.edu/goldenPath/hg18/chromosomes/chr2.fa.gz</a>
-- <a
- href="http://hgdownload.cse.ucsc.edu/goldenPath/hg18/chromosomes/chr20.fa.gz"
- class="external free"
- rel="nofollow">http://hgdownload.cse.ucsc.edu/goldenPath/hg18/chromosomes/chr20.fa.gz</a>
-
-According to
-<a href="http://hgdownload.cse.ucsc.edu/goldenPath/hg19/chromosomes/"
-
-The chr\*\_random sequences are unplaced sequence on those reference
-chromosomes.
-
-So, we will ignore those.
-
- cd ~/BA2009
- mkdir HumanData
- cd HumanData
- wget http://hgdownload.cse.ucsc.edu/goldenPath/hg18/chromosomes/chr20.fa.gz
- wget http://hgdownload.cse.ucsc.edu/goldenPath/hg18/chromosomes/chr2.fa.gz
- gunzip chr20.fa.gz
- gunzip chr2.fa.gz
-
-Take a look at the first line of each file
-
- head -1 chr2.fa chr20.fa
-
-This should say the names of the sequences are "chr2" and "chr20". This
-matters because the chromosome names occur in several places and serve
-to tie everything together.
-
-#### GFF3
-
-[GFF3](/wiki/GFF3) is a widely used standard format for genomic
-annotation.
-
-When you are looking for GFF3 for an organism is a good place to start
-is <a href="http://gbrowse.org" class="external text"
-
-for many organisms.
-
-However, I know that the CBRG at the University of Oxford does a lot
-with GBrowse and human data, so I asked Simon McGowan if he could make
-the GFF3 for human chromosomes 2 and 3 available, and he did:
-
- wget http://www.compbio.ox.ac.uk/data/HUMAN_HG18/ensembl/chr2_ens_annots.gff
- wget http://www.compbio.ox.ac.uk/data/HUMAN_HG18/ensembl/chr20_ens_annots.gff
-
-- Everything up to here has already been done in the starting VMware
- image.
-- Now we start doing things.
-
-Past experience has taught that whenever you get a GFF3 file from
-elsewhere it is a darn fine idea to check that the reference sequence
-that all features are positioned on is defined at the top of the file.
-
- head -5 chr2_ens_annots.gff chr20_ens_annots.gff
-
-Nope.
-
-To add reference sequence you need to know how long it is. Since I got
-the files from CBRG, I went to their GBrowse instance
-(<a href="https://gbrowse.molbiol.ox.ac.uk/cgi-bin/gbrowse/HUMAN_HG18/"
-
-and typed in "chr2" and then "chr20" in the search box, and let GBrowse
-tell me how big they were:
-
-Showing 242.8 Mbp from chr2, positions 1 to 242,751,149
-
-Showing 62.44 Mbp from chr20, positions 1 to 62,435,964
-
-I could have also done some quick calculation using the size of the
-FASTA files.
-
-Edit `chr2_ens_annots.gff` and add this line, separate each item by
-tabs:
-
- chr2 Ensembl chromosome 1 242751149 . . . Name=chr2
-
-Edit `chr20_ens_annots.gff` and add this line, separate each item by
-tabs:
-
- chr20 Ensembl chromosome 1 62435964 . . . Name=chr20
-
-##### Gene Definitions in these GFF3 Files
-
-An example gene definition from the GFF3
-
- chr20 Ensembl mRNA 56701315 56724307 . + . ID=NPEPL1;Name=NPEPL1;description=Probable aminopeptidase NPEPL1 (EC 3.4.11.-) (Aminopeptidase-like 1).;ensgene_id=ENSG00000215440
- chr20 Ensembl exon 56701315 56701513 . + . ID=ENSE00001542441;Parent=NPEPL1
- chr20 Ensembl exon 56702200 56702385 . + . ID=ENSE00001542440;Parent=NPEPL1
- ...
-
-Columns
-
-- 1: Reference sequence
-- 2: Source: A comment that identifies where this feature came from or
- what it means
-- 3: Type: Sequence Ontology term describing this feature
-- 4, 5: Start position and end positions, 1 relative
-- 6, 7, 8: Score, Strand, Phase
-- 9: Attributes
- - ID: Uniquely identifies feature
- - Name: used for searches and display
- - Parent: Who this feature belongs to in a multi-part feature.
-
-Genes are defined as mRNAs containing one or more exons, in this file.
-
-### Displaying Human Data in GBrowse
-
-Now that we have our reference sequence and the Ensembl gene models for
-chromosomes 2 and 20, lets show them.
-
-#### Create human.conf
-
-First we need to create a new configuration file for our human data.
-GBrowse configuration files on Debian based systems go in
-
- /etc/gbrowse2/
-
-To do this, I copied `yeast_chr1+2.conf` and edited it. Here are the
-initial contents of the file:
-
- [GENERAL]
- description = Human Chromosomes 2 and 20
- database = annotations
-
- initial landmark = chr20:67960..69550
-
- default tracks = PredictedGenes
-
- # examples to show in the introduction
- examples = chr20:67960..69559 chr2:2043960..2045540
-
- # bring in the special Submitter plugin
- plugins = FastaDumper RestrictionAnnotator SequenceDumper TrackDumper Submitter
-
- # "automatic" classes to try when an unqualified identifier is given
- # automatic classes = Symbol Gene Clone
-
- #################################
- # database definitions
- #################################
-
- [annotations:database]
- db_adaptor = Bio::DB::SeqFeature::Store
- db_args = -adaptor DBI::mysql
- -dsn human
- search options = default +autocomplete
-
- # Advanced feature: custom balloons
- custom balloons = [balloon]
- delayTime = 500
-
- [balloon500]
- maxWidth = 500
- delayTime = 50
-
- # Advanced feature: an example of callbacks to be run remotely
- # by gbrowse_details for AJAX/iframe balloons
- [TOOLTIPS]
- intro = sub {
- my $args = shift;
- my $feat = $args->{feature};
- my $name = $feat->display_name;
- my $type = $feat->primary_tag;
- my $class = $feat->class;
- my $extra = join(' ',$feat->each_tag_value('Note')) if $feat->has_tag('Note');
- my $n = $type =~ /^[AEIOU]/i ? 'n' : '';
- my $msg = "Hello, I am $name, a$n $type of class $class";
+- 
  $msg .= "<br>I am described as a <i><b>$extra</b></i>" if $extra;
  $msg .= "<br>Click to see the sequence of $name";
  return "<table><tr><th bgcolor='lightsteelblue'>$name</th><tr>" .
- "<tr><td>$msg</td></tr></table>";
+ "</table>";
  }
  full_sequence = sub {
  my $args = shift;
@@ -931,8 +745,6 @@ do it from a browser in your host operating system.
 
 From inside VMware, in Firefox type:
 
-<a href="http://localhost/gb2/gbrowse/human/" class="external free"
-
 To use a browser on your host system first type this command inside the
 VMware system:
 
@@ -942,8 +754,6 @@ VMware system:
  ...
 
 Then type the inet addr into your browser. In this case:
-
-<a href="http://172.16.108.129/gb2/gbrowse/human" class="external free"
 
 You should see something like this:
 

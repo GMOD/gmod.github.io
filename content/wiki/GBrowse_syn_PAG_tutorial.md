@@ -71,7 +71,6 @@ Europe course.
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td data-valign="top">This tutorial was taught using a VMware system image
 as a starting point. If you want to start with that same system,
@@ -84,11 +83,10 @@ machine.</strong></em></p></td>
 <thead>
 <tr class="header">
 <th>Download Links will be added here</th>
-</tr>
+
 </thead>
 &#10;</table></td>
-</tr>
-</tbody>
+
 </table>
 
 # Caveats

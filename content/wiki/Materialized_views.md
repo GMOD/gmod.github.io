@@ -124,8 +124,6 @@ estimates of completion time.
 
 ## Example crontab entry to maintain materialized views
 
-<a href="http://en.wikipedia.org/wiki/Crontab" class="external text"
-
 regular specified interval. To create a new crontab entry, execute the
 command `crontab -e`, and enter the special syntax and the command to be
 run. For example, if you wanted the materialized view tool to run every

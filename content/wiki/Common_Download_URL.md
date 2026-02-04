@@ -31,8 +31,7 @@ available.
 This standard specifies the following URLs (all located under
 *http://your.org/*). Display this HTML-formatted index page that
 contains links to each of the species available through common URLs. See
-also <a href="http://blog.gmod.org/workshops/2005/may/harris-050517.ppt"
-class="external text" rel="nofollow">Todd Harris' powerpoint
+also 
 presentation</a> given at the Spring, 2005 GMOD meeting. The uses for
 these common URLs are two-fold:
 
@@ -76,46 +75,25 @@ common formats described below.
 <th>MOD</th>
 <th>Common URL</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
-<td><a href="http://www.medicago.org/" class="external text"
-
-<td><a href="http://www.medicago.org/genome/" class="external free"
-
+<td><td>
 <td><em>Medicago truncatula</em> plant genome</td>
-</tr>
+
 <tr class="even">
-<td><a href="http://www.maizegdb.org/" class="external text"
-
-<td><a href="http://www.maizegdb.org/genome/" class="external free"
-
+<td><td>
 <td><em>Maize</em> corn genome</td>
-</tr>
+
 <tr class="odd">
-<td><a href="http://www.neurosporagenome.org/" class="external text"
-
-<td><a href="http://www.neurosporagenome.org/genome/"
-
+<td><td>
 <td><em>Neurospora crassa</em></td>
-</tr>
+
 <tr class="even">
-<td><a href="http://www.vectorbase.org/" class="external text"
-
-<td><a href="http://agambiae.vectorbase.org/Genome/"
-
-<a href="http://aaegypti.vectorbase.org/Genome/" class="external free"
-
-<a href="http://iscapularis.vectorbase.org/Genome/"
-
-<a href="http://cpipiens.vectorbase.org/Genome/" class="external free"
-
-<a href="http://phumanus.vectorbase.org/Genome/" class="external free"
+<td><td>
 
 <td>Human vector insects genomes</td>
-</tr>
-</tbody>
+
 </table>
 
 **Common /genome/ data pages**
@@ -125,12 +103,7 @@ common formats described below.
 For those genome projects that haven't yet standardized their URLs there
 is this site that lists what is available:
 
-<a
-href="http://wiki.geneontology.org/index.php/Reference_Genome_sequence_annotation"
-class="external text" rel="nofollow">Reference Genomes</a>
-
 # See also
 
 - [MOD](/wiki/MOD)
-- <a href="http://gmod.svn.sourceforge.net/viewvc/gmod/standard-urls"
- class="external text" rel="nofollow">standard-urls project in SVN</a>
+- 

@@ -65,7 +65,6 @@ module is beyond its scope
 
 --Bob: Flybase does not store quantitative terms, and they don't use
 PATO terms. They also use either observable_id or attr_id (see more here
-<a href="../Chado_Phenotype_Module_at_FlyBase" class="external free"
 
 --Naama: adding the name column could be the first step in deprecating
 some of the columns in the phenotype table, if we go ahead and separate

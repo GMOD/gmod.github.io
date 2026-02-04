@@ -10,7 +10,6 @@ data-cellpadding="10">
 <col style="width: 33%" />
 <col style="width: 33%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td rowspan="2">
 
@@ -19,12 +18,11 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/d6/GMOD2010Europe300.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/d6/GMOD2010Europe300.png 2x"
 width="220" height="188" alt="GMOD2010Europe300.png" />
 
-</td>
 <td><span style="font-size: 200%; line-height: 140%"><strong>GMOD Europe
 2010</strong><br />
 13-16 September 2010<br />
 Cambridge UK</span></td>
-<td rowspan="2" style="text-align: center;"><p><a href="/wiki/September_2010_GMOD_Meeting"
+<td rowspan="2" style="text-align: center;"><p>
 title="September 2010 GMOD Meeting"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/4/40/Sept2010MtgLogo300.png/150px-Sept2010MtgLogo300.png"
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/4/40/Sept2010MtgLogo300.png/225px-Sept2010MtgLogo300.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/40/Sept2010MtgLogo300.png 2x"
@@ -39,37 +37,7 @@ title="InterMine Workshop"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/1/13/InterMineLogo.png/150px-InterMineLogo.png"
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/1/13/InterMineLogo.png/225px-InterMineLogo.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/1/13/InterMineLogo.png/300px-InterMineLogo.png 2x"
 width="150" height="19" alt="InterMine Workshop" /></a></p></td>
-</tr>
-<tr class="even">
-<td><table>
-<tbody>
-<tr class="odd">
-<td style="text-align: right; font-size: 140%; line-height: 120%;">13-14
-Sept</td>
-<td></td>
-<td style="font-size: 140%; line-height: 120%"><a href="/wiki/September_2010_GMOD_Meeting"
-title="September 2010 GMOD Meeting">September 2010 GMOD Meeting</a></td>
-</tr>
-<tr class="even">
-<td style="text-align: right; font-size: 140%; line-height: 120%;">15
-Sept</td>
-<td></td>
-<td style="font-size: 140%; line-height: 120%"><a href="/wiki/Satellite_Meetings_-_GMOD_Europe_2010"
-title="Satellite Meetings - GMOD Europe 2010">Satellite Meetings</a>, <a href="/wiki/InterMine_Workshop_-_GMOD_Europe_2010"
-title="InterMine Workshop - GMOD Europe 2010">InterMine
-Workshop</a></td>
-</tr>
-<tr class="odd">
-<td style="text-align: right; font-size: 140%; line-height: 120%;">16
-Sept</td>
-<td></td>
-<td style="font-size: 140%; line-height: 120%"><a href="/wiki/BioMart_Workshop_-_GMOD_Europe_2010"
-title="BioMart Workshop - GMOD Europe 2010">BioMart Workshop</a></td>
-</tr>
-</tbody>
-</table></td>
-</tr>
-</tbody>
+
 </table>
 
 <table>
@@ -77,30 +45,20 @@ title="BioMart Workshop - GMOD Europe 2010">BioMart Workshop</a></td>
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td style="width: 60%"><p><em><strong>GMOD Europe 2010</strong></em> was
-a four day event starting with a two day <a href="/wiki/September_2010_GMOD_Meeting"
-title="September 2010 GMOD Meeting">GMOD Meeting</a>, followed by <a href="/wiki/Satellite_Meetings_-_GMOD_Europe_2010"
-title="Satellite Meetings - GMOD Europe 2010">Satellite Meetings</a> and
-<a href="#15_September:_InterMine_Workshop">InterMine and BioMart
-workshops</a> over the next two days. GMOD Europe 2010 was hosted by the
-<a href="http://www.ccbi.cam.ac.uk/" class="external text"
-
+a four day event starting with a two day <a href="/wiki/September_2010_GMOD_Meeting" title="September 2010 GMOD Meeting">GMOD Meeting</a>, followed by <a href="/wiki/Satellite_Meetings_-_GMOD_Europe_2010" title="Satellite Meetings - GMOD Europe 2010">Satellite Meetings</a> and
+<a href="#15_September:_InterMine_Workshop">InterMine and BioMart workshops</a> over the next two days. GMOD Europe 2010 was hosted by the
 href="http://www.biomed.cam.ac.uk/gradschool/skills/bioinformatics.html"
-class="external text" rel="nofollow">School of Biological Sciences
+
 Bioinformatics Training Facility</a>, both at the University of
 Cambridge. GMOD Europe 2010 was held 13-16 September, 2010.</p>
 <h2 id="registration"><span id="Registration"
 class="mw-headline">Registration</span></h2>
-<p>The <a href="/wiki/September_2010_GMOD_Meeting"
-title="September 2010 GMOD Meeting">GMOD meeting</a> had a registration
+<p>The <a href="/wiki/September_2010_GMOD_Meeting" title="September 2010 GMOD Meeting">GMOD meeting</a> had a registration
 fee (£50 early, £65 late) to cover lunches, coffee/tea breaks, and other
-expenses. The <a href="/wiki/Satellite_Meetings_-_GMOD_Europe_2010"
-title="Satellite Meetings - GMOD Europe 2010">Satellite Meetings</a>, <a href="/wiki/InterMine_Workshop_-_GMOD_Europe_2010"
-title="InterMine Workshop - GMOD Europe 2010">InterMine Workshop</a>,
-and <a href="/wiki/BioMart_Workshop_-_GMOD_Europe_2010"
-title="BioMart Workshop - GMOD Europe 2010">BioMart Workshop</a> were
+expenses. The <a href="/wiki/Satellite_Meetings_-_GMOD_Europe_2010" title="Satellite Meetings - GMOD Europe 2010">Satellite Meetings</a>, <a href="/wiki/InterMine_Workshop_-_GMOD_Europe_2010" title="InterMine Workshop - GMOD Europe 2010">InterMine Workshop</a>,
+and <a href="/wiki/BioMart_Workshop_-_GMOD_Europe_2010" title="BioMart Workshop - GMOD Europe 2010">BioMart Workshop</a> were
 free.</p></td>
 <td>
 
@@ -140,9 +98,6 @@ Cambridge</a></li>
 class="toctext">See Also</span></a></li>
 </ul>
 
-</td>
-</tr>
-</tbody>
 </table>
 
 ## Events
@@ -182,89 +137,51 @@ E<br />
 <th width="12%" style="background-color: #99ccff">Date</th>
 <th width="8%" style="background-color: #99ccff">Time</th>
 <th colspan="2" width="75%" style="background-color: #99ccff">Event</th>
-</tr>
+
 </thead>
-<tbody>
-<tr class="odd">
-<td colspan="4"></td>
-<td></td>
-</tr>
 <tr class="even">
 <td style="background-color: #bbffff">Monday<br />
 13 September</td>
 <td style="background-color: #ccffff">9:15-17:00</td>
 <td colspan="2"
-style="text-align: center; background-color: #ddffff;"><strong><a href="/wiki/September_2010_GMOD_Meeting"
-title="September 2010 GMOD Meeting">GMOD Community
-Meeting</a></strong><br />
-<a
-href="http://www.cam.ac.uk/map/v4/drawmap.cgi?mp=down;xx=183;yy=216;mt=c;tl=Department%20of%20Genetics%3B%20Biffen%20Lecture%20Theatre"
-class="external text" rel="nofollow">Department of Genetics, Biffen
+style="text-align: center; background-color: #ddffff;"><strong><a href="/wiki/September_2010_GMOD_Meeting" title="September 2010 GMOD Meeting">GMOD Community Meeting</a></strong><br />
+
 Lecture Theatre</a></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td colspan="4"></td>
-<td></td>
-</tr>
+
 <tr class="even">
 <td style="background-color: #bbffff">Tuesday<br />
 14 September</td>
 <td style="background-color: #ccffff">9:15-17:00</td>
 <td colspan="2"
-style="text-align: center; background-color: #ddffff;"><strong><a href="/wiki/September_2010_GMOD_Meeting"
-title="September 2010 GMOD Meeting">GMOD Community
-Meeting</a></strong><br />
-<a
-href="http://www.cam.ac.uk/map/v4/drawmap.cgi?mp=down;xx=183;yy=216;mt=c;tl=Department%20of%20Genetics%3B%20Biffen%20Lecture%20Theatre"
-class="external text" rel="nofollow">Department of Genetics, Biffen
+style="text-align: center; background-color: #ddffff;"><strong><a href="/wiki/September_2010_GMOD_Meeting" title="September 2010 GMOD Meeting">GMOD Community Meeting</a></strong><br />
+
 Lecture Theatre</a></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td colspan="4"></td>
-<td></td>
-</tr>
+
 <tr class="even">
 <td style="background-color: #bbffcc">Wednesday<br />
 15 September</td>
 <td style="background-color: #ccffdd">9:30-17:00</td>
-<td style="text-align: center; background-color: #ddffdd;"><strong><a href="/wiki/Satellite_Meetings_-_GMOD_Europe_2010"
-title="Satellite Meetings - GMOD Europe 2010">Satellite
-Meetings</a></strong><br />
-<a
-href="http://www.cam.ac.uk/map/v4/drawmap.cgi?mp=down;xx=183;yy=216;mt=c"
-class="external text" rel="nofollow">Department of Genetics, Part II
+<td style="text-align: center; background-color: #ddffdd;"><strong><a href="/wiki/Satellite_Meetings_-_GMOD_Europe_2010" title="Satellite Meetings - GMOD Europe 2010">Satellite Meetings</a></strong><br />
+
 Room</a></td>
-<td style="text-align: center; background-color: #ddffdd;"><strong><a href="/wiki/InterMine_Workshop_-_GMOD_Europe_2010"
-title="InterMine Workshop - GMOD Europe 2010">InterMine
-Workshop</a></strong><br />
-<a
-href="http://www.cam.ac.uk/map/v4/drawmap.cgi?mp=down;xx=183;yy=216;mt=c"
-class="external text" rel="nofollow">Department of Genetics,
+<td style="text-align: center; background-color: #ddffdd;"><strong><a href="/wiki/InterMine_Workshop_-_GMOD_Europe_2010" title="InterMine Workshop - GMOD Europe 2010">InterMine Workshop</a></strong><br />
+
 G12-G13</a></td>
 <td></td>
-</tr>
-<tr class="odd">
-<td colspan="4"></td>
-<td></td>
-</tr>
+
 <tr class="even">
 <td style="background-color: #ffffaa">Thursday<br />
 16 September</td>
 <td style="background-color: #ffffbb">9:00-17:00</td>
-<td style="text-align: center; background-color: #ffffcc;"><strong><a href="/wiki/BioMart_Workshop_-_GMOD_Europe_2010"
-title="BioMart Workshop - GMOD Europe 2010">BioMart
-Workshop</a></strong><br />
-<a
-href="http://www.cam.ac.uk/map/v4/drawmap.cgi?mp=down;xx=183;yy=216;mt=c"
-class="external text" rel="nofollow">Department of Genetics,
+<td style="text-align: center; background-color: #ffffcc;"><strong><a href="/wiki/BioMart_Workshop_-_GMOD_Europe_2010" title="BioMart Workshop - GMOD Europe 2010">BioMart Workshop</a></strong><br />
+
 G12-G13</a></td>
 <td style="color: #aaaaaa"><span style="color: #aaaaaa">Genome
 Informatics</span></td>
 <td></td>
-</tr>
-</tbody>
+
 </table>
 
 [<img
@@ -277,8 +194,6 @@ width="200" height="171" alt="September 2010 GMOD Meeting" />](/wiki/September_2
 GMOD Europe 2010 started with the [September 2010 GMOD
 Meeting](/wiki/September_2010_GMOD_Meeting),
 held 13-14 September. The meeting was was hosted by the
-<a href="http://www.ccbi.cam.ac.uk/" class="external text"
-
 Meetings](/wiki/Meetings) are a mix of
 [user](/wiki/GMOD_Membership#Users) and
 [developer](/wiki/GMOD_Membership#Developers) presentations,
@@ -295,8 +210,7 @@ at the [January 2010 GMOD
 Meeting](/wiki/January_2010_GMOD_Meeting) proved
 so popular that we held them again, the day after the meeting, and
 immediately before
-<a href="http://meetings.cshl.edu/meetings/infouk10.shtml"
-class="external text" rel="nofollow">Genome Informatics 2010</a>. We had
+<a href="http://meetings.cshl.edu/meetings/infouk10.shtml" class="external text" rel="nofollow">Genome Informatics 2010</a>. We had
 two sessions, *[Post Reference Genome
 Tools](/wiki/Post_Reference_Genome_Tools)* in
 the morning, and *[Community
@@ -319,10 +233,6 @@ held on Wednesday, 15 September.
 [InterMine](/wiki/InterMine) is an open source system for building
 biological data warehouses with a powerful web interface and query
 [API](/wiki/Glossary#API). See
-<a href="http://www.flymine.org" class="external text"
-
-<a href="http://www.modmine.org" class="external text"
-
 from many common biological formats and is easy to extend to include
 your own data. Parsers are included to load data from
 <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>, Ensembl,
@@ -352,10 +262,6 @@ various sources over the web
 BioMart (0.8) Java libraries that supersedes the current Perl
 infrastructure. The hands-on primarily focused on the resources
 currently available at the
-<a href="http://www.biomart.org/biomart/martview" class="external text"
-
-<a href="http://www.biomart.org/" class="external text"
-
 See the [BioMart
 Workshop](/wiki/BioMart_Workshop_-_GMOD_Europe_2010)
 page for details.
@@ -365,24 +271,17 @@ page for details.
 ### Transportation
 
 See the University's
-<a href="http://www.cam.ac.uk/visitors/gettingto.html"
-class="external text" rel="nofollow">Getting to Cambridge page</a> for
+<a href="http://www.cam.ac.uk/visitors/gettingto.html" class="external text" rel="nofollow">Getting to Cambridge page</a> for
 information about arriving by train (also try
-<a href="http://www.thetrainline.com" class="external text"
-
 ### Lodging
 
 We recommended staying at one of the colleges at Cambridge. Rooms can be
-booked through <a
-href="http://www.cambridgerooms.co.uk/book/default.aspx?locationId=3&amp;vendorId=&amp;ay=2010&amp;am=9&amp;ad=12&amp;ly=2010&amp;lm=9&amp;ld=16"
-class="external text" rel="nofollow">CambridgeRooms.co.uk</a>. Several
+booked through <a href="http://www.cambridgerooms.co.uk/book/default.aspx?locationId=3&amp;vendorId=&amp;ay=2010&amp;am=9&amp;ad=12&amp;ly=2010&amp;lm=9&amp;ld=16" class="external text" rel="nofollow">CambridgeRooms.co.uk</a>. Several
 options were available.
 
 ## Things to do in Cambridge
 
-There are <a
-href="http://www.visitcambridge.org/VisitCambridge/WhatToSeeAndDo.aspx"
-class="external text" rel="nofollow">lots of things to see and do</a> in
+There are <a href="http://www.visitcambridge.org/VisitCambridge/WhatToSeeAndDo.aspx" class="external text" rel="nofollow">lots of things to see and do</a> in
 this historic city. If you have time, try and check out a few famous
 colleges.
 
@@ -393,9 +292,7 @@ colleges.
 - [January 2010 GMOD
  Meeting](/wiki/January_2010_GMOD_Meeting) - The
  previous GMOD [community meeting](/wiki/Meetings).
-- <a
- href="http://ensembl.blogspot.com/2010/06/ensembl-developers-workshop-at-genome.html"
- class="external text" rel="nofollow">Ensembl Developers Workshop</a> -
+- <a href="http://ensembl.blogspot.com/2010/06/ensembl-developers-workshop-at-genome.html" class="external text" rel="nofollow">Ensembl Developers Workshop</a> -
  This event overlaps entirely (13-15 September) with GMOD Europe. It's
  being held in nearby Hinxton, at the Wellcome Trust Genome Campus. We
  were unaware of this overlap when we scheduled GMOD Europe 2010.

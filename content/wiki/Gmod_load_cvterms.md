@@ -9,8 +9,6 @@ updating controlled vocabulary and
 [cvterm table](/wiki/Chado_CV_Module#Table:_cvterm). This
 script was contributed by Naama
 Menda and the developers at the
-<a href="http://www.sgn.cornell.edu/" class="external text"
-
  it</span>](#Where_to_find_it)
  - [gmod
  1.0](#gmod_1.0)

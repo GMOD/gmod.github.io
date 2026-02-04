@@ -12,8 +12,7 @@ This [Tripal](/wiki/Tripal) tutorial was presented by Stephen
 Ficklin at the [2013 GMOD Summer
 School](/wiki/2013_GMOD_Summer_School), July 2013.
 The most recent Tripal tutorial can be found at the
-<a href="/wiki/Tripal_Tutorial" class="mw-redirect"
-title="Tripal Tutorial">Tripal Tutorial</a> page.
+<a href="/wiki/Tripal_Tutorial" class="mw-redirect" title="Tripal Tutorial">Tripal Tutorial</a> page.
 
 Welcome to the [Tripal](/wiki/Tripal) v1.1 Tutorial. Here you will
 find instructions for installation, usage and administration of a
@@ -26,10 +25,8 @@ guarantee of fitness. The developers are committed to creating a
 platform usable by all and as bug free as possible. However, bugs may be
 present, especially with the newest features. If you find problems or
 bugs, please feel free to report them either via the
-<a href="https://lists.sourceforge.net/lists/listinfo/gmod-tripal"
-class="external text" rel="nofollow">Tripal mailing List</a> or adding a
-bug report on the <a href="https://drupal.org/project/issues/1337878"
-class="external text" rel="nofollow">Tripal issues tracker</a>.
+<a href="https://lists.sourceforge.net/lists/listinfo/gmod-tripal" class="external text" rel="nofollow">Tripal mailing List</a> or adding a
+bug report on the <a href="https://drupal.org/project/issues/1337878" class="external text" rel="nofollow">Tripal issues tracker</a>.
 
  Tripal</span>](#What_is_Tripal)
 - [Content
@@ -250,11 +247,7 @@ and existing sites. Features of Drupal
  edit content.
 - Easy to install and maintain
 
-Drupal website: <a href="http://www.drupal.org" class="external free"
-
-<a href="http://www.drupal.org/project/modules" class="external free"
-
-<a href="http://www.drupal.org/project/themes" class="external free"
+Drupal website: 
 
 Tripal v1.0 is compatible with Drupal v6. This is the final Drupal 6
 compatible version. Later releases will be compatible with Drupal v7.
@@ -262,7 +255,6 @@ compatible version. Later releases will be compatible with Drupal v7.
 ### Chado
 
 You can find more detailed information about Chado here:
-<a href="/wiki/Chado_-_Getting_Started" class="external free"
 
 However, one thing to remember in regards to Tripal organization is that
 Chado has a modular structure:
@@ -356,13 +348,10 @@ Applications:
 ### Resources
 
 The Tripal home site where you can find everything about Tripal:
-<a href="http://tripal.info" class="external free"
 
 GMOD Tripal mailing lists:
-<a href="/wiki/GMOD_Mailing_Lists" class="external free"
 
 GMOD Tutorials from previous GMOD schools:
-<a href="/wiki/Tripal" class="external free"
 
 ### Contributing Organizations
 
@@ -402,42 +391,11 @@ various sources.
 2. Stephen P. Ficklin, Lacey-Anne Sanderson, Chun-Huai Cheng, Margaret
  Staton, Taein Lee, Il-Hyung Cho, Sook Jung, Kirstin E Bett, Dorrie
  Main.
- <a href="http://database.oxfordjournals.org/content/2011/bar044.full%7C"
- class="external text" rel="nofollow">Tripal: a construction Toolkit for
- Online Genome Databases</a>. *Database*, Sept 2011. Vol 2011.
-
-## Pre-planning
-
-### IT Infrastructure
-
-Tripal requires a server with adequate resources to handle the expected
-load and systems administration skills to get the machine up and
-running, applications installed and everything properly secure. Tripal
-requires a PostgreSQL databases server, Apache (or equivalent) web
-server, PHP5 and several configuration options to make it all work.
-However, once these prerequisites are met, working with Drupal and
-Tripal are quite easy.
-
-There are four ways you could get a Tripal/Drupal/Chado database web
-server available for your site
-
-1. **Option \#1 In-house dedicated servers:** You may have access to
- servers in your own department or group which you have
- administrative control and wish to install Tripal/Drupal/Chado on
- these.
-2. **Option \#2 Institutional IT support:** Your institution may
- provide IT servers and would support your efforts to install a
- website with database backend.
-3. **Option \#3 Commercial web-hosting:** If options \#1 and \#2 are
- not available to you, commercial web-hosting is an affordable
- option. For large databases you may require a dedicated server.
- <a href="http://www.bluehost.com/" class="external text"
- rel="nofollow">Bluehost.com</a> is a web hosting service that
+ <a href="http://database.oxfordjournals.org/content/2011/bar044.full%7C" Online Genome Databases</a>. *Database*, Sept 2011. Vol 2011. ## Pre-planning ### IT Infrastructure Tripal requires a server with adequate resources to handle the expected load and systems administration skills to get the machine up and running, applications installed and everything properly secure. Tripal requires a PostgreSQL databases server, Apache (or equivalent) web server, PHP5 and several configuration options to make it all work. However, once these prerequisites are met, working with Drupal and Tripal are quite easy. There are four ways you could get a Tripal/Drupal/Chado database web server available for your site 1. **Option \#1 In-house dedicated servers:** You may have access to servers in your own department or group which you have administrative control and wish to install Tripal/Drupal/Chado on these. 2. **Option \#2 Institutional IT support:** Your institution may provide IT servers and would support your efforts to install a website with database backend. 3. **Option \#3 Commercial web-hosting:** If options \#1 and \#2 are not available to you, commercial web-hosting is an affordable option. For large databases you may require a dedicated server. rel="nofollow">Bluehost.com</a> is a web hosting service that
  provides hosting compatible with Drupal, Tripal and its
  dependencies.
 4. **Option \#4 In the Cloud:** Tripal is a part of the
- <a href="/wiki/Cloud" class="external text" rel="nofollow">GMOD in the
- cloud</a> Amazon AWS image created by GMOD. It is also accompanied
+ <a href="/wiki/Cloud" class="external text" rel="nofollow">GMOD in the cloud</a> Amazon AWS image created by GMOD. It is also accompanied
  by other GMOD tools such as GBrowse2, JBrowse, Apollo and WebApollo.
 
 After selection of one of the options above you can arrange your
@@ -517,8 +475,6 @@ developers or collaborators.
 ## Server Installation
 
 The following instructions are for setup of Tripal on an
-<a href="http://www.ubuntu.com/" class="external text"
-
 alternative command-line statements have been added to this tutorial as
 users of other Linux version have provided feedback. Unless specifically
 identified, all commands are for Ubuntu 12.04 linux.
@@ -544,7 +500,6 @@ Reboot your server after installation of the Ubuntu Desktop.
 
 Apache is the web server software. Apache should be installed. On the
 Ubuntu server, navigate to your new website using this address:
-<a href="http://localhost/" class="external free"
 
 works!".
 
@@ -704,8 +659,7 @@ sudo /etc/init.d/apache2 restart
 ```
 
 Now navigate to the URL
-\[<a href="http://localhost/phppgadmin" class="external free"
-
+\[
 following:
 
 <img
@@ -776,7 +730,6 @@ In the command above we set the owner and group of the directory to be
 
 Tripal currently requires version 6.x of Drupal. Drupal can be freely
 downloaded from the
-<a href="http://www.drupal.org" class="external free"
 
 Tutorial the most recent version of Drupal 6 is version 6.28. The
 software can be downloaded manually from the Drupal website through a
@@ -913,7 +866,6 @@ Locate the line `DirectoryIndex` and change it to mach the following:
 ### Web-based Steps
 
 Navigate to the installation page of our new web site
-<a href="http://localhost/install.php" class="external free"
 
 <img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e6/800px-Install1.png" width="800"
@@ -988,7 +940,6 @@ themes and modules, clear the Drupal cache, upgrade the site and more.
 Tripal v1.0 supports Drush. For this tutorial we will use Drush and
 therefore we want the most recent version installed. Drush can be found
 on the Drupal website at
-<a href="http://drupal.org/project/drush" class="external free"
 
 To install drush first retrieve the most recent version from it's Drupal
 project page. The current version at the writing of this document is
@@ -1219,9 +1170,6 @@ The first field is the path. We need to find the path for our home page.
 The path for a page can be found in the address bar for the page. In
 Drupal pages of content are generally referred to as **nodes**. So, in
 the address bar for our home page you'll see the address is
-<a href="http://localhost/node/1" class="external free"
-
-<a href="http://localhost/node/2" class="external free"
 
 pages we created).
 
@@ -1269,13 +1217,9 @@ srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/ima
 width="800" height="336" alt="Drupal url.png" />
 
 Since this is our about page, we simply want the URL to be
-<a href="http://localhost/about" class="external free"
 
 **about** in the text box. You will now notice that the URL for this
 page is no longer
-<a href="http://localhost/node/2" class="external free"
-
-<a href="http://localhost/about" class="external free"
 
 still get you to our About page.
 
@@ -1330,14 +1274,12 @@ Drupal allows us to install new themes. Installation of themes involves
 these steps:
 
 1. Locate and download a theme from the Drupal website
- (<a href="http://www.drupal.org/themes" class="external free"
- rel="nofollow">http://www.drupal.org/themes</a>)
+ (<a href="http://www.drupal.org/themes" class="external free" rel="nofollow">http://www.drupal.org/themes</a>)
 2. Unpack the theme in the /var/www/sites/all/themes directory
 3. Return to the Drupal **Administer** → **Site Building** → **Themes**
  page and enable the theme
 
 For this tutorial, we will use the Sky theme which is available from
-<a href="http://drupal.org/project/sky" class="external free"
 
 utility to download the theme
 
@@ -1355,7 +1297,6 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 height="522" alt="800px-DrupalThemes3.png" />
 
 The sky theme was obtained at this address:
-<a href="http://drupal.org/project/sky" class="external free"
 
 ### Theme Configuration
 
@@ -1403,7 +1344,6 @@ these steps:
 
 For an example, let's install the **Views** module needed for this
 workshop. The Views module can be found here:
-<a href="http://drupal.org/project/views" class="external free"
 
 current version as of the writing of this tutorial:
 
@@ -1481,28 +1421,10 @@ CCK and CKEditor modules can be enabled with the following
 
 For reference, the modules installed above can be found here:
 
-- Views: <a href="http://drupal.org/project/views" class="external free"
- rel="nofollow">http://drupal.org/project/views</a>
-- CCK: <a href="http://drupal.org/project/cck" class="external free"
- rel="nofollow">http://drupal.org/project/cck</a>
+- Views: 
+- CCK: 
 - Views Data Export:
- <a href="http://drupal.org/project/views_data_export"
- class="external free"
- rel="nofollow">http://drupal.org/project/views_data_export</a>
-- JQuery Update:
- <a href="https://drupal.org/project/jquery_update" class="external free"
- rel="nofollow">https://drupal.org/project/jquery_update</a>
-- CKEditor:
- <a href="http://drupal.org/project/ckeditor" class="external free"
- rel="nofollow">http://drupal.org/project/ckeditor</a>
-
-#### Configure CKEditor
-
-Next, we need to configure the CKEditor which provides the Word-style
-interface for adding content. Navigate to 'Administer' -\> 'Site
-Configuration' -\> 'CKEditor'. You will see a page similar to the
-following:
-
+ 
 <img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/9/93/Tripal-v1.1_ckeditor1.png/800px-Tripal-v1.1_ckeditor1.png"
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/9/93/Tripal-v1.1_ckeditor1.png/1200px-Tripal-v1.1_ckeditor1.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/9/93/Tripal-v1.1_ckeditor1.png 2x"
@@ -1572,8 +1494,6 @@ cd ../
 
 We also want to obtain several Extension modules that will be used in
 this tutorial. Those modules are available on the
-<a href="http://tripal.info/extensions" class="external text"
-
 extension modules are also available via a git repository so we will use
 a git commands to obtain these.
 
@@ -1944,7 +1864,6 @@ srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/ima
 width="800" height="448" alt="TripalOrganismFruitFly2.png" />
 
 For the description add the following text (taken from wikipedia:
-<a href="http://en.wikipedia.org/wiki/Drosophila_melanogaster"
 
 "The genome of D. melanogaster (sequenced in 2000, and curated at the
 FlyBase database) contains four pairs of chromosomes: an X/Y pair, and
@@ -2058,8 +1977,7 @@ source of your data. For this tutorial, enter the following:
 - Program Version: v1.0
 - Source Name: JGI Citrus sinensis assembly/annotation v1.0 (154)
 - Source URI:
- <a href="http://www.phytozome.net/citrus.php" class="external free"
- rel="nofollow">http://www.phytozome.net/citrus.php</a>
+ 
 - Time Executed: Feb 1, 2011
 - Materials and Methods: (if using CKEditor, click the 'Source' button
  before pasting)
@@ -2117,47 +2035,5 @@ Enter the following values for the fields:
  Energy's Joint Genome Institute and the Center for Integrative
  Genomics to facilitate comparative genomic studies amongst green
  plants
-- URL: <a href="http://www.phytozome.net/" class="external free"
- rel="nofollow">http://www.phytozome.net/</a>
-- URL prefix: <a
- href="http://www.phytozome.net/genePage.php?search=1&amp;detail=1&amp;er=1&amp;crown&amp;method=0&amp;searchText=transcriptid%253A"
- class="external free"
- rel="nofollow">http://www.phytozome.net/genePage.php?search=1&amp;detail=1&amp;er=1&amp;crown&amp;method=0&amp;searchText=transcriptid%253A</a>
-
-The URL prefix is important as it will be used to create the links on
-our gene pages. Our gene name will be appended to this URL to create the
-link that will take us to the corresponding gene page on Flybase.
-
-Click **Add**.
-
-We now have added a new database!
-
-Later we will also load Blast data. We need to create two new databases
-for those as well. Creat the following entries for NCBI nr, and ExPASy
-SwissProt:
-
-- Name: NCBI nr
-- Description: NCBI's non-redundant database.
-- URL: <a href="http://www.ncbi.nlm.nih.gov/" class="external free"
- rel="nofollow">http://www.ncbi.nlm.nih.gov/</a>
-- URL prefix:
- <a href="http://www.ncbi.nlm.nih.gov/protein/" class="external free"
- rel="nofollow">http://www.ncbi.nlm.nih.gov/protein/</a>
-
-- Name: ExPASy Swiss-Prot
-- Description: A curated protein sequence database which strives to
- provide a high level of annotation, a minimal level of redundancy and
- high level of integration with other databases
-- URL: <a href="http://expasy.org/sprot/" class="external free"
- rel="nofollow">http://expasy.org/sprot/</a>
-- URL prefix:
- <a href="http://www.uniprot.org/uniprot/" class="external free"
- rel="nofollow">http://www.uniprot.org/uniprot/</a>
-
-### Loading Feature Data
-
-Now that we have our organism and whole genome analysis ready, we can
-being loading genomic data. For this tutorial only a single gene from
-sweet orange will be loaded into the database. This is to ensure we can
-move through the tutorial rather quickly. The following datasets will be
-used for this tutorial:
+- URL: 
+- URL prefix: 

@@ -21,19 +21,10 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/6/66/Osi_symbol.png/60px-Osi_symbol.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/6/66/Osi_symbol.png/80px-Osi_symbol.png 2x"
 width="40" height="39" alt="} is open source" /></a>
 
-<a href="http://opensource.org/licenses/LGPL-3.0" class="external text"
-
-<a href="http://opensource.org/licenses/Artistic-2.0"
-class="external text" rel="nofollow">Artistic License 2.0</a>
-
-- <a href="http://jbrowse.org" class="external text" rel="nofollow">Home
- page</a>
-- <a href="http://jbrowse.org/install/" class="external text"
- rel="nofollow">Download</a>
-- <a href="http://github.com/GMOD/jbrowse" class="external text"
- rel="nofollow">Source code</a>
-- <a href="http://jbrowse.org/demos" class="external text"
- rel="nofollow">Demo server</a>
+<a href="http://opensource.org/licenses/Artistic-2.0" - <a href="http://jbrowse.org" class="external text" rel="nofollow">Home page</a>
+-  rel="nofollow">Download</a>
+-  rel="nofollow">Source code</a>
+-  rel="nofollow">Demo server</a>
 
  JBrowse</span>](#About_JBrowse)
  - [Features](#Features)
@@ -87,9 +78,7 @@ requirements for the server.
  directly over HTTP. Serve huge datasets from a single low-cost cloud
  instance.
 
-Visit the <a href="http://jbrowse.org" class="external text"
-
-### Screenshots
+Visit the ### Screenshots
 
 <a href="../File:JBrowse_alignment_and_coverage.png" class="image"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/7e/JBrowse_alignment_and_coverage.png/600px-JBrowse_alignment_and_coverage.png"
@@ -98,38 +87,12 @@ width="600" height="373" alt="JBrowse alignment and coverage.png" /></a>
 
 ## Downloads
 
-- <a href="http://jbrowse.org/install/" class="external text"
- rel="nofollow">Download JBrowse</a>.
-- <a href="http://github.com/GMOD/jbrowse" class="external text"
- rel="nofollow">Download the source code for JBrowse</a>.
+-  rel="nofollow">Download JBrowse</a>.
+-  rel="nofollow">Download the source code for JBrowse</a>.
 
 ## Using JBrowse
 
-The <a href="http://jbrowse.org/code/latest-release/docs/tutorial/"
-class="external text" rel="nofollow">JBrowse Quick-Start Tutorial</a>
-provides a basic step-by-step recipe for quickly getting up and running
-with JBrowse.
-
-### System Requirements
-
-JBrowse requires libpng, Zlib, and GD development libraries, plus make
-and a C compiler. On Ubuntu, you can install these prerequisites using
-the command:
-
- sudo apt-get install libpng-dev libgd2-noxpm-dev build-essential
-
-For tips on installing these baseline libraries, see [JBrowse
-Troubleshooting](../JBrowse_Troubleshooting).
-
-### Installation
-
-The <a href="http://jbrowse.org/code/latest-release/docs/tutorial/"
-class="external text" rel="nofollow">JBrowse Quick-Start Tutorial</a>
-provides a basic step-by-step recipe for quickly getting up and running
-with JBrowse.
-
-1. <a href="http://jbrowse.org/install/" class="external text"
- rel="nofollow">Download JBrowse</a> onto your web server.
+The <a href="http://jbrowse.org/code/latest-release/docs/tutorial/" provides a basic step-by-step recipe for quickly getting up and running with JBrowse. ### System Requirements JBrowse requires libpng, Zlib, and GD development libraries, plus make and a C compiler. On Ubuntu, you can install these prerequisites using the command: sudo apt-get install libpng-dev libgd2-noxpm-dev build-essential For tips on installing these baseline libraries, see [JBrowse Troubleshooting](../JBrowse_Troubleshooting). ### Installation The <a href="http://jbrowse.org/code/latest-release/docs/tutorial/" provides a basic step-by-step recipe for quickly getting up and running with JBrowse. 1.  rel="nofollow">Download JBrowse</a> onto your web server.
 
 2\. Unpack JBrowse into a directory that is served by your web browser.
 On many systems, this defaults to `/var/www`.
@@ -185,9 +148,7 @@ information on:
 
 Additional topics:
 
-- <a href="/wiki/Using_a_Database_With_JBrowse" class="mw-redirect"
- title="JBrowseDev/Using a Database With JBrowse">Using an Existing
- Database with JBrowse</a>
+- <a href="/wiki/Using_a_Database_With_JBrowse" class="mw-redirect" title="JBrowseDev/Using a Database With JBrowse">Using an Existing Database with JBrowse</a>
 
 ## Upgrading JBrowse
 
@@ -205,12 +166,8 @@ installation is required.
 
 ## Documentation
 
-- <a href="../JBrowse_Configuration_Guide" class="external text"
- rel="nofollow">JBrowse configuration reference</a>
-- <a href="http://jbrowse.org/code/latest-release/docs/tutorial"
- class="external text" rel="nofollow">JBrowse quick start</a>
-- <a href="../JBrowse_FAQ" class="external text" rel="nofollow">JBrowse
- setup FAQ</a>
+-  rel="nofollow">JBrowse configuration reference</a>
+- <a href="http://jbrowse.org/code/latest-release/docs/tutorial" - <a href="../JBrowse_FAQ" class="external text" rel="nofollow">JBrowse setup FAQ</a>
 
 ## Publications, Tutorials, and Presentations
 
@@ -227,42 +184,25 @@ installation is required.
 
 ### Tutorials
 
-<a href="../JBrowse_Tutorial" class="mw-redirect"
-title="JBrowse Tutorial">JBrowse Tutorial</a> covering installation and configuration
+<a href="../JBrowse_Tutorial" class="mw-redirect" title="JBrowse Tutorial">JBrowse Tutorial</a> covering installation and configuration
 part of the [2013 GMOD Summer
 School](../2013_GMOD_Summer_School)
 
-<a href="http://jbrowse.org/code/latest-release/docs/tutorial/"
-class="external text" rel="nofollow">Getting Started with JBrowse
-Tutorial</a>
-part of the JBrowse documentation
-
-<a
-href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/44/Exploring_structural_variation_in_the_tomato_clade_using_JBrowse.pdf"
-
-title="Exploring structural variation in the tomato clade using JBrowse.pdf">Exploration
-of structural variation in the tomato clade using JBrowse</a>
+<a href="http://jbrowse.org/code/latest-release/docs/tutorial/" part of the JBrowse documentation <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/44/Exploring_structural_variation_in_the_tomato_clade_using_JBrowse.pdf" title="Exploring structural variation in the tomato clade using JBrowse.pdf">Exploration of structural variation in the tomato clade using JBrowse</a>
 Tutorial explaining how to browse structural variants from the
-<a href="http://www.tomatogenome.net" class="external text"
-
 ### Presentations
 
 - April 2013 - Bio-IT World, Robert Buels:
- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0c/JBrowse_bioit_world_apr2013.pdf"
- class="internal" title="JBrowse bioit world apr2013.pdf">PDF</a>
+ <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0c/JBrowse_bioit_world_apr2013.pdf" class="internal" title="JBrowse bioit world apr2013.pdf">PDF</a>
 - August 2012 - presentation given as part of the [2012 GMOD Summer
  School](../2012_GMOD_Summer_School):
- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/fa/JBrowse_gmod_aug2012.pdf"
- class="internal" title="JBrowse gmod aug2012.pdf">PDF</a>
+ <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/fa/JBrowse_gmod_aug2012.pdf" class="internal" title="JBrowse gmod aug2012.pdf">PDF</a>
 - April 2012 - GMOD 2012 Community Meeting, Robert Buels:
- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/ba/RBuels_JBrowse_apr2012.pdf"
- class="internal" title="RBuels JBrowse apr2012.pdf">PDF</a>
+ <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/ba/RBuels_JBrowse_apr2012.pdf" class="internal" title="RBuels JBrowse apr2012.pdf">PDF</a>
 - January 2012 - Plant and Animal Genome (PAG) XX:
- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/ed/Rbuels_jbrowse_pag2012.pdf"
- class="internal" title="Rbuels jbrowse pag2012.pdf">PDF</a>
+ <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/ed/Rbuels_jbrowse_pag2012.pdf" class="internal" title="Rbuels jbrowse pag2012.pdf">PDF</a>
 - April 2010 - UCSC genome browser group ("genecats") meeting:
- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/67/JBrowse-UCSC-4-21-10.pdf"
- class="internal" title="JBrowse-UCSC-4-21-10.pdf">PDF</a>
+ <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/67/JBrowse-UCSC-4-21-10.pdf" class="internal" title="JBrowse-UCSC-4-21-10.pdf">PDF</a>
 - August 2009 - [GMOD Community
  Meeting](../August_2009_GMOD_Meeting):
  [Talk
@@ -272,16 +212,7 @@ Tutorial explaining how to browse structural variants from the
 
 Please direct questions and inquiries regarding JBrowse to the mailing
 lists below._Requests for help should be directed to
-<a href="mailto:gmod-ajax@lists.sourceforge.net" class="external text"
-
-| | -------------------------------------------------- | ---------------------------------------------------------------- | ----------------------------------------------------------------------- | ---------- | | Mailing List Link | Description | Archive(s) | **JBrowse** | <a href="https://lists.sourceforge.net/lists/listinfo/gmod-ajax" | class="external text" rel="nofollow">gmod-ajax</a> | **JBrowse** help and general questions. | <a href="http://gmod.827538.n3.nabble.com/JBrowse-Support-f815920.html" |
-
-class="external text" rel="nofollow">Nabble</a> (2010/05+), <a href="https://lists.sourceforge.net/lists/listinfo/gmod-ajax"
-class="external text" rel="nofollow">Sourceforge</a> | | <a
-href="https://calmail.berkeley.edu/manage/list/listinfo/jbrowse-dev@lists.berkeley.edu"
-class="external text" rel="nofollow">jbrowse-dev</a> | **JBrowse** development discussions. | <a
-href="http://gmod.827538.n3.nabble.com/JBrowse-Development-f3296666.html"
-class="external text" rel="nofollow">Nabble</a> (2011/08+) |
+| | -------------------------------------------------- | ---------------------------------------------------------------- | ----------------------------------------------------------------------- | ---------- | | Mailing List Link | Description | Archive(s) | **JBrowse** | <a href="https://lists.sourceforge.net/lists/listinfo/gmod-ajax" | class="external text" rel="nofollow">gmod-ajax</a> | **JBrowse** help and general questions. | <a href="http://gmod.827538.n3.nabble.com/JBrowse-Support-f815920.html" | class="external text" rel="nofollow">Nabble</a> (2010/05+), <a href="https://lists.sourceforge.net/lists/listinfo/gmod-ajax" class="external text" rel="nofollow">Sourceforge</a> | | <a href="https://calmail.berkeley.edu/manage/list/listinfo/jbrowse-dev@lists.berkeley.edu" class="external text" rel="nofollow">jbrowse-dev</a> | **JBrowse** development discussions. | <a href="http://gmod.827538.n3.nabble.com/JBrowse-Development-f3296666.html" class="external text" rel="nofollow">Nabble</a> (2011/08+) |
 
 gmod-ajax@lists.sourceforge.net
 
@@ -289,27 +220,17 @@ gmod-ajax@lists.sourceforge.net
 
 Public installations of JBrowse:
 
-- <a href="http://genomesunzipped.org/jbrowse" class="external text"
- rel="nofollow">Genomes Unzipped: Public Personal Genomics</a>
-- <a href="http://beetlebase.org" class="external text"
- rel="nofollow">BeetleBase</a>
-- <a href="http://www.medicinalgenomics.com/the-jane-ome/"
- class="external text" rel="nofollow">The Jane-Ome, medicinal marijuana
- project</a>
-- <a href="http://icemangenome.net/‎" class="external text"
- rel="nofollow">Ice Man Genome</a>
+-  rel="nofollow">Genomes Unzipped: Public Personal Genomics</a>
+-  rel="nofollow">BeetleBase</a>
+- <a href="http://www.medicinalgenomics.com/the-jane-ome/" -  rel="nofollow">Ice Man Genome</a>
  Browse the genome of Ötzi the ice man
 
 ## JBrowse Development
 
 ### Current status
 
-The <a href="http://github.com/GMOD/jbrowse" class="external text"
-
-Please feel very free to fork the code on GitHub and make modifications
+The Please feel very free to fork the code on GitHub and make modifications
 and improvements, submitting pull requests. GitHub has a very nice
-<a href="http://help.github.com/fork-a-repo/" class="external text"
-
 development.
 
 ## More on JBrowse
@@ -337,31 +258,21 @@ web
 
 [Has URL](../Property:Has_URL)
 
-<a href="http://jbrowse.org/install/" class="external free"
+,
 
 ,
-<a href="http://jbrowse.org" class="external free"
 
 ,
-<a href="http://twitter.com/usejbrowse" class="external free"
 
 ,
-<a href="http://github.com/GMOD/jbrowse" class="external free"
 
 ,
-<a href="http://jbrowse.org/demos" class="external free"
 
 ,
-<a href="http://icemangenome.net/%E2%80%8E" class="external free"
 
 ,
-<a href="http://genomesunzipped.org/jbrowse" class="external free"
 
-,
-<a href="http://beetlebase.org" class="external free"
-
-and <a href="http://www.medicinalgenomics.com/the-jane-ome/"
-
+and 
 [Has description](../Property:Has_description)
 
 JBrowse is a genome browser with a fully d<span class="smw-highlighter"

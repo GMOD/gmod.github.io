@@ -132,8 +132,6 @@ not have a different table for each kind of feature; all features are
 stored in the [feature](#Table:_feature) table.
 
 Feature types are taken from the
-<a href="http://www.sequenceontology.org/" class="external text"
-
 [Controlled Vocabulary module](/wiki/Chado_CV_Module), also
 known as _cv_). Types of feature are differentiated using a _type_id_
 column, which is a foreign key to the
@@ -150,55 +148,7 @@ and so on refers to features of that Sequence Ontology type.
 
 A selection of Chado-relevant types from SO are shown below:
 
-| SO Term | SO id | ------- | ----- | <a href="http://www.sequenceontology.org/miSO/SO_CVS/exon.html"
-class="external text" rel="nofollow">Exon</a> | SL:0000025 | <a href="http://www.sequenceontology.org/miSO/SO_CVS/intron.html"
-class="external text" rel="nofollow">Intron</a> | SL:0000027 | <a href="http://www.sequenceontology.org/miSO/SO_CVS/mRNA.html"
-class="external text" rel="nofollow">mRNA</a> | SL:0000037 | <a href="http://www.sequenceontology.org/miSO/SO_CVS/miRNA"
-class="external text" rel="nofollow">miRNA</a> | SL:0000044 | <a href="http://www.sequenceontology.org/miSO/SO_CVS/regulatory_element"
-class="external text" rel="nofollow">regulatory_element</a> | SL:0000052 | <a
-href="http://www.sequenceontology.org/miSO/SO_CVS/transcription_factor_binding_site.html"
-
-Sequence Ontology Examples
-
-The Chado [feature](#Table:_feature) table has a text-valued column
-named _residues_ for storing the sequence of the feature. The value of
-this column is string of
-<a href="http://bioinformatics.org/sms/iupac.html" class="external text"
-
-biochemical residues encoded by the feature. This column is optional,
-because the sequence of the feature may not be known. Even if the
-sequence of a feature is known, it may not be desirable to store it in
-the [feature](#Table:_feature) table, as it may be possible to infer the
-sequence from the sequence of other features in the database. For
-example, exon sequences are generally not stored, as these can trivially
-be inferred from the sequence of the genomic feature on which the exon
-is located. In contrast, mRNA and other processed transcript sequences
-are stored as it is less trivial and more computationally expensive to
-dynamically splice together the mRNA sequence.
-
-It is important to realize that the existence of a row in the
-[feature](#Table:_feature) table does not necessarily imply that the
-feature has been characterized as a result of genome annotation. It is
-possible to have features of SO type gene for genes that have only been
-characterized through genetic studies, and for which neither sequence
-nor sequence location is known. This is in contrast to other feature
-schemas (such as [GFF](/wiki/GFF)) in which it is not possible to
-represent features without representing a location in sequence
-coordinates. This design decision is crucial for the use of Chado as a
-database for integrating information about the same entity from multiple
-perspectives.
-
-Because the sequence is stored as a column in the
-[feature](#Table:_feature) table rather than as an independent table,
-sequences cannot exist in the absence of a row in the feature table;
-sequences are dependent upon features. This is in contrast with almost
-all other genomics schemas that allow independent treatment of sequences
-and features. This design decision follows for both philosophical and
-prag- matic reasons. The [feature](#Table:_feature) table also contains
-columns _seqlen_ and _md5checksum_, for storing the length of the
-sequence and the 32-character checksum computed using the MD5 \[RL
-Rivest. <a href="http://tools.ietf.org/html/rfc1321"
-class="external mw-magiclink-rfc" rel="nofollow">RFC 1321</a>: The md5
+| SO Term | SO id | ------- | ----- | <a href="http://www.sequenceontology.org/miSO/SO_CVS/exon.html" class="external text" rel="nofollow">Exon</a> | SL:0000025 | <a href="http://www.sequenceontology.org/miSO/SO_CVS/intron.html" class="external text" rel="nofollow">Intron</a> | SL:0000027 | <a href="http://www.sequenceontology.org/miSO/SO_CVS/mRNA.html" class="external text" rel="nofollow">mRNA</a> | SL:0000037 | <a href="http://www.sequenceontology.org/miSO/SO_CVS/miRNA" class="external text" rel="nofollow">miRNA</a> | SL:0000044 | <a href="http://www.sequenceontology.org/miSO/SO_CVS/regulatory_element" class="external text" rel="nofollow">regulatory_element</a> | SL:0000052 | <a href="http://www.sequenceontology.org/miSO/SO_CVS/transcription_factor_binding_site.html" Sequence Ontology Examples The Chado [feature](#Table:_feature) table has a text-valued column named _residues_ for storing the sequence of the feature. The value of this column is string of biochemical residues encoded by the feature. This column is optional, because the sequence of the feature may not be known. Even if the sequence of a feature is known, it may not be desirable to store it in the [feature](#Table:_feature) table, as it may be possible to infer the sequence from the sequence of other features in the database. For example, exon sequences are generally not stored, as these can trivially be inferred from the sequence of the genomic feature on which the exon is located. In contrast, mRNA and other processed transcript sequences are stored as it is less trivial and more computationally expensive to dynamically splice together the mRNA sequence. It is important to realize that the existence of a row in the [feature](#Table:_feature) table does not necessarily imply that the feature has been characterized as a result of genome annotation. It is possible to have features of SO type gene for genes that have only been characterized through genetic studies, and for which neither sequence nor sequence location is known. This is in contrast to other feature schemas (such as [GFF](/wiki/GFF)) in which it is not possible to represent features without representing a location in sequence coordinates. This design decision is crucial for the use of Chado as a database for integrating information about the same entity from multiple perspectives. Because the sequence is stored as a column in the [feature](#Table:_feature) table rather than as an independent table, sequences cannot exist in the absence of a row in the feature table; sequences are dependent upon features. This is in contrast with almost all other genomics schemas that allow independent treatment of sequences and features. This design decision follows for both philosophical and prag- matic reasons. The [feature](#Table:_feature) table also contains columns _seqlen_ and _md5checksum_, for storing the length of the sequence and the 32-character checksum computed using the MD5 \[RL Rivest. <a href="http://tools.ietf.org/html/rfc1321" class="external mw-magiclink-rfc" rel="nofollow">RFC 1321</a>: The md5
 message-digest algorithm. Technical report, Internet Activities Board,
 April 1992.\] algorithm. The length and checksum can be stored even when
 the _residues_ column is null valued. The checksum is useful for
@@ -206,12 +156,10 @@ checking if two or more features share the same sequence, without
 comparing the entire sequence string.
 
 The existence of these columns means that this table is no longer in
-<a href="http://en.wikipedia.org/wiki/Third_normal_form" class="extiw"
-title="wp:Third normal form">third normal form (3NF)</a>, which is
+<a href="http://en.wikipedia.org/wiki/Third_normal_form" class="extiw" title="wp:Third normal form">third normal form (3NF)</a>, which is
 usually a desirable formal property of relational database. On balance,
 the utility of these columns outweighs the disadvantages of violating
-<a href="http://en.wikipedia.org/wiki/Third_normal_form" class="extiw"
-title="wp:Third normal form">3NF</a>. In practical terms, it means that
+<a href="http://en.wikipedia.org/wiki/Third_normal_form" class="extiw" title="wp:Third normal form">3NF</a>. In practical terms, it means that
 the values of the _residues, seqlen_ and _md5checksum_ columns are
 interdependent and cannot be updated independently of one another.
 
@@ -349,8 +297,7 @@ not require this ﬂexibility; features are typically located relative to
 chromosomes or chromosomes arms. Nevertheless, the ability to store such
 localization networks or location graphs can be useful for unfinished
 genomes or parts of genomes such as
-<a href="http://en.wikipedia.org/wiki/Heterochromatin" class="extiw"
-title="wp:Heterochromatin">heterochromatin</a>, in which it is desirable
+<a href="http://en.wikipedia.org/wiki/Heterochromatin" class="extiw" title="wp:Heterochromatin">heterochromatin</a>, in which it is desirable
 to locate features relative to stable contigs or scaffolds, which are
 themselves localized in an unstable assembly to chromosomes or
 chromosome arms. Localization chains do not necessarily only span
@@ -430,12 +377,9 @@ relative to the query (as is the default for most features), and a rank
 of 1 indicates a location relative to the subject (hit) feature.
 
 For multiple alignments (e.g.
-<a href="http://www.bioperl.org/wiki/Clustalw" class="extiw"
-title="bp:Clustalw">CLUSTALW</a> results), this scheme is extended to
+<a href="http://www.bioperl.org/wiki/Clustalw" class="extiw" title="bp:Clustalw">CLUSTALW</a> results), this scheme is extended to
 unbounded ranks \[0..n\], with arbitrary ordering. Alignments are stored
-in the residue info column. <a
-href="http://www.ensembl.org/info/software/Pdoc/ensembl/modules/Bio/EnsEMBL/Utils/CigarString.html"
-class="external text" rel="nofollow">CIGAR</a> format is used for
+in the residue info column. <a href="http://www.ensembl.org/info/software/Pdoc/ensembl/modules/Bio/EnsEMBL/Utils/CigarString.html" class="external text" rel="nofollow">CIGAR</a> format is used for
 pairwise alignments.
 
 Multiple featurelocs may also be required for features of type "sequence
@@ -487,11 +431,7 @@ the “hit” is visible.
 
 There is a crucial difference between the Chado location model and the
 sequence location model used in other schemas, such as [GFF](/wiki/GFF),
-GenBank, <a href="http://biosql.org" class="external text"
-
-<a href="http://bioperl.org" class="external text"
-
-First, Chado is the only model to use the concept of rank and locgroup.
+GenBank, First, Chado is the only model to use the concept of rank and locgroup.
 Second, and perhaps more important, all these other models allow
 discontiguous locations (also known as "split locations"). These will be
 familiar to anyone who has inspected GenBank annotated DNA records for
@@ -546,8 +486,6 @@ Chado solves this by using an extensible mechanism for attaching
 attribute-value pairs to features via the
 [featureprop](#Table:_featureprop) table. The _featureprop.type_id_
 foreign key column references a property in the
-<a href="http://www.sequenceontology.org/" class="external text"
-
 value filler for that property. Sets or lists of values for any property
 can be stored in the [featureprop](#Table:_featureprop) table,
 differentiated by the value of the _rank_ column. Provenance for the
@@ -586,10 +524,7 @@ locally accessioned; a sample trigger is provided with the schema.
 ## Feature Annotations
 
 Detailed annotations, such as associations to
-<a href="http://geneontology.org" class="external text"
-
-<a href="http://obofoundry" class="external text" rel="nofollow">Cell
-Ontology</a> terms, can be attached to features using the
+<a href="http://obofoundry" class="external text" rel="nofollow">Cell Ontology</a> terms, can be attached to features using the
 [feature_cvterm](#Table:_feature_cvterm) linking table. This allows
 multiple ontology terms to be associated with each feature.
 
@@ -621,10 +556,6 @@ connects two features via the _subject_id_ and _object_id_ columns
 (foreign keys referring to the [feature](#Table:_feature) table) and a
 _type_id_ (a foreign key referring to a relationship type in an
 ontology, either
-<a href="http://sequenceontology.org" class="external text"
-
-<a href="http://obofoundry.org/ro/" class="external text"
-
 nature of the relationship between subject and object features.
 
 The core relationships between features are part-whole (_part_of_) or
@@ -637,8 +568,6 @@ biological relationship. To say ”transcripts are part of exons” is
 either grammatically or biologically incorrect.
 
 We use this same terminology (which comes from
-<a href="http://www.w3.org/RDF/" class="external text"
-
 module](/wiki/Chado_CV_Module). The collection of features
 and feature relationships can be considered as vertices and edges in a
 graph, known as the Feature Graph (FG). Example feature graphs are shown
@@ -655,8 +584,6 @@ between transcripts, etc.
 Although the chado schema admits any FG, certain configurations are
 biologically meaningless, and should not be used. The FG can be
 constrained by the
-<a href="http://sequenceontology.org" class="external text"
-
 required for complex applications to be interoperable.
 
 Unlike the LG, the FG may be cyclic, although cycles in the FG are not
@@ -690,8 +617,6 @@ this is enforced by the DBMS.
 #### Layer 1: Ontologies
 
 Level 1 conformance is minimal conformance to
-<a href="http://sequenceontology.org" class="external text"
-
 feature relationship.types must be SO relationship types.
 
 #### Level 2: Graph
@@ -720,8 +645,6 @@ appear below. We plan on updating our terms with SO terms very soon.
 
 #### SO terms used for Standard Central-dogma Gene Model
 
-<a href="http://flybase.org" class="external text"
-
 derivable\].
 
 <a href="http://tigr.org" class="external text" rel="nofollow">TIGR</a>:
@@ -733,8 +656,6 @@ NOTE: we should be using ’polypeptide’ instead of ’protein’. For now,
 software should be tolerant of both these uses.
 
 #### SO terms Used for Storing Alignments
-
-<a href="http://flybase.org" class="external text"
 
 <a href="http://tigr.org" class="external text" rel="nofollow">TIGR</a>:
 match
@@ -751,8 +672,6 @@ paralogous/orthologous gene families.
 
 #### feature_relationship Types
 
-<a href="http://flybase.org" class="external text"
-
 producedby (for protein to mRNA)
 
 <a href="http://tigr.org" class="external text" rel="nofollow">TIGR</a>:
@@ -767,8 +686,6 @@ NOTE: the main difference between FB and TIGR here is that TIGR
 introduce an intermediate CDS feature between mRNA and protein.
 
 #### featureloc Policy
-
-<a href="http://flybase.org" class="external text"
 
 gene model are located relative to the same srcfeature (the chromosome
 arm). No redundant locations (i.e. featureloc.group ¿ 0) are used.
@@ -805,8 +722,6 @@ coverage, heterochromatin).
 
 #### Non-central Dogma Gene Models
 
-<a href="http://flybase.org" class="external text"
-
 models; noncoding gene models and pseudogenes \[need to fill in more
 details here\].
 
@@ -816,8 +731,6 @@ occasional non-coding ORF.
 
 #### Other Features
 
-<a href="http://flybase.org" class="external text"
-
 other feature types, including polyA site and se- quence variant \[need
 to fill in details\].
 
@@ -825,8 +738,6 @@ to fill in details\].
 using ’SNP’ in some databases.
 
 #### Derivable Feature Types
-
-<a href="http://flybase.org" class="external text"
 
 intergenic region) are not included. Feature typing is always done to
 the most specific, non-derivale level. For example, we never use types
@@ -844,8 +755,6 @@ software that expects to find these if you want the software to work on
 different chado db instances.
 
 #### Sequence Variants
-
-<a href="http://flybase.org" class="external text"
 
 lacking full detail.
 
@@ -887,35 +796,32 @@ such as hits and HSPs and so on; see the Sequence Ontology for more.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>feature_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_dbxref"
-title="Chado Tables">dbxref</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_dbxref" title="Chado Tables">dbxref</a></p></td>
 <td>dbxref_id</td>
 <td>integer</td>
 <td><em></em><br />
 <br />
 An optional primary public stable identifier for this feature. Secondary
 identifiers and external dbxrefs go in the table feature_dbxref.</td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_organism"
-title="Chado Tables">organism</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_organism" title="Chado Tables">organism</a></p></td>
 <td>organism_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
 <br />
 The organism to which this feature belongs. This column is
 mandatory.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>name</td>
@@ -924,7 +830,7 @@ mandatory.</td>
 <br />
 The optional human-readable common name for a feature, for display
 purposes.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>uniquename</td>
@@ -934,7 +840,7 @@ purposes.</td>
 The unique name for a feature; may not be necessarily be particularly
 human-readable, although this is preferred. This name must be unique for
 this type of feature within this organism.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>residues</td>
@@ -949,7 +855,7 @@ value for this column be manifested for features which may may
 non-contiguous sublocations (e.g. transcripts), since derivation at
 query time is non-trivial. For expressed sequence, the DNA sequence
 should be used rather than the RNA sequence.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>seqlen</td>
@@ -962,7 +868,7 @@ This column is required because the location may be unknown and the
 residue sequence may not be manifested, yet it may be desirable to store
 and query the length of the feature. The seqlen should always be
 manifested where the length of the sequence is known.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>md5checksum</td>
@@ -973,10 +879,9 @@ The 32-character checksum of the sequence, calculated using the MD5
 algorithm. This is practically guaranteed to be unique for any feature.
 This column thus acts as a unique identifier on the mathematical
 sequence.</td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>type_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
@@ -984,7 +889,7 @@ title="Chado Tables">cvterm</a></p></td>
 A required reference to a table:cvterm giving the feature type. This
 will typically be a Sequence Ontology identifier. This column is thus
 used to subclass the feature table.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>is_analysis</td>
@@ -998,7 +903,7 @@ fuzzy, this should be determined on a per-project basis in a consistent
 manner. One requirement is that there should only be one non-analysis
 version of each wild-type gene feature in a genome, whereas the same
 gene feature can be predicted multiple times in different analyses.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>is_obsolete</td>
@@ -1008,7 +913,7 @@ gene feature can be predicted multiple times in different analyses.</td>
 Boolean indicating whether this feature has been obsoleted. Some chado
 instances may choose to simply remove the feature altogether, others may
 choose to keep an obsolete row in the table.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>timeaccessioned</td>
@@ -1019,7 +924,7 @@ zone</em><br />
 For handling object accession or modification timestamps (as opposed to
 database auditing data, handled elsewhere). The expectation is that
 these fields would be available to software interacting with chado.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>timelastmodified</td>
@@ -1030,8 +935,7 @@ zone</em><br />
 For handling object accession or modification timestamps (as opposed to
 database auditing data, handled elsewhere). The expectation is that
 these fields would be available to software interacting with chado.</td>
-</tr>
-</tbody>
+
 </table>
 
 feature Structure
@@ -1076,32 +980,28 @@ Associate a term from a cv with a feature, for example, GO annotation.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>feature_cvterm_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_feature"
-title="Chado Tables">feature</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_feature" title="Chado Tables">feature</a></p></td>
 <td>feature_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>cvterm_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_pub"
-title="Chado Tables">pub</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_pub" title="Chado Tables">pub</a></p></td>
 <td>pub_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
@@ -1110,7 +1010,7 @@ Provenance for the annotation. Each annotation should have a single
 primary publication (which may be of the appropriate type for
 computational analyses) where more details can be found. Additional
 provenance dbxrefs can be attached using feature_cvterm_dbxref.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>is_not</td>
@@ -1121,8 +1021,7 @@ If this is set to true, then this annotation is interpreted as a
 NEGATIVE annotation - i.e. the feature does NOT have the specified
 function, process, component, part, etc. See GO docs for more
 details.</td>
-</tr>
-</tbody>
+
 </table>
 
 feature_cvterm Structure
@@ -1143,7 +1042,6 @@ that was inferred via a protein-protein interaction may be backed by by
 referring to the dbxref for the alternate protein. Corresponds to the
 WITH column in a GO gene association file (but can also be used for
 other analogous associations). See
-<a href="http://www.geneontology.org/doc/GO.annotation.shtml#file#file"
 
 for more details.
 
@@ -1188,25 +1086,22 @@ for meanings of type_id, value and rank.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>feature_cvtermprop_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_feature_cvterm"
-title="Chado Tables">feature_cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_feature_cvterm" title="Chado Tables">feature_cvterm</a></p></td>
 <td>feature_cvterm_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>type_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
@@ -1214,7 +1109,7 @@ title="Chado Tables">cvterm</a></p></td>
 The name of the property/slot is a cvterm. The meaning of the property
 is defined in that cvterm. cvterms may come from the OBO evidence code
 cv.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>value</td>
@@ -1224,7 +1119,7 @@ cv.</td>
 The value of the property, represented as text. Numeric values are
 converted to their text representation. This is less efficient than
 using native database types, but is easier to query.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>rank</td>
@@ -1235,8 +1130,7 @@ Property-Value ordering. Any feature_cvterm can have multiple values for
 any particular property type - these are ordered in a list using rank,
 counting from zero. For properties that are single-valued rather than
 multi-valued, the default 0 value should be used.</td>
-</tr>
-</tbody>
+
 </table>
 
 feature_cvtermprop Structure
@@ -1262,29 +1156,26 @@ identifiers should use feature.dbxref_id.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>feature_dbxref_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_feature"
-title="Chado Tables">feature</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_feature" title="Chado Tables">feature</a></p></td>
 <td>feature_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_dbxref"
-title="Chado Tables">dbxref</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_dbxref" title="Chado Tables">dbxref</a></p></td>
 <td>dbxref_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>is_current</td>
@@ -1294,8 +1185,7 @@ title="Chado Tables">dbxref</a></p></td>
 True if this secondary dbxref is the most up to date accession in the
 corresponding db. Retired accessions should set this field to
 false.</td>
-</tr>
-</tbody>
+
 </table>
 
 feature_dbxref Structure
@@ -1353,38 +1243,34 @@ introns.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>feature_relationship_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_feature"
-title="Chado Tables">feature</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_feature" title="Chado Tables">feature</a></p></td>
 <td>subject_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
 <br />
 The subject of the subj-predicate-obj sentence. This is typically the
 subfeature.</td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_feature"
-title="Chado Tables">feature</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_feature" title="Chado Tables">feature</a></p></td>
 <td>object_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
 <br />
 The object of the subj-predicate-obj sentence. This is typically the
 container feature.</td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>type_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
@@ -1394,7 +1280,7 @@ typically from the OBO relationship ontology, although other
 relationship types are allowed. The most common relationship type is
 OBO_REL:part_of. Valid relationship types are constrained by the
 Sequence Ontology.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>value</td>
@@ -1402,7 +1288,7 @@ Sequence Ontology.</td>
 <td><em></em><br />
 <br />
 Additional notes or comments.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>rank</td>
@@ -1413,8 +1299,7 @@ The ordering of subject features with respect to the object feature may
 be important (for example, exon ordering on a transcript - not always
 derivable if you take trans spliced genes into consideration). Rank is
 used to order these; starts from zero.</td>
-</tr>
-</tbody>
+
 </table>
 
 feature_relationship Structure
@@ -1459,25 +1344,22 @@ feature_relationship is only true in certain contexts.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>feature_relationshipprop_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_feature_relationship"
-title="Chado Tables">feature_relationship</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_feature_relationship" title="Chado Tables">feature_relationship</a></p></td>
 <td>feature_relationship_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>type_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
@@ -1485,7 +1367,7 @@ title="Chado Tables">cvterm</a></p></td>
 The name of the property/slot is a cvterm. The meaning of the property
 is defined in that cvterm. Currently there is no standard ontology for
 feature_relationship property types.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>value</td>
@@ -1495,7 +1377,7 @@ feature_relationship property types.</td>
 The value of the property, represented as text. Numeric values are
 converted to their text representation. This is less efficient than
 using native database types, but is easier to query.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>rank</td>
@@ -1506,8 +1388,7 @@ Property-Value ordering. Any feature_relationship can have multiple
 values for any particular property type - these are ordered in a list
 using rank, counting from zero. For properties that are single-valued
 rather than multi-valued, the default 0 value should be used.</td>
-</tr>
-</tbody>
+
 </table>
 
 feature_relationshipprop Structure
@@ -1546,39 +1427,35 @@ Linking table between feature and synonym.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>feature_synonym_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_synonym"
-title="Chado Tables">synonym</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_synonym" title="Chado Tables">synonym</a></p></td>
 <td>synonym_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_feature"
-title="Chado Tables">feature</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_feature" title="Chado Tables">feature</a></p></td>
 <td>feature_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_pub"
-title="Chado Tables">pub</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_pub" title="Chado Tables">pub</a></p></td>
 <td>pub_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
 <br />
 The pub_id link is for relating the usage of a given synonym to the
 publication in which it was used.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>is_current</td>
@@ -1587,7 +1464,7 @@ publication in which it was used.</td>
 <br />
 The is_current boolean indicates whether the linked synonym is the
 current -official- symbol for the linked feature.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>is_internal</td>
@@ -1602,8 +1479,7 @@ was not used deliberately (e.g. there was a typo which went public),
 then the is_internal boolean may be set to -true- so that it is known
 that the synonym is -internal- and should be queryable but should not be
 listed in reports as a valid synonym.</td>
-</tr>
-</tbody>
+
 </table>
 
 feature_synonym Structure
@@ -1646,28 +1522,25 @@ nothing should be located relative to itself.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>featureloc_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_feature"
-title="Chado Tables">feature</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_feature" title="Chado Tables">feature</a></p></td>
 <td>feature_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
 <br />
 The feature that is being located. Any feature can have zero or more
 featurelocs.</td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_feature"
-title="Chado Tables">feature</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_feature" title="Chado Tables">feature</a></p></td>
 <td>srcfeature_id</td>
 <td>integer</td>
 <td><em></em><br />
@@ -1677,7 +1550,7 @@ relative to another feature (however, this column is nullable, because
 the srcfeature may not be known). All locations are -proper- that is,
 nothing should be located relative to itself. No cycles are allowed in
 the featureloc graph.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>fmin</td>
@@ -1690,7 +1563,7 @@ this is confusing because it does not necessarily represent the 5-prime
 coordinate. Important: This is space-based (interbase) coordinates,
 counting from zero. To convert this to the leftmost position in a
 base-oriented system (eg GFF, Bioperl), add 1 to fmin.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>is_fmin_partial</td>
@@ -1699,7 +1572,7 @@ base-oriented system (eg GFF, Bioperl), add 1 to fmin.</td>
 <br />
 This is typically false, but may be true if the value for column:fmin is
 inaccurate or the leftmost part of the range is unknown/unbounded.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>fmax</td>
@@ -1713,7 +1586,7 @@ coordinate. Important: This is space-based (interbase) coordinates,
 counting from zero. No conversion is required to go from fmax to the
 rightmost coordinate in a base-oriented system that counts from 1 (e.g.
 GFF, Bioperl).</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>is_fmax_partial</td>
@@ -1722,7 +1595,7 @@ GFF, Bioperl).</td>
 <br />
 This is typically false, but may be true if the value for column:fmax is
 inaccurate or the rightmost part of the range is unknown/unbounded.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>strand</td>
@@ -1731,7 +1604,7 @@ inaccurate or the rightmost part of the range is unknown/unbounded.</td>
 <br />
 The orientation/directionality of the location. Should be 0, -1 or
 +1.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>phase</td>
@@ -1743,7 +1616,7 @@ It may not be possible to manifest this column for some features such as
 exons, because the phase is dependant on the spliceform (the same exon
 can appear in multiple spliceforms). This column is mostly useful for
 predicted exons and CDSs.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>residue_info</td>
@@ -1758,7 +1631,7 @@ format). Note on variation features; even if we do not want to
 instantiate a mutant chromosome/contig feature, we can still represent a
 SNP etc with 2 locations, one (rank 0) on the genome, the other (rank 1)
 would have most fields null, except for alternative residues.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>locgroup</td>
@@ -1785,7 +1658,7 @@ keep redundant locations on both contigs and chromosomes. We would thus
 have 4 locations for the single conserved region feature - two distinct
 locgroups (contig level and chromosome level) and two distinct ranks
 (for the two species).</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>rank</td>
@@ -1800,8 +1673,7 @@ multiple alignments, assignment of rank is arbitrary. Rank is also used
 for sequence_variant features, such as SNPs. Rank=0 indicates the
 wildtype (or baseline) feature, Rank=1 indicates the mutant (or
 compared) feature.</td>
-</tr>
-</tbody>
+
 </table>
 
 featureloc Structure
@@ -1847,25 +1719,22 @@ relational schema, and is completely extensible.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>featureprop_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_feature"
-title="Chado Tables">feature</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_feature" title="Chado Tables">feature</a></p></td>
 <td>feature_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>type_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
@@ -1875,7 +1744,7 @@ is defined in that cvterm. Certain property types will only apply to
 certain feature types (e.g. the anticodon property will only apply to
 tRNA features) ; the types here come from the sequence feature property
 ontology.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>value</td>
@@ -1885,7 +1754,7 @@ ontology.</td>
 The value of the property, represented as text. Numeric values are
 converted to their text representation. This is less efficient than
 using native database types, but is easier to query.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>rank</td>
@@ -1896,8 +1765,7 @@ Property-Value ordering. Any feature can have multiple values for any
 particular property type - these are ordered in a list using rank,
 counting from zero. For properties that are single-valued rather than
 multi-valued, the default 0 value should be used</td>
-</tr>
-</tbody>
+
 </table>
 
 featureprop Structure
@@ -1938,15 +1806,14 @@ same synonym can apply to multiple features.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>synonym_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>name</td>
@@ -1955,16 +1822,15 @@ same synonym can apply to multiple features.
 <br />
 The synonym itself. Should be human-readable machine-searchable ascii
 text.</td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>type_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
 <br />
 Types would be symbol and fullname for now.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>synonym_sgml</td>
@@ -1973,8 +1839,7 @@ Types would be symbol and fullname for now.</td>
 <br />
 The fully specified synonym, with any non-ascii characters encoded in
 SGML.</td>
-</tr>
-</tbody>
+
 </table>
 
 synonym Structure

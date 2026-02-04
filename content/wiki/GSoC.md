@@ -22,9 +22,7 @@ width="373" height="373" alt="GoogleSummer 2016logo.jpg" />](/wiki/GSoC)
 
 ## Google Summer of Code 2026 @ Open Genome Informatics
 
-**<a href="https://summerofcode.withgoogle.com/" class="external text"
-
-offers students, developers, and other contributors stipends to write
+**offers students, developers, and other contributors stipends to write
 code for various open-source software projects. We work with many
 open-source, free software, and technology-related groups to identify
 and fund projects over a 12+ week period. Since its inception, twenty-one
@@ -41,43 +39,26 @@ all. The program is open to students and to beginners in open source
 software development. The length of the projects is 90, 175, and
 350-hours, and there is an option to extend the program from the
 standard 12 weeks up to 22 weeks. (*Excerpt from the
-<a href="https://summerofcode.withgoogle.com/" class="external text"
-
 Since 2011, the Open Genome Informatics group has served as an "umbrella
 organization" to a variety of bioinformatics projects, including
 [GMOD](/wiki/Main_Page) and its software projects --
 [JBrowse](/wiki/JBrowse), [Apollo](/wiki/Apollo),
 <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>,
 [Galaxy](/wiki/Galaxy) etc.;
-<a href="http://www.informatics.jax.org/" class="external text"
-
-<a href="https://oicr.on.ca/research-portfolio/" class="external text"
-
-<a href="http://www.reactome.org" class="external text"
-
-<a href="http://www.wormbase.org" class="external text"
-
-<a href="https://bioconda.github.io/" class="external text"
-
 **More information about this year's participating bioinformatics groups
 can be found [here](/wiki/GSOC_Groups).**
 
 To learn more about this year's event and how GSoC works, please refer
-to the <a href="https://developers.google.com/open-source/gsoc/faq"
-class="external text" rel="nofollow">FAQ</a>.
+to the <a href="https://developers.google.com/open-source/gsoc/faq" class="external text" rel="nofollow">FAQ</a>.
 
 ## Mailing lists, IRC, and other ways to get in touch
 
-- Email: <a href="mailto:awright@oicr.on.ca" class="external text"
- rel="nofollow">awright@oicr.on.ca</a>,
- <a href="mailto:rhaw@oicr.on.ca" class="external text"
- rel="nofollow">rhaw@oicr.on.ca</a> **and**
- <a href="mailto:help@gmod.org" class="external text"
- rel="nofollow">help@gmod.org</a> -- find out more about GSoC, a
+- Email:  rel="nofollow">awright@oicr.on.ca</a>,
+  rel="nofollow">rhaw@oicr.on.ca</a> **and**
+  rel="nofollow">help@gmod.org</a> -- find out more about GSoC, a
  specific project, or your potential mentor(s).
 - Discussion mailing lists:
- <a href="http://groups.google.com/group/genome-informatics"
- class="external text" rel="nofollow">Genome Informatics Google
+ 
  Groups</a> - ask about our projects; join the community!
 - Students and Mentors can email both
  Robin and Adam to get more information about the
@@ -106,8 +87,7 @@ open-source programmers.
 Right now, it is the organization application process for GSoC - we won't
 know if Open Genome Informatics has been accepted as a GSOC 2026
 mentoring organization until
-<a href="https://developers.google.com/open-source/gsoc/timeline"
-class="external text" rel="nofollow">February 22nd</a>. Nevertheless, it
+<a href="https://developers.google.com/open-source/gsoc/timeline" class="external text" rel="nofollow">February 22nd</a>. Nevertheless, it
 is a perfect time if students would like to talk to mentors about
 project ideas. If you are interested in mentoring, please check the
 Mentors section below, and contact the organization admin.

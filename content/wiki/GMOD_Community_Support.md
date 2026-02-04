@@ -88,8 +88,6 @@ These include the following:
 ### GMOD for Evolutionary Biology
 
 The primary Community Support staff is located at and managed by
-<a href="http://www.nescent.org" class="external text"
-
 GMOD and NESCent. One of NESCent's goals is to promote the adoption of
 GMOD for data management, analysis, and visualization needs for the
 genome-scale information being generated in , in particular for
@@ -102,12 +100,9 @@ phylogenetics.
 ## Please share your feedback
 
 The Community Support staff needs your feedback to help guide their
-priorities. Please <a href="mailto:help@gmod.org" class="external text"
-
-- You have a suggestion for a tutorial topic.
+priorities. Please - You have a suggestion for a tutorial topic.
 - You are interested in attending a tutorial either at a conference or
- at <a href="http://www.nescent.org" class="external text"
- rel="nofollow">NESCent</a>.
+ at  rel="nofollow">NESCent</a>.
 - You have suggestions on conferences or meetings where a GMOD tutorial
  or poster should be presented.
 - You have a suggestion for improving the documentation or web site.
@@ -118,12 +113,9 @@ priorities. Please <a href="mailto:help@gmod.org" class="external text"
 ## Acknowledgements and History
 
 The GMOD Community Support began as a collaboration between GMOD and the
-<a href="http://www.nescent.org" class="external text"
-
 was initially managed by NESCent.
 
-<a href="http://www.bioperl.org/wiki/Brian" class="extiw"
-title="bp:Brian">Brian Osborne</a> started the [GMOD Help
+<a href="http://www.bioperl.org/wiki/Brian" class="extiw" title="bp:Brian">Brian Osborne</a> started the [GMOD Help
 Desk](/wiki/GMOD_Help_Desk) in 2006 and, among other things,
 created this wiki. In 2007 Dave
 Clements took over, who held the
@@ -137,25 +129,8 @@ Some community support functions are also provided by several other
 members of the GMOD community, notably Scott
 Cain, the GMOD Project Coordinator.
 
-The GMOD Help Desk was funded by <a
-href="http://crisp.cit.nih.gov/crisp/CRISP_LIB.getdoc?textkey=7234938&amp;p_grant_num=1R01HG004483-01&amp;p_query=&amp;ticket=&amp;p_audit_session_id=&amp;p_keywords="
-class="external text" rel="nofollow">NIH grant 1R01HG004483-01</a> under
-<a href="http://biowiki.org/IanHolmes" class="external text"
-
+The GMOD Help Desk was funded by <a href="http://crisp.cit.nih.gov/crisp/CRISP_LIB.getdoc?textkey=7234938&amp;p_grant_num=1R01HG004483-01&amp;p_query=&amp;ticket=&amp;p_audit_session_id=&amp;p_keywords=" class="external text" rel="nofollow">NIH grant 1R01HG004483-01</a> under
 href="http://crisp.cit.nih.gov/crisp/CRISP_LIB.getdoc?textkey=7237890&amp;p_grant_num=5U24GM077905-02&amp;p_query=&amp;ticket=55662137&amp;p_audit_session_id=288899622&amp;p_keywords="
-class="external text" rel="nofollow">NIH grant 5U24GM077905-02</a> under
-<a href="http://hulab.tamu.edu/" class="external text"
+<a href="http://www.ars.usda.gov/pandp/docs.htm?docid=11095" class="external text" rel="nofollow">Doreen Ware</a>. We thank
 
-<a href="http://www.ars.usda.gov/" class="external text"
-
-<a href="http://www.ars.usda.gov/pandp/docs.htm?docid=11095"
-class="external text" rel="nofollow">Doreen Ware</a>. We thank
-<a href="http://pages.uoregon.edu/pphil/" class="external text"
-
-<a href="http://creskolab.uoregon.edu/" class="external text"
-
-<a href="http://ie2.uoregon.edu/" class="external text"
-rel="nofollow">Institute of Ecology and Evolution (IE<sup>2</sup>)</a>
-at the <a href="http://uoregon.edu" class="external text"
-
-his 3 years.
+at the his 3 years.

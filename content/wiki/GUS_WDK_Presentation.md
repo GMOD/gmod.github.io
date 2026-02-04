@@ -17,8 +17,6 @@ Genome databases typically have distinct layers
 - data presentation
 - curation
 
-<a href="http://www.plasmodb.org" class="external text"
-
 malaria parasite, is a warehouse that integrates a large number of data
 sources about Plasmodium. It does not do curation. The experience of
 PlasmoDB is that the batch data production back end and the web front

@@ -26,8 +26,6 @@ alt="Linux" />
 A free VMware player is available for and
  [operating
 systems](/wiki/Glossary#Operating_System) from
-<a href="http://vmware.com/products/player/" class="external text"
-
 VMware on Mac OS X
 
 Participants can also bring _newer Macs with Intel processors_. The
@@ -46,23 +44,16 @@ VMware Fusion
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/02/VMWareFusionsLogo.jpg" width="48"
 height="48" alt="VMWareFusionsLogo.jpg" /></a>
 
-<a href="http://www.vmware.com/products/fusion/" class="external text"
-
 images, Windows and Linux under Mac OS. **We recommend this option for
 Mac users. There is a fully functional, 30 day free trial version of
 VMware Fusion available for download.**
 
 Mac OS 10.5 (Leopard) and Boot Camp
 
-<a href="http://www.apple.com/macosx/features/bootcamp.html"
-rel="nofollow" title="Boot Camp"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/09/AppleBootCampLogo.jpg" width="48"
 height="60" alt="Boot Camp" /></a>
 
-The <a href="http://www.apple.com/macosx/" class="external text"
-
-<a href="http://www.apple.com/macosx/features/bootcamp.html"
-class="external text" rel="nofollow">Boot Camp</a>, a feature that
+The <a href="http://www.apple.com/macosx/features/bootcamp.html" class="external text" rel="nofollow">Boot Camp</a>, a feature that
 allows you to boot your Mac into another operating system, including
 Windows or Linux. From there you can install the VMware player for your
 OS.\*
@@ -84,16 +75,12 @@ everyone who applied into the course (and we still had a full course).
 
 Participants were responsible for their own transportation, lodging and
 meals. Everyone who flew, came in through
-<a href="http://www.rdu.com/" class="external text"
-
 minute drive from NESCent. Most participants stayed at
-<a href="http://www.millenniumhotels.com/millenniumdurham/index.html"
-class="external text" rel="nofollow">Millennium Hotel Durham</a>, which
+<a href="http://www.millenniumhotels.com/millenniumdurham/index.html" class="external text" rel="nofollow">Millennium Hotel Durham</a>, which
 provided a free shuttle to and from NESCent.
 
 NESCent is adjacent to
-<a href="http://www.ninthst.com/" class="external text"
-rel="nofollow">Durham's 9<sup>th</sup> Street District</a> where
+
 participants ate most of their meals.
 
 # Posters and Fliers
@@ -107,34 +94,25 @@ details shown on the second one have now changed.
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
-<td style="text-align: center;" data-valign="top"><a href="/wiki/File:SummerSchoolPoster2008Thumb.png" class="image"
+<td style="text-align: center;" data-valign="top">
 title="Poster 1"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/80/SummerSchoolPoster2008Thumb.png"
 width="150" height="196" alt="Poster 1" /></a><br />
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/75/SummerSchoolPoster2008.pdf"
-class="internal" title="SummerSchoolPoster2008.pdf">Download</a><br />
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/75/SummerSchoolPoster2008.pdf" class="internal" title="SummerSchoolPoster2008.pdf">Download</a><br />
 A poster (US Letter size) announcing the 2008 GMOD Summer School.</td>
-<td style="text-align: center;" data-valign="top"><a href="/wiki/File:SummerSchoolFlier2008.png" class="image"
+<td style="text-align: center;" data-valign="top">
 title="Poster 2"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c9/SummerSchoolFlier2008.png" width="254"
 height="196" alt="Poster 2" /></a><br />
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/30/GMODSummerSchoolFlier2008.pdf"
-
-title="GMODSummerSchoolFlier2008.pdf">Download</a><br />
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/30/GMODSummerSchoolFlier2008.pdf" title="GMODSummerSchoolFlier2008.pdf">Download</a><br />
 A flier with the schedule on it also available.</td>
-</tr>
-</tbody>
+
 </table>
 
 # Acknowledgments and Feedback
 
-The 2008 GMOD Summer School was funded by <a
-href="http://crisp.cit.nih.gov/crisp/CRISP_LIB.getdoc?textkey=7234938&amp;p_grant_num=1R01HG004483-01&amp;p_query=&amp;ticket=&amp;p_audit_session_id=&amp;p_keywords="
-class="external text" rel="nofollow">NIH grant 1R01HG004483-01</a> under
-<a href="http://biowiki.org/IanHolmes" class="external text"
-
+The 2008 GMOD Summer School was funded by <a href="http://crisp.cit.nih.gov/crisp/CRISP_LIB.getdoc?textkey=7234938&amp;p_grant_num=1R01HG004483-01&amp;p_query=&amp;ticket=&amp;p_audit_session_id=&amp;p_keywords=" class="external text" rel="nofollow">NIH grant 1R01HG004483-01</a> under
 \*Comments on the **2008 GMOD Summer School\***
 
 <table data-cellspacing="2"
@@ -143,7 +121,6 @@ style="border: 2px solid #A6A6BC; margin: 1em; padding: 1em">
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td style="text-align: center;"><em>“This was a very smooth course. All
 of the programs were focused, and well prepared. The instructions on the
@@ -153,7 +130,7 @@ lively.”</em></td>
 <br />
 <span style="font-size: 120%"><em>“Overall an exceptional
 experience!”</em></span></td>
-</tr>
+
 <tr class="even">
 <td style="text-align: center;"><span style="font-size: 220%">“Well
 done!”</span><br />
@@ -164,13 +141,11 @@ around.”</strong></em></span></p></td>
 involved in putting on the school. It was very apparent that they had
 gone the extra mile and really cared about the quality of the
 classes.”<br />
- </td>
-</tr>
+
 <tr class="odd">
 <td style="text-align: center; font-size: 130%;">“Thank you very much
 for this first GMOD Summer School.”</td>
 <td style="text-align: center;"><span style="font-size: 140%">“The
 course was what I was expecting and more.”</span></td>
-</tr>
-</tbody>
+
 </table>

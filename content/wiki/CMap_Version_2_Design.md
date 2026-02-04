@@ -46,11 +46,8 @@ width="100" height="234" alt="Cmap 2.0 schema.png" />
  able to instantiate the needed types, and SQL will make cleanup of
  types easy.
 - Steal the binning idea from
- <a href="http://genome.cshlp.org/content/12/10/1599.full"
- class="external text" rel="nofollow">Gbrowse</a> to speed up feature
+ <a href="http://genome.cshlp.org/content/12/10/1599.full" class="external text" rel="nofollow">Gbrowse</a> to speed up feature
  retrieval, group features into chunks for display as
- <a href="http://en.wikipedia.org/wiki/Sparkline" class="external text"
- rel="nofollow">sparklines</a>
 
 # Visualizations
 
@@ -67,17 +64,14 @@ width="100" height="100" alt="CMap circos.png" />
 - It will be possible to pregenerate all initial map views (e.g., whole
  chromosomes) for immediate viewing; other images can be labeled and
  cached as users create views, enabling re-use of images
-- <a href="http://mkweb.bcgsc.ca/circos" class="external text"
- rel="nofollow">Circos</a> to be used to generate circular views
+-  rel="nofollow">Circos</a> to be used to generate circular views
 - I've written to Dave Edwards and Chris Duran at the Univ. of
  Queensland (Australia) about including their 3-D Java desktop app as a
  server-side tool; no word back
 - Investigate
- <a href="http://code.google.com/apis/o3d/" class="external text"
- rel="nofollow">Google's O3D</a>
+
 - Also can investigate using GraphViz, gnuplot and
- <a href="http://pdl.perl.org/" class="external text"
- rel="nofollow">PDL</a> for other presentations
+  rel="nofollow">PDL</a> for other presentations
 
 # Data Loading
 
@@ -92,8 +86,7 @@ Write loaders for:
 # DAS
 
 - Will write a module to plug into
- <a href="http://www.sanger.ac.uk/Software/analysis/proserver/"
- class="external text" rel="nofollow">Proserver</a> to create
+ <a href="http://www.sanger.ac.uk/Software/analysis/proserver/" class="external text" rel="nofollow">Proserver</a> to create
  <a href="/wiki/DAS" class="mw-redirect" title="DAS">DAS</a> server to share
  directly from [CMap](/wiki/CMap); docs to explain to users how to
  do this

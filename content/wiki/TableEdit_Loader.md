@@ -43,9 +43,6 @@ Subversion with the wikis is a good reference, you'll need some
 background in SVN.
 
 The loader currently resides in the SVN repository at
-<a href="/wiki/svn://tetramer.tamu.edu/wiki-extensions/trunk/TableEdit/"
-
-rel="nofollow"><code>svn://tetramer.tamu.edu/wiki-extensions/trunk/TableEdit/</code></a>
 
 ## Execution Syntax/ Usage
 
@@ -177,7 +174,6 @@ style="margin: 1em 1em 1em 0; background: #ffffff; border: 2px #aaa solid; borde
 <col style="width: 20%" />
 <col style="width: 20%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td><p>The <em>new row</em> and the <em>old row</em> match
 <strong>exactly</strong>.</p></td>
@@ -189,12 +185,9 @@ new = a | b | c | d | e</code></pre></td>
 </ol></td>
 <td><p>A = B</p></td>
 <td><p>true</p></td>
-</tr>
-<tr class="even">
-<td><p>The <em>new row</em> is a <a
-href="http://en.wikipedia.org/wiki/Subset" class="external text"
 
-<td><pre><code>old = a | b | | e
+<tr class="even">
+<td><p>The <em>new row</em> is a <td><pre><code>old = a | b | | e
 new = a | b | c | d | e</code></pre></td>
 <td><ol>
 <li>replace entire <em>old row</em> with <em>new row</em></li>
@@ -205,7 +198,7 @@ the <em>new row</em> data to the blank fields.</li>
 </ol></td>
 <td><p>A is a subset of B</p></td>
 <td><p>$new_row_obj</p></td>
-</tr>
+
 <tr class="odd">
 <td><p>The <em>new row</em> and the <em>old row</em> dont' match at any
 field.</p></td>
@@ -217,7 +210,7 @@ old = z | y | w | v | u</code></pre></td>
 <td><p>Pr(A ∩ B) = 0<br />
 They are mutually exclusive.</p></td>
 <td><p>false</p></td>
-</tr>
+
 <tr class="even">
 <td><p>The <em>new row</em> only matches part of the <em>old
 row</em>.</p></td>
@@ -238,8 +231,7 @@ old = a | g | h | e</code></pre></td>
 <td><p>A ∩ B = ø<br />
 They are disjoint.</p></td>
 <td><p>false</p></td>
-</tr>
-</tbody>
+
 </table>
 
 #### How it works

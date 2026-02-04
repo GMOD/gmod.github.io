@@ -81,11 +81,8 @@ a gene or contig) - or you can write your own.
 ### BioPerl - **Bio::SeqIO::chadoxml**
 
 BioPerl has a write-adapter for Chado-XML,
-<a href="http://search.cpan.org/perldoc?Bio::SeqIO::chadoxml"
-class="external text" rel="nofollow">Bio::SeqIO::chadoxml</a>. This
+<a href="http://search.cpan.org/perldoc?Bio::SeqIO::chadoxml" class="external text" rel="nofollow">Bio::SeqIO::chadoxml</a>. This
 means that any file format which
-<a href="http://bioperl.org" class="external text"
-
 If you are not familiar with the bioperl _SeqIO_ system, you can do it
 on the command line, like this:
 

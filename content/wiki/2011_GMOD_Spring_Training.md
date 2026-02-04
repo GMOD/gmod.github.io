@@ -36,8 +36,6 @@ alt="March 2011 GMOD Spring Training Participants, minus a few" />
 - [Feedback](#Feedback)
 
 The ***2011 GMOD Spring Training*** was held March 8-12 at the
-<a href="http://www.nescent.org" class="external text"
-
 Durham, North Carolina, as part of [GMOD Americas
 2011](/wiki/GMOD_Americas_2011). Like previous [GMOD
 Schools](/wiki/GMOD_Schools), this one focused on installing,
@@ -57,37 +55,26 @@ the course.
 <col style="width: 33%" />
 <col style="width: 33%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td data-valign="top"><p>These tutorials will be updated:</p>
 <ul>
-<li><a href="/wiki/Apollo_Tutorial" class="mw-redirect"
-title="Apollo Tutorial">Apollo Tutorial</a></li>
-<li><a href="/wiki/Chado_Tutorial" class="mw-redirect"
-title="Chado Tutorial">Chado Tutorial</a></li>
-<li><a href="/wiki/Galaxy_Tutorial" class="mw-redirect"
-title="Galaxy Tutorial">Galaxy Tutorial</a></li>
-<li><a href="/wiki/GBrowse_Tutorial" title="GBrowse Tutorial">GBrowse
-Tutorial</a></li>
-<li><a href="/wiki/GBrowse_syn_Tutorial" class="mw-redirect"
-title="GBrowse syn Tutorial">GBrowse_syn Tutorial</a></li>
-<li><a href="/wiki/JBrowse_Tutorial" class="mw-redirect"
-title="JBrowse Tutorial">JBrowse Tutorial</a></li>
-<li><a href="/wiki/MAKER_Tutorial" class="mw-redirect"
-title="MAKER Tutorial">MAKER Tutorial</a></li>
-<li><a href="/wiki/Tripal_Tutorial" class="mw-redirect"
-title="Tripal Tutorial">Tripal Tutorial</a></li>
+<li><a href="/wiki/Apollo_Tutorial" class="mw-redirect" title="Apollo Tutorial">Apollo Tutorial</a></li>
+<li><a href="/wiki/Chado_Tutorial" class="mw-redirect" title="Chado Tutorial">Chado Tutorial</a></li>
+<li><a href="/wiki/Galaxy_Tutorial" class="mw-redirect" title="Galaxy Tutorial">Galaxy Tutorial</a></li>
+<li><a href="/wiki/GBrowse_Tutorial" title="GBrowse Tutorial">GBrowse Tutorial</a></li>
+<li><a href="/wiki/GBrowse_syn_Tutorial" class="mw-redirect" title="GBrowse syn Tutorial">GBrowse_syn Tutorial</a></li>
+<li><a href="/wiki/JBrowse_Tutorial" class="mw-redirect" title="JBrowse Tutorial">JBrowse Tutorial</a></li>
+<li><a href="/wiki/MAKER_Tutorial" class="mw-redirect" title="MAKER Tutorial">MAKER Tutorial</a></li>
+<li><a href="/wiki/Tripal_Tutorial" class="mw-redirect" title="Tripal Tutorial">Tripal Tutorial</a></li>
 </ul></td>
 <td>   </td>
 <td data-valign="top"><p>And these tutorials will be added:</p>
 <ul>
 <li>InterMine
 Tutorial</li>
-<li><a href="/wiki/SOBA_2011_Tutorial" title="SOBA 2011 Tutorial">SOBA
-Tutorial</a></li>
+<li><a href="/wiki/SOBA_2011_Tutorial" title="SOBA 2011 Tutorial">SOBA Tutorial</a></li>
 </ul></td>
-</tr>
-</tbody>
+
 </table>
 
 # Schedule
@@ -102,52 +89,26 @@ data-cellspacing="0">
 <tr class="header">
 <th width="15%" style="background-color: #99ccff">Time</th>
 <th width="80%" style="background-color: #99ccff">Event</th>
-</tr>
+
 </thead>
-<tbody>
-<tr class="odd">
-<td colspan="2"></td>
-</tr>
-<tr class="even">
-<td colspan="2" style="color: #aaaaaa">March 4</td>
-</tr>
 <tr class="odd">
 <td style="color: #aaaaaa">7pm-9pm</td>
-<td style="text-align: center;"><strong><a href="/wiki/March_2011_GMOD_Meeting#Introduction_to_GMOD"
+<td style="text-align: center;"><strong>
 title="March 2011 GMOD Meeting"><span
 style="color: #aaaaff">Introduction to GMOD</span></a></strong></td>
-</tr>
-<tr class="even">
-<td colspan="2"></td>
-</tr>
-<tr class="odd">
-<td colspan="2" style="color: #aaaaaa">March 5-6</td>
-</tr>
+
 <tr class="even">
 <td style="color: #aaaaaa">9am-5pm</td>
 <td style="text-align: center;"><strong><a href="/wiki/March_2011_GMOD_Meeting" title="March 2011 GMOD Meeting"><span
 style="color: #aaaaff">March 2011 GMOD Community
 Meeting</span></a></strong></td>
-</tr>
-<tr class="odd">
-<td colspan="2"></td>
-</tr>
-<tr class="even">
-<td colspan="2" style="color: #aaaaaa">March 7</td>
-</tr>
+
 <tr class="odd">
 <td style="color: #aaaaaa">8:30am-5pm</td>
-<td style="text-align: center;"><strong><a href="/wiki/Satellite_Meetings_-_GMOD_Americas_2011"
+<td style="text-align: center;"><strong>
 title="Satellite Meetings - GMOD Americas 2011"><span
 style="color: #aaaaff">Satellite Meetings</span></a></strong></td>
-</tr>
-<tr class="even">
-<td colspan="2"></td>
-</tr>
-<tr class="odd">
-<td colspan="2" style="background-color: #ffffaa">Tuesday March 8
-through Saturday March 12</td>
-</tr>
+
 <tr class="even">
 <td style="background-color: #ffffbb">8:30am-6:00pm<br />
 7:30pm-9pm</td>
@@ -158,17 +119,8 @@ GMOD Spring Training</strong></strong>
 A week long hands-on course on GMOD Component installation,
 configuration, and usage. The course will cover these components in
 detail:
-<p><strong><a href="/wiki/Apollo" title="Apollo">Apollo</a> • <a href="/wiki/MAKER" title="MAKER">MAKER</a> • <a href="/wiki/GBrowse"
-title="GBrowse">GBrowse</a> • <a href="/wiki/Chado" class="mw-redirect"
-title="Chado">Chado</a> • <a href="/wiki/InterMine"
-title="InterMine">InterMine</a> • <a href="/wiki/JBrowse"
-title="JBrowse">JBrowse</a> • <a href="/wiki/GBrowse_syn"
-title="GBrowse syn">GBrowse_syn</a> • <a href="/wiki/Tripal"
-title="Tripal">Tripal</a> • <a href="/wiki/GFF3" title="GFF3">GFF3</a> • <a href="/wiki/Galaxy" title="Galaxy">Galaxy</a> • <a href="/wiki/SOBA"
-title="SOBA">SOBA</a></strong></p>
-</td>
-</tr>
-</tbody>
+<p><strong><a href="/wiki/Apollo" title="Apollo">Apollo</a> • <a href="/wiki/MAKER" title="MAKER">MAKER</a> • <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a> • <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> • <a href="/wiki/InterMine" title="InterMine">InterMine</a> • <a href="/wiki/JBrowse" title="JBrowse">JBrowse</a> • <a href="/wiki/GBrowse_syn" title="GBrowse syn">GBrowse_syn</a> • <a href="/wiki/Tripal" title="Tripal">Tripal</a> • <a href="/wiki/GFF3" title="GFF3">GFF3</a> • <a href="/wiki/Galaxy" title="Galaxy">Galaxy</a> • <a href="/wiki/SOBA" title="SOBA">SOBA</a></strong></p>
+
 </table>
 
 Most sessions lasted half a day. We tried something new this year: Each
@@ -226,9 +178,7 @@ course:
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a5/WindowsLogoSmall.jpg" width="49"
 height="48" alt="Windows" /></a> | <img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/b1/LinuxLogoSmall.jpg" width="45" height="50"
-alt="Linux" /> | A free VMware player is available for and [operating systems](/wiki/Glossary#Operating_System) from <a href="http://vmware.com/products/player/" class="external text"
-
-### VMware on Mac OS X
+alt="Linux" /> | A free VMware player is available for and [operating systems](/wiki/Glossary#Operating_System) from ### VMware on Mac OS X
 
 |----|----|
 | <a href="http://www.apple.com/macosx/" rel="nofollow" title="Apple"><img | |
@@ -240,18 +190,14 @@ VMware Fusion
 |----|----|
 | <a href="http://www.vmware.com/products/fusion/" rel="nofollow" | |
 title="Fusion"><img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/02/VMWareFusionsLogo.jpg"
-width="48" height="48" alt="Fusion" /></a> | <a href="http://www.vmware.com/products/fusion/" class="external text"
-
-class="external text" rel="nofollow">$40/Academic</a>) allows you to run VMware images (as well as Windows and Linux) under Mac OS. **We recommend this option for Mac users. There is a fully functional, 30 day free trial version of VMware Fusion available for download.** |
+width="48" height="48" alt="Fusion" /></a> | class="external text" rel="nofollow">$40/Academic</a>) allows you to run VMware images (as well as Windows and Linux) under Mac OS. **We recommend this option for Mac users. There is a fully functional, 30 day free trial version of VMware Fusion available for download.** |
 
 VirtualBox
 
 |----|----|
 | <img | |
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/fa/VirtualBox-logo.png" width="48"
-height="48" alt="VirtualBox-logo.png" /> | <a href="http://www.virtualbox.org/wiki/Downloads" class="external text"
-
-# Applications
+height="48" alt="VirtualBox-logo.png" /> | # Applications
 
 **The application deadline was January 7, 2011.** However, late
 applications were accepted until March 1, and were automatically placed
@@ -275,9 +221,7 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/3/3a/NESCentLogo152.jpg/150px-NESCentLogo152.jpg 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3a/NESCentLogo152.jpg 2x"
 width="100" height="93" alt="NESCent" /></a>
 
-The <a href="http://nescent.org" class="external text"
-
-hosting this course and all other [GMOD Americas
+The hosting this course and all other [GMOD Americas
 2011](/wiki/GMOD_Americas_2011) events. NESCent is
 interested in outreach to groups who are underrepresented in
 evolutionary biology and improving evolution education, and offers
@@ -334,14 +278,13 @@ details.
 <col style="width: 33%" />
 <col style="width: 33%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td data-valign="top" width="45%"><strong>Would you recommend GMOD
 Summer School to others?</strong></td>
 <td></td>
 <td data-valign="top"><strong>Please rate the quality of the course
 overall.</strong></td>
-</tr>
+
 <tr class="even">
 <td data-valign="top"><table class="wikitable">
 <colgroup>
@@ -353,34 +296,8 @@ overall.</strong></td>
 <tr class="header">
 <th></th>
 <th colspan="2" style="text-align: right;"> %</th>
-</tr>
+
 </thead>
-<tbody>
-<tr class="odd">
-<td>Yes</td>
-<td style="text-align: right;"> 83% </td>
-<td>
-
-&#10;
-</td>
-</tr>
-<tr class="even">
-<td>Yes, with reservations</td>
-<td style="text-align: right;"> 17% </td>
-<td>
-
-&#10;
-</td>
-</tr>
-<tr class="odd">
-<td>No</td>
-<td style="text-align: right;"> 0% </td>
-<td>
-
-&#10;
-</td>
-</tr>
-</tbody>
 </table></td>
 <td>  </td>
 <td><table class="wikitable">
@@ -393,53 +310,10 @@ overall.</strong></td>
 <tr class="header">
 <th></th>
 <th colspan="2" style="text-align: right;"> %</th>
-</tr>
+
 </thead>
-<tbody>
-<tr class="odd">
-<td>5 (very good)</td>
-<td style="text-align: right;"> 73% </td>
-<td>
-
-&#10;
-</td>
-</tr>
-<tr class="even">
-<td>4</td>
-<td style="text-align: right;"> 23% </td>
-<td>
-
-&#10;
-</td>
-</tr>
-<tr class="odd">
-<td>3 (average)</td>
-<td style="text-align: right;"> 5% </td>
-<td>
-
-&#10;
-</td>
-</tr>
-<tr class="even">
-<td>2</td>
-<td style="text-align: right;"> 0% </td>
-<td>
-
-&#10;
-</td>
-</tr>
-<tr class="odd">
-<td>1 (very poor)</td>
-<td style="text-align: right;"> 0% </td>
-<td>
-
-&#10;
-</td>
-</tr>
-</tbody>
 </table></td>
-</tr>
-</tbody>
+
 </table>
 
 The "Yes, with reservations" responses were:

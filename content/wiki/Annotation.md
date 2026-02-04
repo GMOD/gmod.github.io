@@ -5,9 +5,7 @@ title: "Annotation"
 
 Supporting annotation of biological data is a central goal of GMOD.
 Annotation can be done computationally or manually using
-or by <a href="http://biocurator.org/" class="external text"
-
-This page is about *creating* annotations. GMOD also has a number of
+or by This page is about *creating* annotations. GMOD also has a number of
 solutions for *[visualizing](/wiki/Visualization)*
 annotations.
 

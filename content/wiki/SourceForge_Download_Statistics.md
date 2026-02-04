@@ -4,8 +4,7 @@ title: "SourceForge Download Statistics"
 # SourceForge Download Statistics
 
 Raw data on file downloads for software hosted on the
-<a href="https://sourceforge.net/projects/gmod/files/"
-class="external text" rel="nofollow">GMOD project on SourceForge</a>.
+<a href="https://sourceforge.net/projects/gmod/files/" class="external text" rel="nofollow">GMOD project on SourceForge</a>.
 
 Please note that many of these tools can be downloaded from numerous
 locations, so these figures only provide an indication of the download

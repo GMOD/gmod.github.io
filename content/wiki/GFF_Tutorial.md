@@ -64,11 +64,8 @@ and is sometimes referred to as GFF2.5.
 
 ## GFF3
 
-The <a href="http://www.sequenceontology.org/gff3.shtml"
-class="external text" rel="nofollow">formal specification of GFF3</a> is
-on the <a href="http://www.sequenceontology.org/" class="external text"
-
-the format, including column definitions, metadata and directives. It
+The <a href="http://www.sequenceontology.org/gff3.shtml" class="external text" rel="nofollow">formal specification of GFF3</a> is
+on the the format, including column definitions, metadata and directives. It
 also contains lengthy sections explaining how to represent different
 situations in GFF3, including:
 
@@ -85,8 +82,7 @@ situations in GFF3, including:
 
 Some of these cases are covered on this page as well. If you want the
 full and definitive explanation of GFF3, see
-<a href="http://www.sequenceontology.org/gff3.shtml"
-class="external text" rel="nofollow">the standard</a>.
+<a href="http://www.sequenceontology.org/gff3.shtml" class="external text" rel="nofollow">the standard</a>.
 
 ## GFF3 Annotation Section
 
@@ -124,8 +120,7 @@ unescaped "\>".
 To escape a character in this, or any of the other GFF3 fields, replace
 it with the percent sign followed by its hexadecimal representation. For
 example, "\>" becomes "%E3". See
-<a href="http://www.blooberry.com/indexdot/html/topics/urlencoding.htm"
-class="external text" rel="nofollow">URL Encoding (or: 'What are those
+
 "%20" codes in URLs?')</a> for details.
 
 **Column 2:** "source"
@@ -228,30 +223,23 @@ escape %20.
 Gap
 The alignment of the feature to the target if the two are not collinear
 (e.g. contain gaps). The alignment format is taken from the CIGAR format
-described in the Exonerate documentation. <a
-href="http://cvsweb.sanger.ac.uk/cgi-bin/cvsweb.cgi/exonerate?cvsroot=Ensembl"
-
-See the <a href="http://www.sequenceontology.org/gff3.shtml"
-class="external text" rel="nofollow">GFF3 specification</a> for more
+described in the Exonerate documentation. <a href="http://cvsweb.sanger.ac.uk/cgi-bin/cvsweb.cgi/exonerate?cvsroot=Ensembl" See the <a href="http://www.sequenceontology.org/gff3.shtml" class="external text" rel="nofollow">GFF3 specification</a> for more
 information.
 Derives_from
 Used to disambiguate the relationship between one feature and another
 when the relationship is a temporal one rather than a purely structural
 "part of" one. This is needed for polycistronic genes. See the
-<a href="http://www.sequenceontology.org/gff3.shtml"
-class="external text" rel="nofollow">GFF3 specification</a> for more
+<a href="http://www.sequenceontology.org/gff3.shtml" class="external text" rel="nofollow">GFF3 specification</a> for more
 information.
 Note
 A free text note.
 Dbxref
 A database cross reference. See the
-<a href="http://www.sequenceontology.org/gff3.shtml"
-class="external text" rel="nofollow">GFF3 specification</a> for more
+<a href="http://www.sequenceontology.org/gff3.shtml" class="external text" rel="nofollow">GFF3 specification</a> for more
 information.
 Ontology_term
 A cross reference to an ontology term. See the
-<a href="http://www.sequenceontology.org/gff3.shtml"
-class="external text" rel="nofollow">GFF3 specification</a> for more
+<a href="http://www.sequenceontology.org/gff3.shtml" class="external text" rel="nofollow">GFF3 specification</a> for more
 information.
 
 Multiple attributes of the same type are indicated by separating the
@@ -408,10 +396,7 @@ describe how the CDS is translated into protein. See the description of
 phase at the beginning of this section.
 
 There are other ways of representing genes. Please see
-<a href="http://www.sequenceontology.org/gff3.shtml"
-class="external text" rel="nofollow">the GFF3 Specification</a> and <a
-href="http://gmod.svn.sourceforge.net/viewvc/gmod/Generic-Genome-Browser/branches/stable/docs/tutorial/tutorial.html?content-type=text%2Fhtml"
-class="external text" rel="nofollow">The GBrowse Administration
+<a href="http://www.sequenceontology.org/gff3.shtml" class="external text" rel="nofollow">the GFF3 Specification</a> and 
 Tutorial</a> for more information.
 
 ### Alignments
@@ -447,8 +432,7 @@ sequence of the ESTs as well as of the contig, and
 [GBrowse](/wiki/GBrowse) will display the DNA and/or protein
 sequences in the appropriate contexts.
 
-See the <a href="http://www.sequenceontology.org/gff3.shtml"
-class="external text" rel="nofollow">GFF3 specification</a> for
+See the <a href="http://www.sequenceontology.org/gff3.shtml" class="external text" rel="nofollow">GFF3 specification</a> for
 instructions on how to represent gapped alignments.
 
 ### Quantitative Data
@@ -484,9 +468,7 @@ single line per experiment like this one:
 
 The .wig file is created and managed using a script called
 `wiggle2gff3.pl` that comes with [GBrowse](/wiki/GBrowse).
-Instructions on how to use this script is described in the <a
-href="http://gmod.cvs.sourceforge.net/*checkout*/gmod/Generic-Genome-Browser/docs/tutorial/tutorial.html?pathrev=stable"
-class="external text" rel="nofollow">GBrowse Administration Tutorial</a>.
+Instructions on how to use this script is described in the <a href="http://gmod.cvs.sourceforge.net/*checkout*/gmod/Generic-Genome-Browser/docs/tutorial/tutorial.html?pathrev=stable" class="external text" rel="nofollow">GBrowse Administration Tutorial</a>.
 
 ## GFF3 Sequence Section
 

@@ -149,17 +149,9 @@ order.
 
 *UIs for bulk data handling.* Many MODs allow some sort of bulk query,
 although the allowed data types varys.
-<a href="http://www.biomart.org/" class="external text"
-
 MODs
-(<a href="http://www.wormbase.org/BioMart/martview" class="external text"
-
-<a href="http://www.gramene.org/Multi/martview" class="external text"
-
-<a href="http://www.dictybase.org/biomart/martview"
-class="external text" rel="nofollow">DictyBase</a>,
-<a href="http://insects.eugenes.org/BioMart/martview"
-class="external text" rel="nofollow">DroSpeGe</a>) for bulk data search
+(<a href="http://www.dictybase.org/biomart/martview" class="external text" rel="nofollow">DictyBase</a>,
+<a href="http://insects.eugenes.org/BioMart/martview" class="external text" rel="nofollow">DroSpeGe</a>) for bulk data search
 and retrieval, and is in development at others. Some MODs (e.g. FlyMine)
 provide a more complex query UI that can operate on large lists (e.g.
 all genes), supporting pre-defined or user-defined data export formats.
@@ -318,39 +310,11 @@ wikis are springing up, running on the reusable software and
 documentation provided by
 <a href="http://www.mediawiki.org/" class="external text">Wikipedia</a>.
 Members of this new generation of wikis include:
-<a href="http://gmod.org/" class="external free"
-
-<a href="http://genomewiki.ucsc.edu/" class="external free"
-
-<a href="http://www.bioperl.org/wiki/" class="external free"
-
-<a href="http://www.wormbase.org/wiki/" class="external free"
-
-<a href="http://wiki.dictybase.org/dictywiki/" class="external free"
-
-<a href="http://rana.lbl.gov/drosophila/wiki/" class="external free"
-
-<a href="http://www.nescent.org/wikis.php" class="external free"
-
-<a href="http://openwetware.org/wiki/" class="external free"
-
-<a href="http://darwin.nerc-oxford.ac.uk/gc_wiki/" class="external free"
-
-<a href="http://wiki2.germonline.org/wiki/" class="external free"
-
-<a href="http://www.biodirectory.com/biowiki/" class="external free"
-
-This growing list of wikis offer scientists a common, well-documented
-user interface that is expected to facilitate expanded use, as
-experience in participation one site carries over to others. The
-<a href="http://ecoliwiki.net/colipedia/index.php/Main_Page"
-class="external text" rel="nofollow">EcoliWiki</a> provides a prototype
+<a href="http://gmod.org/" class="external free" <a href="http://genomewiki.ucsc.edu/" class="external free" <a href="http://www.bioperl.org/wiki/" class="external free" <a href="http://www.wormbase.org/wiki/" class="external free" <a href="http://wiki.dictybase.org/dictywiki/" class="external free" <a href="http://rana.lbl.gov/drosophila/wiki/" class="external free" <a href="http://www.nescent.org/wikis.php" class="external free" <a href="http://openwetware.org/wiki/" class="external free" <a href="http://darwin.nerc-oxford.ac.uk/gc_wiki/" class="external free" <a href="http://wiki2.germonline.org/wiki/" class="external free" <a href="http://www.biodirectory.com/biowiki/" class="external free" This growing list of wikis offer scientists a common, well-documented user interface that is expected to facilitate expanded use, as experience in participation one site carries over to others. The <a href="http://ecoliwiki.net/colipedia/index.php/Main_Page" class="external text" rel="nofollow">EcoliWiki</a> provides a prototype
 for gene annotations. Further integration of wiki methods for genome
 community annotation have been recently proposed
 <sup>[\[1\]](#cite_note-1)</sup>, <sup>[\[2\]](#cite_note-2)</sup>. Also
-at the meeting, <a href="http://sgn.cornell.edu" class="external text"
-
-interface for use by authorized users of the site.
+at the meeting, interface for use by authorized users of the site.
 
 ### Client-side Scripting (JavaScript)
 
@@ -361,8 +325,6 @@ trend has been driven by the increasing market share of browsers with
 relatively mature JavaScript implementations (IE 6+, Firefox), and by
 the high-profile success of several web applications making use of this
 increased JavaScript support (such as
-<a href="http://maps.google.com" class="external text"
-
 Most web developers at MODs have a responsibility to ensure broad access
 to the MOD's data, thus they do not have unlimited freedom to introduce
 new user interface features that may not be compatible with older
@@ -406,8 +368,6 @@ further, using virtualization technology to capture the complete state
 of the WormBase site for each snapshot. These snapshot images can be
 accessed via the web in the same manner as the main WormBase site, or
 can be downloaded for playback on any computer that supports the free
-<a href="http://www.vmware.com" class="external text"
-
 reproduction of results from papers that cite WormBase.
 
 ## Using Google and Other General Search Engines
@@ -439,10 +399,6 @@ acceptable level.
 
 A different strategy pursued by some MODs is to use generalized search
 software on their own servers, such as
-<a href="http://lucene.apache.org/" class="external text"
-
-<a href="http://www.gmod.org/lucegene" class="external text"
-
 many types of biological data. This approach offers more control over
 the indexing, searching, and result presentation than using an external
 search engine.
@@ -463,8 +419,7 @@ among the MOD user interfaces:
 Todd Harris proposed developing a convention for common URLs for bulk
 downloading of genome data, but the subject was not fully discussed. A
 page outling the common urls can be found at
-<a href="/wiki/Common_Download_URL" class="mw-redirect"
-title="Common Download URL">Common Download URL</a>.
+<a href="/wiki/Common_Download_URL" class="mw-redirect" title="Common Download URL">Common Download URL</a>.
 
 Dr. Peter Karp presented a useful list of common elements that every MOD
 should be sure to include:

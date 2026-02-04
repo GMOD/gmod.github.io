@@ -11,8 +11,7 @@ Then please post it. You can either
  update the [template](#Template) below. This requires that you have
  or create a GMOD.org login.
 2. Describe it in the
- **<a href="http://bit.ly/gsoc-2019-ogi-propose" class="external text"
- rel="nofollow">online form</a>** and *we'll* post it here.
+ ** rel="nofollow">online form</a>** and *we'll* post it here.
 
 Projects can use a broad set of skills, technologies, and domains, such
 as GUIs, database integration and algorithms.
@@ -62,8 +61,7 @@ self-motivation are great traits for open source programmers.
 ## Automated Bioinformatics Help in Galaxy
 
 - *Brief explanation:*
- - <a href="https://galaxyproject.org/" class="external text"
- rel="nofollow">Galaxy</a> users often encounter errors when trying
+ -  rel="nofollow">Galaxy</a> users often encounter errors when trying
  to run a bioinformatics analysis. These errors may be user or data
  errors (e.g. misformatted dataset) or errors due to underlying
  computing hardware (e.g. disk is full). Helping users and Galaxy
@@ -80,8 +78,7 @@ self-motivation are great traits for open source programmers.
  - Create a tool for analyzing, identifying, and classifying common
  error messages from the extensive history of error messages from the
  main public Galaxy server
- (<a href="https://usegalaxy.org" class="external free"
- rel="nofollow">https://usegalaxy.org</a>).
+ (<a href="https://usegalaxy.org" class="external free" rel="nofollow">https://usegalaxy.org</a>).
  - The diversity and size of this data suggests a machine learning
  approach, but the specific approach taken would be decided by the
  student and mentor.
@@ -90,44 +87,17 @@ self-motivation are great traits for open source programmers.
  - Update Galaxy’s user interface to display potential resolutions and
  suggested actions based on the types of errors found in an analysis.
 - *Project Home Page URL:*
- <a href="https://galaxyproject.org/" class="external text"
- rel="nofollow">galaxyproject.org</a>
+
 - *Project paper reference and URL:*
- <a href="https://doi.org/10.1093/nar/gky379" class="external text"
- rel="nofollow">The Galaxy platform for accessible, reproducible and
+
  collaborative biomedical analyses: 2018 update</a>, Enis Afgan et al.,
  *Nucleic Acids Research*, Volume 46, Issue W1, 2 July 2018, Pages
  W537–W544,
- <a href="https://doi.org/10.1093/nar/gky379" class="external free"
- rel="nofollow">https://doi.org/10.1093/nar/gky379</a>
-- *Knowledge prerequisites:* programming language(s) to be used, plus
- any other particular computer science skills needed.
-- *Skill level:* Medium.
-- *Mentors:*
-
-## Use Galaxy to run Reactome analysis and processes on genomic data (Reactome)
-
-- - *Brief explanation:* Reactome is a free, open-source, curated and
- peer-reviewed pathway database. Our goal is to provide intuitive
- bioinformatics tools for the visualization, interpretation and
- analysis of pathway knowledge to support basic research, genome
- analysis, modelling, systems biology and education. Galaxy is an
- open, web-based platform for data intensive biomedical research,
- which allows users to perform, reproduce, and share complete
- analyses.
- - *Expected results:* There are two potential sub-projects. 1) Adding
- Reactome as a data resource in Galaxy, to enable Galaxy users to use
- Reactome reaction and pathway annotation data, and 2) Performing
- identifier mapping and over-representation analysis workflows from
- Reactome in Galaxy. Reactome
- <a href="https://github.com/reactome/" class="external text"
- rel="nofollow">Github</a>.
+ <a href="https://doi.org/10.1093/nar/gky379" class="external free" - *Knowledge prerequisites:* programming language(s) to be used, plus any other particular computer science skills needed. - *Skill level:* Medium. - *Mentors:* ## Use Galaxy to run Reactome analysis and processes on genomic data (Reactome) - - *Brief explanation:* Reactome is a free, open-source, curated and peer-reviewed pathway database. Our goal is to provide intuitive bioinformatics tools for the visualization, interpretation and analysis of pathway knowledge to support basic research, genome analysis, modelling, systems biology and education. Galaxy is an open, web-based platform for data intensive biomedical research, which allows users to perform, reproduce, and share complete analyses. - *Expected results:* There are two potential sub-projects. 1) Adding Reactome as a data resource in Galaxy, to enable Galaxy users to use Reactome reaction and pathway annotation data, and 2) Performing identifier mapping and over-representation analysis workflows from Reactome in Galaxy. Reactome rel="nofollow">Github</a>.
  - *Project Home Page URL:* if there is one.
  - *Project paper reference and URL:*
- <a href="https://reactome.org/" class="external text"
- rel="nofollow">reactome.org</a>,
- <a href="https://galaxyproject.org/" class="external text"
- rel="nofollow">galaxyproject.org</a>
+  rel="nofollow">reactome.org</a>,
+
  - *Knowledge prerequisites:* Galaxy, Java, web services.
  - *Skill level:* Medium.
  - *Mentors:* Robin Haw (robin.haw\[AT\]oicr.on.ca) and Joel Weiser
@@ -137,12 +107,10 @@ self-motivation are great traits for open source programmers.
 
 - **Project Idea Name (Project Name/Lab Name)**
  - *Brief explanation:* The R programming language has an
- <a href="https://neo4j.com/developer/r/" class="external text"
- rel="nofollow">existing package</a> for connection to Neo4J
+  rel="nofollow">existing package</a> for connection to Neo4J
  databases. This project’s purpose would be to use this package as a
  base to create a connection for querying Reactome’s Neo4J
- <a href="https://www.reactome.org/dev/graph-database"
- class="external text" rel="nofollow">graph database</a> and return
+ <a href="https://www.reactome.org/dev/graph-database" class="external text" rel="nofollow">graph database</a> and return
  data structures for manipulating Reactome pathway and reaction
  data..
  - *Expected results:*Allow R end-users to be able to retrieve Reactome
@@ -152,8 +120,7 @@ self-motivation are great traits for open source programmers.
  proteins, Gene Ontology terms or cross-references to other external
  databases as well as other useful queries for Reactome end-users.
  - *Project Home Page URL:*
- <a href="https://reactome.org/" class="external text"
- rel="nofollow">reactome.org</a>.
+  rel="nofollow">reactome.org</a>.
  - *Knowledge prerequisites:* R Programming Language, Neo4J.
  - *Skill level:* Medium.
  - *Mentors:* Joel Weiser (joel.weiser\[AT\]oicr.on.ca) and Antonio
@@ -172,8 +139,7 @@ self-motivation are great traits for open source programmers.
  interface to support interactive curation and tool access statistics
  (maps, tables, charts, graphs).
  - *Project Home Page URL:*
- <a href="https://reactome.org/" class="external text"
- rel="nofollow">reactome.org</a>.
+  rel="nofollow">reactome.org</a>.
  - *Knowledge prerequisites:* Java, Neo4J, Java, web services.
  - *Skill level:* Easy.
  - *Mentors:* Robin Haw (robin.haw\[AT\]oicr.on.ca).

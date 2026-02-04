@@ -137,16 +137,14 @@ function. E.g. Obs=eye, attribute=color, cvalue=red.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td></td>
 <td>phenotype_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em><br />
-</td>
-</tr>
+
 <tr class="even">
 <td></td>
 <td>uniquename</td>
@@ -154,44 +152,36 @@ function. E.g. Obs=eye, attribute=color, cvalue=red.
 <td><em>UNIQUE</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Chado_CV_Module#Table:_cvterm"
+<td>
 title="Chado CV Module"><strong><code>cvterm</code></strong></a></td>
 <td>observable_id</td>
 <td>integer</td>
 <td>The entity: e.g. anatomy_part, biological_process.</td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_CV_Module#Table:_cvterm"
+<td>
 title="Chado CV Module"><strong><code>cvterm</code></strong></a></td>
 <td>attr_id</td>
 <td>integer</td>
 <td>Phenotypic attribute (quality, property, attribute, character) -
 drawn from PATO.</td>
-</tr>
-<tr class="odd">
-<td></td>
-<td>value</td>
-<td>text</td>
-<td>Value of attribute - unconstrained free text. Used only if cvalue_id
-is not appropriate.</td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_CV_Module#Table:_cvterm"
+<td>
 title="Chado CV Module"><strong><code>cvterm</code></strong></a></td>
 <td>cvalue_id</td>
 <td>integer</td>
 <td>Phenotype attribute value (state).</td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Chado_CV_Module#Table:_cvterm"
+<td>
 title="Chado CV Module"><strong><code>cvterm</code></strong></a></td>
 <td>assay_id</td>
 <td>integer</td>
 <td>Evidence type.</td>
-</tr>
-</tbody>
+
 </table>
 
 **`phenotype`** columns
@@ -337,87 +327,84 @@ columns</caption>
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td></td>
 <td>phenotype_comparison_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em><br />
-</td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Genetic_Module#Table:_genotype"
+<td>
 title="Chado Genetic Module"><strong><code>genotype</code></strong></a></td>
 <td>genotype1_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Chado_Genetic_Module#Table:_environment"
+<td>
 title="Chado Genetic Module"><strong><code>environment</code></strong></a></td>
 <td>environment1_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Genetic_Module#Table:_genotype"
+<td>
 title="Chado Genetic Module"><strong><code>genotype</code></strong></a></td>
 <td>genotype2_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Chado_Genetic_Module#Table:_environment"
+<td>
 title="Chado Genetic Module"><strong><code>environment</code></strong></a></td>
 <td>environment2_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Phenotype_Module#Table:_phenotype"
+<td>
 title="Chado Phenotype Module"><strong><code>phenotype</code></strong></a></td>
 <td>phenotype1_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Chado_Phenotype_Module#Table:_phenotype"
+<td>
 title="Chado Phenotype Module"><strong><code>phenotype</code></strong></a></td>
 <td>phenotype2_id</td>
 <td>integer</td>
 <td></td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Publication_Module#Table:_pub"
+<td>
 title="Chado Publication Module"><strong><code>pub</code></strong></a></td>
 <td>pub_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Chado_Organism_Module#Table:_organism"
+<td>
 title="Chado Organism Module"><strong><code>organism</code></strong></a></td>
 <td>organism_id</td>
 <td>integer</td>
 <td><em>NOT NULL</em><br />
 &#10;<p><br />
 </p></td>
-</tr>
-</tbody>
+
 </table>
 
 **`phenotype_comparison`** columns
@@ -489,34 +476,32 @@ columns</caption>
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td></td>
 <td>phenotype_cvterm_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em><br />
-</td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Phenotype_Module#Table:_phenotype"
+<td>
 title="Chado Phenotype Module"><strong><code>phenotype</code></strong></a></td>
 <td>phenotype_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Chado_CV_Module#Table:_cvterm"
+<td>
 title="Chado CV Module"><strong><code>cvterm</code></strong></a></td>
 <td>cvterm_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="even">
 <td></td>
 <td>rank</td>
@@ -526,8 +511,7 @@ title="Chado CV Module"><strong><code>cvterm</code></strong></a></td>
 </p>
 <p><br />
 </p></td>
-</tr>
-</tbody>
+
 </table>
 
 **`phenotype_cvterm`** columns
@@ -616,54 +600,52 @@ environment, and phenotype.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td></td>
 <td>phenstatement_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em><br />
-</td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Genetic_Module#Table:_genotype"
+<td>
 title="Chado Genetic Module"><strong><code>genotype</code></strong></a></td>
 <td>genotype_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Chado_Genetic_Module#Table:_environment"
+<td>
 title="Chado Genetic Module"><strong><code>environment</code></strong></a></td>
 <td>environment_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Phenotype_Module#Table:_phenotype"
+<td>
 title="Chado Phenotype Module"><strong><code>phenotype</code></strong></a></td>
 <td>phenotype_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Chado_CV_Module#Table:_cvterm"
+<td>
 title="Chado CV Module"><strong><code>cvterm</code></strong></a></td>
 <td>type_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Publication_Module#Table:_pub"
+<td>
 title="Chado Publication Module"><strong><code>pub</code></strong></a></td>
 <td>pub_id</td>
 <td>integer</td>
@@ -672,8 +654,7 @@ title="Chado Publication Module"><strong><code>pub</code></strong></a></td>
 </p>
 <p><br />
 </p></td>
-</tr>
-</tbody>
+
 </table>
 
 **`phenstatement`** columns
@@ -732,52 +713,49 @@ made in any one publication.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td></td>
 <td>phendesc_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em><br />
-</td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Genetic_Module#Table:_genotype"
+<td>
 title="Chado Genetic Module"><strong><code>genotype</code></strong></a></td>
 <td>genotype_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Chado_Genetic_Module#Table:_environment"
+<td>
 title="Chado Genetic Module"><strong><code>environment</code></strong></a></td>
 <td>environment_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="even">
 <td></td>
 <td>description</td>
 <td>text</td>
 <td><em>NOT NULL</em><br />
-</td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Chado_CV_Module#Table:_cvterm"
+<td>
 title="Chado CV Module"><strong><code>cvterm</code></strong></a></td>
 <td>type_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Publication_Module#Table:_pub"
+<td>
 title="Chado Publication Module"><strong><code>pub</code></strong></a></td>
 <td>pub_id</td>
 <td>integer</td>
@@ -786,8 +764,7 @@ title="Chado Publication Module"><strong><code>pub</code></strong></a></td>
 </p>
 <p><br />
 </p></td>
-</tr>
-</tbody>
+
 </table>
 
 **`phendesc`** columns
@@ -896,16 +873,14 @@ The environmental component of a phenotype description.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td></td>
 <td>environment_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em><br />
-</td>
-</tr>
+
 <tr class="even">
 <td></td>
 <td>uniquename</td>
@@ -913,14 +888,7 @@ The environmental component of a phenotype description.
 <td><em>UNIQUE</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
-<tr class="odd">
-<td></td>
-<td>description</td>
-<td>text</td>
-<td></td>
-</tr>
-</tbody>
+
 </table>
 
 **`environment`** columns
@@ -986,27 +954,25 @@ columns</caption>
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td></td>
 <td>environment_cvterm_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em><br />
-</td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Genetic_Module#Table:_environment"
+<td>
 title="Chado Genetic Module"><strong><code>environment</code></strong></a></td>
 <td>environment_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Chado_CV_Module#Table:_cvterm"
+<td>
 title="Chado CV Module"><strong><code>cvterm</code></strong></a></td>
 <td>cvterm_id</td>
 <td>integer</td>
@@ -1015,8 +981,7 @@ title="Chado CV Module"><strong><code>cvterm</code></strong></a></td>
 </p>
 <p><br />
 </p></td>
-</tr>
-</tbody>
+
 </table>
 
 **`environment_cvterm`** columns
@@ -1063,23 +1028,21 @@ constructs.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td></td>
 <td>genotype_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em><br />
-</td>
-</tr>
+
 <tr class="even">
 <td></td>
 <td>name</td>
 <td>text</td>
 <td>Optional alternative name for a genotype,
 <p>for display purposes.</p></td>
-</tr>
+
 <tr class="odd">
 <td></td>
 <td>uniquename</td>
@@ -1088,14 +1051,7 @@ constructs.
 &#10;<p><em>NOT NULL</em><br />
 The unique name for a genotype; typically derived from the features
 making up the genotype.</p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td>description</td>
-<td>character varying(255)</td>
-<td></td>
-</tr>
-</tbody>
+
 </table>
 
 **`genotype`** columns
@@ -1158,42 +1114,40 @@ columns</caption>
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td></td>
 <td>feature_genotype_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em><br />
-</td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Sequence_Module#Table:_feature"
+<td>
 title="Chado Sequence Module"><strong><code>feature</code></strong></a></td>
 <td>feature_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Chado_Genetic_Module#Table:_genotype"
+<td>
 title="Chado Genetic Module"><strong><code>genotype</code></strong></a></td>
 <td>genotype_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Sequence_Module#Table:_feature"
+<td>
 title="Chado Sequence Module"><strong><code>feature</code></strong></a></td>
 <td>chromosome_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p>A feature of SO type "chromosome".</p></td>
-</tr>
+
 <tr class="odd">
 <td></td>
 <td>rank</td>
@@ -1201,7 +1155,7 @@ title="Chado Sequence Module"><strong><code>feature</code></strong></a></td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 rank can be used for n-ploid organisms or to preserve order.</p></td>
-</tr>
+
 <tr class="even">
 <td></td>
 <td>cgroup</td>
@@ -1212,9 +1166,9 @@ Spatially distinguishable group. group can be used for distinguishing
 the chromosomal groups, for example (RNAi products and so on can be
 treated as different groups, as they do not fall on a particular
 chromosome).</p></td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Chado_CV_Module#Table:_cvterm"
+<td>
 title="Chado CV Module"><strong><code>cvterm</code></strong></a></td>
 <td>cvterm_id</td>
 <td>integer</td>
@@ -1223,8 +1177,7 @@ title="Chado CV Module"><strong><code>cvterm</code></strong></a></td>
 </p>
 <p><br />
 </p></td>
-</tr>
-</tbody>
+
 </table>
 
 **`feature_genotype`** columns

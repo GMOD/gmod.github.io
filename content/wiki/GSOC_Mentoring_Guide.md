@@ -30,18 +30,12 @@ time zone.
 
 ### Resources and Guides
 
-- <a
- href="https://developers.google.com/open-source/gsoc/resources/manual"
- class="external text" rel="nofollow">GSoC Mentoring Guide</a>
-- <a
- href="https://developers.google.com/open-source/gsoc/help/responsibilities#student_responsibilities#student_responsibilities"
- class="external text" rel="nofollow">Mentor Responsibilities</a>
-
+- 
+- 
 ### What makes a good GSoC Project?
 
 The following information comes from the
-<a href="http://en.flossmanuals.net/GSoCMentoring/defining-a-project/"
-class="external text" rel="nofollow">GSoC manual on what makes a good
+
 GSoC project</a>. There are many ways to define a good GSoC
 project—probably as many ways as there are student-mentor pairings. Here
 are just a few:
@@ -70,8 +64,7 @@ projects that improve the automation of releases, regression tests and
 automated builds. This is a category in which a GSoC student can be
 really helpful, doing work that the development team has been putting
 off while they focus on core development. *source:
-<a href="http://en.flossmanuals.net/GSoCMentoring/defining-a-project/"
-class="external text" rel="nofollow">GSoC manual</a>*
+<a href="http://en.flossmanuals.net/GSoCMentoring/defining-a-project/" class="external text" rel="nofollow">GSoC manual</a>*
 
 Prospective students are interested in "new" technologies and languages,
 such as iOS and Android apps, and fancy, flashy, web-based projects.

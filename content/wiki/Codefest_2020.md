@@ -7,25 +7,17 @@ title: "Codefest 2020"
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/df/Palms.jpg" width="1052" height="218"
 alt="Palms.jpg" />
 
-<a href="https://sd.handlery.com/" class="external text"
-
 (down the street from the Town and Country Hotel)
 San Diego, California
 January 9-10, 2020
 
 Immediately before
-<a href="https://www.intlpag.org/2020/" class="external text"
-
-**<a
-href="https://docs.google.com/spreadsheets/d/1Kp-fGI0U88PtsbryP1j-BUGA4cduYvC2ojW9Mk0jwxU/edit#gid=0#gid=0"
-class="external text" rel="nofollow">Participant list now available</a>**
+**<a href="https://docs.google.com/spreadsheets/d/1Kp-fGI0U88PtsbryP1j-BUGA4cduYvC2ojW9Mk0jwxU/edit#gid=0#gid=0" class="external text" rel="nofollow">Participant list now available</a>**
 
 There will be a GMOD codefest occurring before the Plant and Animal
 Genomes meeting in San Diego. The codefest will be at the Town and
 Country hotel on January 9 and 10. If you would like to suggest a
-problem or project to address, add it to this <a
-href="https://docs.google.com/document/d/1_CnUW_W4tNyl7lSlihCwZDKT45VQQxcI3I-VgjnC2Dc/edit?usp=sharing"
-class="external text" rel="nofollow">Google Doc</a>. The codefest is
+problem or project to address, add it to this <a href="https://docs.google.com/document/d/1_CnUW_W4tNyl7lSlihCwZDKT45VQQxcI3I-VgjnC2Dc/edit?usp=sharing" class="external text" rel="nofollow">Google Doc</a>. The codefest is
 open to anyone who'd like to work on any GMOD project (or, better yet,
 any combination of GMOD projects), including but not limited to
 

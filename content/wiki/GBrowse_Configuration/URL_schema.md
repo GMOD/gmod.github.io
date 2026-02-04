@@ -7,8 +7,7 @@ This article describes **the public CGI parameters recognized by
 GBrowse**.
 
 *For the main GBrowse configuration article, see:
-<a href="../GBrowse_Configuration" class="mw-redirect"
-title="GBrowse Configuration">GBrowse Configuration</a>.*
+<a href="../GBrowse_Configuration" class="mw-redirect" title="GBrowse Configuration">GBrowse Configuration</a>.*
 
 # Invoking GBrowse URLs
 

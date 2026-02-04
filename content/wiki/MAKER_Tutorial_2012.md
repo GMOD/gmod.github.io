@@ -13,9 +13,6 @@ ami-b1812ad8, name: GMOD in the Cloud 1.3**, available in the US East
 Tutorial](/wiki/GMOD_Cloud_Tutorial) for information on
 how to get this AMI.
 
-<a href="http://www.cafepress.com/+maker-genome-annotation+gifts"
-class="external text" rel="nofollow">Get MAKER Bling!</a>
-
  MAKER</span>](#About_MAKER)
 - [Introduction
  to Genome Annotation](#Introduction_to_Genome_Annotation)
@@ -132,69 +129,7 @@ programs like [GBrowse](/wiki/GBrowse),
 MAKER has been used in many genome annotation projects:
 
 - *Schmidtea mediterranea* - planaria (A Alvarado, Stowers Institute)
- <a href="http://www.ncbi.nlm.nih.gov/pubmed/18025269"
- class="external text" rel="nofollow">PubMed</a>
-- *Pythium ultimum* oomycete (R Buell, Michigan State Univ.)
- <a href="http://www.ncbi.nlm.nih.gov/pubmed/20626842"
- class="external text" rel="nofollow">PubMed</a>
-- *Pinus taeda* - Loblolly pine (A Stambolia-Kovach, Univ. California
- Davis) <a href="http://www.ncbi.nlm.nih.gov/pubmed/20609256"
- class="external text" rel="nofollow">PubMed</a>
-- *Atta cephalotes* - leaf-cutter ant (C Currie, Univ. Wisconsin,
- Madison) <a href="http://www.ncbi.nlm.nih.gov/pubmed/21347285"
- class="external text" rel="nofollow">PubMed</a>
-- *Linepithema humile* - Argentine ant (CD Smith, San Francisco State
- Univ.) <a href="http://www.ncbi.nlm.nih.gov/pubmed/21282631"
- class="external text" rel="nofollow">PubMed</a>
-- *Pogonomyrmex barbatus* - red harvester Ant (J Gadau, Arizona State
- Univ.) <a href="http://www.ncbi.nlm.nih.gov/pubmed/21282651"
- class="external text" rel="nofollow">PubMed</a>
-- *Conus bullatus* - cone snail (B Olivera Univ. Utah)
- <a href="http://www.ncbi.nlm.nih.gov/pubmed/21266071"
- class="external text" rel="nofollow">PubMed</a>
-- *Petromyzon marinus* - Sea lamprey (W Li, Michigan State) - Manuscript
- in preparation
-- *Fusarium circinatum* - pine pitch canker (B Wingfield, Univ.
- Pretoria) - Manuscript in preparation
-- *Cardiocondyla obscurior* - tramp ant (J Gadau, Arizona State Univ.) -
- Manuscript in preparation
-- *Columba livia* - pigeon (M Shapiro, Univ. Utah) - Manuscript in
- preparation
-- *Megachile routundata* alfalfa leafcutter bee () - Manuscript in
- preparation
-- *Latimeria menadoensis* - coelacanth () - Manuscript in preparation
-- *Nannochloropsis* - micro algae (SH Shiu, Michigan State Univ.) -
- Manuscript in preparation
-- *Arabidopsis* thale cress re-annotation (E Huala, TAIR) - Manuscript
- in preparation
-- *Cronartium quercuum* - rust fungus (JM Davis, Univ. Florida) -
- Annotation in progress
-- *Ophiophagus hannah* - King cobra (T. Castoe, Univ. Colorado) -
- Annotation in progress
-- *Python molurus* - Burmese python (T. Castoe, Univ. Colorado) -
- Annotation in progress
-- *Lactuca sativa* - Lettuce (RW Michelmore) - Annotation in progress
-- parasitic nematode genomes (M Mitreva, Washington Univ)
-- *Diabrotica virgifera* - corn rootworm beetle (H Robertson, Univ.
- Illinois)
-- *Oryza sativa* - rice re-annotation (R Buell, MSU)
-- *Zea mays* - maize re-annotation (C Lawrence, MaizeGDP)
-- *Cephus cinctus* - wheat stem sawfly (H Robertson, Univ. Illinois)
-- *Rhagoletis pomonella* - apple maggot fly (H Robertson, Univ.
- Illinois)
-
-## Introduction to Genome Annotation
-
-### What Are Annotations?
-
-Annotations are descriptions of different features of the genome, and
-they can be structural or functional in nature.
-
-Examples:
-
-- Structural Annotations: exons, introns, UTRs, splice forms
- (<a href="http://www.sequenceontology.org/" class="external text"
- rel="nofollow">Sequence Onotology</a>)
+ <a href="http://www.ncbi.nlm.nih.gov/pubmed/18025269" - *Pythium ultimum* oomycete (R Buell, Michigan State Univ.) <a href="http://www.ncbi.nlm.nih.gov/pubmed/20626842" - *Pinus taeda* - Loblolly pine (A Stambolia-Kovach, Univ. California Davis) <a href="http://www.ncbi.nlm.nih.gov/pubmed/20609256" - *Atta cephalotes* - leaf-cutter ant (C Currie, Univ. Wisconsin, Madison) <a href="http://www.ncbi.nlm.nih.gov/pubmed/21347285" - *Linepithema humile* - Argentine ant (CD Smith, San Francisco State Univ.) <a href="http://www.ncbi.nlm.nih.gov/pubmed/21282631" - *Pogonomyrmex barbatus* - red harvester Ant (J Gadau, Arizona State Univ.) <a href="http://www.ncbi.nlm.nih.gov/pubmed/21282651" - *Conus bullatus* - cone snail (B Olivera Univ. Utah) <a href="http://www.ncbi.nlm.nih.gov/pubmed/21266071" - *Petromyzon marinus* - Sea lamprey (W Li, Michigan State) - Manuscript in preparation - *Fusarium circinatum* - pine pitch canker (B Wingfield, Univ. Pretoria) - Manuscript in preparation - *Cardiocondyla obscurior* - tramp ant (J Gadau, Arizona State Univ.) - Manuscript in preparation - *Columba livia* - pigeon (M Shapiro, Univ. Utah) - Manuscript in preparation - *Megachile routundata* alfalfa leafcutter bee () - Manuscript in preparation - *Latimeria menadoensis* - coelacanth () - Manuscript in preparation - *Nannochloropsis* - micro algae (SH Shiu, Michigan State Univ.) - Manuscript in preparation - *Arabidopsis* thale cress re-annotation (E Huala, TAIR) - Manuscript in preparation - *Cronartium quercuum* - rust fungus (JM Davis, Univ. Florida) - Annotation in progress - *Ophiophagus hannah* - King cobra (T. Castoe, Univ. Colorado) - Annotation in progress - *Python molurus* - Burmese python (T. Castoe, Univ. Colorado) - Annotation in progress - *Lactuca sativa* - Lettuce (RW Michelmore) - Annotation in progress - parasitic nematode genomes (M Mitreva, Washington Univ) - *Diabrotica virgifera* - corn rootworm beetle (H Robertson, Univ. Illinois) - *Oryza sativa* - rice re-annotation (R Buell, MSU) - *Zea mays* - maize re-annotation (C Lawrence, MaizeGDP) - *Cephus cinctus* - wheat stem sawfly (H Robertson, Univ. Illinois) - *Rhagoletis pomonella* - apple maggot fly (H Robertson, Univ. Illinois) ## Introduction to Genome Annotation ### What Are Annotations? Annotations are descriptions of different features of the genome, and they can be structural or functional in nature. Examples: - Structural Annotations: exons, introns, UTRs, splice forms ( rel="nofollow">Sequence Onotology</a>)
 
 To use this feature, you must have MPICH2 installed with the the
 `--enable-sharedlibs` flag set during installation (See MPICH2
@@ -375,8 +310,6 @@ need to launch a server to monitor for new job submissions.
 ```
 
 And then go to
-
-<a href="http://localhost/maker" class="external free"
 
 ## MAKER Accessory Scripts
 

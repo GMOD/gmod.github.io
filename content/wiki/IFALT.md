@@ -26,30 +26,29 @@ style="margin: 1em 1em 1em 0; border: 1px #aaa solid; border-collapse: collapse;
 <th>data</th>
 <th>notes</th>
 <th>required?</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td><p>1</p></td>
 <td><p>Page title</p></td>
 <td><p>This can come from the Pagelist.php
 script.</p></td>
 <td><p>yes</p></td>
-</tr>
+
 <tr class="even">
 <td><p>2</p></td>
 <td><p>Page template</p></td>
 <td><p>Do not include the <strong>Template:</strong> namespace prefix --
 it is assumed.</p></td>
 <td><p>yes</p></td>
-</tr>
+
 <tr class="odd">
 <td><p>3</p></td>
 <td><p>Table template</p></td>
 <td><p>Do not include the <strong>Template:</strong> namespace prefix --
 it is assumed.</p></td>
 <td><p>yes</p></td>
-</tr>
+
 <tr class="even">
 <td><p>4</p></td>
 <td><p>Row data</p></td>
@@ -59,7 +58,7 @@ or just put another double-pipe. If the remainder of the cells for a row
 are empty, you can omit them completely.<br />
 Avoid tabs and newlines at all costs.</p></td>
 <td><p>sometimes (if update type is not clear_old )</p></td>
-</tr>
+
 <tr class="odd">
 <td><p>5</p></td>
 <td><p>Metadata</p></td>
@@ -67,23 +66,20 @@ Avoid tabs and newlines at all costs.</p></td>
 in the database should be put here. Avoid tabs and newlines at all
 costs.</p></td>
 <td><p>no, but it's a good idea to have some metadata</p></td>
-</tr>
+
 <tr class="even">
 <td><p>6</p></td>
 <td><p>Update type</p></td>
 <td><p>see below.</p></td>
 <td><p>no, defaults to <em>merge</em></p></td>
-</tr>
+
 <tr class="odd">
 <td><p>7</p></td>
 <td><p>Other / Misc</p></td>
 <td><p>things that go here should follow the normal URL-style query
 string format. key=value&amp;key2=value2. For more information, see the
-PHP <a href="http://us2.php.net/parse_str" class="external text"
+PHP <td><p>no</p></td>
 
-<td><p>no</p></td>
-</tr>
-</tbody>
 </table>
 
 ## update types

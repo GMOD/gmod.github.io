@@ -4,9 +4,7 @@ title: "Integrating CMAE"
 # Integrating CMAE
 
 Note: This document was generated from a POD formatted document checked
-in at <a
-href="http://gmod.cvs.sourceforge.net/gmod/cmap/editor/Integrating_CMAE.pod?view=markup"
-class="external text" rel="nofollow">sourceforge</a>. Editing will not
+in at <a href="http://gmod.cvs.sourceforge.net/gmod/cmap/editor/Integrating_CMAE.pod?view=markup" class="external text" rel="nofollow">sourceforge</a>. Editing will not
 result in long term changes.
 
  the CMap Assembly Editor (CMAE) with In-House
@@ -96,23 +94,12 @@ bundle, run:
  $ sudo perl -MCPAN -e "install Bundle::CMap"
 
 The GD module requires the use of the libgd library which can be found
-at <a href="http://www.libgd.org/" class="external free"
-
-#### CMAE Pre-Requisites
-
-In addition to the CMap requirements, CMAE requires:
-
-- Perl/Tk (<a href="http://www.perltk.org/" class="external free"
- rel="nofollow">http://www.perltk.org/</a>)
+at <a href="http://www.libgd.org/" class="external free" #### CMAE Pre-Requisites In addition to the CMap requirements, CMAE requires: - Perl/Tk (<a href="http://www.perltk.org/" class="external free" rel="nofollow">http://www.perltk.org/</a>)
 
 Perl/Tk can be downloaded from CPAN,
-<a href="http://search.cpan.org/~ni-s/Tk-804.027/" class="external free"
-
-- Tkzinc (<a href="http://www.tkzinc.org/" class="external free"
- rel="nofollow">http://www.tkzinc.org/</a>)
+<a href="http://search.cpan.org/~ni-s/Tk-804.027/" class="external free" - Tkzinc (<a href="http://www.tkzinc.org/" class="external free" rel="nofollow">http://www.tkzinc.org/</a>)
 
 Zinc can render images using openGL. It can be downloaded from
-<a href="http://www.tkzinc.org/tkzinc/pmwiki.php?n=Main.Download"
 
 .
 

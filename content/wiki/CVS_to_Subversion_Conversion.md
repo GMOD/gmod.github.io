@@ -19,21 +19,18 @@ width="70" height="54" alt="CVS to Subversion Conversion" /></th>
 <th><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/9/9c/Subversion_logo.jpg" width="73"
 height="52" alt="Subversion CVS to Subversion Conversion" /></th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <th colspan="3">
 Done
 </th>
-</tr>
-&#10;</tbody>
-</table>
+
+&#10;</table>
 
 Rob Buels ran the conversion on
 September 15, 2009. The conversion finished around 12:45pm, Eastern US.
-See <a href="/wiki/Subversion" class="mw-redirect"
-title="Subversion">Subversion</a> for how to access the new repository.
+See <a href="/wiki/Subversion" class="mw-redirect" title="Subversion">Subversion</a> for how to access the new repository.
 We spent the rest of the day locking down CVS access (it is still there,
 but is read-only), and updating this website to refer to
 <a href="/wiki/SVN" class="mw-redirect" title="SVN">SVN</a> instead of CVS.
@@ -44,8 +41,7 @@ We do have a few unfinished items, and we expect a few bumps to pop up
 over the coming weeks. We'll keep track of those problems here. Thus far
 we have identified 2 issues. If you find any more, please add them here,
 or email them to the
-<a href="mailto:help@gmod.org" class="external text" rel="nofollow">GMOD
-Help Desk</a>.
+<a href="mailto:help@gmod.org" class="external text" rel="nofollow">GMOD Help Desk</a>.
 
 | Issue Name | Description | Status |
 |----|----|----|
@@ -58,8 +54,7 @@ GMOD's CVS source code repository will be converted to Subversion (SVN)
 on September 15, 2009. Rob Buels
 of Cornell / has generously offered
 to to do this. The discussion leading up to this decision on the
-<a href="http://comments.gmane.org/gmane.science.biology.gmod.devel/364"
-class="external text" rel="nofollow">GMOD Developers mailing list</a>.
+<a href="http://comments.gmane.org/gmane.science.biology.gmod.devel/364" class="external text" rel="nofollow">GMOD Developers mailing list</a>.
 
 *If you are not a GMOD developer then this will, at most, change how you
 get pre-release copies of GMOD components.* In the future you will do
@@ -70,8 +65,6 @@ updated to describe how to do this.
 repository then this move will significantly affect you.**
 
 See
-<a href="http://gmod.cvs.sourceforge.net/gmod/" class="external text"
-
 CVS. This list is reproduced below. We have contacted all project
 developers to confirm what projects are still active. All projects will
 be moved to SVN, but any projects that are no longer active will be
@@ -79,8 +72,7 @@ placed in a separate archive directory. This will significantly clean up
 the repository. See below for the future SVN status of each project.
 
 Rob has created a
-<a href="http://bugs.sgn.cornell.edu/trac/gmod_test_svn/browser/"
-class="external text" rel="nofollow">preview version of the
+
 repository</a>. Feel free to poke around. This version does not have any
 projects archived.
 

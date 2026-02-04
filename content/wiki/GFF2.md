@@ -3,8 +3,7 @@ title: "GFF2"
 ---
 # GFF2
 
-<a href="http://www.sanger.ac.uk/Software/formats/GFF/GFF_Spec.shtml"
-class="external text" rel="nofollow">GFF2</a> is a supported format in
+<a href="http://www.sanger.ac.uk/Software/formats/GFF/GFF_Spec.shtml" class="external text" rel="nofollow">GFF2</a> is a supported format in
 GMOD, **but it is now deprecated and if you have a choice you should use
 [GFF3](/wiki/GFF3)**. Unfortunately, data is sometimes only available
 in GFF2 format. GFF2 has a number of shortcomings compared to GFF3. GFF2
@@ -393,8 +392,6 @@ feature of type "Sequence".
 It is strongly recommended that for mirroring *C. elegans* annotations,
 you use the "processed_transcript" aggregator in conjunction with the
 [GFF3](/wiki/GFF3) files found at:
-
-<a href="/wiki/ftp://ftp.wormbase.org/pub/wormbase/genomes/elegans/genome_feature_tables/GFF3"
 
 ## Converting GFF2 to GFF3
 

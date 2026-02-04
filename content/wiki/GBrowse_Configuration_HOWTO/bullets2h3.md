@@ -127,14 +127,12 @@ Symbol, Gene and Clone. The search stops when the first match is found.
 Otherwise, the browser will proceed to a full text search of all the
 comment fields.
 
-search attributes (<a href="http://bioperl.org/wiki/Module:Bio::DB::SeqFeature::Store"
-class="external text" rel="nofollow">Bio::DB::SeqFeature::Store</a> [adaptor](../GBrowse_Adaptors) only)
+search attributes (<a href="http://bioperl.org/wiki/Module:Bio::DB::SeqFeature::Store" class="external text" rel="nofollow">Bio::DB::SeqFeature::Store</a> [adaptor](../GBrowse_Adaptors) only)
 When the browser has searched the name and alias of features without
 success, it will do a whole database keyword search by calling the
 database's `search_notes()` method. By default this will search the text
 of all attributes, including such things as protein sequence. The
-<a href="http://bioperl.org/wiki/Module:Bio::DB::SeqFeature::Store"
-class="external text" rel="nofollow">Bio::DB::SeqFeature::Store</a>
+
 database is a bit smarter about searching, and will only, by default,
 search attributes named "Note". You can expand the search by giving a
 list of attribute names to the `search attributes` option.
@@ -160,9 +158,7 @@ indicates that the database should be made available as a
 <a href="../DAS" class="mw-redirect" title="DAS">DAS</a> source. The
 value of the option corresponds to the URL of the DAS reference server
 for this data source, or `SELF` if this database is its own reference
-server. (See <a href="http://www.biodas.org/" class="external text"
-
-reference servers are.)
+server. (See reference servers are.)
 
 Please see DAS_HOWTO for more information on using
 <a href="../DAS" class="mw-redirect" title="DAS">DAS</a> with GBrowse.
@@ -185,8 +181,7 @@ session driver, session args
 
 These options fine-tune how GBrowse manages its state-maintaining
 sessions. GBrowse uses
-<a href="http://search.cpan.org/perldoc?CGI::Session"
-class="external text" rel="nofollow">CGI::Session</a> to store session
+<a href="http://search.cpan.org/perldoc?CGI::Session" class="external text" rel="nofollow">CGI::Session</a> to store session
 data on the server. By default (if neither of these options is present),
 it uses CGI::Session's `file` driver and `default` serializer. The
 session files are stored in the `sessions` directory underneath the
@@ -209,14 +204,12 @@ the Storable module:
  session args = DataSource test
  TableName gbrowse_sessions
 
-See the <a href="http://search.cpan.org/perldoc?CGI::Session"
-class="external text" rel="nofollow">CGI::Session</a> documentation for
+See the <a href="http://search.cpan.org/perldoc?CGI::Session" class="external text" rel="nofollow">CGI::Session</a> documentation for
 information about setting up the MySQL table and appropriate
 permissions.
 
 You might also want to read about
-<a href="http://search.cpan.org/perldoc?CGI::Session::ID::salted_md5"
-class="external text" rel="nofollow">CGI::Session::ID::salted_md5</a>
+
 for an ID generation algorithm that should be more secure (but slightly
 slower) than the default one.
 
@@ -379,8 +372,6 @@ option to work, the Safe::World module must be installed from CPAN.
 - **galaxy outgoing**
 
 If you would like GBrowse to be able to send data to the
-<a href="http://main.g2.bx.psu.edu/" class="external text"
-
 option to the URL for the Galaxy server you would like to use. A good
 default is:
 
@@ -775,8 +766,7 @@ appropriate dimensions. Tracks will be placed into the table in
 column-major format: you should first list stanzas for all rows of
 column 1, then all rows of column 2, etc.
 
-See the <a href="http://cloud.gmod.org/gbrowse2/tutorial/tutorial.html"
-class="external text" rel="nofollow">GBrowse2 Admin Tutorial</a> for
+See the <a href="http://cloud.gmod.org/gbrowse2/tutorial/tutorial.html" class="external text" rel="nofollow">GBrowse2 Admin Tutorial</a> for
 more details.
 
 das category, das landmark, das flatten, das subparts, das superparts, das glyph, das type
@@ -1437,15 +1427,7 @@ proper permissions to delete the files in this directory.
 For further information, bug reports, etc, please consult the [GMOD
 Mailing Lists](../GMOD_Mailing_Lists). The main
 mailing list for gbrowse support is
-<a href="mailto:gmod-gbrowse@lists.sourceforge.net"
-
-also get help on the GMOD
-<a href="http://en.wikipedia.org/wiki/Internet_Relay_Chat"
-class="external text" rel="nofollow">IRC</a> channel on
-<a href="http://freenode.net/" class="external text"
-
-<a href="/wiki/irc://irc.freenode.net/#gmod" class="external free"
+<a href="mailto:gmod-gbrowse@lists.sourceforge.net" also get help on the GMOD <a href="http://en.wikipedia.org/wiki/Internet_Relay_Chat" class="external text" rel="nofollow">IRC</a> channel on
 
 Have fun!
 
-<a href="mailto:lstein@cshl.edu" class="external text"

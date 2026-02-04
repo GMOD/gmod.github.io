@@ -96,9 +96,7 @@ monocistronic mRNAs. In this view, the gene includes information in the
 genomic DNA outside of the part that codes for the mRNA. To represent a
 gene, there needs to be:
 
-- A \[<a
- href="http://gmod.cshl.edu/wiki/index.php/Chado_Tables#Table:_feature#Table:_feature"
- class="external text" rel="nofollow">feature</a>\]
+- A \[<a href="http://gmod.cshl.edu/wiki/index.php/Chado_Tables#Table:_feature#Table:_feature" class="external text" rel="nofollow">feature</a>\]
  - Note that the field seqlen could be problematic - added a note.
 - If the gene is mapped to the sequence, there should be a featureloc
 
@@ -120,8 +118,7 @@ ends of the UTRs are not?
 
 As of this writing, the description of handling dicistronic genes is not
 very clear. Based on the
-<a href="http://www.sequenceontology.org/gff3.shtml"
-class="external text" rel="nofollow">GFF3 spec</a>:
+<a href="http://www.sequenceontology.org/gff3.shtml" class="external text" rel="nofollow">GFF3 spec</a>:
 
 - Parenting a CDS/polypeptide directly on a gene is deprecated because
  the gene (sensu eukaryota) includes nontranscribed regions

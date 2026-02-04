@@ -40,14 +40,7 @@ There is not yet a GMOD project paper. It is perpetually on our todo
 list. Until that paper comes out, please cite GMOD as
 
 Generic Model Organism Database (GMOD),
-<a href="http://gmod.org" class="external free"
-
-This is an easy way to increase GMOD's visibility and will help
-enormously with grants.
-
-If you want to cite a particular page in the wiki, see the <a
-href="http://www.ncbi.nlm.nih.gov/bookshelf/br.fcgi?book=citmed&amp;part=A61024#A61262#A61262"
-class="external text" rel="nofollow">NCBI guidelines</a> on citing
+<a href="http://gmod.org" class="external free" This is an easy way to increase GMOD's visibility and will help enormously with grants. If you want to cite a particular page in the wiki, see the <a href="http://www.ncbi.nlm.nih.gov/bookshelf/br.fcgi?book=citmed&amp;part=A61024#A61262#A61262" class="external text" rel="nofollow">NCBI guidelines</a> on citing
 wikis. The wiki was first 'published' in 2007, although some material
 predates that.
 
@@ -73,23 +66,16 @@ Tools for
 Biologists](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/8f/GMODTAMUWorkshop.pdf) at
 Texas A&M), general areas of GMOD (e.g., [GMOD Browser Tools and
 Exercises Workshop](/wiki/ABRF2010_Workshop) at
-<a href="http://www.abrf2010.org/" class="external text"
-
 Genomics](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/aa/ISyIPGMODforComparativeGenomics.pdf)
-at <a href="https://colloque.inra.fr/isyip" class="external text"
-
-Components](/wiki/GMOD_Components) (e.g., the
+at Components](/wiki/GMOD_Components) (e.g., the
 [MAKER](/wiki/MAKER_PAG_2010_Workshop) and
 [GBrowse_syn](/wiki/GBrowse_syn_PAG_2010_Workshop)
 workshops at [PAG 2010](/wiki/PAG_2010)). Presentations can range
 from short talks (e.g., [Demonstration of Pathway
 Tools](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a4/PathwayToolsTalkISMB2010.pdf)
 at [ISMB 2010](/wiki/ISMB_2010)), to workshops with multiple
-speakers (e.g., <a
-href="http://ccg.biology.uiowa.edu/smbe/symposia.php?action=view&amp;sym_ID=27"
-class="external text" rel="nofollow">Database tools for evolutionary
-genomics</a> at <a href="http://ccg.biology.uiowa.edu/smbe/index.php"
-class="external text" rel="nofollow">SMBE 2009</a>), to highly
+speakers (e.g., 
+genomics</a> at <a href="http://ccg.biology.uiowa.edu/smbe/index.php" class="external text" rel="nofollow">SMBE 2009</a>), to highly
 interactive and hands-on tutorials (e.g., [GBrowse PAG 2010
 Workshop](/wiki/GBrowse_PAG_2010_Workshop)). See
 [Training and
@@ -97,9 +83,7 @@ Outreach](/wiki/Training_and_Outreach#Workshops.2C_Presentations_and_Posters)
 for a more complete list of recent topics.
 
 Please contact the [GMOD Help Desk](/wiki/GMOD_Help_Desk)
-(<a href="mailto:help@gmod.org" class="external text"
-
-a GMOD speaker to present at your institution or event.
+(a GMOD speaker to present at your institution or event.
 
 ## Presentation Material
 

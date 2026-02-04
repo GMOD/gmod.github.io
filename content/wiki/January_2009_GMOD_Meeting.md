@@ -11,7 +11,6 @@ data-cellpadding="10">
 <col style="width: 33%" />
 <col style="width: 33%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td>
 
@@ -19,19 +18,16 @@ data-cellpadding="10">
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3e/Jan2009MtgLogoNoText.png" width="170"
 height="121" alt="Jan2009MtgLogoNoText.png" />
 
-</td>
 <td data-valign="center"><strong>January 2009 GMOD
 Meeting</strong><br />
 January 15-16, 2009<br />
 <br />
 Following <a href="/wiki/PAG_2009" title="PAG 2009">PAG 2009</a><br />
 San Diego, California, USA</td>
-<td data-valign="center"><a href="http://www.sandiego.org/nav/Visitors"
-rel="nofollow" title="San Diego Convention and Visitors Bureau"><img
+<td data-valign="center">
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a6/SanDiegoConvention.gif" width="145"
 height="97" alt="San Diego Convention and Visitors Bureau" /></a></td>
-</tr>
-</tbody>
+
 </table>
 
 This [GMOD community meeting](/wiki/Meetings) was held January
@@ -113,19 +109,7 @@ height="100" alt="Jan 2009 Meeting" />
 |----|----|----|----|
 | 10:00 AM | Registration | 10:30 AM | Introductions |
 | Scott Cain | 11:00 AM | The State of GMOD | Scott Cain |
-| <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/21/Jan2009StateOfGMOD.ppt" | | | |
-class="internal" title="Jan2009StateOfGMOD.ppt">PPT</a>, [Summary](#The_State_of_GMOD) | 11:30 AM | A variety of [GMOD Help Desk](/wiki/GMOD_Help_Desk) stuff | Dave Clements | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/4d/Jan2009HelpDesk.pdf" class="internal"
-title="Jan2009HelpDesk.pdf">PDF</a>, [Summary](#GMOD_Help_Desk) | 12:00 PM | Lunch | *one hour 30 minutes* | 1:30 PM | <a href="http://drupal.org" class="external text"
-
-class="internal" title="Jan2009MarineGenomics.pdf">PDF</a>, [Summary](#Drupal_and_MarineGenomics.org) | 2:00 PM | <a href="http://www.sanger.ac.uk/Software/Artemis/"
-class="external text" rel="nofollow">Artemis</a> and <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> at <a href="http://www.genedb.org/" class="external text"
-
-class="internal" title="Jan2009ArtemisChadoGeneDB.ppt">PPT</a>, <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/8a/Jan2009ArtemisChadoGeneDB.pdf"
-class="internal" title="Jan2009ArtemisChadoGeneDB.pdf">PDF</a>, [Summary](#Artemis_and_Chado_at_GeneDB) | 2:30 PM | modENCODE: extending <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>, BIR-TAB, & GBrowse for automating data validation & display | Nicole Washington | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/70/Jan2009modENCODE.pdf" class="internal"
-title="Jan2009modENCODE.pdf">PDF</a>, [Summary](#modENCODE:_extending_Chado.2C_BIR-TAB.2C_.26_GBrowse_for_automating_data_validation_.26_display) | 3:00 PM | Break | 3:30 PM | A RESTful interface for [MODs](/wiki/MOD)? | Josh Goodman | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/63/Jan2009RESTfulMODs.ppt"
-class="internal" title="Jan2009RESTfulMODs.ppt">PPT</a>, <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/66/Jan2009RESTfulMODs.pdf"
-class="internal" title="Jan2009RESTfulMODs.pdf">PDF</a>, [Summary](#A_RESTful_Interface_for_MODs.3F), [Discussion](#Data_Sharing) | 4:00 PM | Metadata Input and Submission Tool and GIS linked metagenomic database | Iddo Friedberg and Christopher Condit | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c7/Jan2009MIST.pdf" class="internal"
-title="Jan2009MIST.pdf">PDF</a>, [Summary](#Metadata_Input_and_Submission_Tool_and_GIS_linked_metagenomic_database) | 4:30 PM | Data Representation in <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>: Best Practices | Joshua Orvis and/or Scott Cain | [Summary](#Data_Representation_in_Chado:_Best_Practices), [Discussion](#Data_Sharing) | 5:00 PM | Dinner (on your own) | ### Friday, January 16
+| <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/21/Jan2009StateOfGMOD.ppt" | | | | class="internal" title="Jan2009StateOfGMOD.ppt">PPT</a>, [Summary](#The_State_of_GMOD) | 11:30 AM | A variety of [GMOD Help Desk](/wiki/GMOD_Help_Desk) stuff | Dave Clements | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/4d/Jan2009HelpDesk.pdf" class="internal" title="Jan2009HelpDesk.pdf">PDF</a>, [Summary](#GMOD_Help_Desk) | 12:00 PM | Lunch | *one hour 30 minutes* | 1:30 PM | class="internal" title="Jan2009MarineGenomics.pdf">PDF</a>, [Summary](#Drupal_and_MarineGenomics.org) | 2:00 PM | <a href="http://www.sanger.ac.uk/Software/Artemis/" class="external text" rel="nofollow">Artemis</a> and <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> at class="internal" title="Jan2009ArtemisChadoGeneDB.ppt">PPT</a>, <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/8a/Jan2009ArtemisChadoGeneDB.pdf" class="internal" title="Jan2009ArtemisChadoGeneDB.pdf">PDF</a>, [Summary](#Artemis_and_Chado_at_GeneDB) | 2:30 PM | modENCODE: extending <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>, BIR-TAB, & GBrowse for automating data validation & display | Nicole Washington | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/70/Jan2009modENCODE.pdf" class="internal" title="Jan2009modENCODE.pdf">PDF</a>, [Summary](#modENCODE:_extending_Chado.2C_BIR-TAB.2C_.26_GBrowse_for_automating_data_validation_.26_display) | 3:00 PM | Break | 3:30 PM | A RESTful interface for [MODs](/wiki/MOD)? | Josh Goodman | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/63/Jan2009RESTfulMODs.ppt" class="internal" title="Jan2009RESTfulMODs.ppt">PPT</a>, <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/66/Jan2009RESTfulMODs.pdf" class="internal" title="Jan2009RESTfulMODs.pdf">PDF</a>, [Summary](#A_RESTful_Interface_for_MODs.3F), [Discussion](#Data_Sharing) | 4:00 PM | Metadata Input and Submission Tool and GIS linked metagenomic database | Iddo Friedberg and Christopher Condit | <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c7/Jan2009MIST.pdf" class="internal" title="Jan2009MIST.pdf">PDF</a>, [Summary](#Metadata_Input_and_Submission_Tool_and_GIS_linked_metagenomic_database) | 4:30 PM | Data Representation in <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>: Best Practices | Joshua Orvis and/or Scott Cain | [Summary](#Data_Representation_in_Chado:_Best_Practices), [Discussion](#Data_Sharing) | 5:00 PM | Dinner (on your own) | ### Friday, January 16
 
 <table class="wikitable">
 <colgroup>
@@ -140,140 +124,88 @@ title="Jan2009MIST.pdf">PDF</a>, [Summary](#Metadata_Input_and_Submission_Tool_a
 <th>Topic</th>
 <th>Presenter(s)</th>
 <th>Links</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td>9:00 AM</td>
-<td><a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> and <a
-href="http://www.gusdb.org/" class="external text"
-
-class="external text" rel="nofollow">SBRI</a></td>
+<td><a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> and class="external text" rel="nofollow">SBRI</a></td>
 <td>Dhileep Sivam and
 Isabelle Phan</td>
-<td><a
-href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/43/2009_GMOD_Meeting_Dhileep_Sivam_and_Isabelle_Phan.ppt"
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/43/2009_GMOD_Meeting_Dhileep_Sivam_and_Isabelle_Phan.ppt" title="2009 GMOD Meeting Dhileep Sivam and Isabelle Phan.ppt">PPT</a>,
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/70/2009_GMOD_Meeting_Dhileep_Sivam_and_Isabelle_Phan.pdf" title="2009 GMOD Meeting Dhileep Sivam and Isabelle Phan.pdf">PDF</a>,
+<a href="#Chado_and_GUS_at_SBRI">Summary</a>, <a href="#Data_Sharing">Discussion</a></td>
 
-title="2009 GMOD Meeting Dhileep Sivam and Isabelle Phan.ppt">PPT</a>,
-<a
-href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/70/2009_GMOD_Meeting_Dhileep_Sivam_and_Isabelle_Phan.pdf"
-
-title="2009 GMOD Meeting Dhileep Sivam and Isabelle Phan.pdf">PDF</a>,
-<a href="#Chado_and_GUS_at_SBRI">Summary</a>, <a
-href="#Data_Sharing">Discussion</a></td>
-</tr>
 <tr class="even">
 <td>9:30 AM</td>
 <td><a href="/wiki/BioMart" title="BioMart">BioMart</a></td>
 <td>Arek Kasprzyk</td>
-<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/5c/Jan2009BioMart.pdf"
-class="internal" title="Jan2009BioMart.pdf">PDF</a>, <a
-href="#BioMart">Summary</a></td>
-</tr>
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/5c/Jan2009BioMart.pdf" class="internal" title="Jan2009BioMart.pdf">PDF</a>, <a href="#BioMart">Summary</a></td>
+
 <tr class="odd">
 <td>10:00 AM</td>
 <td>BeeSpace</td>
 <td>Barry Sanders, Dave Arcoleo</td>
-<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/dc/Jan2009BeeSpace.ppt"
-class="internal" title="Jan2009BeeSpace.ppt">PPT</a>, <a
-href="#BeeSpace">Summary</a></td>
-</tr>
-<tr class="even">
-<td>10:30 AM</td>
-<td>Break</td>
-<td></td>
-<td></td>
-</tr>
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/dc/Jan2009BeeSpace.ppt" class="internal" title="Jan2009BeeSpace.ppt">PPT</a>, <a href="#BeeSpace">Summary</a></td>
+
 <tr class="odd">
 <td>11:00 AM</td>
-<td>WebGBrowse <a href="/wiki/GBrowse_Configuration_HOWTO" class="mw-redirect"
-title="GBrowse Configuration HOWTO">GBrowse configuration</a>
+<td>WebGBrowse <a href="/wiki/GBrowse_Configuration_HOWTO" class="mw-redirect" title="GBrowse Configuration HOWTO">GBrowse configuration</a>
 management, <a href="http://gmod.org/wiki/">Summary</a></td>
 <td>Ram Podicheti</td>
-<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/55/Jan2009WebGBrowse.ppt"
-class="internal" title="Jan2009WebGBrowse.ppt">PPT</a>, <a
-href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3d/Jan2009WebBrowse.pdf" class="internal"
-title="Jan2009WebBrowse.pdf">PDF</a>, <a
-href="#WebGBrowse:_GBrowse_Configuration_Management">Summary</a></td>
-</tr>
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/55/Jan2009WebGBrowse.ppt" class="internal" title="Jan2009WebGBrowse.ppt">PPT</a>, <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3d/Jan2009WebBrowse.pdf" class="internal" title="Jan2009WebBrowse.pdf">PDF</a>, <a href="#WebGBrowse:_GBrowse_Configuration_Management">Summary</a></td>
+
 <tr class="even">
 <td>11:30 AM</td>
-<td><a href="http://genome.biowiki.org" class="external text"
-
-<td>Mitch
+<td><td>Mitch
 Skinner</td>
-<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/32/Jan2009JBrowse.odp"
-class="internal" title="Jan2009JBrowse.odp">ODP</a>, <a
-href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/ca/Jan2009JBrowse.pdf" class="internal"
-title="Jan2009JBrowse.pdf">PDF</a>, <a href="#JBrowse">Summary</a></td>
-</tr>
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/32/Jan2009JBrowse.odp" class="internal" title="Jan2009JBrowse.odp">ODP</a>, <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/ca/Jan2009JBrowse.pdf" class="internal" title="Jan2009JBrowse.pdf">PDF</a>, <a href="#JBrowse">Summary</a></td>
+
 <tr class="odd">
 <td>12:00 PM</td>
 <td>Lunch</td>
 <td><em>one hour 30 minutes</em></td>
 <td></td>
-</tr>
+
 <tr class="even">
 <td>1:30 PM</td>
-<td><a href="http://ecoliwiki.net" class="external text"
-
-title="TableEdit">TableEdit</a></td>
+<td>title="TableEdit">TableEdit</a></td>
 <td>Daniel
 Renfro</td>
 <td><span style="font-size:smaller;">I tried, but all I get is
 errors.<br />
 And PowerPoint makes a 10MB pdf,<br />
 which is way too big to upload.<br />
-Contact me if you want a copy.</span>, <a
-href="#EcoliWiki_and_TableEdit">Summary</a></td>
-</tr>
+Contact me if you want a copy.</span>, <a href="#EcoliWiki_and_TableEdit">Summary</a></td>
+
 <tr class="odd">
 <td>2:00 PM</td>
-<td><a href="/wiki/Bio_GMOD_GenericGenePage"
-title="Bio GMOD GenericGenePage">Generic Gene Page XML</a></td>
+<td><a href="/wiki/Bio_GMOD_GenericGenePage" title="Bio GMOD GenericGenePage">Generic Gene Page XML</a></td>
 <td>Scott Cain</td>
-<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/7d/Jan2009GenericGenePage.ppt"
-class="internal" title="Jan2009GenericGenePage.ppt">PPT</a>, <a
-href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/f3/Jan2009GenreicGenePage.pdf"
-class="internal" title="Jan2009GenericGenePage.pdf">PDF</a>, <a
-href="#Generic_Gene_Page_XML">Summary</a>, <a
-href="#Data_Sharing">Discussion</a></td>
-</tr>
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/7d/Jan2009GenericGenePage.ppt" class="internal" title="Jan2009GenericGenePage.ppt">PPT</a>, <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/f3/Jan2009GenreicGenePage.pdf" class="internal" title="Jan2009GenericGenePage.pdf">PDF</a>, <a href="#Generic_Gene_Page_XML">Summary</a>, <a href="#Data_Sharing">Discussion</a></td>
+
 <tr class="even">
 <td>2:30 PM</td>
-<td><a href="/wiki/GMODWeb" title="GMODWeb">GMODWeb</a> and <a href="/wiki/Biopackages_HOWTO" title="Biopackages HOWTO">package
-management</a></td>
+<td><a href="/wiki/GMODWeb" title="GMODWeb">GMODWeb</a> and <a href="/wiki/Biopackages_HOWTO" title="Biopackages HOWTO">package management</a></td>
 <td>Brian O'Connor</td>
-<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/62/Jan2009GMODWebAndPackages.ppt"
-class="internal" title="Jan2009GMODWebAndPackages.ppt">PPT</a>, <a
-href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a1/Jan2009GMODWebAndPackages.pdf"
-class="internal" title="Jan2009GMODWebAndPackages.pdf">PDF</a>, <a
-href="#GMODWeb_and_Package_Management">Summary</a></td>
-</tr>
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/62/Jan2009GMODWebAndPackages.ppt" class="internal" title="Jan2009GMODWebAndPackages.ppt">PPT</a>, <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a1/Jan2009GMODWebAndPackages.pdf" class="internal" title="Jan2009GMODWebAndPackages.pdf">PDF</a>, <a href="#GMODWeb_and_Package_Management">Summary</a></td>
+
 <tr class="odd">
 <td rowspan="3">3:00 - 5:00 PM</td>
 <td>MIGS and MIMS</td>
 <td>Iddo Friedberg</td>
-<td><a
-href="#Metadata_Input_and_Submission_Tool_and_GIS_linked_metagenomic_database">Summary</a></td>
-</tr>
+<td><a href="#Metadata_Input_and_Submission_Tool_and_GIS_linked_metagenomic_database">Summary</a></td>
+
 <tr class="even">
 <td>Bovine Genome Database</td>
 <td>Justin Reese and Chris Childers</td>
-<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/d5/Jan2009BovineGenomeDatabase.ppt"
-class="internal" title="Jan2009BovineGenomeDatabase.ppt">PPT</a>, <a
-href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0b/Jan2009BovineGenomeDatabase.pdf"
-class="internal" title="Jan2009BovineGenomeDatabase.pdf">PDF</a>, <a
-href="#Bovine_Genome_Database">Summary</a></td>
-</tr>
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/d5/Jan2009BovineGenomeDatabase.ppt" class="internal" title="Jan2009BovineGenomeDatabase.ppt">PPT</a>, <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0b/Jan2009BovineGenomeDatabase.pdf" class="internal" title="Jan2009BovineGenomeDatabase.pdf">PDF</a>, <a href="#Bovine_Genome_Database">Summary</a></td>
+
 <tr class="odd">
 <td>GNPAnnot</td>
 <td>Pierre Larmande</td>
-<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/f6/Jan2009GNPAnnotChadoMVC.ppt"
-class="internal" title="Jan2009GNPAnnotChadoMVC.ppt">ChadoController</a>,
+<td><a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/f6/Jan2009GNPAnnotChadoMVC.ppt" class="internal" title="Jan2009GNPAnnotChadoMVC.ppt">ChadoController</a>,
 <a href="#GNPAnnot">Summary</a></td>
-</tr>
-</tbody>
+
 </table>
 
 ## Themes and Discussions
@@ -302,15 +234,8 @@ provide the highest payoff for the least amount of effort -- that
 RESTful was both useful and the easiest to implement.
 
 The semantic web in general and
-<a href="http://sswap.info/" class="external text"
-
 SoyBase pointed out that SoyBase's map data is now available through
-SSWAP. <a href="http://renato.iannella.it/paper/rdf-idiot/"
-class="external text" rel="nofollow">RDF</a>, the
-<a href="http://bio2rdf.org/" class="external text"
-
-<a href="http://swoogle.umbc.edu/" class="external text"
-
+SSWAP. <a href="http://renato.iannella.it/paper/rdf-idiot/" class="external text" rel="nofollow">RDF</a>, the
 mentioned.
 
 **Josh Goodman, Rob Buells, Rex Nelson, and Kevin Clancy formed the [Web
@@ -335,8 +260,7 @@ Representation](/wiki/IGS_Data_Representation) page.
 RDF got additional discussion during Dhileep
 Sivam and Isabelle Phan's session on [Chado
 and GUS at SBRI](#Chado_and_GUS_at_SBRI).
-<a href="http://dev.isb-sib.ch/projects/uniprot-rdf/intro.html"
-class="external text" rel="nofollow">Uniprot uses RDF</a> to represent
+<a href="http://dev.isb-sib.ch/projects/uniprot-rdf/intro.html" class="external text" rel="nofollow">Uniprot uses RDF</a> to represent
 their data. XML gives you a tree representation, while RDF gives you a
 graph of RDF files. Graphs more often better reflect what is being
 described. Sparql is the standard query language for accessing RDF.

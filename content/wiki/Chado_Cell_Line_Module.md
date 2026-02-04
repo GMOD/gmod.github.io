@@ -54,22 +54,14 @@ title: "Chado Cell Line Module"
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td></td>
 <td>cell_line_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em><br />
-</td>
-</tr>
-<tr class="even">
-<td></td>
-<td>name</td>
-<td>character varying(255)</td>
-<td></td>
-</tr>
+
 <tr class="odd">
 <td></td>
 <td>uniquename</td>
@@ -77,16 +69,16 @@ title: "Chado Cell Line Module"
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Organism_Module#Table:_organism"
+<td>
 title="Chado Organism Module"><strong><code>organism</code></strong></a></td>
 <td>organism_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="odd">
 <td></td>
 <td>timeaccessioned</td>
@@ -94,7 +86,7 @@ title="Chado Organism Module"><strong><code>organism</code></strong></a></td>
 <td><em>NOT NULL</em><br />
 &#10;<p><em>DEFAULT</em> now()<br />
 </p></td>
-</tr>
+
 <tr class="even">
 <td></td>
 <td>timelastmodified</td>
@@ -104,8 +96,7 @@ title="Chado Organism Module"><strong><code>organism</code></strong></a></td>
 </p>
 <p><br />
 </p></td>
-</tr>
-</tbody>
+
 </table>
 
 **`cell_line`** columns
@@ -153,36 +144,34 @@ columns</caption>
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td></td>
 <td>cell_line_relationship_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em><br />
-</td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Cell_Line_Module#Table:_cell_line"
+<td>
 title="Chado Cell Line Module"><strong><code>cell_line</code></strong></a></td>
 <td>subject_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Chado_Cell_Line_Module#Table:_cell_line"
+<td>
 title="Chado Cell Line Module"><strong><code>cell_line</code></strong></a></td>
 <td>object_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_CV_Module#Table:_cvterm"
+<td>
 title="Chado CV Module"><strong><code>cvterm</code></strong></a></td>
 <td>type_id</td>
 <td>integer</td>
@@ -191,8 +180,7 @@ title="Chado CV Module"><strong><code>cvterm</code></strong></a></td>
 </p>
 <p><br />
 </p></td>
-</tr>
-</tbody>
+
 </table>
 
 **`cell_line_relationship`** columns
@@ -231,43 +219,41 @@ columns</caption>
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td></td>
 <td>cell_line_synonym_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em><br />
-</td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Cell_Line_Module#Table:_cell_line"
+<td>
 title="Chado Cell Line Module"><strong><code>cell_line</code></strong></a></td>
 <td>cell_line_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Chado_Sequence_Module#Table:_synonym"
+<td>
 title="Chado Sequence Module"><strong><code>synonym</code></strong></a></td>
 <td>synonym_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Publication_Module#Table:_pub"
+<td>
 title="Chado Publication Module"><strong><code>pub</code></strong></a></td>
 <td>pub_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="odd">
 <td></td>
 <td>is_current</td>
@@ -275,7 +261,7 @@ title="Chado Publication Module"><strong><code>pub</code></strong></a></td>
 <td><em>NOT NULL</em><br />
 &#10;<p><em>DEFAULT</em> false<br />
 </p></td>
-</tr>
+
 <tr class="even">
 <td></td>
 <td>is_internal</td>
@@ -285,8 +271,7 @@ title="Chado Publication Module"><strong><code>pub</code></strong></a></td>
 </p>
 <p><br />
 </p></td>
-</tr>
-</tbody>
+
 </table>
 
 **`cell_line_synonym`** columns
@@ -325,43 +310,41 @@ columns</caption>
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td></td>
 <td>cell_line_cvterm_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em><br />
-</td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Cell_Line_Module#Table:_cell_line"
+<td>
 title="Chado Cell Line Module"><strong><code>cell_line</code></strong></a></td>
 <td>cell_line_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Chado_CV_Module#Table:_cvterm"
+<td>
 title="Chado CV Module"><strong><code>cvterm</code></strong></a></td>
 <td>cvterm_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Publication_Module#Table:_pub"
+<td>
 title="Chado Publication Module"><strong><code>pub</code></strong></a></td>
 <td>pub_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="odd">
 <td></td>
 <td>rank</td>
@@ -371,8 +354,7 @@ title="Chado Publication Module"><strong><code>pub</code></strong></a></td>
 </p>
 <p><br />
 </p></td>
-</tr>
-</tbody>
+
 </table>
 
 **`cell_line_cvterm`** columns
@@ -413,34 +395,32 @@ columns</caption>
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td></td>
 <td>cell_line_dbxref_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em><br />
-</td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Cell_Line_Module#Table:_cell_line"
+<td>
 title="Chado Cell Line Module"><strong><code>cell_line</code></strong></a></td>
 <td>cell_line_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Chado_General_Module#Table:_dbxref"
+<td>
 title="Chado General Module"><strong><code>dbxref</code></strong></a></td>
 <td>dbxref_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="even">
 <td></td>
 <td>is_current</td>
@@ -450,8 +430,7 @@ title="Chado General Module"><strong><code>dbxref</code></strong></a></td>
 </p>
 <p><br />
 </p></td>
-</tr>
-</tbody>
+
 </table>
 
 **`cell_line_dbxref`** columns
@@ -489,40 +468,32 @@ as part of the next Chado release.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td></td>
 <td>cell_lineprop_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em><br />
-</td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Cell_Line_Module#Table:_cell_line"
+<td>
 title="Chado Cell Line Module"><strong><code>cell_line</code></strong></a></td>
 <td>cell_line_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Chado_CV_Module#Table:_cvterm"
+<td>
 title="Chado CV Module"><strong><code>cvterm</code></strong></a></td>
 <td>type_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td>value</td>
-<td>text</td>
-<td></td>
-</tr>
+
 <tr class="odd">
 <td></td>
 <td>rank</td>
@@ -532,8 +503,7 @@ title="Chado CV Module"><strong><code>cvterm</code></strong></a></td>
 </p>
 <p><br />
 </p></td>
-</tr>
-</tbody>
+
 </table>
 
 **`cell_lineprop`** columns
@@ -574,27 +544,25 @@ columns</caption>
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td></td>
 <td>cell_lineprop_pub_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em><br />
-</td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Cell_Line_Module#Table:_cell_lineprop"
+<td>
 title="Chado Cell Line Module"><strong><code>cell_lineprop</code></strong></a></td>
 <td>cell_lineprop_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Chado_Publication_Module#Table:_pub"
+<td>
 title="Chado Publication Module"><strong><code>pub</code></strong></a></td>
 <td>pub_id</td>
 <td>integer</td>
@@ -603,8 +571,7 @@ title="Chado Publication Module"><strong><code>pub</code></strong></a></td>
 </p>
 <p><br />
 </p></td>
-</tr>
-</tbody>
+
 </table>
 
 **`cell_lineprop_pub`** columns
@@ -643,36 +610,34 @@ columns</caption>
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td></td>
 <td>cell_line_feature_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em><br />
-</td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Cell_Line_Module#Table:_cell_line"
+<td>
 title="Chado Cell Line Module"><strong><code>cell_line</code></strong></a></td>
 <td>cell_line_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Chado_Sequence_Module#Table:_feature"
+<td>
 title="Chado Sequence Module"><strong><code>feature</code></strong></a></td>
 <td>feature_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Publication_Module#Table:_pub"
+<td>
 title="Chado Publication Module"><strong><code>pub</code></strong></a></td>
 <td>pub_id</td>
 <td>integer</td>
@@ -681,8 +646,7 @@ title="Chado Publication Module"><strong><code>pub</code></strong></a></td>
 </p>
 <p><br />
 </p></td>
-</tr>
-</tbody>
+
 </table>
 
 **`cell_line_feature`** columns
@@ -721,40 +685,32 @@ columns</caption>
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td></td>
 <td>cell_line_cvtermprop_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em><br />
-</td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Cell_Line_Module#Table:_cell_line_cvterm"
+<td>
 title="Chado Cell Line Module"><strong><code>cell_line_cvterm</code></strong></a></td>
 <td>cell_line_cvterm_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Chado_CV_Module#Table:_cvterm"
+<td>
 title="Chado CV Module"><strong><code>cvterm</code></strong></a></td>
 <td>type_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
-<tr class="even">
-<td></td>
-<td>value</td>
-<td>text</td>
-<td></td>
-</tr>
+
 <tr class="odd">
 <td></td>
 <td>rank</td>
@@ -764,8 +720,7 @@ title="Chado CV Module"><strong><code>cvterm</code></strong></a></td>
 </p>
 <p><br />
 </p></td>
-</tr>
-</tbody>
+
 </table>
 
 **`cell_line_cvtermprop`** columns
@@ -803,27 +758,25 @@ as part of the next Chado release.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td></td>
 <td>cell_line_pub_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em><br />
-</td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Cell_Line_Module#Table:_cell_line"
+<td>
 title="Chado Cell Line Module"><strong><code>cell_line</code></strong></a></td>
 <td>cell_line_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Chado_Publication_Module#Table:_pub"
+<td>
 title="Chado Publication Module"><strong><code>pub</code></strong></a></td>
 <td>pub_id</td>
 <td>integer</td>
@@ -832,8 +785,7 @@ title="Chado Publication Module"><strong><code>pub</code></strong></a></td>
 </p>
 <p><br />
 </p></td>
-</tr>
-</tbody>
+
 </table>
 
 **`cell_line_pub`** columns
@@ -872,36 +824,34 @@ columns</caption>
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td></td>
 <td>cell_line_library_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em><br />
-</td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Cell_Line_Module#Table:_cell_line"
+<td>
 title="Chado Cell Line Module"><strong><code>cell_line</code></strong></a></td>
 <td>cell_line_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="odd">
-<td><a href="/wiki/Chado_Library_Module#Table:_library"
+<td>
 title="Chado Library Module"><strong><code>library</code></strong></a></td>
 <td>library_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 &#10;<p><em>NOT NULL</em><br />
 </p></td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/Chado_Publication_Module#Table:_pub"
+<td>
 title="Chado Publication Module"><strong><code>pub</code></strong></a></td>
 <td>pub_id</td>
 <td>integer</td>
@@ -910,8 +860,7 @@ title="Chado Publication Module"><strong><code>pub</code></strong></a></td>
 </p>
 <p><br />
 </p></td>
-</tr>
-</tbody>
+
 </table>
 
 **`cell_line_library`** columns

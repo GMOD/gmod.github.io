@@ -9,7 +9,6 @@ data-cellpadding="10">
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td>
 
@@ -17,31 +16,23 @@ data-cellpadding="10">
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/bf/2009SummerSchoolAmericas300.png"
 width="300" height="242" alt="2009SummerSchoolAmericas300.png" />
 
-</td>
 <td><span style="font-size: 200%; line-height: 120%"><strong>2009 GMOD
 Summer School - Americas</strong><br />
 16-19 July, 2009<br />
-<a href="http://www.nescent.org/" class="external text"
-
 Durham, NC, USA</span></td>
-</tr>
-</tbody>
+
 </table>
 
 The ***2009 GMOD Summer School - Americas*** was held 16-19 July at the
-<a href="http://www.nescent.org/" class="external text"
-
 Durham, North Carolina. Like the [2008 GMOD Summer
 School](/wiki/2008_GMOD_Summer_School), this course
 focused on installing, configuring and integrating popular [GMOD
 Components](/wiki/GMOD_Components).
 
 The course wiki is
-<a href="https://www.nescent.org/courses/2009/gmod/Americas"
-class="external text" rel="nofollow">here</a> (login required).
+<a href="https://www.nescent.org/courses/2009/gmod/Americas" class="external text" rel="nofollow">here</a> (login required).
 
-Another <a href="/wiki/GMOD_Summer_School" class="mw-redirect"
-title="GMOD Summer School">GMOD Summer School</a> was offered in
+Another <a href="/wiki/GMOD_Summer_School" class="mw-redirect" title="GMOD Summer School">GMOD Summer School</a> was offered in
 [Oxford, UK in August,
 2009](/wiki/2009_GMOD_Summer_School_-_Europe),
 as part of [GMOD Europe 2009](/wiki/GMOD_Europe_2009).
@@ -64,20 +55,14 @@ Components](/wiki/GMOD_Components).
 The summer school GMOD component sessions are available as [online
 tutorials](/wiki/Training_and_Outreach#Online_Tutorials).
 To access the tutorials, follow the links for
-<a href="/wiki/MAKER_Tutorial" class="mw-redirect"
-title="MAKER Tutorial">MAKER</a>,
-<a href="/wiki/JBrowse_Tutorial" class="mw-redirect"
-title="JBrowse Tutorial">JBrowse</a>,
-<a href="/wiki/Chado_Tutorial" class="mw-redirect"
-title="Chado Tutorial">Chado</a>,
-<a href="/wiki/Apollo_Tutorial" class="mw-redirect"
-title="Apollo Tutorial">Apollo</a>,
+<a href="/wiki/MAKER_Tutorial" class="mw-redirect" title="MAKER Tutorial">MAKER</a>,
+<a href="/wiki/JBrowse_Tutorial" class="mw-redirect" title="JBrowse Tutorial">JBrowse</a>,
+<a href="/wiki/Chado_Tutorial" class="mw-redirect" title="Chado Tutorial">Chado</a>,
+<a href="/wiki/Apollo_Tutorial" class="mw-redirect" title="Apollo Tutorial">Apollo</a>,
 [GBrowse](/wiki/GBrowse_Tutorial),
 [BioMart](/wiki/BioMart_Tutorial),
-<a href="/wiki/GBrowse_syn_Tutorial" class="mw-redirect"
-title="GBrowse syn Tutorial">GBrowse_syn</a>, and
-<a href="/wiki/Tripal_Tutorial" class="mw-redirect"
-title="Tripal Tutorial">Tripal</a>
+<a href="/wiki/GBrowse_syn_Tutorial" class="mw-redirect" title="GBrowse syn Tutorial">GBrowse_syn</a>, and
+<a href="/wiki/Tripal_Tutorial" class="mw-redirect" title="Tripal Tutorial">Tripal</a>
 
 <table class="wikitable" data-border="1" data-cellpadding="5"
 data-cellspacing="0">
@@ -89,16 +74,12 @@ data-cellspacing="0">
 <tr class="header">
 <th width="7%" style="background-color: #99ccff">Time</th>
 <th width="93%" style="background-color: #99ccff">Session</th>
-</tr>
+
 </thead>
-<tbody>
-<tr class="odd">
-<td colspan="2"></td>
-</tr>
 <tr class="even">
 <td colspan="2" style="background-color: #bbffff">Thursday<br />
 July 16</td>
-</tr>
+
 <tr class="odd">
 <td style="background-color: #ccffff">8:45am</td>
 <td
@@ -109,158 +90,118 @@ Participant and instructor introductions, how the GMOD project works,
 what software tools are available in GMOD, how they interoperate, what
 resources are needed to get a GMOD installation up and running, and
 course overview</td>
-</tr>
+
 <tr class="even">
 <td style="background-color: #ccffff">10:25am</td>
 <td style="text-align: center; background-color: #ddffff;"><strong>VMware and <a href="/wiki/BioPerl" title="BioPerl">BioPerl</a> Setup</strong><br />
 <strong>Everyone</strong><br />
 Get the GMOD Summer School <a href="#System_Requirements">VMware</a>
 image up and running on your laptop, and then finish installation of <a href="/wiki/BioPerl" title="BioPerl">BioPerl</a>.</td>
-</tr>
+
 <tr class="odd">
 <td style="background-color: #ccffff">12:15pm</td>
 <td
 style="text-align: center; background-color: #ddffff;"><strong>Lunch</strong><br />
-<a href="http://www.ninthst.com/" class="external text"
 
-</tr>
 <tr class="even">
 <td style="background-color: #ccffff">1:15pm</td>
-<td style="text-align: center; background-color: #ddffff;"><strong><a href="/wiki/MAKER_Tutorial" class="mw-redirect" title="MAKER Tutorial">MAKER
-I</a></strong><br />
+<td style="text-align: center; background-color: #ddffff;"><strong><a href="/wiki/MAKER_Tutorial" class="mw-redirect" title="MAKER Tutorial">MAKER I</a></strong><br />
 Carson Holt<br />
 <a href="/wiki/MAKER" title="MAKER">MAKER</a> overview, installation, and
 basic configuration for annotating genomic sequence</td>
-</tr>
+
 <tr class="odd">
 <td style="background-color: #ccffff">4:30pm</td>
 <td
 style="text-align: center; background-color: #ddffff;"><strong>Social
-Hour w/ <a href="http://www.nescent.org/dir/" class="external text"
+Hour w/ and then <strong>Dinner</strong> <a href="http://www.ninthst.com/" class="external text" rel="nofollow">on your own</a></td>
 
-and then <strong>Dinner</strong> <a href="http://www.ninthst.com/"
-class="external text" rel="nofollow">on your own</a></td>
-</tr>
 <tr class="even">
 <td style="background-color: #ccffff">6:30pm</td>
-<td style="text-align: center; background-color: #ddffff;"><strong><a href="/wiki/MAKER_Tutorial" class="mw-redirect" title="MAKER Tutorial">MAKER
-II</a></strong><br />
+<td style="text-align: center; background-color: #ddffff;"><strong><a href="/wiki/MAKER_Tutorial" class="mw-redirect" title="MAKER Tutorial">MAKER II</a></strong><br />
 Carson Holt<br />
 Advanced <a href="/wiki/MAKER" title="MAKER">MAKER</a> configuration,
 re-annotation options, and improving annotation quality</td>
-</tr>
+
 <tr class="odd">
 <td style="background-color: #ccffff">7:30pm</td>
-<td style="text-align: center; background-color: #ddffff;"><strong><a href="/wiki/JBrowse_Tutorial" class="mw-redirect"
-title="JBrowse Tutorial">JBrowse</a></strong><br />
+<td style="text-align: center; background-color: #ddffff;"><strong><a href="/wiki/JBrowse_Tutorial" class="mw-redirect" title="JBrowse Tutorial">JBrowse</a></strong><br />
 Mitch
 Skinner<br />
 <a href="/wiki/JBrowse" title="JBrowse">JBrowse</a> installation,
-configuration and administration; converting <a href="/wiki/GFF3"
-title="GFF3">GFF3</a> to <a href="/wiki/Glossary#JSON"
-title="Glossary">JSON</a> and loading it into JBrowse.</td>
-</tr>
-<tr class="even">
-<td style="background-color: #ccffff">9:00pm</td>
-<td style="text-align: center; background-color: #ddffff;">Day ends</td>
-</tr>
-<tr class="odd">
-<td colspan="2"></td>
-</tr>
+configuration and administration; converting <a href="/wiki/GFF3" title="GFF3">GFF3</a> to <a href="/wiki/Glossary#JSON" title="Glossary">JSON</a> and loading it into JBrowse.</td>
+
 <tr class="even">
 <td colspan="2" style="background-color: #bbffcc">Friday<br />
 July 17</td>
-</tr>
+
 <tr class="odd">
 <td style="background-color: #ccffdd">8:45am</td>
-<td style="text-align: center; background-color: #ddffdd;"><strong><a href="/wiki/Chado_Tutorial" class="mw-redirect" title="Chado Tutorial">Chado
-I</a></strong><br />
+<td style="text-align: center; background-color: #ddffdd;"><strong><a href="/wiki/Chado_Tutorial" class="mw-redirect" title="Chado Tutorial">Chado I</a></strong><br />
 Scott Cain, Joshua Orvis, and Dave Clements</td>
-</tr>
+
 <tr class="even">
 <td style="background-color: #ccffdd">12:30pm</td>
 <td
 style="text-align: center; background-color: #ddffdd;"><strong>Lunch</strong><br />
-<a href="http://www.ninthst.com/" class="external text"
 
-</tr>
 <tr class="odd">
 <td style="background-color: #ccffdd">1:30pm</td>
-<td style="text-align: center; background-color: #ddffdd;"><strong><a href="/wiki/Chado_Tutorial" class="mw-redirect" title="Chado Tutorial">Chado
-II</a></strong><br />
+<td style="text-align: center; background-color: #ddffdd;"><strong><a href="/wiki/Chado_Tutorial" class="mw-redirect" title="Chado Tutorial">Chado II</a></strong><br />
 Scott Cain, Joshua Orvis, and Dave Clements</td>
-</tr>
+
 <tr class="even">
 <td style="background-color: #ccffdd">3:00pm</td>
-<td style="text-align: center; background-color: #ddffdd;"><strong><a href="/wiki/Apollo_Tutorial" class="mw-redirect"
-title="Apollo Tutorial">Apollo I</a></strong><br />
+<td style="text-align: center; background-color: #ddffdd;"><strong><a href="/wiki/Apollo_Tutorial" class="mw-redirect" title="Apollo Tutorial">Apollo I</a></strong><br />
 Ed Lee<br />
 Overview, basic installation, basic configuration, reading/writing data,
 and remote analyses.</td>
-</tr>
+
 <tr class="odd">
 <td style="background-color: #ccffdd">5:30pm</td>
 <td
 style="text-align: center; background-color: #ddffdd;"><strong>Dinner</strong><br />
-<a href="http://www.ninthst.com/" class="external text"
 
-</tr>
 <tr class="even">
 <td style="background-color: #ccffdd">7:00pm</td>
-<td style="text-align: center; background-color: #ddffdd;"><strong><a href="/wiki/Apollo_Tutorial" class="mw-redirect"
-title="Apollo Tutorial">Apollo II</a></strong><br />
+<td style="text-align: center; background-color: #ddffdd;"><strong><a href="/wiki/Apollo_Tutorial" class="mw-redirect" title="Apollo Tutorial">Apollo II</a></strong><br />
 Ed Lee<br />
 Custom installation (building Apollo from source), advanced
 configuration, and setting up customized Java Web Start instance.</td>
-</tr>
-<tr class="odd">
-<td style="background-color: #ccffdd">9:00pm</td>
-<td style="text-align: center; background-color: #ddffdd;">Day ends</td>
-</tr>
-<tr class="even">
-<td colspan="2"></td>
-</tr>
+
 <tr class="odd">
 <td colspan="2" style="background-color: #ffffaa">Saturday<br />
 July 18</td>
-</tr>
+
 <tr class="even">
 <td style="background-color: #ffffbb">8:45am</td>
-<td style="text-align: center; background-color: #ffffcc;"><strong><a href="/wiki/GBrowse_Tutorial" title="GBrowse Tutorial">GBrowse
-I</a></strong><br />
+<td style="text-align: center; background-color: #ffffcc;"><strong><a href="/wiki/GBrowse_Tutorial" title="GBrowse Tutorial">GBrowse I</a></strong><br />
 Scott Cain and Sheldon McKay<br />
-</td>
-</tr>
+
 <tr class="odd">
 <td style="background-color: #ffffbb">12:30pm</td>
 <td
 style="text-align: center; background-color: #ffffcc;"><strong>Lunch</strong><br />
-<a href="http://www.ninthst.com/" class="external text"
 
-</tr>
 <tr class="even">
 <td style="background-color: #ffffbb">1:30pm</td>
-<td style="text-align: center; background-color: #ffffcc;"><strong><a href="/wiki/GBrowse_Tutorial" title="GBrowse Tutorial">GBrowse
-II</a></strong><br />
+<td style="text-align: center; background-color: #ffffcc;"><strong><a href="/wiki/GBrowse_Tutorial" title="GBrowse Tutorial">GBrowse II</a></strong><br />
 Scott Cain and Sheldon McKay</td>
-</tr>
+
 <tr class="odd">
 <td style="background-color: #ffffbb">2:30pm</td>
-<td style="text-align: center; background-color: #ffffcc;"><strong><a href="/wiki/BioMart_Tutorial"
-title="BioMart Tutorial">BioMart</a></strong><br />
+<td style="text-align: center; background-color: #ffffcc;"><strong><a href="/wiki/BioMart_Tutorial" title="BioMart Tutorial">BioMart</a></strong><br />
 Junjun Zhang<br />
 Introduction; exploring over 20 public databases through <a href="/wiki/BioMart" title="BioMart">BioMart</a> central portal; system
 installation; accessing BioMart server via API, webservice and <a href="/wiki/DAS" class="mw-redirect" title="DAS">DAS</a>; configuration of
 BioMart server including federation; demonstration of creating data
 mart.</td>
-</tr>
+
 <tr class="even">
 <td style="background-color: #ffffbb">6:00pm</td>
 <td
 style="text-align: center; background-color: #ffffcc;"><strong>Dinner</strong><br />
-<a href="http://www.ninthst.com/" class="external text"
 
-</tr>
 <tr class="odd">
 <td style="background-color: #ffffbb">7:30pm</td>
 <td style="text-align: center; background-color: #ffffcc;"><strong>Open
@@ -273,56 +214,36 @@ their opinions on the project's strengths, weaknesses, and future
 directions. Students will also have the opportunity to share work from
 their projects with the rest of the group.
 <p>We expect this session to be <em>lively</em>.</p></td>
-</tr>
-<tr class="even">
-<td style="background-color: #ffffbb">9:00pm</td>
-<td style="text-align: center; background-color: #ffffcc;">Day ends</td>
-</tr>
-<tr class="odd">
-<td></td>
-<td></td>
-</tr>
+
 <tr class="even">
 <td colspan="2" style="background-color: #ffccaa">Sunday<br />
 July 19</td>
-</tr>
+
 <tr class="odd">
 <td style="background-color: #ffddcc">8:45am</td>
-<td style="text-align: center; background-color: #ffeedd;"><strong><a href="/wiki/GBrowse_syn_Tutorial" class="mw-redirect"
-title="GBrowse syn Tutorial">GBrowse_syn</a></strong><br />
+<td style="text-align: center; background-color: #ffeedd;"><strong><a href="/wiki/GBrowse_syn_Tutorial" class="mw-redirect" title="GBrowse syn Tutorial">GBrowse_syn</a></strong><br />
 Sheldon McKay</td>
-</tr>
+
 <tr class="even">
 <td style="background-color: #ffddcc">12:30pm</td>
 <td
 style="text-align: center; background-color: #ffeedd;"><strong>Lunch</strong><br />
-<a href="http://www.ninthst.com/" class="external text"
 
-</tr>
 <tr class="odd">
 <td style="background-color: #ffddcc">1:30pm</td>
-<td style="text-align: center; background-color: #ffeedd;"><strong><a href="/wiki/Tripal_Tutorial" class="mw-redirect"
-title="Tripal Tutorial">Tripal</a></strong><br />
+<td style="text-align: center; background-color: #ffeedd;"><strong><a href="/wiki/Tripal_Tutorial" class="mw-redirect" title="Tripal Tutorial">Tripal</a></strong><br />
 Stephen Ficklin<br />
 <a href="/wiki/Tripal" title="Tripal">Tripal</a> is a web front end to <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> databases built
-on <a href="http://www.drupal.org/" class="external text"
-
-architecture, and then cover Tripal installation, configuration and
+on architecture, and then cover Tripal installation, configuration and
 administration.</td>
-</tr>
+
 <tr class="even">
 <td style="background-color: #ffddcc">6:00pm</td>
 <td
 style="text-align: center; background-color: #ffeedd;"><strong>Wrapup
 and Resources</strong><br />
 Dave Clements and Scott Cain</td>
-</tr>
-<tr class="odd">
-<td style="background-color: #ffddcc">6:30pm</td>
-<td style="text-align: center; background-color: #ffeedd;">Summer School
-Ends</td>
-</tr>
-</tbody>
+
 </table>
 
 ## Instructors
@@ -331,9 +252,7 @@ Ends</td>
 |----|----|----|
 | Scott Cain | GMOD Project Coordinator; <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> develoepr | <a href="http://www.oicr.on.ca/" class="external text" |
 
-Spring Harbor Laboratory</a> | Joshua Orvis | <a href="/wiki/Ergatis" class="mw-redirect" title="Ergatis">Ergatis</a> developer and power <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> user | <a href="http://www.igs.umaryland.edu/" class="external text"
-
-## Prerequisites
+Spring Harbor Laboratory</a> | Joshua Orvis | <a href="/wiki/Ergatis" class="mw-redirect" title="Ergatis">Ergatis</a> developer and power <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> user | ## Prerequisites
 
 *The course requires a minimal level of Linux systems administration
 knowledge* (see [Computing
@@ -357,8 +276,7 @@ as homework to be done prior to the course's start.**
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/ec/VmwareLogoSmall.jpg" width="100"
 height="26" alt="VMware" /></a> | *Participants are required to bring their own laptops, already capable of running a VMware system image.* |
 
-The course started with getting a <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Courses/2009/SummerSchoolAmericas/GmodSumSch2009Amer1.zip"
-class="external text" rel="nofollow">VMware image built specifically for
+The course started with getting a 
 the course</a> up and running on your machine. We then built upon that
 image in each succeeding session.
 
@@ -375,8 +293,6 @@ alt="Linux" />
 A free VMware player is available for and
  [operating
 systems](/wiki/Glossary#Operating_System) from
-<a href="http://vmware.com/products/player/" class="external text"
-
 VMware on Mac OS X
 
 Participants can also bring *newer Macs with Intel processors*. The
@@ -395,23 +311,16 @@ VMware Fusion
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/02/VMWareFusionsLogo.jpg" width="48"
 height="48" alt="VMWareFusionsLogo.jpg" /></a>
 
-<a href="http://www.vmware.com/products/fusion/" class="external text"
-
 Windows and Linux under Mac OS. **We recommend this option for Mac
 users. There is a fully functional, 30 day free trial version of VMware
 Fusion available for download.**
 
 Mac OS 10.5 (Leopard) and Boot Camp
 
-<a href="http://www.apple.com/macosx/features/bootcamp.html"
-rel="nofollow" title="Boot Camp"><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/09/AppleBootCampLogo.jpg" width="48"
 height="60" alt="Boot Camp" /></a>
 
-The <a href="http://www.apple.com/macosx/" class="external text"
-
-<a href="http://www.apple.com/macosx/features/bootcamp.html"
-class="external text" rel="nofollow">Boot Camp</a>, a feature that
+The <a href="http://www.apple.com/macosx/features/bootcamp.html" class="external text" rel="nofollow">Boot Camp</a>, a feature that
 allows you to boot your Mac into another operating system, including
 Windows or Linux. From there you can install the VMware player for your
 OS.\*
@@ -422,11 +331,7 @@ you first get your system.*
 
 ## Cost
 
-This course was *free* thanks to <a
-href="http://crisp.cit.nih.gov/crisp/CRISP_LIB.getdoc?textkey=7234938&amp;p_grant_num=1R01HG004483-01&amp;p_query=&amp;ticket=&amp;p_audit_session_id=&amp;p_keywords="
-class="external text" rel="nofollow">NIH grant 1R01HG004483-01</a> under
-<a href="http://biowiki.org/IanHolmes" class="external text"
-
+This course was *free* thanks to <a href="http://crisp.cit.nih.gov/crisp/CRISP_LIB.getdoc?textkey=7234938&amp;p_grant_num=1R01HG004483-01&amp;p_query=&amp;ticket=&amp;p_audit_session_id=&amp;p_keywords=" class="external text" rel="nofollow">NIH grant 1R01HG004483-01</a> under
 instructors.
 
 ## Feedback
@@ -434,8 +339,7 @@ instructors.
 17 of 25 students provided feedback on the course.
 
 **Q: Would you recommend
-<a href="/wiki/GMOD_Summer_School" class="mw-redirect"
-title="GMOD Summer School">GMOD Summer School</a> to others?**
+<a href="/wiki/GMOD_Summer_School" class="mw-redirect" title="GMOD Summer School">GMOD Summer School</a> to others?**
 
 | No | Yes, with reservations | Yes | No opinion |
 |-----|------------------------|-----|------------|
@@ -466,16 +370,6 @@ to 3 (average) to 5 (very good), or N.A. if you have no opinion.**
 <th>Very Good<br />
 5</th>
 <th>N.A.</th>
-</tr>
+
 </thead>
-<tbody>
-<tr class="odd">
-<td>0%</td>
-<td>0%</td>
-<td>12%</td>
-<td>59%</td>
-<td>23%</td>
-<td>6%</td>
-</tr>
-</tbody>
 </table>

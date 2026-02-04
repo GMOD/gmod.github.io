@@ -227,18 +227,7 @@ and existing sites. Features of Drupal
  edit content.
 - Easy to install and maintain
 
-Drupal website: <a href="http://www.drupal.org" class="external free"
-
-Drupal modules:
-<a href="http://www.drupal.org/project/modules" class="external free"
-
-Drupal themes:
-<a href="http://www.drupal.org/project/themes" class="external free"
-
-### Chado
-
-The session for Chado was presented yesterday
-<a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>, so no need
+Drupal website: <a href="http://www.drupal.org" class="external free" Drupal modules: <a href="http://www.drupal.org/project/modules" class="external free" Drupal themes: <a href="http://www.drupal.org/project/themes" class="external free" ### Chado The session for Chado was presented yesterday <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>, so no need
 for introductions. However, one thing to remember is that Chado has a
 modular structure:
 
@@ -330,13 +319,10 @@ Applications:
 ### Resources
 
 The Tripal Sourceforge home site where you can find everything about
-Tripal: <a href="http://tripal.sourceforge.net" class="external free"
-
+Tripal: 
 GMOD Tripal mailing lists:
-<a href="/wiki/GMOD_Mailing_Lists" class="external free"
 
 GMOD Tutorials from previous GMOD schools:
-<a href="/wiki/Tripal" class="external free"
 
 ### Contributing Organizations
 
@@ -458,8 +444,6 @@ of now, it is still lacking in many areas... ***So why use Tripal?***
 ## Server Setup
 
 The following instructions are for setup of a
-<a href="http://www.ubuntu.com/" class="external text"
-
 instructions should work for older versions of Ubuntu as well. When
 possible, alternative command-line statements have been added to this
 tutorial as users of other Linux version have provided feedback. Unless
@@ -476,8 +460,7 @@ very useful.
 ```
 
 Now navigate to the URL
-\[<a href="http://localhost/phppgadmin" class="external free"
-
+\[
 following:
 
 <img
@@ -625,7 +608,6 @@ for the group.
 
 Tripal currently requires version 6 of Drupal. Drupal can be freely
 downloaded from the
-<a href="http://www.drupal.org" class="external free"
 
 Tutorial the most recent version of Drupal is version 6.22. The software
 can be downloaded manually from the Drupal website through a web browser
@@ -757,7 +739,6 @@ Locate the line `DirectoryIndex` and change it to mach the following:
 ### Web-based Steps
 
 Navigate to the installation page of our new web site
-<a href="http://localhost/install.php" class="external free"
 
 <img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e6/800px-Install1.png" width="800"
@@ -1009,9 +990,6 @@ The first field is the path. We need to find the path for our home page.
 The path for a page can be found in the address bar for the page. In
 Drupal pages of content are generally referred to as **nodes**. So, in
 the address bar for our home page you'll see the address is
-<a href="http://localhost/node/1" class="external free"
-
-<a href="http://localhost/node/2" class="external free"
 
 pages we created).
 
@@ -1059,13 +1037,9 @@ srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/ima
 width="800" height="336" alt="Drupal url.png" />
 
 Since this is our about page, we simply want the URL to be
-<a href="http://localhost/about" class="external free"
 
 **about** in the text box. You will now notice that the URL for this
 page is no longer
-<a href="http://localhost/node/2" class="external free"
-
-<a href="http://localhost/about" class="external free"
 
 still get you to our About page.
 
@@ -1120,14 +1094,12 @@ Drupal allows us to install new themes. Installation of themes involves
 these steps:
 
 1. Locate and download a theme from the Drupal website
- (<a href="http://www.drupal.org/themes" class="external free"
- rel="nofollow">http://www.drupal.org/themes</a>)
+ (<a href="http://www.drupal.org/themes" class="external free" rel="nofollow">http://www.drupal.org/themes</a>)
 2. Unpack the theme in the /var/www/sites/all/themes directory
 3. Return to the Drupal **Administer** → **Site Building** → **Themes**
  page and enable the theme
 
 For this tutorial, we will use the Sky theme which is available from
-<a href="http://drupal.org/project/sky" class="external free"
 
 ``` enter
  cd /var/www/sites/all/themes
@@ -1143,7 +1115,6 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 height="522" alt="800px-DrupalThemes3.png" />
 
 The sky theme was obtained at this address:
-<a href="http://drupal.org/project/sky" class="external free"
 
 ### Theme Configuration
 
@@ -1177,8 +1148,7 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 alt="Drosophila.png" />
 
 This image was taken from Wikimedia Commons
-(<a href="http://commons.wikimedia.org/wiki/File:Drosophila.png"
-
+(
 Right-click on this image and download it somewhere on your machine.
 Next, return to our Drupal theme configuration page and use the Logo
 file upload interface on the page to upload this file as our logo.
@@ -1215,7 +1185,6 @@ these steps:
 
 For an example, let's install the **Views** module needed for this
 workshop. The Views module can be found here:
-<a href="http://drupal.org/project/views" class="external free"
 
 current version as of the writing of this tutorial:
 
@@ -1311,28 +1280,20 @@ Enable these modules under the **Devel** category:
 For reference, the modules installed above can be found here:
 
 - CTools:
- <a href="http://drupal.org/project/ctools" class="external free"
- rel="nofollow">http://drupal.org/project/ctools</a>
-- Views: <a href="http://drupal.org/project/views" class="external free"
- rel="nofollow">http://drupal.org/project/views</a>
+ 
+- Views: 
 - Panels:
- <a href="http://drupal.org/project/panels" class="external free"
- rel="nofollow">http://drupal.org/project/panels</a>
+ 
 - JQuery-ui:
- <a href="http://drupal.org/project/jquery_ui" class="external free"
- rel="nofollow">http://drupal.org/project/jquery_ui</a>
-- CCK: <a href="http://drupal.org/project/cck" class="external free"
- rel="nofollow">http://drupal.org/project/cck</a>
-- Devel: <a href="http://drupal.org/project/devel" class="external free"
- rel="nofollow">http://drupal.org/project/devel</a>
-
+ 
+- CCK: 
+- Devel: 
 ## Tripal Installation
 
 ### Main Package Installation
 
 First, we need to download Tripal. Tripal can be easily downloaded from
 the website
-<a href="http://tripal.sourceforge.net" class="external free"
 
 download link at the top left of the home page, or by clicking the
 'Download' menu item. Installing the Tripal package is the same as for
@@ -1381,7 +1342,6 @@ by the main Tripal package. Anyone may create new extensions using the
 Tripal API. To install Extension modules we follow the same pattern as
 described previously for installing all modules. Exnteion modules can be
 download from the Tripal website's extension page:
-<a href="http://tripal.sourceforge.net/?q=extensions"
 
 For this tutorial we will use four extension modules. Before proceeding,
 download and uncompress into the /var/www/sites/all/modules directory
@@ -1499,7 +1459,6 @@ width="800" height="403" alt="Tripal Jobs2.png" />
 PhpPgAdmin is a freely available database management tool for PostgreSQL
 databases. It was installed earlier, password protected, and is
 accessible at this URL:
-<a href="http://localhost/phppgadmin/" class="external free"
 
 username **tripaladmin** and the password created earlier.
 
@@ -1746,7 +1705,6 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 height="485" alt="800px-TripalOrganism4.png" />
 
 For the description add the following text (taken from wikipedia:
-<a href="http://en.wikipedia.org/wiki/Drosophila_melanogaster"
 
 "The genome of D. melanogaster (sequenced in 2000, and curated at the
 FlyBase database) contains four pairs of chromosomes: an X/Y pair, and
@@ -1839,15 +1797,7 @@ source of your data. For this tutorial, enter the following:
 - Program: Web Download
 - Program Version: FlyBase r5.34
 - Source Name: FlyBase
-- Source URI: <a href="http://flybase.org/" class="external free"
- rel="nofollow">http://flybase.org/</a>
-- Time Executed: (todays date)
-- Description: A subset of the gene list from the 2lHet chromosome of
- Drosophila melanogaster was downloaded from Flybase. The original GFF
- file can be obtained from here: \<a href="/wiki/<a
- href="ftp://ftp.flybase.net/genomes/Drosophila_melanogaster/dmel_r5.34_FB2011_02/gff/dmel-2LHet-r5.34.gff.gz"
- class="external free"
- rel="nofollow">ftp://ftp.flybase.net/genomes/Drosophila_melanogaster/dmel_r5.34_FB2011_02/gff/dmel-2LHet-r5.34.gff.gz</a>"\>dmel-2LHet-r5.34.gff.gz\</a\>
+- Source URI: <a href="http://flybase.org/" class="external free" - Time Executed: (todays date) - Description: A subset of the gene list from the 2lHet chromosome of Drosophila melanogaster was downloaded from Flybase. The original GFF file can be obtained from here: \<a href="/wiki/<a href="ftp://ftp.flybase.net/genomes/Drosophila_melanogaster/dmel_r5.34_FB2011_02/gff/dmel-2LHet-r5.34.gff.gz" rel="nofollow">ftp://ftp.flybase.net/genomes/Drosophila_melanogaster/dmel_r5.34_FB2011_02/gff/dmel-2LHet-r5.34.gff.gz</a>"\>dmel-2LHet-r5.34.gff.gz\</a\>
 
 After saving, you should have the following analysis page:
 
@@ -1881,38 +1831,7 @@ database**. Enter the following values for the fields:
 - Name: FlyBase
 - Description: FlyBase: a database for drosophila genetics and molecular
  biology
-- URL: <a href="http://flybase.org/" class="external free"
- rel="nofollow">http://flybase.org/</a>
-- URL prefix:
- <a href="http://flybase.org/reports/" class="external free"
- rel="nofollow">http://flybase.org/reports/</a>
-
-The URL prefix is important as it will be used to create the links on
-our gene pages. Our gene name will be appended to this URL to create the
-link that will take us to the corresponding gene page on Flybase.
-
-Click **Add**.
-
-We now have added a new database!
-
-### Loading Feature Data
-
-Now that we have our organism ready, we can being loading genomic data.
-For this tutorial only a few genomic features from the genome of
-*Drosophila melenogaster* (obtained from FlyBase) have been selected.
-This is to ensure we can move through the tutorial rather quickly. But
-Tripal can support larger datasets. Links to download the feature data
-are provided in the text below. Also, we are not loading the entire
-compendium of data for these genomic features. Tripal does not have
-loaders or visualization pages for all of the data types available on
-FlyBase.
-
-#### Loading a GFF3 File
-
-A GFF3 file containing the genes and mRNA sequences we will be using can
-be downloaded here:
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/6e/Flybase-tripal-demo.gff"
-class="internal" title="Flybase-tripal-demo.gff">Flybase demo data</a>
+- URL: <a href="http://flybase.org/" class="external free" - URL prefix: <a href="http://flybase.org/reports/" class="external free" The URL prefix is important as it will be used to create the links on our gene pages. Our gene name will be appended to this URL to create the link that will take us to the corresponding gene page on Flybase. Click **Add**. We now have added a new database! ### Loading Feature Data Now that we have our organism ready, we can being loading genomic data. For this tutorial only a few genomic features from the genome of *Drosophila melenogaster* (obtained from FlyBase) have been selected. This is to ensure we can move through the tutorial rather quickly. But Tripal can support larger datasets. Links to download the feature data are provided in the text below. Also, we are not loading the entire compendium of data for these genomic features. Tripal does not have loaders or visualization pages for all of the data types available on FlyBase. #### Loading a GFF3 File A GFF3 file containing the genes and mRNA sequences we will be using can be downloaded here: <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/6e/Flybase-tripal-demo.gff" class="internal" title="Flybase-tripal-demo.gff">Flybase demo data</a>
 (Aside from filtering the original FlyBase GFF file, no alterations have
 been made to this file). Right-click and download this data. Save the
 file in the directory `/var/www/sites/default/files`. The
@@ -1969,17 +1888,11 @@ nucleotide and protein sequence data. To do this, we will load three
 FASTA files which you can download from the following links. Save these
 files in the `/var/www/sites/default/files` directory
 
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/36/Flybase-tripal-demo.2LHet.fna.txt"
- class="internal"
- title="Flybase-tripal-demo.2LHet.fna.txt">Media:Flybase-tripal-demo.2LHet.fna.txt</a>:
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/36/Flybase-tripal-demo.2LHet.fna.txt" class="internal" title="Flybase-tripal-demo.2LHet.fna.txt">Media:Flybase-tripal-demo.2LHet.fna.txt</a>:
  2LHet chromosomal sequence
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/f4/Flybase-tripal-demo.genes.fna.txt"
- class="internal"
- title="Flybase-tripal-demo.genes.fna.txt">Media:Flybase-tripal-demo.genes.fna.txt</a>:
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/f4/Flybase-tripal-demo.genes.fna.txt" class="internal" title="Flybase-tripal-demo.genes.fna.txt">Media:Flybase-tripal-demo.genes.fna.txt</a>:
  nucleotide sequences for genes
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a2/Flybase-tripal-demo.peptides.fna.txt"
- class="internal"
- title="Flybase-tripal-demo.peptides.fna.txt">Media:Flybase-tripal-demo.peptides.fna.txt</a>:
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a2/Flybase-tripal-demo.peptides.fna.txt" class="internal" title="Flybase-tripal-demo.peptides.fna.txt">Media:Flybase-tripal-demo.peptides.fna.txt</a>:
  translated peptide sequences
 
 Now,navigate to the **Administer** → **Tripal Management** →
@@ -2343,7 +2256,6 @@ width="800" height="599" alt="Tripal feature config.png" />
 
 First, we can alter the feature URL path. This is the URL path that
 visitors can bookmark or link to for each feature. The URL would be
-<a href="http://localhost/" class="external free"
 
 could be the name of the feature, unique name or internal ID number. If
 you are certain that all features can be uniquely identified by a name
@@ -2421,10 +2333,7 @@ as well. A blastx analysis was performed for the gene sequences against
 the ExPASy SwissProt database. You can find the results from that job
 here:
 
-<a
-href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/56/Flybase-tripal-demo.genes.blastx.xml.txt"
-
-title="Flybase-tripal-demo.genes.blastx.xml.txt">Media:Flybase-tripal-demo.genes.blastx.xml.txt</a>.
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/56/Flybase-tripal-demo.genes.blastx.xml.txt" title="Flybase-tripal-demo.genes.blastx.xml.txt">Media:Flybase-tripal-demo.genes.blastx.xml.txt</a>.
 
 Download this file and save it in `/var/www/sites/default/files`
 
@@ -2466,8 +2375,7 @@ Now we need to manually run the job to parse the Blast results:
 
 The results should now be loaded. if we visit our feature page, for
 feature 'FBgn0063368'
-(<a href="http://localhost/FBgn0063368" class="external free"
-
+(
 results by clicking the 'ExPASy SwissProt' link on the right sidebar:
 
 <img
@@ -2484,9 +2392,7 @@ choose to use Blast2GO or the online InterProScan utility. Results
 should be saved in XML format. You can download the example results
 here:
 
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3a/Flybase-tripal-demo.iprscan.xml.txt"
-
-title="Flybase-tripal-demo.iprscan.xml.txt">Media:Flybase-tripal-demo.iprscan.xml.txt</a>
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3a/Flybase-tripal-demo.iprscan.xml.txt" title="Flybase-tripal-demo.iprscan.xml.txt">Media:Flybase-tripal-demo.iprscan.xml.txt</a>
 
 Download this file and save it in `/var/www/sites/default/files`
 
@@ -2535,17 +2441,7 @@ width="800" height="484" alt="Triapl-Interpro.png" />
 #### Loading KEGG Analysis Results
 
 Now we want to load results from a KEGG/KAAS analysis
-(<a href="http://www.genome.ad.jp/tools/kaas/" class="external free"
-
-receives as input a FASTA file of genes and annotates those with KEGG
-terms. The tool also generates an hierarchy (heir) outputfile. This
-output file can be read directly by the Tripal Analysis KEGG module.
-This analysis has been performed previously. You can download the
-results here:
-
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/19/Flybase-tripal-demo.kegg.heir.tar.gz"
-
-title="Flybase-tripal-demo.kegg.heir.tar.gz">Media:Flybase-tripal-demo.kegg.heir.tar.gz</a>
+(<a href="http://www.genome.ad.jp/tools/kaas/" class="external free" receives as input a FASTA file of genes and annotates those with KEGG terms. The tool also generates an hierarchy (heir) outputfile. This output file can be read directly by the Tripal Analysis KEGG module. This analysis has been performed previously. You can download the results here: <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/19/Flybase-tripal-demo.kegg.heir.tar.gz" title="Flybase-tripal-demo.kegg.heir.tar.gz">Media:Flybase-tripal-demo.kegg.heir.tar.gz</a>
 
 Download this file and save it in `/var/www/sites/default/files `
 
@@ -2560,9 +2456,7 @@ this analysis
 - Source version: FB2011_02
 - Time Executed: Aug 18, 2011
 - Description: Drosophila melanogaster gene sequences were uploaded to
- the KEGG / KASS server at \<a href="/wiki/<a href="http://www.genome.ad.jp/tools/kaas/" class="external free"
- rel="nofollow">http://www.genome.ad.jp/tools/kaas/</a>"\><a href="http://www.genome.ad.jp/tools/kaas/" class="external free"
- rel="nofollow">http://www.genome.ad.jp/tools/kaas/</a>\</a\>.   The
+ the KEGG / KASS server at \<a href="/wiki/<a href="http://www.genome.ad.jp/tools/kaas/" class="external free" rel="nofollow">http://www.genome.ad.jp/tools/kaas/</a>"\><a href="http://www.genome.ad.jp/tools/kaas/" class="external free" rel="nofollow">http://www.genome.ad.jp/tools/kaas/</a>\</a\>.   The
  SBH method was selected.  Results were downloaded in the heir.tar.gz
  hierarchy file and uploaded to the website.
 
@@ -2690,8 +2584,6 @@ work. If it is less than 100% then most likely there are other
 pages,such as our About page which have not yet been indexed. To quickly
 index these we can manually run the Drupal cron. The Drupal cron can
 easily be run by going to this URL:
-
-<a href="http://localhost/cron.php" class="external free"
 
 When the cron completes there will be no output to the browser, but the
 page load will stop, indicating the cron is complete. Now, return to the

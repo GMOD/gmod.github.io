@@ -27,9 +27,7 @@ core goal is to produce reusable components which would allow a new
 Model Organism Database (MOD) to be assembled by mixing components from
 GMOD \[4\]. Clearly, to meet such goals the given components must be
 free from defects which would prevent new developers from using them.
-(There are, of course, <a
-href="http://www.stickyminds.com/sitewide.asp?sid=1&amp;sqry=%2AZ%28SM%29%2AJ%28ARTCOL%29%2AR%28createdate%29%2AK%28articlesandpapers%29%2AF%28%7E%29%2AX%28sqeorig%29%2A&amp;sidx=8&amp;sopp=10&amp;ObjectId=9854&amp;Function=DETAILBROWSE&amp;ObjectType=ART"
-class="external text" rel="nofollow">several other criteria</a> to be
+(There are, of course, <a href="http://www.stickyminds.com/sitewide.asp?sid=1&amp;sqry=%2AZ%28SM%29%2AJ%28ARTCOL%29%2AR%28createdate%29%2AK%28articlesandpapers%29%2AF%28%7E%29%2AX%28sqeorig%29%2A&amp;sidx=8&amp;sopp=10&amp;ObjectId=9854&amp;Function=DETAILBROWSE&amp;ObjectType=ART" class="external text" rel="nofollow">several other criteria</a> to be
 applied when deciding if given software meets one's needs but those are
 outside the scope of this document.) Thus, we examine specific subjects
 and tools which may be used to achieve goals via testing.
@@ -87,51 +85,30 @@ the system is actually being exercised. (Code coverage Clover \[13\]).
 
 **References**
 
-<a href="http://www.internetnews.com/ent-news/article.php/1450161"
+\[2\] 
 
-\[2\] <a href="http://www.esa.int/esaCP/Pr_33_1996_p_EN.html"
-
-<a href="http://en.wikipedia.org/wiki/Software_testing"
-
-\[4\] <a href="http://www.genome.org/cgi/content/full/12/10/1599"
-
+\[4\] 
 Resources Javadoc:
-<a href="http://java.sun.com/j2se/javadoc" class="external free"
 
 JSwat debugger:
-<a href="http://www.bluemarsh.com/java/jswat" class="external free"
 
 JUnit unit testing framework:
-<a href="http://www.junit.org/index.htm" class="external free"
 
 TestNG expanded unit testing framework:
-<a href="http://www.beust.com/testng" class="external free"
 
 Java PathFinder:
-<a href="http://javapathfinder.sourceforge.net" class="external free"
 
 PMD (Java 'lint'):
-<a href="http://pmd.sourceforge.net" class="external free"
 
 FindBugs:
-<a href="http://findbugs.sourceforge.net" class="external free"
 
 Code coverage:
-<a href="http://java-source.net/open-source/code-coverage"
 
 Clover:
-<a href="http://www.cenqua.com/clover/index.html" class="external free"
 
 JML modeling:
-<a href="http://www.cs.iastate.edu/%7Eleavens/JML" class="external free"
 
-<a href="http://www.cs.iastate.edu/~leavens/JML" class="external free"
-
-Profiling: <a href="http://java-source.net/open-source/profilers"
-
+Profiling: 
 Log4J:
-<a href="http://logging.apache.org/log4j/docs" class="external free"
 
-Extras Article regarding <a
-href="http://www.stickyminds.com/sitewide.asp?sid=1&amp;sqry=%2AZ%28SM%29%2AJ%28ARTCOL%29%2AR%28createdate%29%2AK%28articlesandpapers%29%2AF%28%7E%29%2AX%28sqeorig%29%2A&amp;sidx=10&amp;sopp=10&amp;ObjectId=9860&amp;Function=DETAILBROWSE&amp;ObjectType=ART"
-class="external text" rel="nofollow">code rot</a>
+Extras Article regarding 

@@ -37,13 +37,7 @@ title: "Notes on simplified nd schema and Use Cases"
 
 ## SQL
 
-<a
-href="https://gmod.svn.sourceforge.net/svnroot/gmod/schema/branches/integrate_natdiv/chado/modules/natural_diversity/natural_diversity.sql"
-
 ## Schema Drawing
-
-<a
-href="http://gmod.org/w/index.php?title=Talk%253AChado_Natural_Diversity_Module_Working_Group#April_2010#April_2010"
 
 ## Notes on the tables
 
@@ -52,8 +46,6 @@ stock
 - Stores all types (groups or individuals) of germplasm, and their
  relationship is defined through stock_relationship table
 - Stock Relationship Ontology under development in the page below
-
-<a href="/wiki/Stock_Relationship_Ontology" class="external free"
 
 nd_assay
 
@@ -86,7 +78,6 @@ flies and 500 of them had white eyes and the rest of them had red eyes,
 we can only have two rows in phenotype table - red or white. Otherwise
 we'll have 1000 rows each connected with individual assay.. I think
 ParameciumDB store distinct phenotypes and link to multiple stocks.
-<a href="http://paramecium.cgm.cnrs-gif.fr/db/Phenotype/5"
 
 nd_assay_genotype
 
@@ -320,9 +311,7 @@ or a publication. project_pub / project_contact experiments needed?
 - Data:
  - original lab strain, experimental and control dsRNA reagents,
  observed phenotype
-- ND Module **Approach 1** (graph version: <a
- href="http://wiki.vectorbase.org/index.php/Popgen_development/Use_case_diagrams#Approach_1#Approach_1"
- class="external autonumber" rel="nofollow">[1]</a>)
+- ND Module **Approach 1** (graph version: <a href="http://wiki.vectorbase.org/index.php/Popgen_development/Use_case_diagrams#Approach_1#Approach_1" class="external autonumber" rel="nofollow">[1]</a>)
  - the lab strain is represented by the 'stock' table
  - the knockdown is represented by 'nd_assay' (type = "RNAi knockdown
  phenotype assay"), linked through 'nd_assay_stock' (type = "stock
@@ -353,9 +342,7 @@ to distinguish which genotype/phenotype/assay_prop values arose from
 which protocol. Simple in this case, but perhaps not in others. I
 suspect adding the second assay will be less of a headache*
 
-- ND Module **Approach 2** (graph version: <a
- href="http://wiki.vectorbase.org/index.php/Popgen_development/Use_case_diagrams#Approach_2#Approach_2"
- class="external autonumber" rel="nofollow">[2]</a>)
+- ND Module **Approach 2** (graph version: <a href="http://wiki.vectorbase.org/index.php/Popgen_development/Use_case_diagrams#Approach_2#Approach_2" class="external autonumber" rel="nofollow">[2]</a>)
  - lab strain → stock
  - the knockdown is represented by 'nd_assay' (type = "RNAi knockdown")
  the lab strain is linked through 'nd_assay_stock' (type = "stock
@@ -408,10 +395,7 @@ assay.*
  - via assay_stock table, type = "mosquito body"
  - 3 genotyping assays link to 3 separate genotypes
 
-see diagram on <a
-href="http://wiki.vectorbase.org/index.php/GMOD_Natural_Diversity_Use_Cases#stocks_selected_for_phenotype#stocks_selected_for_phenotype"
-class="external text" rel="nofollow">VB wiki</a>
-
+see diagram on 
 #### Insecticide Resistance Assay
 
 - Insecticide Resistance assay

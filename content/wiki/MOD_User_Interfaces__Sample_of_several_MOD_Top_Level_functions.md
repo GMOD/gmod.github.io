@@ -9,9 +9,7 @@ Top and side bar navigation menus from Ensembl, SGD/Yeastgenome,
 Wormbase, TAIR / arabidopsis.org, Gramene, DDB/dictybase, RGD and MGI.
 (collected in November 2006)
 
-**<a href="http://www.ensembl.org/" class="external text"
-
----------------------
+**---------------------
 Use Ensembl to...
 \* Run a BLAST search
 \* Search Ensembl database
@@ -19,9 +17,7 @@ Use Ensembl to...
 \* Export data
 \* Download data
 
-**<a href="http://yeastgenome.org/" class="external text"
-
---------------------
+**--------------------
 Quick Search \| Site Map \| Help \| Full Search \| Contact SGD \| Home
 Community Info, Submit Data, BLAST, Primers, PatMatch, Gene/Seq
 Resources, Advanced Search, Virtual Library
@@ -45,9 +41,7 @@ Download data: FTP, Batch Download, Lab strains, Auxotrophic markers,
 GeneÂ Names, SequencingÂ Tables, SGDÂ Lite, andÂ more.
 Etc...
 
-**<a href="http://www.Wormbase.org/" class="external text"
-
---------------------------
+**--------------------------
 Home, Genome, Blast / Blat, WormMart, Batch Sequences, Markers, Genetic
 Maps,Submit, Searches, Site Map
 
@@ -73,16 +67,12 @@ Citing Wormbase, Positions available, People, Acceptable Use Policy
 RSS News Feeds WormBase News, Development News, WormMart News,
 WormBaseWiki: New pages, Recent changes, About News Feeds
 
-**<a href="http://www." class="external text"
-
----------------------------------
+**---------------------------------
 Home,Help,Contact,About Us, Login, Search \[\[/\>
 Search,Browse,Tools,Stocks,Portals,Download,Submit,News
 \[drop-down menus, please expand\]\]
 
-**<a href="http://Gramene.org/" class="external text"
-
----------------------
+**---------------------
 Search: Genomes-Ensembl Maps-CMap Markers QTL Diversity Genes Proteins
 Pathways Ontologies Literature Sequences-BLAST All-GrameneMart
 Genomes: Rice Maize Arabidopsis
@@ -93,17 +83,13 @@ About: Contact Us About Us Outreach Program Brochure Advisory Board
 Collaborators News Cite Gramene
 Help:
 
-**<a href="http://dictybase.org/" class="external text"
-
----------------------------
+**---------------------------
 GenomeÂ Browser, BLAST, dictyMart, Stock Center, Research Tools,
 Help,Links, Contact
 down
 menus; please expand
 
-**<a href="http://rgd.mcw.edu/" class="external text"
-
--------------------------------------
+**-------------------------------------
 Data; Tools; Portals; Community; Submit Data; About RGD; Help
 Data: Genes QTLs SSLPs ESTs Maps
 Strains Ontologies Sequences References Homologs Data Download
@@ -118,9 +104,7 @@ About RGD: RGD Schema RGD News Citing RGD Our Staff Open Jobs and more
 ...
 Help: HowDoI Glossary FAQs Contact Us
 
-**<a href="http://www.informatics.jax.org/" class="external text"
-
-------------------------------------
+**------------------------------------
 Sidebar / Gene Detail
 Search Categories
 All Search Tools
@@ -162,9 +146,7 @@ Vocabulary Browsers
 MouseBLAST Â Â Â Â Search mouse, human, rat, and other sequence data
 Mouse GBrowse Â Â Â Â Interactive genome map browser
 
-**<a href="http://www.flybase.org/" class="external text"
-
---------------------------
+**--------------------------
 Home, Tools, Files, Species Documents, Resources, News, Help, Archives,
 Jump to Gene
 

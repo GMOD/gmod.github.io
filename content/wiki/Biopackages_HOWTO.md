@@ -17,16 +17,8 @@ title: "Biopackages HOWTO"
 # Biopackages
 
 RPM-based Linux distributions, including
-<a href="http://fedoraproject.org/wiki/" class="external text"
-
-<a href="http://www.centos.org" class="external text"
-
 GBrowse, GMODWeb, etc) using the RPMs located at
-<a href="http://www.biopackages.net/" class="external free"
-
-using the
-<a href="http://en.wikipedia.org/wiki/Yellow_dog_Updater_Modified"
-class="external text" rel="nofollow">yum</a> installer tool. This
+<a href="http://www.biopackages.net/" class="external free" using the <a href="http://en.wikipedia.org/wiki/Yellow_dog_Updater_Modified" class="external text" rel="nofollow">yum</a> installer tool. This
 process is an easy and quick way to install GMOD tools. The only
 requirement is that you use one of the supported distributions (Centos4
 is the supported & tested platform for GMOD) and you install biopackages
@@ -38,11 +30,7 @@ the section "Source vs. RPM Installs" below for more information.
 At the time of this writing (April 2007) complete RPMs for Fedora Core
 2, 5, and CentOS 4 are available, and supported architectures included
 32- and 64-bit Intel platforms. Check back regularly for updates at the
-<a href="http://biopackages.net" class="external text"
-
 for our RPMs
-<a href="http://biopackages.net/report" class="external text"
-
 CentOS 4 and we highly recommend using Biopackages on this distribution.
 
 # Preliminaries
@@ -79,8 +67,7 @@ file (customize as appropriate):
  baseurl=http://yum.biopackages.net/biopackages/stable/fedora/$releasever/noarch/
 
 And import the public key from
-<a href="http://biopackages.net/BIOPACKAGES-RPM-GPG-KEY"
-class="external text" rel="nofollow">here</a>, saving it to
+<a href="http://biopackages.net/BIOPACKAGES-RPM-GPG-KEY" class="external text" rel="nofollow">here</a>, saving it to
 /etc/pki/rpm-gpg.
 
 # Installing Packages
@@ -104,10 +91,6 @@ print something similar to what is below:
 
 You can then install any RPM package available through Biopackages. For
 a list of RPMs please see the build status
-<a href="http://biopackages.net/report" class="external text"
-
-<a href="http://biopackages.net/stable" class="external text"
-
 There are many GMOD RPMs available including:
 
 - chado, chado-Sce, chado-Hsa, chado-Mmu (base empty chado with
@@ -134,13 +117,11 @@ packages:
 Since the biopackages project is a relatively small group of developers
 we are currently focused on Centos4. If you encounter bugs on this, or
 another, platform we would like to hear about them. Please email the
-Biopackages \[<a href="mailto:biopackages-main@lists.sourceforge.net"
-class="external text" rel="nofollow">list</a>\] a detailed bug report.
+Biopackages \[<a href="mailto:biopackages-main@lists.sourceforge.net" class="external text" rel="nofollow">list</a>\] a detailed bug report.
 
 If the package you are interested in is not available or is out-of-date
 please consider becoming a Biopackages developer. More information can
 be found on our developers wiki at
-<a href="http://biopackages.wiki.sourceforge.net" class="external free"
 
 # Source vs. RPM Installs
 

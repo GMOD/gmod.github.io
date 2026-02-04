@@ -7,14 +7,8 @@ title: "Version Control System Access"
 system used by most of GMOD. Source code control systems, also known as
 *revision control* or *version control* systems are used to record
 changes to computer files. GMOD's main source code repository is at
-<a href="http://gmod.svn.sourceforge.net/" class="external text"
-
 This page explains how to both download and update the main GMOD
 repository at SourceForge. For more on SVN itself see the
-<a href="http://subversion.tigris.org/" class="external text"
-
-<a href="http://svnbook.red-bean.com/" class="external text"
-
 SVN is used by GMOD developers to update the components. SVN is also
 used by some GMOD users, most of whom never modify any GMOD code. GMOD
 users access SVN when they want to get component source code so they can
@@ -34,7 +28,6 @@ always work as expected.
 ## Browsing SVN Repositories
 
 GMOD SVN repositories can be browsed via web:
-<a href="http://gmod.svn.sourceforge.net/gmod/" class="external free"
 
 ## SVN Read-only Access
 
@@ -44,8 +37,7 @@ wish to check out must be specified in place of **PROJECTNAME**.
 
  svn co https://gmod.svn.sourceforge.net/svnroot/gmod/PROJECTNAME/trunk
 
-See <a href="http://gmod.svn.sourceforge.net/" class="external free"
-
+See 
 projects in SVN repositories.
 
 You can then get updates with the `svn update` command.
@@ -60,8 +52,6 @@ administrator must have granted you write access to the repository.
 ## Legacy CVS Read-only Access
 
 GMOD has migrated all projects from CVS to
-<a href="http://subversion.tigris.org/" class="external text"
-
 Subversion
 Conversion](/wiki/CVS_to_Subversion_Conversion)
 page.
@@ -82,8 +72,7 @@ checkout command:
 
  cvs -d:pserver:anonymous@gmod.cvs.sourceforge.net:/cvsroot/gmod co -r stable Generic-Genome-Browser
 
-See <a href="http://gmod.cvs.sourceforge.net/" class="external free"
-
+See 
 repositories.
 
 You can then get updates with the `cvs update -d` command (the `-d`
@@ -91,4 +80,3 @@ command tells CVS to get any new directories that have been added to the
 repository since the last update).
 
 GMOD CVS repositories can also be browsed on the web:
-<a href="http://gmod.cvs.sourceforge.net/gmod/" class="external free"

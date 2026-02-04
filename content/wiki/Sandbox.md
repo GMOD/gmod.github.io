@@ -33,8 +33,6 @@ unrelated perl test:
 ```
 
 Compare to
-<a href="http://ecoliwiki.net/colipedia/index.php/Help:References"
-class="external text" rel="nofollow">Behavior on EcoliWiki</a>
 
 ## References
 

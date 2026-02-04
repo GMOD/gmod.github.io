@@ -225,9 +225,4 @@ Visit in web browser
 ## Other links
 
 - Config file ref:
- <a href="http://jbrowse.org/code/jbrowse-master/docs/config.html"
- class="external free"
- rel="nofollow">http://jbrowse.org/code/jbrowse-master/docs/config.html</a>
-- DIV test: <a href="http://jbrowse.org/test/boatdiv/boat.html"
- class="external free"
- rel="nofollow">http://jbrowse.org/test/boatdiv/boat.html</a>
+ 

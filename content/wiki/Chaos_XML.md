@@ -57,8 +57,6 @@ serve as documentation for the Chaos XML format.
 
 The central concept in Chaos/Chado is a "feature". A feature can
 represent any genomic or sequence entity that is typed by the
-<a href="http://sequenceontology.org" class="external text"
-
 Features are interconnected in a feature graph using the
 *feature_relationship* element. This is to indicate which exons and
 proteins belong to which transcript, which transcripts belong to which
@@ -144,8 +142,6 @@ table](/wiki/Chado_Tables#Table:_cvterm). In Chaos the type
 string is implicitly mapped to
 [cvterm](/wiki/Chado_Tables#Table:_cvterm) with the same name
 as the type, from the
-<a href="http://sequenceontology.org" class="external text"
-
 ### Organism Flattening
 
 Chaos uses an *organismstr* PCDATA element to represent the normalised

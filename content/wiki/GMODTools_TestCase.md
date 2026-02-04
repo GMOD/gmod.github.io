@@ -49,9 +49,7 @@ and outputs of NCBI tbl2asn:
  anogam-all-anogam1.val : errors & warnings
  anogam-all-anogam1.gbf : Genbank format for review
 
-You will find these sample outputs here <a
-href="http://insects.eugenes.org/genome/Anopheles_gambiae_str._PEST/anogam_20080511/"
-
+You will find these sample outputs here 
 There remain caveats on reproducing the original GenBank record this
 way. At this writing, the GenbankSubmit function is still in
 development, and the Genbank to GFF to Chado loading has some losses.

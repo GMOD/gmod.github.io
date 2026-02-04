@@ -32,9 +32,7 @@ PostgreSQL comments before the next Chado release.
 # Introduction
 
 Chris Mungall's 2006
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/6b/02-chado-for-nescent-2006.pdf"
-class="internal" title="02-chado-for-nescent-2006.pdf">Chado for
-evolutionary science</a> presentation discusses the Phenotype module.
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/6b/02-chado-for-nescent-2006.pdf" class="internal" title="02-chado-for-nescent-2006.pdf">Chado for evolutionary science</a> presentation discusses the Phenotype module.
 
 The phenotype tables are spread across the Phenotype and
 [Genetic](/wiki/Chado_Genetic_Module) modules. Both
@@ -92,40 +90,37 @@ function. E.g. Obs=eye, attribute=color, cvalue=red.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>phenotype_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>uniquename</td>
 <td>text</td>
 <td><em></em></td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>observable_id</td>
 <td>integer</td>
 <td><em></em><br />
 <br />
 The entity: e.g. anatomy_part, biological_process.</td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>attr_id</td>
 <td>integer</td>
 <td><em></em><br />
 <br />
 Phenotypic attribute (quality, property, attribute, character) - drawn
 from PATO.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>value</td>
@@ -134,35 +129,31 @@ from PATO.</td>
 <br />
 Value of attribute - unconstrained free text. Used only if cvalue_id is
 not appropriate.</td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>units_id</td>
 <td>integer</td>
 <td><em></em><br />
 <br />
 Phenotype value units of measurement.</td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>cvalue_id</td>
 <td>integer</td>
 <td><em></em><br />
 <br />
 Phenotype attribute value (state).</td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>assay_id</td>
 <td>integer</td>
 <td><em></em><br />
 <br />
 Evidence type.</td>
-</tr>
-</tbody>
+
 </table>
 
 public.phenotype Structure
@@ -213,29 +204,26 @@ fields.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>phenotypeprop_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_phenotype"
-title="Chado Tables">phenotype</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_phenotype" title="Chado Tables">phenotype</a></p></td>
 <td>phenotype_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>type_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>value</td>
@@ -243,23 +231,21 @@ title="Chado Tables">cvterm</a></p></td>
 <td><em></em><br />
 <br />
 Property value is free text.</td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>cvalue_id</td>
 <td>integer</td>
 <td><em></em><br />
 <br />
 Property value is a cvterm.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>rank</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
-</tbody>
+
 </table>
 
 public.phenotypeprop Structure

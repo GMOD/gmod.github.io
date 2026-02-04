@@ -57,111 +57,18 @@ genomics visualization.
 ## Survey Links
 
 Highlights of the survey are on this page. The
-<a href="../extras/2008GMODCommunitySurvey.html" class="external text"
-
 questions and free text answers is also available.
 
 To see the detailed section for any question in the survey, click on the
 link in this list.
 
-- <a href="../extras/2008GMODCommunitySurvey.html" class="external text"
- rel="nofollow">Complete Report</a>
-- <a href="../extras/2008GMODCommunitySurvey.html#GMOD_Components"
- class="external text" rel="nofollow">GMOD Components</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#Apollo"
- class="external text" rel="nofollow">Apollo</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#Argos"
- class="external text" rel="nofollow">Argos</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#BioMart"
- class="external text" rel="nofollow">BioMart</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#Blast_Graphic_Viewer"
- class="external text" rel="nofollow">Blast Graphic Viewer</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#Caryoscope"
- class="external text" rel="nofollow">Caryoscope</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#Chado"
- class="external text" rel="nofollow">Chado</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#Chado%253A%253AAutoDBI"
- class="external text" rel="nofollow">Chado%253A%253AAutoDBI</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#CMap"
- class="external text" rel="nofollow">CMap</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#Ergatis"
- class="external text" rel="nofollow">Ergatis</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#Flash_GViewer"
- class="external text" rel="nofollow">Flash GViewer</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#GBrowse"
- class="external text" rel="nofollow">GBrowse</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#GBrowse_syn"
- class="external text" rel="nofollow">GBrowse_syn</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#GeneXplorer"
- class="external text" rel="nofollow">GeneXplorer</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#Genome_Grid"
- class="external text" rel="nofollow">Genome Grid</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#GMODTools"
- class="external text" rel="nofollow">GMODTools</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#GMODWeb"
- class="external text" rel="nofollow">GMODWeb</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#GO_Graphic_Viewer"
- class="external text" rel="nofollow">GO Graphic Viewer</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#InterMine"
- class="external text" rel="nofollow">InterMine</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#Java_TreeView"
- class="external text" rel="nofollow">Java TreeView</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#LuceGene"
- class="external text" rel="nofollow">LuceGene</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#MAKER"
- class="external text" rel="nofollow">MAKER</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#Modware"
- class="external text" rel="nofollow">Modware</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#Pathway_Tools"
- class="external text" rel="nofollow">Pathway Tools</a>
- - <a
- href="../extras/2008GMODCommunitySurvey.html#Restriction_Graphic_Viewer"
- class="external text" rel="nofollow">Restriction Graphic Viewer</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#Sybil"
- class="external text" rel="nofollow">Sybil</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#SynBrowse"
- class="external text" rel="nofollow">SynBrowse</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#SynView"
- class="external text" rel="nofollow">SynView</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#Table_Editor"
- class="external text" rel="nofollow">Table Editor</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#Textpresso"
- class="external text" rel="nofollow">Textpresso</a>
- - <a href="../extras/2008GMODCommunitySurvey.html#XORT"
- class="external text" rel="nofollow">XORT</a>
-- <a href="../extras/2008GMODCommunitySurvey.html#GMOD_Servers"
- class="external text" rel="nofollow">GMOD Servers</a>
-- <a href="../extras/2008GMODCommunitySurvey.html#GMOD_Community_Meetings"
- class="external text" rel="nofollow">GMOD Community Meetings</a>
-- <a href="../extras/2008GMODCommunitySurvey.html#GMOD_Project"
- class="external text" rel="nofollow">GMOD Project</a>
-- <a href="../extras/2008GMODCommunitySurvey.html#GMOD_Help_Desk"
- class="external text" rel="nofollow">GMOD Help Desk</a>
-- <a href="../extras/2008GMODCommunitySurvey.html#About_You"
- class="external text" rel="nofollow">About You</a>
-- <a href="../extras/2008GMODCommunitySurvey.html#Your_Organization"
- class="external text" rel="nofollow">Your Organization</a>
-- <a href="../extras/2008GMODCommunitySurvey.html#Final_Comments"
- class="external text" rel="nofollow">Final Comments</a>
-
-## GMOD Components
-
-The survey asked participants which
-<a href="../extras/2008GMODCommunitySurvey.html#GMOD_Components"
-class="external text" rel="nofollow">GMOD Components</a> they used. Here
+-  rel="nofollow">Complete Report</a>
+- <a href="../extras/2008GMODCommunitySurvey.html#GMOD_Components" - <a href="../extras/2008GMODCommunitySurvey.html#Apollo" - <a href="../extras/2008GMODCommunitySurvey.html#Argos" - <a href="../extras/2008GMODCommunitySurvey.html#BioMart" - <a href="../extras/2008GMODCommunitySurvey.html#Blast_Graphic_Viewer" - <a href="../extras/2008GMODCommunitySurvey.html#Caryoscope" - <a href="../extras/2008GMODCommunitySurvey.html#Chado" - <a href="../extras/2008GMODCommunitySurvey.html#Chado%253A%253AAutoDBI" - <a href="../extras/2008GMODCommunitySurvey.html#CMap" - <a href="../extras/2008GMODCommunitySurvey.html#Ergatis" - <a href="../extras/2008GMODCommunitySurvey.html#Flash_GViewer" - <a href="../extras/2008GMODCommunitySurvey.html#GBrowse" - <a href="../extras/2008GMODCommunitySurvey.html#GBrowse_syn" - <a href="../extras/2008GMODCommunitySurvey.html#GeneXplorer" - <a href="../extras/2008GMODCommunitySurvey.html#Genome_Grid" - <a href="../extras/2008GMODCommunitySurvey.html#GMODTools" - <a href="../extras/2008GMODCommunitySurvey.html#GMODWeb" - <a href="../extras/2008GMODCommunitySurvey.html#GO_Graphic_Viewer" - <a href="../extras/2008GMODCommunitySurvey.html#InterMine" - <a href="../extras/2008GMODCommunitySurvey.html#Java_TreeView" - <a href="../extras/2008GMODCommunitySurvey.html#LuceGene" - <a href="../extras/2008GMODCommunitySurvey.html#MAKER" - <a href="../extras/2008GMODCommunitySurvey.html#Modware" - <a href="../extras/2008GMODCommunitySurvey.html#Pathway_Tools" - <a href="../extras/2008GMODCommunitySurvey.html#Restriction_Graphic_Viewer" - <a href="../extras/2008GMODCommunitySurvey.html#Sybil" - <a href="../extras/2008GMODCommunitySurvey.html#SynBrowse" - <a href="../extras/2008GMODCommunitySurvey.html#SynView" - <a href="../extras/2008GMODCommunitySurvey.html#Table_Editor" - <a href="../extras/2008GMODCommunitySurvey.html#Textpresso" - <a href="../extras/2008GMODCommunitySurvey.html#XORT" - <a href="../extras/2008GMODCommunitySurvey.html#GMOD_Servers" - <a href="../extras/2008GMODCommunitySurvey.html#GMOD_Community_Meetings" - <a href="../extras/2008GMODCommunitySurvey.html#GMOD_Project" - <a href="../extras/2008GMODCommunitySurvey.html#GMOD_Help_Desk" - <a href="../extras/2008GMODCommunitySurvey.html#About_You" - <a href="../extras/2008GMODCommunitySurvey.html#Your_Organization" - <a href="../extras/2008GMODCommunitySurvey.html#Final_Comments" ## GMOD Components The survey asked participants which <a href="../extras/2008GMODCommunitySurvey.html#GMOD_Components" class="external text" rel="nofollow">GMOD Components</a> they used. Here
 were the most popular responses:
 
 |  % Using | Component |
 |---------:|----------------------------------------------------------------|
-| 70.8% | <a href="../extras/2008GMODCommunitySurvey.html#GBrowse" |
- class="external text" rel="nofollow">GBrowse</a> | 36.0% | <a href="../extras/2008GMODCommunitySurvey.html#Chado"
- class="external text" rel="nofollow">Chado</a> | 30.3% | <a href="../extras/2008GMODCommunitySurvey.html#Apollo"
- class="external text" rel="nofollow">Apollo</a> | 21.3% | <a href="../extras/2008GMODCommunitySurvey.html#BioMart"
- class="external text" rel="nofollow">BioMart</a> | 13.5% | <a href="../extras/2008GMODCommunitySurvey.html#Pathway_Tools"
- class="external text" rel="nofollow">Pathway Tools</a> | 10.1% | <a href="../extras/2008GMODCommunitySurvey.html#CMap"
- class="external text" rel="nofollow">CMap</a> | 10.1% | <a href="../extras/2008GMODCommunitySurvey.html#GMODTools"
- class="external text" rel="nofollow">GMODTools</a> | 10.1% | <a href="../extras/2008GMODCommunitySurvey.html#InterMine"
- class="external text" rel="nofollow">InterMine</a> |
+| 70.8% | <a href="../extras/2008GMODCommunitySurvey.html#GBrowse" | class="external text" rel="nofollow">GBrowse</a> | 36.0% | <a href="../extras/2008GMODCommunitySurvey.html#Chado" class="external text" rel="nofollow">Chado</a> | 30.3% | <a href="../extras/2008GMODCommunitySurvey.html#Apollo" class="external text" rel="nofollow">Apollo</a> | 21.3% | <a href="../extras/2008GMODCommunitySurvey.html#BioMart" class="external text" rel="nofollow">BioMart</a> | 13.5% | <a href="../extras/2008GMODCommunitySurvey.html#Pathway_Tools" class="external text" rel="nofollow">Pathway Tools</a> | 10.1% | <a href="../extras/2008GMODCommunitySurvey.html#CMap" class="external text" rel="nofollow">CMap</a> | 10.1% | <a href="../extras/2008GMODCommunitySurvey.html#GMODTools" class="external text" rel="nofollow">GMODTools</a> | 10.1% | <a href="../extras/2008GMODCommunitySurvey.html#InterMine" class="external text" rel="nofollow">InterMine</a> |
 
 ### Popular Combinations
 
@@ -185,8 +92,7 @@ was 9 responses.
 ## GMOD Servers
 
 The survey also asked several questions about the
-<a href="../extras/2008GMODCommunitySurvey.html#GMOD_Servers"
-class="external text" rel="nofollow">servers GMOD components are running
+
 on</a>.
 
 See [Computing
@@ -209,8 +115,7 @@ Operating systems in use had a definite skew towards Unix based systems:
 
 We also asked users to describe their current server hardware (not
 summarized here, but
-<a href="../extras/2008GMODCommunitySurvey.html#GMOD_Servers"
-class="external text" rel="nofollow">available in the survey</a>), and
+<a href="../extras/2008GMODCommunitySurvey.html#GMOD_Servers" class="external text" rel="nofollow">available in the survey</a>), and
 whether or not their servers were sufficient to meet their current
 needs. Responses to the latter question are summarized here.
 
@@ -224,8 +129,7 @@ needs. Responses to the latter question are summarized here.
 ## GMOD Meetings
 
 The survey included a
-<a href="../extras/2008GMODCommunitySurvey.html#GMOD_Community_Meetings"
-class="external text" rel="nofollow">section on GMOD Meetings</a>.
+<a href="../extras/2008GMODCommunitySurvey.html#GMOD_Community_Meetings" class="external text" rel="nofollow">section on GMOD Meetings</a>.
 
 - 24 of 25 respondents thought meetings were *reasonably* to
  *exceptionally* useful.
@@ -240,8 +144,7 @@ meetings.
 ## GMOD Project
 
 The survey asked
-<a href="../extras/2008GMODCommunitySurvey.html#GMOD_Project"
-class="external text" rel="nofollow">several questions about the project
+
 overall</a>.
 
 ### Most Satisfied With
@@ -297,8 +200,7 @@ Recurring responses were:
 ## GMOD Help Desk
 
 The survey asked
-<a href="../extras/2008GMODCommunitySurvey.html#GMOD_Help_Desk"
-class="external text" rel="nofollow">several questions</a> about the
+<a href="../extras/2008GMODCommunitySurvey.html#GMOD_Help_Desk" class="external text" rel="nofollow">several questions</a> about the
 [GMOD Help Desk](/wiki/GMOD_Help_Desk).
 
 Questions asked included:
@@ -311,8 +213,7 @@ Questions asked included:
 - What training offerings would be most helpful to you or your
  colleagues?
 - Several questions about holding a
- <a href="/wiki/GMOD_Summer_School" class="mw-redirect"
- title="GMOD Summer School">GMOD Course</a> in Europe and Asia/Pacific.
+ <a href="/wiki/GMOD_Summer_School" class="mw-redirect" title="GMOD Summer School">GMOD Course</a> in Europe and Asia/Pacific.
  (responses summarized below).
 
 ### Help Desk Priorities
@@ -332,8 +233,7 @@ resulted in this priority ranking for these 5 areas:
 ### GMOD Course in Europe
 
 - 25 respondents were definitely or probably interested in attending a
- <a href="/wiki/GMOD_Summer_School" class="mw-redirect"
- title="GMOD Summer School">GMOD course</a> in Europe in 2009.
+ <a href="/wiki/GMOD_Summer_School" class="mw-redirect" title="GMOD Summer School">GMOD course</a> in Europe in 2009.
 - Of three possible locations given (UK, France, Netherlands), the UK
  was the preferred location for a course.
 
@@ -343,8 +243,7 @@ UK in 2009. Watch the website for details.*
 ### GMOD Course in Asia/Pacific
 
 21 respondents were definitely or probably interested in attending a
-<a href="/wiki/GMOD_Summer_School" class="mw-redirect"
-title="GMOD Summer School">GMOD course</a> in Asia/Pacific in 2009.
+<a href="/wiki/GMOD_Summer_School" class="mw-redirect" title="GMOD Summer School">GMOD course</a> in Asia/Pacific in 2009.
 
 When asked what locations respondents could make it to, these locations
 had more than one response:
@@ -363,10 +262,8 @@ Course in Asia/Pacific during the last half of 2009 and during 2010.*
 ## Survey Participants and Organizations
 
 The survey a number of questions about
-<a href="../extras/2008GMODCommunitySurvey.html#About_You"
-class="external text" rel="nofollow">survey respondents</a> and
-<a href="../extras/2008GMODCommunitySurvey.html#Your_Organization"
-class="external text" rel="nofollow">their organizations</a>.
+<a href="../extras/2008GMODCommunitySurvey.html#About_You" class="external text" rel="nofollow">survey respondents</a> and
+<a href="../extras/2008GMODCommunitySurvey.html#Your_Organization" class="external text" rel="nofollow">their organizations</a>.
 
 Questions included:
 

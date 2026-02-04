@@ -5,11 +5,7 @@ title: "Modware Presentation"
 
 Eric Just, Senior Bioinformatics Scientist,
 :
-<a href="http://dictybase.org" class="external free"
-
-Northwestern University. This is an edited version of
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3d/Modware.pdf" class="internal"
-title="Modware.pdf">Eric's presentation</a>.
+<a href="http://dictybase.org" class="external free" Northwestern University. This is an edited version of <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3d/Modware.pdf" class="internal" title="Modware.pdf">Eric's presentation</a>.
 
  Was Developed</span>](#Why_Modware_Was_Developed)
 - [What is in the
@@ -456,22 +452,7 @@ sub Write_search_results {
 - Easy to write applications with Modware
 - Extensible
 - Available through Sourceforge
- - <a href="http://gmod-ware.sourceforge.net" class="external free"
- rel="nofollow">http://gmod-ware.sourceforge.net</a>
-- Easy to install
-- Large unit test coverage
-- Current release 0.2-RC1
- - Works with GMOD’s latest release
-- Sample script demoed here are available
- - sample_scripts directory
-
-##### Other Nice Things About Modware
-
-- Bioperl-style documentation
- - <a href="http://gmod-ware.sourceforge.net/doc/" class="external free"
- rel="nofollow">http://gmod-ware.sourceforge.net/doc/</a>
- - POD for all methods
-- If <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> changes
+ - <a href="http://gmod-ware.sourceforge.net" class="external free" - Easy to install - Large unit test coverage - Current release 0.2-RC1 - Works with GMOD’s latest release - Sample script demoed here are available - sample_scripts directory ##### Other Nice Things About Modware - Bioperl-style documentation - <a href="http://gmod-ware.sourceforge.net/doc/" class="external free" - POD for all methods - If <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> changes
  then...
  - Manually change [Modware](/wiki/Modware) or ...
  - [Chado::AutoDBI](/wiki/Chado_AutoDBI) will automatically

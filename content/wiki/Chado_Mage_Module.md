@@ -86,13 +86,10 @@ title: "Chado Mage Module"
 
 The Mage module is designed to store data from microarray experiments.
 It is based on the
-<a href="http://www.cbil.upenn.edu/RAD2/" class="external text"
-
 contain the necessary foreign keys and satisfy the [Chado naming
 conventions](/wiki/Chado_Manual#Chado_Naming_Conventions). The
 Mage module is compatible with the
-<a href="http://www.mged.org/Workgroups/MAGE/mage.html"
-class="external text" rel="nofollow">MAGE standard</a>.
+<a href="http://www.mged.org/Workgroups/MAGE/mage.html" class="external text" rel="nofollow">MAGE standard</a>.
 
 ## Other Documentation
 

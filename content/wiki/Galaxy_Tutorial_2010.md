@@ -13,8 +13,7 @@ Taylor at the [2010 GMOD Summer
 School -
 Americas](/wiki/2010_GMOD_Summer_School_-_Americas),
 May 2010. The most recent Galaxy tutorial can be found at the
-<a href="/wiki/Galaxy_Tutorial" class="mw-redirect"
-title="Galaxy Tutorial">Galaxy Tutorial</a> page.
+<a href="/wiki/Galaxy_Tutorial" class="mw-redirect" title="Galaxy Tutorial">Galaxy Tutorial</a> page.
 
 This walks you
 through setting up and running a [Galaxy](/wiki/Galaxy) server.
@@ -115,9 +114,7 @@ and install the start image (below). See VMware for what
 software you need to use a VMware system image and for directions on how
 to get the image up and running on your machine.
 
-Download the <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Courses/2010/SummerSchoolAmericas/GMODCourse2010Day1.vmwarevm.tar.gz"
-class="external text" rel="nofollow">start image</a> and the <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Courses/2010/SummerSchoolAmericas/GMODCourse2010Day2.vmwarevm.tar.gz"
-class="external text" rel="nofollow">end image</a>.
+Download the <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Courses/2010/SummerSchoolAmericas/GMODCourse2010Day1.vmwarevm.tar.gz" class="external text" rel="nofollow">start image</a> and the <a href="/wiki/ftp://ftp.gmod.org/pub/gmod/Courses/2010/SummerSchoolAmericas/GMODCourse2010Day2.vmwarevm.tar.gz" class="external text" rel="nofollow">end image</a>.
 
 **Logins**:
 
@@ -138,8 +135,6 @@ over time. Newer versions of tutorials will be posted as they become
 available.
 
 ## About Galaxy
-
-<a href="http://galaxyproject.org" class="external text"
 
 tools. It allows nearly any tool that can be run from the command line
 to be wrapped in a structured well defined interface.
@@ -171,8 +166,6 @@ include version 2.6.4 of the interpreter:
 
 Galaxy is distributed (and developed) using a distributed version
 control system called
-<a href="http://mercurial.selenic.com/" class="external text"
-
 mercurial version 1.3.1:
 
  gmod@ubuntu:~$ hg --version
@@ -181,8 +174,6 @@ mercurial version 1.3.1:
 #### Cloning the Galaxy repository
 
 The development and release repositories are available through the
-<a href="http://bitbucket.org" class="external text"
-
 **DO NOT DO THIS NOW**: To create a local clone of the release
 repository run the following:
 
@@ -214,8 +205,7 @@ This script performs two main actions:
 - Creates initial configuration files, including the main file
  `universe_wsgi.ini`, and empty directories for storing data files
 - Fetches all of the Galaxy framework's
- <a href="http://bitbucket.org/galaxy/galaxy-central/wiki/Config/Eggs"
- class="external text" rel="nofollow">dependencies</a>, packaged as
+ <a href="http://bitbucket.org/galaxy/galaxy-central/wiki/Config/Eggs" class="external text" rel="nofollow">dependencies</a>, packaged as
  Python eggs, for the current platform.
 
 **Don't do this unless there are problems with the above**: We have also
@@ -242,25 +232,19 @@ little time.
 Once the database is initialized, the normal startup process proceeds,
 loading tool configurations, starting the job runner, and finally
 initializing the web interface on port. You can now access your Galaxy
-at <a href="http://localhost:8080" class="external free"
-
-See <a href="http://bitbucket.org/galaxy/galaxy-central/wiki/GetGalaxy"
-class="external text" rel="nofollow">GetGalaxy</a> for more information
+at <a href="http://localhost:8080" class="external free" See <a href="http://bitbucket.org/galaxy/galaxy-central/wiki/GetGalaxy" class="external text" rel="nofollow">GetGalaxy</a> for more information
 on setting up Galaxy on other platforms (e.g. Mac OS X).
 
 ## Running analyses with Galaxy
 
 Without any additional configuration, there is already a lot we can do
 with our first Galaxy instance. As an example, let's work through the
-first example from our recent <a
-href="http://lava.mathcs.emory.edu/outgoing/publications/galaxy_cpmb_2010.pdf"
-class="external text" rel="nofollow">Current Protocols in Molecular
+first example from our recent 
 Biology publication</a>.
 
 #### 1. Access your new Galaxy instance
 
 Load a web browser and access
-<a href="http://localhost:8080" class="external free"
 
 <img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/5a/Galaxy_FirstAnalysis_1.png" width="1049"
@@ -562,9 +546,7 @@ So far we have used tools that are completely packaged with the Galaxy
 distribution. However, many tools require external software to be
 installed to be used (we are currently working on an enhanced dependency
 management system to make this easier). In the meantime, we maintain a
-list of <a
-href="http://bitbucket.org/galaxy/galaxy-central/wiki/ToolDependencies"
-class="external text" rel="nofollow">tool dependencies</a>. Suppose we'd
+list of <a href="http://bitbucket.org/galaxy/galaxy-central/wiki/ToolDependencies" class="external text" rel="nofollow">tool dependencies</a>. Suppose we'd
 like to analyze some Illumina datasets. We see that the **Map with BWA**
 tool requires us to install BWA (surprise!). To save time, BWA is
 already compiled on the VM image, so let's copy it to a location on the
@@ -593,8 +575,7 @@ and run Galaxy using `run.sh`
 ## A second example with NGS data
 
 Having made these changes, start Galaxy again using `run.sh` and access
-it at <a href="http://localhost:8080" class="external free"
-
+it at 
 And the ` sh ./run.sh` fails. Type this magic:
 
 ``` enter
@@ -643,10 +624,8 @@ In the tools panel, select **NGS: Mapping → Map with BWA**.
 
 Change the value of the first parameter to **Use one from the history**
 and make sure that **1:
-<a href="http://...genome.fa" class="external free"
 
 Make sure that for parameter **FASTQ file** that **2:
-<a href="http://...fastqsanger" class="external free"
 
 Click **Execute**.
 
@@ -1008,32 +987,11 @@ embedded history.
 We've only scratched the surface of what can be done with Galaxy. Here
 are some pointers for learning more:
 
-- <a
- href="http://bitbucket.org/galaxy/galaxy-central/wiki/ToolConfigSyntax"
- class="external text" rel="nofollow">You can build much more complicated
- tool configurations</a>
-- <a href="http://bitbucket.org/galaxy/galaxy-central/wiki/Config/Cluster"
- class="external text" rel="nofollow">Your Galaxy instance can run jobs
- on a cluster</a>
-- <a
- href="http://bitbucket.org/galaxy/galaxy-central/wiki/Config/ProductionServer"
- class="external text" rel="nofollow">Your Galaxy can be more robust and
- scalable</a>
-- <a
- href="http://bitbucket.org/galaxy/galaxy-central/wiki/DataIntegration"
- class="external text" rel="nofollow">You can make local genomes,
- alignments, and other data available to Galaxy</a>
-- <a
- href="http://bitbucket.org/galaxy/galaxy-central/wiki/ExternalDisplayApplications/Tutorial"
- class="external text" rel="nofollow">You can customize what external
- applications are available for displaying datasets</a>
-- <a
- href="http://bitbucket.org/galaxy/galaxy-central/wiki/AddingDatatypes"
- class="external text" rel="nofollow">You can customize the datatypes for
- a Galaxy instance</a>
-- <a href="http://bitbucket.org/galaxy/galaxy-central/wiki/cloud"
- class="external text" rel="nofollow">You can instantiate Galaxy on the
- Amazon cloud</a>
-- <a href="http://bitbucket.org/galaxy/galaxy-central/wiki/Home"
- class="external text" rel="nofollow">You can find even more at the
- Galaxy wiki</a>
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 

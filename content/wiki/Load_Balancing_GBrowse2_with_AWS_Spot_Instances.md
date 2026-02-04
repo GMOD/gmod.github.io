@@ -6,8 +6,7 @@ title: "Load Balancing GBrowse2 with AWS Spot Instances"
 As of GBrowse version 2.54, you may offload some of the work involved in
 rendering tracks to a farm of render slaves running under Amazon Web
 Services. The render slaves use Amazon's
-<a href="http://aws.amazon.com/ec2/spot-instances/"
-class="external text" rel="nofollow">Spot Instance facility</a>, which
+<a href="http://aws.amazon.com/ec2/spot-instances/" class="external text" rel="nofollow">Spot Instance facility</a>, which
 provides servers for just pennies per hour, and the number of slaves is
 automatically adjusted up and down in response to load.
 
@@ -76,10 +75,7 @@ Use the init script:
 
 The AWS balancer scripts help you synchronize the contents of your local
 GBrowse databases with a snapshot (or series of snapshots) on
-<a href="http://aws.amazon.com" class="external text"
-
-slaves as <a href="http://aws.amazon.com/ec2/spot-instances/"
-class="external text" rel="nofollow">Amazon Spot Instances</a> in
+slaves as <a href="http://aws.amazon.com/ec2/spot-instances/" class="external text" rel="nofollow">Amazon Spot Instances</a> in
 response to high load levels on the master server.
 
 Load balancing is most convenient to run in conjunction with a GBrowse
@@ -114,8 +110,7 @@ suggestions.
 
 4\. Apache must be configured to enable the mod_status module and to
 allow password-less requests to this module from localhost
-(<a href="http://httpd.apache.org/docs/2.2/mod/mod_status.html"
-
+(
 This is the recommended configuration:
 
  <IfModule mod_status.c>

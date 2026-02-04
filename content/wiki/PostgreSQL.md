@@ -43,39 +43,11 @@ know:
 ## Postgres Documentation
 
 A wealth of information on Postgres is available at the
-<a href="http://www.postgresql.org/" class="external text"
-
 helpful:
 
-- <a href="http://www.postgresql.org/docs/manuals/" class="external text"
- rel="nofollow">Postgres Manuals page</a> - Includes online and
+-  rel="nofollow">Postgres Manuals page</a> - Includes online and
  printable versions.
-- <a href="http://www.postgresql.org/docs/current/interactive/index.html"
- class="external text" rel="nofollow">Online manual for latest version of
- Postgres</a>
-- <a href="http://www.postgresql.org/docs/current/interactive/admin.html"
- class="external text" rel="nofollow">Server Administration section</a>
- of online manual including directions on installation and
- configuration.
-
-## Postgres Versions
-
-Postgres changes with every new release and some of those changes are
-required for certain GMOD components to work, and some interfere with
-the workings of other GMOD components.
-
-**Add list or matrix of known requirements/interactions.**
-
-## What About MySQL?
-
-[MySQL](/wiki/MySQL) is more popular than Postgres. Why would you ever
-want to pick Postgres instead of MySQL?
-
-The trade-off between MySQL and Postgres is, allowing some
-oversimplification, simplicity on one hand versus more features on the
-other hand. With either platform you will get good performance,
-excellent documentation, and well-supported software. Postgres was
-picked for <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>
+- <a href="http://www.postgresql.org/docs/current/interactive/index.html" - <a href="http://www.postgresql.org/docs/current/interactive/admin.html" of online manual including directions on installation and configuration. ## Postgres Versions Postgres changes with every new release and some of those changes are required for certain GMOD components to work, and some interfere with the workings of other GMOD components. **Add list or matrix of known requirements/interactions.** ## What About MySQL? [MySQL](/wiki/MySQL) is more popular than Postgres. Why would you ever want to pick Postgres instead of MySQL? The trade-off between MySQL and Postgres is, allowing some oversimplification, simplicity on one hand versus more features on the other hand. With either platform you will get good performance, excellent documentation, and well-supported software. Postgres was picked for <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>
 because of its rich feature set.
 
 Postgres will be a bit harder for the novice but it is only required if

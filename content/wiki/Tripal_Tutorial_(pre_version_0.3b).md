@@ -12,8 +12,7 @@ This [Tripal](/wiki/Tripal) tutorial was presented by Stephen
 Ficklin at the [2011 GMOD Spring
 Training](/wiki/2011_GMOD_Spring_Training), 8-12
 March 2011. The most recent Tripal tutorial can be found at the
-<a href="/wiki/Tripal_Tutorial" class="mw-redirect"
-title="Tripal Tutorial">Tripal Tutorial</a> page.
+<a href="/wiki/Tripal_Tutorial" class="mw-redirect" title="Tripal Tutorial">Tripal Tutorial</a> page.
 
 To follow along with the tutorial, you will need to use **AMI ID:
 ami-b7fa4dde, name: GMOD 2012 day 2 start**, available in the US East
@@ -22,8 +21,7 @@ Tutorial](/wiki/GMOD_Cloud_Tutorial) for information on
 how to get this AMI.
 
 **The most recent version of this tutorial is available at the
-<a href="/wiki/Tripal_Tutorial" class="mw-redirect"
-title="Tripal Tutorial">Tripal Tutorial</a> page.**
+<a href="/wiki/Tripal_Tutorial" class="mw-redirect" title="Tripal Tutorial">Tripal Tutorial</a> page.**
 
  to Tripal</span>](#Introduction_to_Tripal)
  - [What is
@@ -234,18 +232,7 @@ and existing sites. Features of Drupal
  edit content.
 - Easy to install and maintain
 
-Drupal website: <a href="http://www.drupal.org" class="external free"
-
-Drupal modules:
-<a href="http://www.drupal.org/project/modules" class="external free"
-
-Drupal themes:
-<a href="http://www.drupal.org/project/themes" class="external free"
-
-### Chado
-
-The session for Chado was presented yesterday
-<a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>, so no need
+Drupal website: <a href="http://www.drupal.org" class="external free" Drupal modules: <a href="http://www.drupal.org/project/modules" class="external free" Drupal themes: <a href="http://www.drupal.org/project/themes" class="external free" ### Chado The session for Chado was presented yesterday <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>, so no need
 for introductions. However, one thing to remember is that Chado has a
 modular structure:
 
@@ -337,13 +324,10 @@ Applications:
 ### Resources
 
 The Tripal Sourceforge home site where you can find everything about
-Tripal: <a href="http://tripal.sourceforge.net" class="external free"
-
+Tripal: 
 GMOD Tripal mailing lists:
-<a href="/wiki/GMOD_Mailing_Lists" class="external free"
 
 GMOD Tutorials from previous GMOD schools:
-<a href="/wiki/Tripal" class="external free"
 
 ### Contributing Organizations
 
@@ -589,7 +573,6 @@ exit
 ### Software Installation
 
 Drupal can be freely downloaded from the
-<a href="http://www.drupal.org" class="external free"
 
 the file has been pre-downloaded onto the VMWare image. You can find the
 compressed package file here:
@@ -725,7 +708,6 @@ Locate the line `DirectoryIndex` and change it to mach the following:
 ### Web-based Steps
 
 Navigate to the installation page of our new web site
-<a href="http://localhost/install.php" class="external free"
 
 <img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e6/800px-Install1.png" width="800"
@@ -1022,19 +1004,13 @@ can be found under the **User Interface** category.
 For reference, the modules installed above can be found here:
 
 - CTools:
- <a href="http://drupal.org/project/ctools" class="external free"
- rel="nofollow">http://drupal.org/project/ctools</a>
-- Views: <a href="http://drupal.org/project/views" class="external free"
- rel="nofollow">http://drupal.org/project/views</a>
+ 
+- Views: 
 - Panels:
- <a href="http://drupal.org/project/panels" class="external free"
- rel="nofollow">http://drupal.org/project/panels</a>
+ 
 - JQuery-ui:
- <a href="http://drupal.org/project/jquery_ui" class="external free"
- rel="nofollow">http://drupal.org/project/jquery_ui</a>
-- CCK: <a href="http://drupal.org/project/cck" class="external free"
- rel="nofollow">http://drupal.org/project/cck</a>
-
+ 
+- CCK: 
 ##### Themes
 
 Next, click the **Themes** link under **Administer** → **Site Building**
@@ -1061,8 +1037,7 @@ Drupal allows us to install new themes. Installation of themes involves
 these steps:
 
 1. Locate and download a theme from the Drupal website
- (<a href="http://www.drupal.org/themes" class="external free"
- rel="nofollow">http://www.drupal.org/themes</a>)
+ (<a href="http://www.drupal.org/themes" class="external free" rel="nofollow">http://www.drupal.org/themes</a>)
 2. Unpack the theme in the /var/www/sites/all/themes directory
 3. Return to the Drupal **Administer** → **Site Building** → **Themes**
  page and enable the theme
@@ -1083,7 +1058,6 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 height="522" alt="800px-DrupalThemes3.png" />
 
 The sky theme was obtained at this address:
-<a href="http://drupal.org/project/sky" class="external free"
 
 ##### Blocks
 
@@ -1149,9 +1123,6 @@ The first field is the path. We need to find the path for our home page.
 The path for a page can be found in the address bar for the page. In
 Drupal pages of content are generally referred to as **nodes**. So, in
 the address bar for our home page you'll see the address is
-<a href="http://localhost/node/1" class="external free"
-
-<a href="http://localhost/node/2" class="external free"
 
 pages we created).
 
@@ -1198,13 +1169,9 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 height="327" alt="800px-DrupalAboutEdit.png" />
 
 Since this is our about page, we simply want the URL to be
-<a href="http://localhost/about" class="external free"
 
 **about** in the text box. You will now notice that the URL for this
 page is no longer
-<a href="http://localhost/node/2" class="external free"
-
-<a href="http://localhost/about" class="external free"
 
 still get you to our About page.
 
@@ -1270,8 +1237,7 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 alt="Drosophila.png" />
 
 This image was taken from Wikimedia Commons
-(<a href="http://commons.wikimedia.org/wiki/File:Drosophila.png"
-
+(
 Right-click on this image and download it somewhere on your machine.
 Next, return to our Drupal theme configuration page and use the Logo
 file upload interface on the page to upload this file as our logo.
@@ -1462,7 +1428,6 @@ width="800" height="362" alt="800px-TripalChadoInstalled2.png" />
 A nice database management tool is freely available for managing a
 PostgreSQL database. It is currently installed on the VMWare image and
 is accessible at this URL:
-<a href="http://localhost/phppgadmin/" class="external free"
 
 Let's look at our Chado and Drupal databases using phpPgAdmin by first
 logging in with the username **gmod** and password **gmodamericas2011**.
@@ -1716,7 +1681,6 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 height="485" alt="800px-TripalOrganism4.png" />
 
 For the description add the following text (taken from wikipedia:
-<a href="http://en.wikipedia.org/wiki/Drosophila_melanogaster"
 
 "The genome of D. melanogaster (sequenced in 2000, and curated at the
 FlyBase database) contains four pairs of chromosomes: an X/Y pair, and
@@ -1833,8 +1797,7 @@ progresses):
 
 A GFF3 file containing the genes and mRNA sequences we will be using can
 be downloaded here:
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/6e/Flybase-tripal-demo.gff"
-class="internal" title="Flybase-tripal-demo.gff">Flybase demo data</a>
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/6e/Flybase-tripal-demo.gff" class="internal" title="Flybase-tripal-demo.gff">Flybase demo data</a>
 (Aside from filtering the original FlyBase GFF file, no alterations have
 been made to this file).
 
@@ -1938,17 +1901,11 @@ peptide information as well.
 To do this, we will load three FASTA files which you can download from
 these links:
 
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/36/Flybase-tripal-demo.2LHet.fna.txt"
- class="internal"
- title="Flybase-tripal-demo.2LHet.fna.txt">Media:Flybase-tripal-demo.2LHet.fna.txt</a>:
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/36/Flybase-tripal-demo.2LHet.fna.txt" class="internal" title="Flybase-tripal-demo.2LHet.fna.txt">Media:Flybase-tripal-demo.2LHet.fna.txt</a>:
  2LHet chromosomal sequence
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/f4/Flybase-tripal-demo.genes.fna.txt"
- class="internal"
- title="Flybase-tripal-demo.genes.fna.txt">Media:Flybase-tripal-demo.genes.fna.txt</a>:
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/f4/Flybase-tripal-demo.genes.fna.txt" class="internal" title="Flybase-tripal-demo.genes.fna.txt">Media:Flybase-tripal-demo.genes.fna.txt</a>:
  nucleotide sequences for genes
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a2/Flybase-tripal-demo.peptides.fna.txt"
- class="internal"
- title="Flybase-tripal-demo.peptides.fna.txt">Media:Flybase-tripal-demo.peptides.fna.txt</a>:
+- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a2/Flybase-tripal-demo.peptides.fna.txt" class="internal" title="Flybase-tripal-demo.peptides.fna.txt">Media:Flybase-tripal-demo.peptides.fna.txt</a>:
  translated peptide sequences
 
 Save these files in the /home/gmod/Tripal directory
@@ -1993,7 +1950,6 @@ the definition line. They also provide a mechanism for generating
 relationships and external database references using information that
 may be in the definition line as well. This, however, requires knowledge
 of regular expressions. A reference can be found here:
-<a href="http://www.regular-expressions.info/tutorial.html"
 
 In the case of this first FASTA import, the first word on the definition
 line matches the uniquename of our 2LHet feature so we do not need any
@@ -2033,12 +1989,9 @@ database**. Enter the following values for the fields:
 - Name: FlyBase
 - Description: FlyBase: a database for drosophila genetics and molecular
  biology
-- URL: <a href="http://flybase.org/" class="external free"
- rel="nofollow">http://flybase.org/</a>
+- URL: 
 - URL prefix:
- <a href="http://flybase.org/reports/" class="external free"
- rel="nofollow">http://flybase.org/reports/</a>
-
+ 
 Click **Add**.
 
 We now have added a new database! Now, return to the FASTA import page
@@ -2150,10 +2103,7 @@ as well. Prior to the course, a blastx analysis was performed for the
 gene sequences against the ExPASy SwissProt database. You can find the
 results from that job here:
 
-<a
-href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/56/Flybase-tripal-demo.genes.blastx.xml.txt"
-
-title="Flybase-tripal-demo.genes.blastx.xml.txt">Media:Flybase-tripal-demo.genes.blastx.xml.txt</a>.
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/56/Flybase-tripal-demo.genes.blastx.xml.txt" title="Flybase-tripal-demo.genes.blastx.xml.txt">Media:Flybase-tripal-demo.genes.blastx.xml.txt</a>.
 
 Download this file and save it in `/home/gmod/Tripal`
 
@@ -2224,9 +2174,6 @@ formatted results, so the steps below should still work. </span>
 
 Prior to the course, an InterProScan analysis was performed for the gene
 sequences. You can find the results from that job here:
-
-<a
-href="http://www.bioinfo.wsu.edu/system/files/flybase-tripal-demo.iprscan.html.txt"
 
 *(couldn't upload a file with HTML content to the wiki)*.
 
@@ -2373,8 +2320,6 @@ work. If it is less than 100% then most likely there are other
 pages,such as our About page, which have not yet been indexed. To
 quickly index these we can manually run the Drupal cron. The Drupal cron
 can easily be run by going to this URL:
-
-<a href="http://localhost/cron.php" class="external free"
 
 When the cron completes there will be no output to the browser, but the
 page load will stop indicating the cron is complete. Now, return to the

@@ -6,13 +6,11 @@ title: "Chado Full Text Search"
 Starting with the 0.30 release of the
 <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a> [GBrowse
 adaptor](/wiki/GBrowse_Adaptors)
-(<a href="http://search.cpan.org/perldoc?Bio::DB::Das::Chado"
-class="external text" rel="nofollow">Bio::DB::Das::Chado</a>), there is
+(<a href="http://search.cpan.org/perldoc?Bio::DB::Das::Chado" class="external text" rel="nofollow">Bio::DB::Das::Chado</a>), there is
 support for full text searching of names and attributes of features in
 Chado through the GBrowse "Landmark or Region" search box. This
 functionality is present largely due to the initial work by
-<a href="http://www.scri.ac.uk/staff/leightonpritchard"
-class="external text" rel="nofollow">Leighton Pritchard</a>, and we'd
+<a href="http://www.scri.ac.uk/staff/leightonpritchard" class="external text" rel="nofollow">Leighton Pritchard</a>, and we'd
 like to thank him for contributing to the Chado GBrowse adaptor.
 
 ## Prerequisites
@@ -65,8 +63,7 @@ changing, it is a good idea to periodically update the all_feature_names
 materialized view. The `gmod_materialized_view_tool.pl` has a function
 for examining the database and updating materialized views. This
 functionality can be run via a
-<a href="http://linuxmanpages.com/man8/cron.8.php" class="external text"
-rel="nofollow"><code>cron</code></a> job to make it happen on a regular
+
 basis:
 
  1 0 * * * gmod_materialized_view_tool.pl --automatic

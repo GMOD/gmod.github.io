@@ -8,8 +8,6 @@ problems. Being at a GMOD meeting helps us see bioinformatics as a
 collection of potential solutions."
 
 Isabelle Phan,
-<a href="http://www.seattlebiomed.org" class="external text"
-
 GMOD has put on several types of meetings, including semi-annual
 community meetings and specialized hackathons. GMOD content is also
 presented at [Training and

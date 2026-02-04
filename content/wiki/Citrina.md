@@ -24,21 +24,7 @@ This project is on hold indefinitely. Over the past couple of years I
 had hoped to get back to Citrina. However, my other priorities, namely
 family and work, have left little time for extracurricular coding. Until
 I find time to revisit this project I suggest you try BioMaj
-(<a href="http://biomaj.genouest.org/" class="external free"
-
-Citrina 0.5.1 and it looks like they have done a nice job tweaking and
-reinventing it based on the feature list.
-
-Cheers,
-Josh
-
-## Description
-
-Citrina (*sih-TREE-nuh*) is a database management tool that automates
-the mirroring and processing of databases that are distributed via ftp
-servers. It is built around the
-<a href="http://en.wikipedia.org/wiki/Ant" class="extiw"
-title="wp:Ant">Ant</a> java build tool making it very flexible and
+(<a href="http://biomaj.genouest.org/" class="external free" Citrina 0.5.1 and it looks like they have done a nice job tweaking and reinventing it based on the feature list. Cheers, Josh ## Description Citrina (*sih-TREE-nuh*) is a database management tool that automates the mirroring and processing of databases that are distributed via ftp servers. It is built around the <a href="http://en.wikipedia.org/wiki/Ant" class="extiw" title="wp:Ant">Ant</a> java build tool making it very flexible and
 portable. Citrina only provides the basic functionality for mirroring
 but can easily be extended to do other tasks. For example, with Citrina
 you could mirror the uniprot database to your local system, generate
@@ -51,22 +37,15 @@ already developed.
 
 ## Requirements
 
-- Java 1.4.x (<a href="http://java.sun.com/j2se/" class="external free"
- rel="nofollow">http://java.sun.com/j2se/</a>)
-- Ant 1.6.x (<a href="http://ant.apache.org" class="external text"
- rel="nofollow">http://ant.apache.org/</a>)
+- Java 1.4.x (<a href="http://java.sun.com/j2se/" class="external free" rel="nofollow">http://java.sun.com/j2se/</a>)
+- Ant 1.6.x ( rel="nofollow">http://ant.apache.org/</a>)
 - Wget 1.6 or higher
- (<a href="http://www.gnu.org/software/wget/wget.html"
- class="external free"
- rel="nofollow">http://www.gnu.org/software/wget/wget.html</a>)
+ (<a href="http://www.gnu.org/software/wget/wget.html" rel="nofollow">http://www.gnu.org/software/wget/wget.html</a>)
 - GNU Tar 1.13 or higher
- (<a href="http://www.gnu.org/software/tar/tar.html" class="external free"
- rel="nofollow">http://www.gnu.org/software/tar/tar.html</a>)
+ (<a href="http://www.gnu.org/software/tar/tar.html" class="external free" rel="nofollow">http://www.gnu.org/software/tar/tar.html</a>)
 - Gzip 1.3.3 or higher
- (<a href="http://www.gzip.org/" class="external free"
- rel="nofollow">http://www.gzip.org/</a>) or Bzip2 0.9.0 or higher
- (<a href="http://sources.redhat.com/bzip2/" class="external free"
- rel="nofollow">http://sources.redhat.com/bzip2/</a>)
+ (<a href="http://www.gzip.org/" class="external free" rel="nofollow">http://www.gzip.org/</a>) or Bzip2 0.9.0 or higher
+ (<a href="http://sources.redhat.com/bzip2/" class="external free" rel="nofollow">http://sources.redhat.com/bzip2/</a>)
 
 Tar, Gzip, and Bzip2 are only needed if you need to extract files that
 use those compression formats.
@@ -78,24 +57,11 @@ symbolic links.
 
 ## Documentation
 
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3b/Citrina-userguide.pdf"
-class="internal" title="Citrina-userguide.pdf">Citrina-userguide.pdf</a>
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3b/Citrina-userguide.pdf" class="internal" title="Citrina-userguide.pdf">Citrina-userguide.pdf</a>
 
 ## Downloads
 
-<a
-href="http://prdownloads.sourceforge.net/gmod/citrina-0.5.1.tar.gz?download"
-class="external text" rel="nofollow">citrina-0.5.1.tar.gz</a>
-
-<a
-href="http://prdownloads.sourceforge.net/gmod/citrina-0.5.1-src.tar.gz?download"
-class="external text" rel="nofollow">citrina-0.5.1-src.tar.gz</a>
-
 ## Mailing List
-
-<a
-href="http://sourceforge.net/mailarchive/forum.php?forum=gmod-citrina"
-class="external text" rel="nofollow">Citrina discussion list</a>
 
 ## Contact
 

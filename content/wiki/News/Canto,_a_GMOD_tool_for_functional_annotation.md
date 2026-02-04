@@ -9,8 +9,6 @@ srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/ima
 width="300" height="74" alt="CantoTextLogo.png" />](../Canto)
 
 We are pleased to announce that [Canto](../Canto), the
-<a href="http://pombase.org" class="external text"
-
 component.
 
 Canto is an online tool that supports functional gene annotation by
@@ -27,9 +25,7 @@ captures all necessary information about each interaction for submission
 to BioGRID.
 
 Canto currently supports annotation export in JSON format, either by
-individual paper or in bulk (see some <a
-href="https://github.com/pombase/pombase-chado/blob/master/data/canto_dump.json"
-class="external text" rel="nofollow">example data</a> from PomBase Chado
+individual paper or in bulk (see some <a href="https://github.com/pombase/pombase-chado/blob/master/data/canto_dump.json" class="external text" rel="nofollow">example data</a> from PomBase Chado
 loading tests).
 
 The JSON data from Canto can be loaded into a relational database using

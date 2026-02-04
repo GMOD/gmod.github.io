@@ -10,10 +10,7 @@ width="300" height="186" alt="2013 GMOD Summer School" />
 
 Dates: Friday July 19th - Tuesday July 23rd 2013
 
-Venue: <a href="http://nescent.org" class="external text"
-
-<a href="http://gmodsummerschool2013.wikispaces.com/"
-class="external text" rel="nofollow">GMOD 2013 Summer School wiki</a>
+Venue: 
 (contents available to course participants only)
 
 ## The Course
@@ -40,120 +37,79 @@ The course covers the following topics in detail:
 <th>Topic</th>
 <th>Instructor</th>
 <th>Affiliation; GMOD role</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td>Day 1, AM</td>
 <td><a href="/wiki/Cloud" title="Cloud">GMOD in the Cloud</a>, <a href="/wiki/AWS_walkthrough" title="AWS walkthrough">AWS walkthrough</a></td>
 <td>Scott Cain</td>
-<td><a href="http://oicr.on.ca/" class="external text"
+<td>GMOD Project Coordinator; <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>, <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a></td>
 
-GMOD Project Coordinator; <a href="/wiki/Chado" class="mw-redirect"
-title="Chado">Chado</a>, <a href="/wiki/GBrowse"
-title="GBrowse">GBrowse</a></td>
-</tr>
 <tr class="even">
 <td>Day 2, AM</td>
-<td><a href="/wiki/Chado_Tutorial_2013" title="Chado Tutorial 2013">Chado
-Tutorial</a></td>
+<td><a href="/wiki/Chado_Tutorial_2013" title="Chado Tutorial 2013">Chado Tutorial</a></td>
 <td>Scott Cain</td>
-<td><a href="http://oicr.on.ca/" class="external text"
+<td>GMOD Project Coordinator; <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>, <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a></td>
 
-GMOD Project Coordinator; <a href="/wiki/Chado" class="mw-redirect"
-title="Chado">Chado</a>, <a href="/wiki/GBrowse"
-title="GBrowse">GBrowse</a></td>
-</tr>
 <tr class="odd">
 <td>Day 5, AM</td>
-<td><a href="/wiki/Galaxy_Tutorial_2013" title="Galaxy Tutorial 2013">Galaxy
-Tutorial</a></td>
+<td><a href="/wiki/Galaxy_Tutorial_2013" title="Galaxy Tutorial 2013">Galaxy Tutorial</a></td>
 <td>Dave Clements</td>
-<td><a href="http://galaxyproject.org/" class="external text"
-
-class="external text" rel="nofollow">Emory University</a><br />
+<td>class="external text" rel="nofollow">Emory University</a><br />
 <a href="/wiki/Galaxy" title="Galaxy">Galaxy</a></td>
-</tr>
+
 <tr class="even">
 <td>Day 4, AM</td>
 <td><a href="/wiki/GBrowse" title="GBrowse">GBrowse</a></td>
 <td>Scott Cain</td>
-<td><a href="http://oicr.on.ca/" class="external text"
+<td>GMOD Project Coordinator; <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>, <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a></td>
 
-GMOD Project Coordinator; <a href="/wiki/Chado" class="mw-redirect"
-title="Chado">Chado</a>, <a href="/wiki/GBrowse"
-title="GBrowse">GBrowse</a></td>
-</tr>
 <tr class="odd">
 <td>Day 4, PM</td>
-<td><a href="/wiki/GBrowse_syn_Tutorial_2013"
-title="GBrowse syn Tutorial 2013">GBrowse syn Tutorial</a></td>
+<td><a href="/wiki/GBrowse_syn_Tutorial_2013" title="GBrowse syn Tutorial 2013">GBrowse syn Tutorial</a></td>
 <td>Sheldon McKay</td>
-<td><a href="http://iplantcollaborative.org" class="external text"
-
-class="external text" rel="nofollow">CSHL</a><br />
+<td>class="external text" rel="nofollow">CSHL</a><br />
 <a href="/wiki/GBrowse_syn" title="GBrowse syn">GBrowse_syn</a>, <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a></td>
-</tr>
+
 <tr class="even">
 <td>Day 1, AM</td>
 <td><a href="/wiki/GFF3" title="GFF3">GFF3</a></td>
 <td>Scott Cain</td>
-<td><a href="http://oicr.on.ca/" class="external text"
+<td>GMOD Project Coordinator; <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>, <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a></td>
 
-GMOD Project Coordinator; <a href="/wiki/Chado" class="mw-redirect"
-title="Chado">Chado</a>, <a href="/wiki/GBrowse"
-title="GBrowse">GBrowse</a></td>
-</tr>
 <tr class="odd">
 <td>Day 3, AM</td>
-<td><a href="/wiki/JBrowse_Tutorial_2013"
-title="JBrowse Tutorial 2013">JBrowse Tutorial</a></td>
+<td><a href="/wiki/JBrowse_Tutorial_2013" title="JBrowse Tutorial 2013">JBrowse Tutorial</a></td>
 <td>Robert
 Buels</td>
-<td><a href="http://berkeley.edu" class="external text"
+<td><a href="/wiki/JBrowse" title="JBrowse">JBrowse</a></td>
 
-<a href="/wiki/JBrowse" title="JBrowse">JBrowse</a></td>
-</tr>
 <tr class="even">
 <td>Day 1, PM</td>
-<td><a href="/wiki/MAKER_Tutorial_2013" title="MAKER Tutorial 2013">MAKER
-Tutorial</a></td>
+<td><a href="/wiki/MAKER_Tutorial_2013" title="MAKER Tutorial 2013">MAKER Tutorial</a></td>
 <td>Michael Campbell and Daniel Ence</td>
-<td><a href="http://utah.edu" class="external text"
+<td><a href="/wiki/MAKER" title="MAKER">MAKER</a></td>
 
-<a href="/wiki/MAKER" title="MAKER">MAKER</a></td>
-</tr>
 <tr class="odd">
 <td>Day 1, AM/PM</td>
-<td><a href="/wiki/SOBA_Tutorial" class="mw-redirect"
-title="SOBA Tutorial">SOBA Tutorial</a></td>
+<td><a href="/wiki/SOBA_Tutorial" class="mw-redirect" title="SOBA Tutorial">SOBA Tutorial</a></td>
 <td>Michael Campbell and Daniel Ence</td>
-<td><a href="http://www.utah.edu" class="external text"
+<td><a href="/wiki/MAKER" title="MAKER">MAKER</a></td>
 
-<a href="/wiki/MAKER" title="MAKER">MAKER</a></td>
-</tr>
 <tr class="even">
 <td>Day 2, PM</td>
-<td><a href="/wiki/Tripal_Tutorial_v1.1" title="Tripal Tutorial v1.1">Tripal
-Tutorial</a></td>
+<td><a href="/wiki/Tripal_Tutorial_v1.1" title="Tripal Tutorial v1.1">Tripal Tutorial</a></td>
 <td>Stephen
 Ficklin</td>
-<td><a href="http://www.wsu.edu" class="external text"
+<td><a href="/wiki/Tripal" title="Tripal">Tripal</a></td>
 
-<a href="/wiki/Tripal" title="Tripal">Tripal</a></td>
-</tr>
 <tr class="odd">
 <td>Day 3, PM</td>
-<td><a href="/wiki/WebApollo_Tutorial_2013"
-title="WebApollo Tutorial 2013">WebApollo Tutorial</a></td>
+<td><a href="/wiki/WebApollo_Tutorial_2013" title="WebApollo Tutorial 2013">WebApollo Tutorial</a></td>
 <td>Chris
 Childers</td>
-<td><a href="http://genomes.missouri.edu/" class="external text"
+<td><a href="/wiki/Apollo" title="Apollo">Apollo</a>, <a href="/wiki/WebApollo" title="WebApollo">WebApollo</a></td>
 
-<a href="/wiki/Apollo" title="Apollo">Apollo</a>, <a href="/wiki/WebApollo"
-title="WebApollo">WebApollo</a></td>
-</tr>
-</tbody>
 </table>
 
 ## Course Work
@@ -172,15 +128,11 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/3/3a/NESCentLogo152.jpg/150px-NESCentLogo152.jpg 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3a/NESCentLogo152.jpg 2x"
 width="100" height="93" alt="NESCent" /></a>
 
-GMOD thanks the <a href="http://nescent.org" class="external text"
-
-its continued support of the GMOD project and for providing the venue
+GMOD thanks the its continued support of the GMOD project and for providing the venue
 for this course. NESCent is interested in outreach to groups who are
 underrepresented in evolutionary biology and improving evolution
 education, and offers resources for scientists, educators, and the
 general public that meet these goals.
 
 GMOD thanks the generous grant from the Amazon
-<a href="http://aws.amazon.com/grants/" class="external text"
-
 time on Amazon Web Services for the course tutors and participants.

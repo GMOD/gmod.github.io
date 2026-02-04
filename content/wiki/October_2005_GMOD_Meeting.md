@@ -77,30 +77,10 @@ Discussion: other topics, either architecture or other software issues
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
-<tr class="odd">
-<td data-valign="top" width="15%">9:10</td>
-<td width="85%">Common URLs and common gene page</td>
-</tr>
-<tr class="even">
-<td data-valign="top" width="15%">10:30</td>
-<td width="85%">Break</td>
-</tr>
-<tr class="odd">
-<td data-valign="top" width="15%">12:00</td>
-<td width="85%">Lunch</td>
-</tr>
-<tr class="even">
-<td data-valign="top" width="15%">1:30</td>
-<td width="85%">Revisiting the developer's guide; preparing a software
-package for release</td>
-</tr>
 <tr class="odd">
 <td data-valign="top" width="15%">2:00</td>
 <td width="85%">Software demos, coffee<br />
-</td>
-</tr>
-</tbody>
+
 </table>
 
 ## Meeting Report
@@ -115,11 +95,9 @@ Topics covered:
  - Mike Cherry proposed operating a MOD 'co-location' facility with all
  GMOD tools. The may be greatly facilitated by the software packaging
  work done by Allen Day and Brian O'Connor with
- <a href="http://biopackages.net" class="external text"
- rel="nofollow">biopackages.net</a>.
+  rel="nofollow">biopackages.net</a>.
  - Some discussion of using a content management tool like
- <a href="http://drupal.org" class="external text"
- rel="nofollow">Drupal</a> to handle some of the page display tasks
+  rel="nofollow">Drupal</a> to handle some of the page display tasks
  for a MOD and use [turnkey](/wiki/Turnkey) only as a tool to
  access and display
  <a href="/wiki/Chado" class="mw-redirect" title="Chado">chado</a> related
@@ -158,16 +136,14 @@ Topics covered:
  implementations
  - Talk to lincoln about identifying a journal for publication
 - demos
- - <a href="/wiki/Ergatis" class="mw-redirect" title="Ergatis">TIGR pipeline
- tool</a>
+ - <a href="/wiki/Ergatis" class="mw-redirect" title="Ergatis">TIGR pipeline tool</a>
  - Princeton/ web-based data curation
  tool (talks directly to chado)
  - [DAS2](/wiki/Distributed_Annotation_System)
  java tool for querying [chado microarray
  data](/wiki/Chado_Mage_Module)
  - community module for chado
- (<a href="http://xenbase.org" class="external text"
- rel="nofollow">XenBase</a>\])
+ ( rel="nofollow">XenBase</a>\])
  - PuMA, java tool for pubmed query building
  - [GBrowse for
  synteny](/wiki/SynView)

@@ -215,9 +215,7 @@ organism in '\<sequence_type\>'. It should be in the form of 'CV:term'.
 In our sample data the genomic sequences are of the type
 'sequence:contig'.
 
-You should read the <a
-href="http://www.gmod.org/wiki/WebApollo_Installation#Configuration#Configuration"
-class="external text" rel="nofollow">configuration section</a> in the
+You should read the <a href="http://www.gmod.org/wiki/WebApollo_Installation#Configuration#Configuration" class="external text" rel="nofollow">configuration section</a> in the
 server installation documentation to get details about further
 customizing your WebApollo instance.
 
@@ -324,9 +322,7 @@ instead be shortened to:
 
  $ bin/flatfile-to-json.pl --gff ~/scratch/split_gff/maker.gff --getSubfeatures --type mRNA --trackLabel maker
 
-See the <a
-href="http://www.gmod.org/wiki/WebApollo_Installation#Customizing_features#Customizing_features"
-class="external text" rel="nofollow">Customizing features</a> section in
+See the <a href="http://www.gmod.org/wiki/WebApollo_Installation#Customizing_features#Customizing_features" class="external text" rel="nofollow">Customizing features</a> section in
 the WebApollo installation guide for more information on CSS styles.
 
 ## GFF3 with match/match_part features
@@ -340,9 +336,7 @@ We'll start off with blastn as an example.
  $ bin/flatfile-to-json.pl --gff ~/scratch/split_gff/blastn.gff --arrowheadClass webapollo-arrowhead --getSubfeatures --subfeatureClasses '{"match_part": "darkblue-80pct"}' --cssClass container-10px --trackLabel blastn
 
 Again, 'container-10px' and 'darkblue-80pct' are CSS class names that
-define how to display those elements. See the <a
-href="http://www.gmod.org/wiki/WebApollo_Installation#Customizing_features#Customizing_features"
-class="external text" rel="nofollow">Customizing features</a> section in
+define how to display those elements. See the <a href="http://www.gmod.org/wiki/WebApollo_Installation#Customizing_features#Customizing_features" class="external text" rel="nofollow">Customizing features</a> section in
 the WebApollo installation guide for more information.
 
 We need to follow the same steps for the remaining GFF3 files. It can be

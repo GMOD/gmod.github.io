@@ -48,8 +48,6 @@ library.
 ### A FlyBase cDNA library
 
 Written by Haiyan Zhang, April 14, 2006, the original Wiki page is here:
-<a
-href="http://cedar.bio.indiana.edu/mediawiki/index.php/Library_module_implementation"
 
 #### Background
 
@@ -112,8 +110,6 @@ Rules for chado clones and clone features:
 ### A dsRNA library
 
 June 1, 2006 written by Kathleen Falls. The original Wiki page is here:
-<a
-href="http://cedar.bio.indiana.edu/mediawiki/index.php/RNAi_primer_and_amplicon_implementation"
 
 #### Background
 
@@ -196,37 +192,34 @@ _library_feature_ table.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>library_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_organism"
-title="Chado Tables">organism</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_organism" title="Chado Tables">organism</a></p></td>
 <td>organism_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>name</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>uniquename</td>
 <td>text</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>type_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
@@ -234,8 +227,7 @@ title="Chado Tables">cvterm</a></p></td>
 The type_id foreign key links to a controlled vocabulary of library
 types. Examples of this would be: "cDNA_library" or
 "genomic_library"</td>
-</tr>
-</tbody>
+
 </table>
 
 library Structure
@@ -298,39 +290,35 @@ library_pub Structure
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>library_synonym_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_synonym"
-title="Chado Tables">synonym</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_synonym" title="Chado Tables">synonym</a></p></td>
 <td>synonym_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_library"
-title="Chado Tables">library</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_library" title="Chado Tables">library</a></p></td>
 <td>library_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_pub"
-title="Chado Tables">pub</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_pub" title="Chado Tables">pub</a></p></td>
 <td>pub_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
 <br />
 The pub_id link is for relating the usage of a given synonym to the
 publication in which it was used.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>is_current</td>
@@ -339,7 +327,7 @@ publication in which it was used.</td>
 <br />
 The is_current bit indicates whether the linked synonym is the current
 -official- symbol for the linked library.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>is_internal</td>
@@ -354,8 +342,7 @@ synonym was not used deliberately (e.g., there was a typo which went
 public), then the is_internal bit may be set to "true" so that it is
 known that the synonym is "internal" and should be queryable but should
 not be listed in reports as a valid synonym.</td>
-</tr>
-</tbody>
+
 </table>
 
 library_synonym Structure

@@ -45,92 +45,78 @@ the following have you used?
 <tr class="header">
 <th>Component</th>
 <th colspan="2" style="text-align: right;"> %</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td><a href="/wiki/GBrowse" title="GBrowse">GBrowse</a></td>
 <td style="text-align: right;"> 87% </td>
 <td>
 
 &#10;
-</td>
-</tr>
+
 <tr class="even">
 <td><a href="/wiki/CMap" title="CMap">CMap</a></td>
 <td style="text-align: right;"> 31% </td>
 <td>
 
 &#10;
-</td>
-</tr>
+
 <tr class="odd">
 <td><a href="/wiki/JBrowse" title="JBrowse">JBrowse</a></td>
 <td style="text-align: right;"> 29% </td>
 <td>
 
 &#10;
-</td>
-</tr>
+
 <tr class="even">
 <td><a href="/wiki/GBrowse_syn" title="GBrowse syn">GBrowse_syn</a></td>
 <td style="text-align: right;"> 29% </td>
 <td>
 
 &#10;
-</td>
-</tr>
+
 <tr class="odd">
 <td><a href="/wiki/Apollo" title="Apollo">Apollo</a>'s synteny viewer</td>
 <td style="text-align: right;"> 13% </td>
 <td>
 
 &#10;
-</td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/BLAST_Graphic_Viewer" title="BLAST Graphic Viewer">BLAST
-Graphic Viewer</a></td>
+<td><a href="/wiki/BLAST_Graphic_Viewer" title="BLAST Graphic Viewer">BLAST Graphic Viewer</a></td>
 <td style="text-align: right;"> 13% </td>
 <td>
 
 &#10;
-</td>
-</tr>
+
 <tr class="odd">
 <td><a href="/wiki/SynBrowse" title="SynBrowse">SynBrowse</a></td>
 <td style="text-align: right;"> 7% </td>
 <td>
 
 &#10;
-</td>
-</tr>
+
 <tr class="even">
-<td><a href="/wiki/GBrowse_karyotype" title="GBrowse karyotype">GBrowse
-karyotype</a></td>
+<td><a href="/wiki/GBrowse_karyotype" title="GBrowse karyotype">GBrowse karyotype</a></td>
 <td style="text-align: right;"> 7% </td>
 <td>
 
 &#10;
-</td>
-</tr>
+
 <tr class="odd">
 <td><a href="/wiki/SynView" title="SynView">SynView</a></td>
 <td style="text-align: right;"> 4% </td>
 <td>
 
 &#10;
-</td>
-</tr>
+
 <tr class="even">
 <td><a href="/wiki/Sybil" title="Sybil">Sybil</a></td>
 <td style="text-align: right;"> 2% </td>
 <td>
 
 &#10;
-</td>
-</tr>
-</tbody>
+
 </table>
 
 ## Documentation
@@ -138,10 +124,8 @@ karyotype</a></td>
 How satisfied are you with the documentation for these components?
 
 **Administration Documentation** - e.g.
-<a href="/wiki/GBrowse_Configuration_HOWTO" class="mw-redirect"
-title="GBrowse Configuration HOWTO">GBrowse Configuration HOWTO</a>,
-<a href="/wiki/GBrowse_syn_Tutorial" class="mw-redirect"
-title="GBrowse syn Tutorial">GBrowse_syn Tutorial</a>, ...
+<a href="/wiki/GBrowse_Configuration_HOWTO" class="mw-redirect" title="GBrowse Configuration HOWTO">GBrowse Configuration HOWTO</a>,
+<a href="/wiki/GBrowse_syn_Tutorial" class="mw-redirect" title="GBrowse syn Tutorial">GBrowse_syn Tutorial</a>, ...
 
 <table class="wikitable">
 <colgroup>
@@ -153,49 +137,12 @@ title="GBrowse syn Tutorial">GBrowse_syn Tutorial</a>, ...
 <tr class="header">
 <th></th>
 <th colspan="2" style="text-align: right;"> %</th>
-</tr>
+
 </thead>
-<tbody>
-<tr class="odd">
-<td>Very</td>
-<td style="text-align: right;"> 50% </td>
-<td>
-
-&#10;
-</td>
-</tr>
-<tr class="even">
-<td>Average</td>
-<td style="text-align: right;"> 35% </td>
-<td>
-
-&#10;
-</td>
-</tr>
-<tr class="odd">
-<td>Not at all</td>
-<td style="text-align: right;"> 5% </td>
-<td>
-
-&#10;
-</td>
-</tr>
-<tr class="even">
-<td>No Opinioin</td>
-<td style="text-align: right;"> 10% </td>
-<td>
-
-&#10;
-</td>
-</tr>
-</tbody>
 </table>
 
 **End user Documentation** - *e.g.*
-<a href="http://www.openhelix.com/gbrowse" class="external text"
-
-<a href="http://www.gramene.org/tutorials/cmap_tutorial.pdf"
-class="external text" rel="nofollow">CMap Tutorial</a>, ...
+<a href="http://www.gramene.org/tutorials/cmap_tutorial.pdf" class="external text" rel="nofollow">CMap Tutorial</a>, ...
 
 <table class="wikitable">
 <colgroup>
@@ -207,42 +154,8 @@ class="external text" rel="nofollow">CMap Tutorial</a>, ...
 <tr class="header">
 <th></th>
 <th colspan="2" style="text-align: right;"> %</th>
-</tr>
+
 </thead>
-<tbody>
-<tr class="odd">
-<td>Very</td>
-<td style="text-align: right;"> 45% </td>
-<td>
-
-&#10;
-</td>
-</tr>
-<tr class="even">
-<td>Average</td>
-<td style="text-align: right;"> 33% </td>
-<td>
-
-&#10;
-</td>
-</tr>
-<tr class="odd">
-<td>Not at all</td>
-<td style="text-align: right;"> 3% </td>
-<td>
-
-&#10;
-</td>
-</tr>
-<tr class="even">
-<td>No Opinioin</td>
-<td style="text-align: right;"> 20% </td>
-<td>
-
-&#10;
-</td>
-</tr>
-</tbody>
 </table>
 
 **Overview Documentation** - *e.g.* [Comparative
@@ -259,42 +172,8 @@ Genomics](/wiki/Comparative_Genomics),
 <tr class="header">
 <th></th>
 <th colspan="2" style="text-align: right;"> %</th>
-</tr>
+
 </thead>
-<tbody>
-<tr class="odd">
-<td>Very</td>
-<td style="text-align: right;"> 23% </td>
-<td>
-
-&#10;
-</td>
-</tr>
-<tr class="even">
-<td>Average</td>
-<td style="text-align: right;"> 40% </td>
-<td>
-
-&#10;
-</td>
-</tr>
-<tr class="odd">
-<td>Not at all</td>
-<td style="text-align: right;"> 0% </td>
-<td>
-
-&#10;
-</td>
-</tr>
-<tr class="even">
-<td>No Opinioin</td>
-<td style="text-align: right;"> 38% </td>
-<td>
-
-&#10;
-</td>
-</tr>
-</tbody>
 </table>
 
 ## Use Cases
@@ -314,9 +193,8 @@ genome or comparative genomics browsing software? Leave this question
 blank to skip to the next section of the survey.</th>
 <th width="30%">To the best of your knowledge, which if any, existing
 tools support this type of question? </th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td>What is the distribution of transposable elements (TEs) relative to
 the gene coding regions of the genome. What is the global distribution
@@ -325,32 +203,24 @@ would like to be able to look at heatmap distributions using multiple
 algorithms for partitioning the data by color (<em>ie.</em> equal
 interval, quantiles etc.).</td>
 <td>Difficult to do this easily with existing tools.</td>
-</tr>
+
 <tr class="even">
 <td>Display deep sequencing paired reads in a pileup that is vertically
-sorted by length of the matching pair. I think the <a href="/wiki/Glossary#AJAX" title="Glossary">AJAX</a> code in <a
-href="http://www.sanger.ac.uk/Software/analysis/lookseq/"
-class="external text" rel="nofollow">Lookseq</a> could be integrated
+sorted by length of the matching pair. I think the <a href="/wiki/Glossary#AJAX" title="Glossary">AJAX</a> code in <a href="http://www.sanger.ac.uk/Software/analysis/lookseq/" class="external text" rel="nofollow">Lookseq</a> could be integrated
 into <a href="/wiki/JBrowse" title="JBrowse">JBrowse</a> or .</td>
-<td><a href="http://www.sanger.ac.uk/Software/analysis/lookseq/"
-class="external text" rel="nofollow">Lookseq</a></td>
-</tr>
+<td><a href="http://www.sanger.ac.uk/Software/analysis/lookseq/" class="external text" rel="nofollow">Lookseq</a></td>
+
 <tr class="odd">
 <td>Within a genome I want to be able to make it easy to visually find
 areas of the genome where two or more features overlap or coincide e.g.
 a QTL and a gene</td>
 <td><a href="/wiki/GBrowse" title="GBrowse">GBrowse</a></td>
-</tr>
-<tr class="even">
-<td>Compare genomes between related species.</td>
-<td></td>
-</tr>
+
 <tr class="odd">
 <td>I would like to be able to see SNP existing between a reference
 genome strain and other genome strains of interest.</td>
-<td>I think it could be possible using <a href="/wiki/GBrowse"
-title="GBrowse">GBrowse</a></td>
-</tr>
+<td>I think it could be possible using <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a></td>
+
 <tr class="even">
 <td>My request is actually more general then that. I'd like some way to
 say :
@@ -359,69 +229,54 @@ say :
 annotation) AND holding also this kind of features (<em>ie</em> : SNP,
 QTL, ....)</li>
 </ul></td>
-<td>None, but I'm only very familiar with <a href="/wiki/GBrowse"
-title="GBrowse">GBrowse</a>.</td>
-</tr>
+<td>None, but I'm only very familiar with <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a>.</td>
+
 <tr class="odd">
-<td>We want to visualize high throughput data coming from <a
-href="http://en.wikipedia.org/wiki/Comparative_genomic_hybridization"
-class="extiw" title="wp:Comparative genomic hybridization">cgh</a>, or
+<td>We want to visualize high throughput data coming from <a href="http://en.wikipedia.org/wiki/Comparative_genomic_hybridization" class="extiw" title="wp:Comparative genomic hybridization">cgh</a>, or
 expression array and also from short read technologies. the organisms we
 study are not always well annotated. we want to aggregate annotation
 data, gene models from other sources.
 <p>in the end, the ideal would be the possibility of querying
 efficiently the browser on numerical data.</p></td>
 <td>Gbrowse2 with Bio::DB::Sam is a good start point even if the
-documentation about the connection between <a href="/wiki/GBrowse"
-title="GBrowse">GBrowse</a> and the perl module is too short. I intend
+documentation about the connection between <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a> and the perl module is too short. I intend
 to install <a href="/wiki/MAKER" title="MAKER">MAKER</a> for the annotation
 part and its connection to Gbrowse2.</td>
-</tr>
+
 <tr class="even">
 <td>I know about the expression of DNA (for instance I have the mRNA or
 protein sequence that is expressed) and I would like to view the stretch
 of DNA this maps to while aligning cDNA, EST, predictor, promoter, etc.
 information</td>
 <td><a href="/wiki/Apollo" title="Apollo">Apollo</a></td>
-</tr>
+
 <tr class="odd">
 <td>In bacterial genomics we often look at regions of many (&gt;20)
 strains and species stacked above each other, aligned at a gene of
 interest based on selections or homology searches. These regions may
 consist of inter AND intra species locations.</td>
 <td>To my knowledge there are a few tools that can do this, like the
-commercial ERGO package, <a href="http://www.cns.fr/externe/English/"
-class="external text" rel="nofollow">Genoscope</a> has these
-capabilities and the <a href="http://www.cmbi.ru.nl/MGV/"
-class="external text" rel="nofollow">Microbial Genome Viewer</a> as well
-(although MGV lacks other functionalities that make <a href="/wiki/GBrowse"
-title="GBrowse">GBrowse</a> unique)</td>
-</tr>
+commercial ERGO package, <a href="http://www.cns.fr/externe/English/" class="external text" rel="nofollow">Genoscope</a> has these
+capabilities and the <a href="http://www.cmbi.ru.nl/MGV/" class="external text" rel="nofollow">Microbial Genome Viewer</a> as well
+(although MGV lacks other functionalities that make <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a> unique)</td>
+
 <tr class="even">
-<td>How can we view repetitive regions using <a href="/wiki/GBrowse_syn"
-title="GBrowse syn">GBrowse_syn</a>?</td>
+<td>How can we view repetitive regions using <a href="/wiki/GBrowse_syn" title="GBrowse syn">GBrowse_syn</a>?</td>
 <td></td>
-</tr>
+
 <tr class="odd">
-<td>Ability to easily leverage data from <a href="/wiki/CMap"
-title="CMap">CMap</a> and <a href="/wiki/GBrowse"
-title="GBrowse">GBrowse</a> for comparative genomics</td>
-<td>Gbrowse Sythn (<a href="/wiki/GBrowse_syn"
-title="GBrowse syn">GBrowse_syn</a>?)</td>
-</tr>
+<td>Ability to easily leverage data from <a href="/wiki/CMap" title="CMap">CMap</a> and <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a> for comparative genomics</td>
+<td>Gbrowse Sythn (<a href="/wiki/GBrowse_syn" title="GBrowse syn">GBrowse_syn</a>?)</td>
+
 <tr class="even">
 <td>Good multiple genome support</td>
 <td><a href="/wiki/SynBrowse" title="SynBrowse">SynBrowse</a>, but not very
 well</td>
-</tr>
+
 <tr class="odd">
 <td>I want to find lots of annotation and context for genes of interest
 from new papers or new data discoveries.</td>
-<td><a href="http://genome.ucsc.edu/cgi-bin/hgGateway"
-class="external text" rel="nofollow">UCSC Genome Browser</a>, <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a> (varies by species), <a
-href="http://www.ensembl.org/index.html" class="external text"
-
-</tr>
+<td><a href="http://genome.ucsc.edu/cgi-bin/hgGateway" class="external text" rel="nofollow">UCSC Genome Browser</a>, <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a> (varies by species), </tr>
 <tr class="even">
 <td>I have a few.
 <ul>
@@ -439,42 +294,39 @@ functions for genes in a given syntenic region. Do they appear in the
 same order?</li>
 </ul></td>
 <td>None that I know of</td>
-</tr>
+
 <tr class="odd">
 <td>What insight does the coverage of next-generation sequence data give
 regarding repetitive elements within the genome?</td>
 <td>This sort of data is quite complicated to view using <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a> currently.</td>
-</tr>
+
 <tr class="even">
 <td><ul>
 <li>Genome visualisation (very specialised tracks)</li>
 <li>NGS support</li>
 <li>Comparative maps support</li>
 </ul></td>
-<td><a href="/wiki/GBrowse" title="GBrowse">GBrowse</a>, <a href="/wiki/CMap"
-title="CMap">CMap</a></td>
-</tr>
+<td><a href="/wiki/GBrowse" title="GBrowse">GBrowse</a>, <a href="/wiki/CMap" title="CMap">CMap</a></td>
+
 <tr class="odd">
 <td>I would like to integrate the information from physical and genetic
 maps as well as the genome sequence. Including BACs, markers, BAC-ends,
 unigenes, etc.</td>
-<td><a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>, <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a> and <a href="/wiki/CMap"
-title="CMap">CMap</a>.</td>
-</tr>
+<td><a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>, <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a> and <a href="/wiki/CMap" title="CMap">CMap</a>.</td>
+
 <tr class="even">
 <td>Scalable view of genomes side by side, linked by markers, locations,
 or features (genes)</td>
 <td><a href="/wiki/GBrowse" title="GBrowse">GBrowse</a></td>
-</tr>
+
 <tr class="odd">
 <td>I like to easily visualize microarray and next generation sequencing
 data from chromatin IP experiments across the genome and in relation to
 genomic features. Adjusting data plot parameters, order, and graph type
 spontaneously is important.</td>
 <td>Multiple competing genome browsers are capable of this function, but
-I am most familiar with <a href="/wiki/GBrowse"
-title="GBrowse">GBrowse</a>.</td>
-</tr>
+I am most familiar with <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a>.</td>
+
 <tr class="even">
 <td>I would like to compare on-going sequencing projects (<em>e.g.'</em>
 an incomplete genome, chromosome or plasmid) with closely related
@@ -484,72 +336,43 @@ pieces of the unfinished project together, to manually infer putative
 genes, for example.</td>
 <td>May be with some of the synteny-aimed software, but this is not
 their scope.</td>
-</tr>
-<tr class="odd">
-<td>If possible, I'd like a genome browser that can show sequence
-similarity (i.e. multiple sequence alignments) between portions of
-genomes.</td>
-<td>I'm not aware.</td>
-</tr>
+
 <tr class="even">
 <td>Is the region that is transcribed according to tiling array data
 associated with published data (such as siRNAs, DNA methylation,
 chromatin modifications etc)?</td>
 <td><a href="/wiki/GBrowse" title="GBrowse">GBrowse</a></td>
-</tr>
+
 <tr class="odd">
 <td>I'd like to map all types of information onto the genome in the
 browser, eg Microarray data. But would also like to see it mapped to
 multiple genomes with comparative displays Much like ACT (from Sanger)
 can do, but in a web interface</td>
-<td><a href="http://www.sanger.ac.uk/Software/ACT/"
-class="external text" rel="nofollow">ACT</a>, although this is a
+<td><a href="http://www.sanger.ac.uk/Software/ACT/" class="external text" rel="nofollow">ACT</a>, although this is a
 standalone tool</td>
-</tr>
+
 <tr class="even">
 <td>We would like to visualize where EST contigs sequenced from a novel
 genome align to the genome of a model organism.</td>
 <td>I would assume that any genome browser should be able to do this
-relatively well. While I have used <a href="/wiki/GBrowse"
-title="GBrowse">GBrowse</a>, <a href="/wiki/JBrowse"
-title="JBrowse">JBrowse</a>, <a
-href="http://genome.ucsc.edu/cgi-bin/hgGateway" class="external text"
+relatively well. While I have used <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a>, <a href="/wiki/JBrowse" title="JBrowse">JBrowse</a>, title="Apollo">Apollo</a>, I have used only <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a> extensively.</td>
 
-title="Apollo">Apollo</a>, I have used only <a href="/wiki/GBrowse"
-title="GBrowse">GBrowse</a> extensively.</td>
-</tr>
-<tr class="odd">
-<td>Given a class of transposable elements, how does the distribution of
-these elements differ between two genomes. This class could be very
-broad such as DNA transposons, or it could be a superfamily of DNA TEs
-or an individual family.</td>
-<td></td>
-</tr>
 <tr class="even">
 <td>With multiple genomes I want to make it easy to find regions where
 there has been some sort of rearrangement (indel or inversion or
 translocation)</td>
 <td><a href="/wiki/GBrowse_syn" title="GBrowse syn">GBrowse_syn</a></td>
-</tr>
-<tr class="odd">
-<td>I would like to be able to enter a AA sequence and then get all
-tblastn (not really a blast search allowing gaps, but more a typical
-substring search) hits and have all those hits displayed within their
-neighborhood.</td>
-<td>none- Typically I have to come up with the coordinates of genome
-hits myself and then get it displayed somehow.</td>
-</tr>
+
 <tr class="even">
 <td>I want to quickly find SNPs in regions of interest, and have them
 color coded based on my own criteria.</td>
-<td><a href="http://genome.ucsc.edu/cgi-bin/hgGateway"
-class="external text" rel="nofollow">UCSC Genome Browser</a></td>
-</tr>
+<td><a href="http://genome.ucsc.edu/cgi-bin/hgGateway" class="external text" rel="nofollow">UCSC Genome Browser</a></td>
+
 <tr class="odd">
 <td>Ability to add arbitrary number of genome elements/features, choices
 to make them permanently or privately part of a database</td>
 <td><a href="/wiki/GBrowse" title="GBrowse">GBrowse</a></td>
-</tr>
+
 <tr class="even">
 <td>Where are the start codons, according to the conservation in a
 clade?
@@ -558,29 +381,26 @@ solely in previous annotations and the conservation of all the potential
 start codons (off course, assuming this is a good criterion based on the
 previous knowledge of the protein(s) analysed).</p></td>
 <td>Any with comparative capabilities, but I ask because is great!</td>
-</tr>
+
 <tr class="odd">
 <td>I'd like to show members of one gene family in different genomes as
 a stack on a synteny viewer. With the functional domains (in the
 sequence) highlighted.</td>
-<td>I'm still exploring <a href="/wiki/GBrowse_syn"
-title="GBrowse syn">GBrowse_syn</a> so maybe it can be customized to do
+<td>I'm still exploring <a href="/wiki/GBrowse_syn" title="GBrowse syn">GBrowse_syn</a> so maybe it can be customized to do
 this.</td>
-</tr>
+
 <tr class="even">
-<td>Right now I am working on integrating <a href="/wiki/GBrowse"
-title="GBrowse">GBrowse</a> system to my gene prediction program. So
+<td>Right now I am working on integrating <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a> system to my gene prediction program. So
 user will be able to visualize the complete genome picture according to
 their input raw sequence.</td>
 <td>I was very happy with previous work and I did not look for
 alternative.</td>
-</tr>
+
 <tr class="odd">
 <td>Would like to get guidance for the annotation of a novel sequence by
 showing similarity to a well-annotated sequence</td>
 <td><a href="/wiki/Apollo" title="Apollo">Apollo</a>?</td>
-</tr>
-</tbody>
+
 </table>
 
 ## Features
@@ -615,9 +435,8 @@ resort the table by clicking on a column header.*
 <th style="text-align: right; background-color: cyan;"></th>
 <th style="text-align: right; background-color: gray;"></th>
 <th></th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td><strong>Browser response time (speed!)</strong></td>
 <td style="text-align: right;"> 71% </td>
@@ -636,8 +455,7 @@ resort the table by clicking on a column header.*
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="even">
 <td><strong>Data loading speed.</strong>
 How long it takes to process and load data into backing databases.</td>
@@ -657,8 +475,7 @@ How long it takes to process and load data into backing databases.</td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="odd">
 <td><strong>Browser install and setup Script</strong>
 The GBrowse NetInstaller is an example.</td>
@@ -678,8 +495,7 @@ The GBrowse NetInstaller is an example.</td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="even">
 <td><strong>Graphical user interface for administering the
 browser.</strong>
@@ -700,8 +516,7 @@ Update configuration, add tracks, load data, ... through a GUI.</td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="odd">
 <td><strong>Configuration file checker with helpful error
 messages.</strong></td>
@@ -721,8 +536,7 @@ messages.</strong></td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="even">
 <td><strong>User management</strong>
 Allow users to login. This would enable other functionality.</td>
@@ -742,8 +556,7 @@ Allow users to login. This would enable other functionality.</td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="odd">
 <td><strong>Community annotation</strong>
 Support users adding annotation to individual features and/or uploading
@@ -764,15 +577,12 @@ features or tracks for sharing with others.</td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="even">
 <td><strong>Package browser software within a ready-to-install virtual
 machine that includes several other commonly used GMOD
 components.</strong>
-For example, see the <a href="/wiki/Community_Annotation_System"
-title="Community Annotation System">community Annotation
-System</a>.</td>
+For example, see the <a href="/wiki/Community_Annotation_System" title="Community Annotation System">community Annotation System</a>.</td>
 <td style="text-align: right;"> 16% </td>
 <td style="text-align: right;"> 33% </td>
 <td style="text-align: right;"> 24% </td>
@@ -789,15 +599,12 @@ System</a>.</td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="odd">
 <td><strong>Make browser instance metadata available via web
 services</strong>
-See <a href="/wiki/August_2009_GMOD_Meeting#Metadata_Web_Services"
-title="August 2009 GMOD Meeting">this page</a> for an explanation of how
-this might be done in <a href="/wiki/GBrowse"
-title="GBrowse">GBrowse</a>.</td>
+See <a href="/wiki/August_2009_GMOD_Meeting#Metadata_Web_Services" title="August 2009 GMOD Meeting">this page</a> for an explanation of how
+this might be done in <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a>.</td>
 <td style="text-align: right;"> 13% </td>
 <td style="text-align: right;"> 36% </td>
 <td style="text-align: right;"> 20% </td>
@@ -814,14 +621,11 @@ title="GBrowse">GBrowse</a>.</td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="even">
 <td><strong>A public repository of browser-ready reference genomes,
 including example annotations such as gene models, NGS data,
 quantitative data (wiggle), ...</strong>
-<a href="http://gbrowse.org" class="external text"
-
 <td style="text-align: right;"> 29% </td>
 <td style="text-align: right;"> 44% </td>
 <td style="text-align: right;"> 20% </td>
@@ -838,8 +642,7 @@ quantitative data (wiggle), ...</strong>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="odd">
 <td><strong>Extensibility</strong>
 Support for plugins and user defined glyphs</td>
@@ -859,14 +662,12 @@ Support for plugins and user defined glyphs</td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="even">
 <td><strong>Individual feature display customization</strong>
 Allow browser admin to write their own code to adjust how a feature is
 shown (height, color, border, ...), based on the feature's attributes.
-(This is done with Perl callbacks in <a href="/wiki/GBrowse"
-title="GBrowse">GBrowse</a>.)</td>
+(This is done with Perl callbacks in <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a>.)</td>
 <td style="text-align: right;"> 42% </td>
 <td style="text-align: right;"> 36% </td>
 <td style="text-align: right;"> 16% </td>
@@ -883,8 +684,7 @@ title="GBrowse">GBrowse</a>.)</td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="odd">
 <td><strong>Individual base display customization</strong>
 Allow browser admin to write their own code to adjust how an individual
@@ -907,8 +707,7 @@ or ... for next generation sequencing data.</td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="even">
 <td><strong>Admin control of browser layout.</strong>
 The browser admin configuration of what sections (e.g., search box,
@@ -930,8 +729,7 @@ so on. GBrowse allows admins to control some aspects of the layout.</td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="odd">
 <td><strong>Hierarchical listing of available tracks.</strong>
 <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a> already supports
@@ -952,8 +750,7 @@ this.</td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="even">
 <td><strong>Show multiple regions simultaneously</strong>
 Select and then show multiple regions of the genome.</td>
@@ -973,8 +770,7 @@ Select and then show multiple regions of the genome.</td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="odd">
 <td><strong>Comparing two or more genomes.</strong>
 <a href="/wiki/GBrowse_syn" title="GBrowse syn">GBrowse_syn</a>, for
@@ -995,12 +791,10 @@ example, does this.</td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="even">
 <td><strong>Whole genome/chromosome browsing</strong>
-<em>e.g.</em>, <a href="/wiki/GBrowse_karyotype"
-title="GBrowse karyotype">GBrowse karyotype</a></td>
+<em>e.g.</em>, <a href="/wiki/GBrowse_karyotype" title="GBrowse karyotype">GBrowse karyotype</a></td>
 <td style="text-align: right;"> 22% </td>
 <td style="text-align: right;"> 38% </td>
 <td style="text-align: right;"> 13% </td>
@@ -1017,8 +811,7 @@ title="GBrowse karyotype">GBrowse karyotype</a></td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="odd">
 <td><strong>Browsing on mobile devices</strong></td>
 <td style="text-align: right;"> 4% </td>
@@ -1037,12 +830,9 @@ title="GBrowse karyotype">GBrowse karyotype</a></td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="even">
-<td><strong><a
-href="http://gmod.cvs.sourceforge.net/*checkout*/gmod/Generic-Genome-Browser/docs/tutorial/tutorial.html?pathrev=stable#semantic_zooming#semantic_zooming"
-class="external text" rel="nofollow">Semantic zooming</a></strong></td>
+<td><strong><a href="http://gmod.cvs.sourceforge.net/*checkout*/gmod/Generic-Genome-Browser/docs/tutorial/tutorial.html?pathrev=stable#semantic_zooming#semantic_zooming" class="external text" rel="nofollow">Semantic zooming</a></strong></td>
 <td style="text-align: right;"> 22% </td>
 <td style="text-align: right;"> 27% </td>
 <td style="text-align: right;"> 27% </td>
@@ -1059,8 +849,7 @@ class="external text" rel="nofollow">Semantic zooming</a></strong></td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="odd">
 <td><strong>Autocomletion of Search Terms</strong></td>
 <td style="text-align: right;"> 18% </td>
@@ -1079,11 +868,9 @@ class="external text" rel="nofollow">Semantic zooming</a></strong></td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="even">
-<td><strong><a href="/wiki/GBrowse_Popup_Balloons"
-title="GBrowse Popup Balloons">Popup Balloons</a></strong></td>
+<td><strong><a href="/wiki/GBrowse_Popup_Balloons" title="GBrowse Popup Balloons">Popup Balloons</a></strong></td>
 <td style="text-align: right;"> 20% </td>
 <td style="text-align: right;"> 36% </td>
 <td style="text-align: right;"> 24% </td>
@@ -1100,11 +887,9 @@ title="GBrowse Popup Balloons">Popup Balloons</a></strong></td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="odd">
-<td><strong><a href="/wiki/RubberBandSelection"
-title="RubberBandSelection">Rubber Band Selection</a></strong></td>
+<td><strong><a href="/wiki/RubberBandSelection" title="RubberBandSelection">Rubber Band Selection</a></strong></td>
 <td style="text-align: right;"> 27% </td>
 <td style="text-align: right;"> 40% </td>
 <td style="text-align: right;"> 16% </td>
@@ -1121,8 +906,7 @@ title="RubberBandSelection">Rubber Band Selection</a></strong></td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="even">
 <td><strong>Linkage disequilibrium tracks</strong></td>
 <td style="text-align: right;"> 20% </td>
@@ -1141,12 +925,9 @@ title="RubberBandSelection">Rubber Band Selection</a></strong></td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="odd">
-<td><strong>Support <a href="/wiki/Next_generation_sequencing"
-class="mw-redirect" title="Next generation sequencing">next generation
-sequencing</a> individual reads.</strong>
+<td><strong>Support <a href="/wiki/Next_generation_sequencing" class="mw-redirect" title="Next generation sequencing">next generation sequencing</a> individual reads.</strong>
 Visualize the NGS short reads themselves, showing items like read
 quality for individual bases.</td>
 <td style="text-align: right;"> 53% </td>
@@ -1165,15 +946,12 @@ quality for individual bases.</td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="even">
 <td><strong>Display markers from <a href="/wiki/CMap" title="CMap">CMap</a>
 in the genome browser.</strong>
-<p>See <a href="/wiki/Display_CMap_Markers_in_GBrowse"
-title="Display CMap Markers in GBrowse">this page</a> for an explanation
-of how this might be done in <a href="/wiki/GBrowse"
-title="GBrowse">GBrowse</a>.</p></td>
+<p>See <a href="/wiki/Display_CMap_Markers_in_GBrowse" title="Display CMap Markers in GBrowse">this page</a> for an explanation
+of how this might be done in <a href="/wiki/GBrowse" title="GBrowse">GBrowse</a>.</p></td>
 <td style="text-align: right;"> 22% </td>
 <td style="text-align: right;"> 18% </td>
 <td style="text-align: right;"> 20% </td>
@@ -1190,8 +968,7 @@ title="GBrowse">GBrowse</a>.</p></td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="odd">
 <td><strong>Quantitative data shown with color intensity</strong>
 <em>i.e.</em>, wiggle_density tracks</td>
@@ -1211,8 +988,7 @@ title="GBrowse">GBrowse</a>.</p></td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="even">
 <td><strong>Quantitative data shown on an x-y graph</strong>
 <em>i.e.</em>, wiggle_xyplot tracks</td>
@@ -1232,8 +1008,7 @@ title="GBrowse">GBrowse</a>.</p></td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="odd">
 <td><strong>Log scaling for quantitative data</strong></td>
 <td style="text-align: right;"> 36% </td>
@@ -1252,8 +1027,7 @@ title="GBrowse">GBrowse</a>.</p></td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="even">
 <td><strong>Show multiple datasets in a single quantitative
 track.</strong>
@@ -1276,8 +1050,7 @@ multiple scales), or stacked.</td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="odd">
 <td><strong>Aggregation functions for quantitative data</strong>
 <em>e.g.</em>, show mean, max, min, across all data or sliding
@@ -1298,8 +1071,7 @@ windows.</td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="even">
 <td><strong>Alignment tracks.</strong>
 Showing insertions, deletions, ...</td>
@@ -1319,8 +1091,7 @@ Showing insertions, deletions, ...</td>
 &#10;
 
 &#10;
-</td>
-</tr>
+
 <tr class="odd">
 <td><strong>Geolocation data</strong>
 how things like genotype and allele frequencies phenotypes, environment,
@@ -1341,9 +1112,7 @@ how things like genotype and allele frequencies phenotypes, environment,
 &#10;
 
 &#10;
-</td>
-</tr>
-</tbody>
+
 </table>
 
 | Key: | High | Medium | Low | Not at all | No opinion |------|------|--------|-----|------------|------------|

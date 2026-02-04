@@ -39,36 +39,7 @@ Here is a list of the proposed project ideas for 2015:
  scripting SeqWare feel more like shell scripting. This is a similar
  effort to the GATK team’s Queue, but this would leverage SeqWare.
  Prototype:
- <a href="https://github.com/larsgt/stimpy" class="external free"
- rel="nofollow">https://github.com/larsgt/stimpy</a>
- - *Knowledge prerequisites:* Java, Groovy, git
- - *Skill level:* Medium
- - *Mentors:* Lars Jorgensen, Morgan Taschuk, Pipeline team
-
-- **Project Idea 2: Write a Foreign Data Wrapper for Postgres and
- BAM/VCF**
- - *Brief explanation:* SQL is a powerful language that makes querying
- structured data very straightforward, and genomics produces several
- types of structured data. Big data from genomics usually comes in
- two parts: the results, stored in files, and the metadata that
- describe the results, usually stored in databases. For example, VCF
- files describe a variant in particular cancer-causing gene, and the
- metadata will describe what the sample was, where it came from, how
- it was processed, etc. We would like to use SQL to query both
- results and metadata together.
- - Expected results: Develop a Foreign Data Wrapper for BAM and VCF in
- order to query alignment and variant information. There is an
- existing Foreign Data Wrapper for TSV files. This should make VCF
- and SAM fairly straight forward. Accessing BAM files would be
- slightly more involved. This could provide a good example of making
- queries against BAM data. Info:
- <a href="http://www.postgresql.org/docs/9.1/static/fdwhandler.html"
- class="external free"
- rel="nofollow">http://www.postgresql.org/docs/9.1/static/fdwhandler.html</a>
- and <a
- href="http://www.depesz.com/2011/03/14/waiting-for-9-1-foreign-data-wrapper/"
- class="external free"
- rel="nofollow">http://www.depesz.com/2011/03/14/waiting-for-9-1-foreign-data-wrapper/</a>.
+ <a href="https://github.com/larsgt/stimpy" class="external free" - *Knowledge prerequisites:* Java, Groovy, git - *Skill level:* Medium - *Mentors:* Lars Jorgensen, Morgan Taschuk, Pipeline team - **Project Idea 2: Write a Foreign Data Wrapper for Postgres and BAM/VCF** - *Brief explanation:* SQL is a powerful language that makes querying structured data very straightforward, and genomics produces several types of structured data. Big data from genomics usually comes in two parts: the results, stored in files, and the metadata that describe the results, usually stored in databases. For example, VCF files describe a variant in particular cancer-causing gene, and the metadata will describe what the sample was, where it came from, how it was processed, etc. We would like to use SQL to query both results and metadata together. - Expected results: Develop a Foreign Data Wrapper for BAM and VCF in order to query alignment and variant information. There is an existing Foreign Data Wrapper for TSV files. This should make VCF and SAM fairly straight forward. Accessing BAM files would be slightly more involved. This could provide a good example of making queries against BAM data. Info: <a href="http://www.postgresql.org/docs/9.1/static/fdwhandler.html" rel="nofollow">http://www.depesz.com/2011/03/14/waiting-for-9-1-foreign-data-wrapper/</a>.
  - *Knowledge prerequisites:* PostgreSQL
  - *Skill level:* Advanced
  - *Mentors:* Lars Jorgensen
@@ -121,8 +92,7 @@ Here is a list of the proposed project ideas for 2015:
  should be fairly easy to drive the barcode reading from a mobile
  device. This would be a low cost way for smaller labs to use
  barcoding in the lab workflows. Barcode reading library:
- <a href="https://github.com/zxing/zxing" class="external free"
- rel="nofollow">https://github.com/zxing/zxing</a>.
+ <a href="https://github.com/zxing/zxing" class="external free" rel="nofollow">https://github.com/zxing/zxing</a>.
  - *Expected results:* A mobile LIMS application that stores a
  particular lab workflow and prompts the user to scan barcodes when
  they reach a particular step in the workflow. It would also be able
@@ -158,16 +128,7 @@ Here is a list of the proposed project ideas for 2015:
  Reactome reaction and pathway annotation data, and 2) Performing
  identifier mapping and over-representation analysis workflows from
  Reactome in Galaxy. Reactome Github:
- <a href="https://github.com/reactome/" class="external free"
- rel="nofollow">https://github.com/reactome/</a>
- - *Knowledge prerequisites:* Galaxy, Java, web services
- - *Skill level:* Medium
- - *Mentor:* Joel Weiser
-
-- **Project Idea 8: Biological Graph Visualization**
- - *Brief explanation:* Tripal
- (<a href="http://tripal.info" class="external free"
- rel="nofollow">http://tripal.info</a>) is an open-source suite of
+ <a href="https://github.com/reactome/" class="external free" - *Knowledge prerequisites:* Galaxy, Java, web services - *Skill level:* Medium - *Mentor:* Joel Weiser - **Project Idea 8: Biological Graph Visualization** - *Brief explanation:* Tripal (<a href="http://tripal.info" class="external free" rel="nofollow">http://tripal.info</a>) is an open-source suite of
  Drupal modules that allows a scientific research community to more
  easily setup and manage a data repository for genomic, genetic and
  related biological data. It provides data pages, data mining tools
@@ -188,14 +149,11 @@ Here is a list of the proposed project ideas for 2015:
 
 - **Project Idea 9: BioModels AnalysisTools**
  - *Brief explanation:* Following the Reactome
- (<a href="http://www.reactome.org" class="external free"
- rel="nofollow">http://www.reactome.org</a>) recently launch
+ (<a href="http://www.reactome.org" class="external free" rel="nofollow">http://www.reactome.org</a>) recently launch
  "Analysis Service"
- (<a href="http://www.reactome.org/AnalysisService/" class="external free"
- rel="nofollow">http://www.reactome.org/AnalysisService/</a>) , the
+ (<a href="http://www.reactome.org/AnalysisService/" class="external free" rel="nofollow">http://www.reactome.org/AnalysisService/</a>) , the
  idea is to implement an analysis tool for BioModels
- (<a href="http://www.ebi.ac.uk/biomodels-main/" class="external free"
- rel="nofollow">http://www.ebi.ac.uk/biomodels-main/</a>) following a
+ (<a href="http://www.ebi.ac.uk/biomodels-main/" class="external free" rel="nofollow">http://www.ebi.ac.uk/biomodels-main/</a>) following a
  similar approach. The tool has two differentiated parts: (1) data
  filtering and intermediate data structure creation, (2) high
  performance analysis tool with a RESTFull Service API to allow
@@ -208,21 +166,18 @@ Here is a list of the proposed project ideas for 2015:
 
 - **Project Idea 10: Reactome for Illumina Basespace**
  - *Brief explanation:* Reactome
- (<a href="http://www.reactome.org" class="external free"
- rel="nofollow">http://www.reactome.org</a>) is a free, open-source,
+ (<a href="http://www.reactome.org" class="external free" rel="nofollow">http://www.reactome.org</a>) is a free, open-source,
  curated and peer reviewed pathway database. One of its goals is to
  provide intuitive bioinformatics tools for the visualization,
  interpretation and analysis of pathway knowledge to support basic
  research, genome analysis, modeling, systems biology and education.
  Illumina Basespace
- (<a href="http://basespace.illumina.com" class="external free"
- rel="nofollow">http://basespace.illumina.com</a>) is a genomics
+ (<a href="http://basespace.illumina.com" class="external free" rel="nofollow">http://basespace.illumina.com</a>) is a genomics
  analysis platform that is directly integrated into the NextSeq,
  MiSeq, and HiSeq sequencing platforms.
  - *Expected results:* A fully working Illumina Basespace "App"
  connected to the Reactome Pathway Analysis Service
- (<a href="http://www.reactome.org/AnalysisService/" class="external free"
- rel="nofollow">http://www.reactome.org/AnalysisService/</a>) in
+ (<a href="http://www.reactome.org/AnalysisService/" class="external free" rel="nofollow">http://www.reactome.org/AnalysisService/</a>) in
  order allow Basespace user to perform pathway enrichment and
  expression analysis against Reactome Pathways.
  - *Knowledge prerequisites:* JavaScript, json, web services.
@@ -231,8 +186,7 @@ Here is a list of the proposed project ideas for 2015:
 
 - **Project Idea 11: WebApollo Variant annotation**
  - *Background:* WebApollo
- (<a href="http://genomearchitect.org" class="external free"
- rel="nofollow">http://genomearchitect.org</a>) is an open-source
+ (<a href="http://genomearchitect.org" class="external free" rel="nofollow">http://genomearchitect.org</a>) is an open-source
  genome browser plugin for conducting manual annotations for genomes
  inside JBrowse.
  - *Brief description:* This project would add the ability to annotate
@@ -246,8 +200,7 @@ Here is a list of the proposed project ideas for 2015:
 
 - **Project Idea 12: WebApollo Multi-scaffold visualization**
  - *Background:* WebApollo
- (<a href="http://genomearchitect.org" class="external free"
- rel="nofollow">http://genomearchitect.org</a>) is an open-source
+ (<a href="http://genomearchitect.org" class="external free" rel="nofollow">http://genomearchitect.org</a>) is an open-source
  genome browser plugin for conducting manual annotations for genomes
  inside JBrowse.
  - *Brief description:* Normally genome browsers are capable of
@@ -260,8 +213,7 @@ Here is a list of the proposed project ideas for 2015:
 
 - **Project Idea 13: Afra Flexible realtime Export**
  - *Background:* Afra
- (<a href="http://afra.sbcs.qmul.ac.uk" class="external free"
- rel="nofollow">http://afra.sbcs.qmul.ac.uk</a>) is an open-source
+ (<a href="http://afra.sbcs.qmul.ac.uk" class="external free" rel="nofollow">http://afra.sbcs.qmul.ac.uk</a>) is an open-source
  genome browser plugin for conducting manual annotations for genomes
  inside JBrowse. For each gene prediction, curations are collected
  from several users and automatically compared: if all users propose
@@ -273,8 +225,7 @@ Here is a list of the proposed project ideas for 2015:
  to an even more senior curator who makes a final verdict.
  - *Brief description:* Normally gene curation is a finite phase of a
  genome project. But with Afra
- (<a href="http://afra.sbcs.qmul.ac.uk" class="external free"
- rel="nofollow">http://afra.sbcs.qmul.ac.uk</a>) we are creating a
+ (<a href="http://afra.sbcs.qmul.ac.uk" class="external free" rel="nofollow">http://afra.sbcs.qmul.ac.uk</a>) we are creating a
  community of constantly creating curations. We thus need an approach
  do share the “most up-to-date” version of curations at any point in
  time. The student should add DAS (distributed Annotation Server)
@@ -288,8 +239,7 @@ Here is a list of the proposed project ideas for 2015:
 - **Project Idea 14: Implementing filters and filter visualizations for
  the MGI mouse genome browser using jbrowse**
  - *Brief explanation:* Mouse Genome Informatics (MGI,
- <a href="http://www.informatics.jax.org" class="external free"
- rel="nofollow">http://www.informatics.jax.org</a>) is the
+ <a href="http://www.informatics.jax.org" class="external free" rel="nofollow">http://www.informatics.jax.org</a>) is the
  authoritative international bioinformatics database on the
  laboratory mouse, annotating data and building tools that allow
  researchers to access comprehensive, integrated information on mouse

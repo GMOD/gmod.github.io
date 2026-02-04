@@ -12,8 +12,7 @@ This [Apollo](/wiki/Apollo) tutorial was presented by Ed
 Lee at the [2011 GMOD Spring
 Training](/wiki/2011_GMOD_Spring_Training), Spring
 2011. The most recent Apollo tutorial can be found at the
-<a href="/wiki/Apollo_Tutorial" class="mw-redirect"
-title="Apollo Tutorial">Apollo Tutorial</a> page.
+<a href="/wiki/Apollo_Tutorial" class="mw-redirect" title="Apollo Tutorial">Apollo Tutorial</a> page.
 
  Introduction](#Introduction)
  - [Overview](#Overview)
@@ -108,8 +107,7 @@ require building the application.
 ### Pre-built Installers
 
 You can download OS-specific pre-built installer packages from the
-<a href="http://apollo.berkeleybop.org/current/install.html"
-class="external text" rel="nofollow">Apollo installer page</a>. We
+<a href="http://apollo.berkeleybop.org/current/install.html" class="external text" rel="nofollow">Apollo installer page</a>. We
 provide the following installers:
 
 | Platform | Optionally bundled [JRE](/wiki/Glossary#JRE) |
@@ -447,8 +445,7 @@ time.
 Unfortunately we don't have the time to go over all the sophisticated
 editing features for [Apollo](/wiki/Apollo), but you can get more
 information on all the powerful editing features from the
-<a href="http://apollo.berkeleybop.org/current/userguide.html"
-class="external text" rel="nofollow">Apollo user's guide</a>.
+<a href="http://apollo.berkeleybop.org/current/userguide.html" class="external text" rel="nofollow">Apollo user's guide</a>.
 
 ## Configuring Apollo
 
@@ -467,9 +464,7 @@ global configuration or just overwrite/append to the global one.
 
 There are 3 sets of general configurations we'll discuss:
 `apollo.cfg, data_source.style, data_source.tiers`. You can check out
-the <a
-href="http://apollo.berkeleybop.org/current/userguide.html#Configuration#Configuration"
-class="external text" rel="nofollow">Apollo configuration</a> section
+the <a href="http://apollo.berkeleybop.org/current/userguide.html#Configuration#Configuration" class="external text" rel="nofollow">Apollo configuration</a> section
 from the user guide for a more detailed description of the supported
 options.
 
@@ -571,9 +566,7 @@ alt="Types wizard" />
 
 If you need to change something not supported by the GUI, you'll have to
 edit the file by hand. You can learn more about the configuration
-wizards in the <a
-href="http://apollo.berkeleybop.org/current/userguide.html#Preferences#Preferences"
-class="external text" rel="nofollow">Preferences</a> section from the
+wizards in the <a href="http://apollo.berkeleybop.org/current/userguide.html#Preferences#Preferences" class="external text" rel="nofollow">Preferences</a> section from the
 Apollo user guide.
 
 ## Setting Up Custom Chado Configurations
@@ -727,8 +720,7 @@ ones). The XML will look something like this:
 
 One of the benefits of having [Apollo](/wiki/Apollo) as a Java
 application is that we can make use of
-<a href="http://en.wikipedia.org/wiki/Java_Web_Start"
-class="external text" rel="nofollow">Java WebStart</a>. This is a great
+<a href="http://en.wikipedia.org/wiki/Java_Web_Start" class="external text" rel="nofollow">Java WebStart</a>. This is a great
 way to deploy Apollo with your custom modifications. If any
 modifications are made (either source code or configuration), it will be
 automatically deployed through WebStart. To setup our own WebStart
@@ -751,8 +743,6 @@ files to the `conf` directory.
  $ cp ~/.apollo/chado-adapter.xml ~/.apollo/gmod_summer_school.* conf
 
 Now we're ready to build our updated Apollo jar. We'll use
-<a href="http://ant.apache.org" class="external text"
-
 `make` but has a lot of native support for Java. Like `make`, we can
 have multiple targets. We're interested in the `jar` target.
 
@@ -878,56 +868,4 @@ you have the following line in your `/etc/mime.types` file:
  application/x-java-jnlp-file jnlp
 
 Now we can test out our Java Web Start instance by going to
-<a href="http://localhost/apollo/webstart" class="external free"
-
-link.
-
-## Writing Custom Data Adapters
-
-There's a bit of work involved with writing a custom data adapter. It
-will require you to have knowledge of Java and the data model used in
-Apollo. We won't have enough time to write one ourselves, but we can
-briefly discuss how the process works.
-
-All data adapters belong to the `apollo.dataadapter` package. To build
-our own custom data adapter, we need to implement two specific
-interfaces: `apollo.dataadapter.ApolloDataAdapterI` and
-`org.bdgp.io.DataAdapterUI`. There are abstract classes that implement
-common methods for both of those interfaces:
-`apollo.dataadapter.AbstractApolloAdapter` and
-`org.bdgp.swing.AbstractDataAdapterUI` respectively.
-
-`ApolloDataAdapterI` does the work of parsing the input data. The most
-important method for the interface is `getCurationSet()` which does the
-work of returning the data to the logic layer.
-
-`ApolloDataAdapterGUI` provides the GUI that we see in the **Apollo:
-load data** window. It implements the necessary interfaces and extends
-JPanel, so you can build your GUI directly in the class.
-
-We'll take a look at how to get the sample adapter to work. The code for
-the sample adapter is located in `apollo.dataadapter.sample` package.
-Since we just finished building the jar, we have already compiled the
-code. So all we need to do is tell Apollo to load the data adapter
-plugin. We'll add the following to `apollo.cfg`:
-
-``` enter
- DataAdapterInstall "apollo.dataadapter.sample.SampleAdapter" "gmod_summer_school.style" "Sample data adapter"
-```
-
-The first column tells Apollo that we'll be loading a new data adapter.
-The second column points to the class for the data adapter. The third
-column tells which style to associate with this data. The fourth column
-provides the text that will be displayed in the data adapter pull down
-menu.
-
-Now if we run Apollo, we'll see **Sample data adapter** as one of the
-options. Lovely!
-
-There's a roughly written tutorial on how to create your own data
-adapter. It covers some information on the data adapter API and the data
-model. You'll want to read that if you're interested in creating one.
-It's located in `$APOLLO_ROOT/doc/html/dataadapter_cookbook.html`. You
-can also view the
-<a href="http://apollo.berkeleybop.org/current/javadoc"
-class="external text" rel="nofollow">Apollo Javadoc API</a>.
+<a href="http://localhost/apollo/webstart" class="external free" link. ## Writing Custom Data Adapters There's a bit of work involved with writing a custom data adapter. It will require you to have knowledge of Java and the data model used in Apollo. We won't have enough time to write one ourselves, but we can briefly discuss how the process works. All data adapters belong to the `apollo.dataadapter` package. To build our own custom data adapter, we need to implement two specific interfaces: `apollo.dataadapter.ApolloDataAdapterI` and `org.bdgp.io.DataAdapterUI`. There are abstract classes that implement common methods for both of those interfaces: `apollo.dataadapter.AbstractApolloAdapter` and `org.bdgp.swing.AbstractDataAdapterUI` respectively. `ApolloDataAdapterI` does the work of parsing the input data. The most important method for the interface is `getCurationSet()` which does the work of returning the data to the logic layer. `ApolloDataAdapterGUI` provides the GUI that we see in the **Apollo: load data** window. It implements the necessary interfaces and extends JPanel, so you can build your GUI directly in the class. We'll take a look at how to get the sample adapter to work. The code for the sample adapter is located in `apollo.dataadapter.sample` package. Since we just finished building the jar, we have already compiled the code. So all we need to do is tell Apollo to load the data adapter plugin. We'll add the following to `apollo.cfg`: ``` enter DataAdapterInstall "apollo.dataadapter.sample.SampleAdapter" "gmod_summer_school.style" "Sample data adapter" ``` The first column tells Apollo that we'll be loading a new data adapter. The second column points to the class for the data adapter. The third column tells which style to associate with this data. The fourth column provides the text that will be displayed in the data adapter pull down menu. Now if we run Apollo, we'll see **Sample data adapter** as one of the options. Lovely! There's a roughly written tutorial on how to create your own data adapter. It covers some information on the data adapter API and the data model. You'll want to read that if you're interested in creating one. It's located in `$APOLLO_ROOT/doc/html/dataadapter_cookbook.html`. You can also view the <a href="http://apollo.berkeleybop.org/current/javadoc" class="external text" rel="nofollow">Apollo Javadoc API</a>.

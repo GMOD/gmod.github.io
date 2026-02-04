@@ -178,8 +178,6 @@ need to launch a server daemon to monitor for new job submissions.
 
 And then go to
 
-<a href="http://localhost/maker" class="external free"
-
 ### Appendix: MAKER Accessory Scripts
 
 MAKER comes with a number of accessory scripts that are meant to assist

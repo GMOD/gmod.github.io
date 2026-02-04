@@ -9,13 +9,7 @@ height="161" alt="PrimerDesigner.png" />
 
 PrimerDesigner is a [GBrowse](/wiki/GBrowse) plugin, written by
 Sheldon McKay, that uses use the
-<a href="http://primer3.sourceforge.net" class="external text"
-
-regions within the genome browser. Please feel free to <a
-href="mailto:mckays@cshl.edu,gmod-gbrowse@lists.sourceforge.net?subject=PrimerDesigner%20plugin"
-class="external text" rel="nofollow">contact the author</a> or <a
-href="mailto:gmod-gbrowse@lists.sourceforge.net?subject=PrimerDesigner%20plugin"
-class="external text" rel="nofollow">The Gbrowse mailing list</a> for
+regions within the genome browser. Please feel free to <a href="mailto:mckays@cshl.edu,gmod-gbrowse@lists.sourceforge.net?subject=PrimerDesigner%20plugin" class="external text" rel="nofollow">contact the author</a> or <a href="mailto:gmod-gbrowse@lists.sourceforge.net?subject=PrimerDesigner%20plugin" class="external text" rel="nofollow">The Gbrowse mailing list</a> for
 help or more information.
 
 The video below demonstrates designing PCR primers using the
@@ -157,18 +151,15 @@ height="198" alt="Uh oh.png" />
 ## How to install the PrimerDesigner plugin
 
 First of all, you will need to
-<a href="/wiki/Gbrowse.1#Installation" class="mw-redirect"
-title="Gbrowse">install GBrowse</a>, with all of its prerequisites, such
-as <a href="/wiki/Bioperl#BioPerl_Background" class="mw-redirect"
-title="Bioperl">BioPerl</a> and
+<a href="/wiki/Gbrowse.1#Installation" class="mw-redirect" title="Gbrowse">install GBrowse</a>, with all of its prerequisites, such
+as <a href="/wiki/Bioperl#BioPerl_Background" class="mw-redirect" title="Bioperl">BioPerl</a> and
 [Bio::Graphics](/wiki/News/BioGraphics_now_at_gmod.org)
 
 ### Dependencies
 
 #### Primer3
 
-- Follow <a href="http://primer3.sourceforge.net" class="external text"
- rel="nofollow">this link</a> to go the primer website at Sourceforge.
+- Follow  rel="nofollow">this link</a> to go the primer website at Sourceforge.
 - Primer3 is a binary executable, developed by Steve Rozen and
  colleagues, that the PrimerDesigner plugin uses to to the actual work
  of designing primers
@@ -177,9 +168,7 @@ title="Bioperl">BioPerl</a> and
 
 ##### Installing Primer3
 
-- <a
- href="http://sourceforge.net/project/showfiles.php?group_id=112461&amp;package_id=211061&amp;release_id=595603"
- class="external text" rel="nofollow">Download or compile</a> the
+- <a href="http://sourceforge.net/project/showfiles.php?group_id=112461&amp;package_id=211061&amp;release_id=595603" class="external text" rel="nofollow">Download or compile</a> the
  suitable primer3 binary executable for your website.
 - If necessary, change the name of the binary to 'primer3' so that it is
  recognized by the PrimerDesigner plugin
@@ -189,12 +178,10 @@ title="Bioperl">BioPerl</a> and
 
 #### Bio::PrimerDesigner
 
-- Follow <a href="http://search.cpan.org/dist/Bio-PrimerDesigner"
- class="external text" rel="nofollow">this link</a> for information
+- Follow <a href="http://search.cpan.org/dist/Bio-PrimerDesigner" class="external text" rel="nofollow">this link</a> for information
  about the Bio::PrimerDesigner package.
 - Bio::PrimerDesigner is a set of perl modules that provide a low-level
- <a href="http://en.wikipedia.org/wiki/API" class="external text"
- rel="nofollow">API</a> for the primer3 program.
+  rel="nofollow">API</a> for the primer3 program.
 - **Note:** Bio::PrimerDesigner is not part of BioPerl or GBrowse; you
  will have to install this package for the Primerdesigner plugin to
  work.
@@ -204,8 +191,7 @@ title="Bioperl">BioPerl</a> and
 - Bio::PrimerDesigner is on CPAN (the **C**omprehensive **P**erl
  **A**rchive **N**etwork).
 - To install it, you can use the
- <a href="http://www.troubleshooters.com/codecorn/littperl/perlcpan.htm"
- class="external text" rel="nofollow">CPAN shell</a>.
+ <a href="http://www.troubleshooters.com/codecorn/littperl/perlcpan.htm" class="external text" rel="nofollow">CPAN shell</a>.
 
 ### Configuration
 

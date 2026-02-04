@@ -188,12 +188,10 @@ using Chado, you will find that a working knowledge of SQL is necessary.
 - **Widely used**
  - - Chado started here,
  large diverse dataset and organization
- - <a href="http://xenbase.org" class="external text"
- rel="nofollow">Xenbase</a> - Smaller, but with several IT staff
+ -  rel="nofollow">Xenbase</a> - Smaller, but with several IT staff
  - [ParameciumDB](/wiki/ParameciumDB) - Smaller still,
  complete GMOD shop, including Chado
- - <a href="http://www.igs.umaryland.edu" class="external text"
- rel="nofollow">IGS</a> - Large-scale annotation/comparative data in
+ -  rel="nofollow">IGS</a> - Large-scale annotation/comparative data in
  Chado, more than a dozen active developers
  - Plus AphidBase, BeeBase, BeetleBase, BovineBase, ...
 - **Great Community of Support**
@@ -210,8 +208,7 @@ src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images
 alt="ChadoModules.png" />
 
 (Also available as a
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/36/ChadoModules.ppt" class="internal"
-title="ChadoModules.ppt">PowerPoint animation</a>)
+<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/36/ChadoModules.ppt" class="internal" title="ChadoModules.ppt">PowerPoint animation</a>)
 
 Arrows are dependencies between modules. Dependencies indicate one or
 more _foreign keys_ linking modules.
@@ -289,8 +286,7 @@ prefer to go with that. Although, it might cause problems that we have a
 separate anatomy module as opposed to using cvterm to store anatomy.
 
 In other words the ideal is good, but implementation and usage is
-uneven. See the <a href="../extras/2008GMODCommunitySurvey.html#Chado"
-class="external text" rel="nofollow">2008 GMOD Community survey</a> for
+uneven. See the <a href="../extras/2008GMODCommunitySurvey.html#Chado" class="external text" rel="nofollow">2008 GMOD Community survey</a> for
 what gets used.
 
 ### Exploring the schema
@@ -323,8 +319,7 @@ design and data itself. So, instead of one table for each type of
 'thing', we just have one table to hold 'things', regardless of their
 types. In the Chado world these are known as 'features'. (This database
 design pattern is called the
-<a href="https://en.wikipedia.org/wiki/Entity-attribute-value_model"
-class="external text" rel="nofollow">Entity-Attribute-Value model</a>.)
+<a href="https://en.wikipedia.org/wiki/Entity-attribute-value_model" class="external text" rel="nofollow">Entity-Attribute-Value model</a>.)
 
 This brings us to the Sequence Module, which contains the central
 feature table.
@@ -341,8 +336,6 @@ Chado defines a _feature_ to be a region of a biological polymer
 (typically a DNA, RNA, or a polypeptide molecule) or an aggregate of
 regions on this polymer. A region can be an entire chromosome, or a
 junction between two bases. Features are typed according to the
-<a href="http://www.sequenceontology.org/" class="external text"
-
 relative to other features, and they can form part-whole and other
 relationships with other features.
 
@@ -362,8 +355,6 @@ controlled vocabulary or ontology. These are stored in the cv module.
 
 #### CV (Controlled Vocabularies) Module
 
-<a href="http://gmod.org/Chado_CV_Module" class="external text"
-
 The CV module implements _controlled vocabularies_ and their more
 complex cousins, _ontologies_.
 
@@ -374,9 +365,7 @@ must come. CVs are widely used in all databases, not just biological
 ones. Pull down menus are often used to present CVs to users in query or
 annotation interfaces.
 
-| --- | --- | <a href="http://zfin.org" class="external text"
-
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/6d/ZfinAssayTypePullDown.png" width="231"
+| --- | --- | src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/6d/ZfinAssayTypePullDown.png" width="231"
 height="260" alt="ZFIN&#39;s Assay Type CV" /> |
 
 ##### Ontologies
@@ -385,15 +374,11 @@ Controlled vocabularies are simple lists of terms. _Ontologies_ are
 terms plus rules and relationships between the terms. The Gene Ontology
 (GO) and Sequence Ontology (SO) are the two best known ontologies, but
 there are many more available from
-<a href="http://www.obofoundry.org/" class="external text"
-
 Ontologies can be incredibly complex with many relationships between
 terms. Representing them and reasoning with them is non-trivial, but the
 CV module helps with both.
 
-| <a href="http://flybase.org" class="external text"
-
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/d3/FlyBaseCVTermViewer.png" width="1067"
+| src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/d3/FlyBaseCVTermViewer.png" width="1067"
 height="604" alt="FlyBaseCVTermViewer.png" /> |
 
 ##### CVs and Ontologies in Chado
@@ -404,8 +389,7 @@ height="604" alt="FlyBaseCVTermViewer.png" /> |
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/b5/ChadoModulesCV.png" width="588"
 height="431" alt="ChadoModulesCV.png" />
 
-(See the <a href="/wiki/Chado_CV_Module#Table:_cvterm"
-class="external text" rel="nofollow">CVTerm table</a> referencing table
+(See the <a href="/wiki/Chado_CV_Module#Table:_cvterm" class="external text" rel="nofollow">CVTerm table</a> referencing table
 list.)
 
 Every other module depends on on the CV module. CVs and ontologies are
@@ -553,9 +537,7 @@ defines _public_ IDs of
  database.
 
 In fact, those two classes of IDs are defined in exactly the same way,
-in the <a
-href="http://gmod.org/Chado_General_Module#Table:_dbxref"
-class="external text" rel="nofollow">dbxref table</a>.
+in the <a href="http://gmod.org/Chado_General_Module#Table:_dbxref" class="external text" rel="nofollow">dbxref table</a>.
 
 In Chado every table (in every module) defines its own private IDs.
 
@@ -569,8 +551,7 @@ there. It wouldn't make sense, for example, to have a column called
 features, like chromosomes, that aren't gene products.
 
 These feature-specific attributes are known as 'properties' of a feature
-in Chado. They are stored in a table called <a href="/wiki/Chado_Sequence_Module#Table:_featureprop"
-class="external text" rel="nofollow">featureprop</a>.
+in Chado. They are stored in a table called <a href="/wiki/Chado_Sequence_Module#Table:_featureprop" class="external text" rel="nofollow">featureprop</a>.
 
 | Table: featureprop | | ------------------ | ---------- | ------- | ----- | ---- | featureprop_id | feature_id | type_id | value | rank |
 
@@ -588,8 +569,7 @@ needs to accommodate this.
 
 ##### Relationships
 
-Relationships between features are stored in the <a href="/wiki/Chado_Sequence_Module#Table:_feature_relationship"
-class="external text" rel="nofollow">feature_relationship table</a>.
+Relationships between features are stored in the <a href="/wiki/Chado_Sequence_Module#Table:_feature_relationship" class="external text" rel="nofollow">feature_relationship table</a>.
 
 | Table: feature_relationship | | | --------------------------- | ---------- | --------- | ------- | ---- | --- | feature_relationship_id | subject_id | object_id | type_id | rank | ... |
 
@@ -619,8 +599,7 @@ feature. Some features such as chromosomes are not localized in sequence
 coordinates, though contigs/assemblies which make up the chromosomes
 could be.
 
-Locations are stored in the <a href="/wiki/Chado_Sequence_Module#Table:_featureloc"
-class="external text" rel="nofollow">featureloc table</a>, and a feature
+Locations are stored in the <a href="/wiki/Chado_Sequence_Module#Table:_featureloc" class="external text" rel="nofollow">featureloc table</a>, and a feature
 can have zero or more featureloc records. Features will have either
 
 - one featureloc record, for localized features for which the location
@@ -630,8 +609,7 @@ can have zero or more featureloc records. Features will have either
  gene discovered using classical genetics techniques.
 - Features with multiple featurelocs are explained below.
 
-(For a good explanation of how features are located in Chado see <a href="/wiki/Chado_Sequence_Module#Feature_Locations"
-class="external text" rel="nofollow">Feature Locations</a>. This
+(For a good explanation of how features are located in Chado see <a href="/wiki/Chado_Sequence_Module#Feature_Locations" class="external text" rel="nofollow">Feature Locations</a>. This
 explanation is excerpted from that.)
 
 ###### Interbase Coordinates
@@ -672,17 +650,14 @@ may also span sequence alignments.
 
 ###### featureloc Table
 
-Feature location information is stored in the <a href="/wiki/Chado_Sequence_Module#Table:_featureloc"
-class="external text" rel="nofollow">featureloc table</a>.
+Feature location information is stored in the <a href="/wiki/Chado_Sequence_Module#Table:_featureloc" class="external text" rel="nofollow">featureloc table</a>.
 
 | Table: featureloc | | | ----------------- | ---------- | ------------- | ---- | ---- | --- | featureloc_id | feature_id | srcfeature_id | fmin | rank | ... |
 
 ##### Example: Gene
 
 **Note:** This example and some of the figures are extracted from
-_<a href="/wiki/Image:A_Chado_Case_Study.pdf"
-class="external text" rel="nofollow">A Chado case study: an
-ontology-based modular schema for representing genome-associated
+_
 biological information</a>_, by Christopher J. Mungall, David B. Emmert,
 and the FlyBase Consortium (2007)
 
@@ -700,15 +675,13 @@ relationships between them?
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td><table class="wikitable">
 <thead>
 <tr class="header">
 <th colspan="6">Table: feature</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <th>feature _id</th>
 <th>name</th>
@@ -716,112 +689,14 @@ relationships between them?
 <th>type_id</th>
 <th>is_ analysis</th>
 <th></th>
-</tr>
-&#10;<tr class="odd">
-<td>10456</td>
-<td>exon 1</td>
-<td>genex_exon1</td>
-<td>(exon)</td>
-<td>false</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>10457</td>
-<td>exon 2</td>
-<td>genex_exon2</td>
-<td>(exon)</td>
-<td>false</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>10458</td>
-<td>exon 3</td>
-<td>genex_exon3</td>
-<td>(exon)</td>
-<td>false</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>10459</td>
-<td>exon 4</td>
-<td>genex_exon4</td>
-<td>(exon)</td>
-<td>false</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>10460</td>
-<td>exon 5</td>
-<td>genex_exon5</td>
-<td>(exon)</td>
-<td>false</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>10461</td>
-<td>exon 6</td>
-<td>genex_exon6</td>
-<td>(exon)</td>
-<td>false</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>10462</td>
-<td>exon 7</td>
-<td>genex_exon7</td>
-<td>(exon)</td>
-<td>false</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>10463</td>
-<td>mRNA-A</td>
-<td>genex_mRNA-A</td>
-<td>(mRNA)</td>
-<td>false</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>10464</td>
-<td>mRNA-B</td>
-<td>genex_mRNA-B</td>
-<td>(mRNA)</td>
-<td>false</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>10465</td>
-<td>protein-p2</td>
-<td>genex_protein-p2</td>
-<td>(polypeptide)</td>
-<td>false</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>10466</td>
-<td>protein-p1</td>
-<td>genex_protein-p1</td>
-<td>(polypeptide)</td>
-<td>false</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>10467</td>
-<td>gene X</td>
-<td>genex</td>
-<td>(polypeptide)</td>
-<td>false</td>
-<td></td>
-</tr>
-</tbody>
-</table></td>
+
+&#10;</table></td>
 <td><table class="wikitable">
 <thead>
 <tr class="header">
 <th colspan="6">Table: feature_relationship</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <th>feature_ relationship _id</th>
 <th>subject_id</th>
@@ -829,122 +704,15 @@ relationships between them?
 <th>type_id</th>
 <th>rank</th>
 <th></th>
-</tr>
-&#10;<tr class="odd">
-<td>589</td>
-<td>(exon 1)</td>
-<td>(mRNA-A)</td>
-<td>(part_of)</td>
-<td>0</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>590</td>
-<td>(exon 2)</td>
-<td>(mRNA-A)</td>
-<td>(part_of)</td>
-<td>0</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>591</td>
-<td>(exon 3)</td>
-<td>(mRNA-A)</td>
-<td>(part_of)</td>
-<td>0</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>592</td>
-<td>(exon 4)</td>
-<td>(mRNA-A)</td>
-<td>(part_of)</td>
-<td>0</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>593</td>
-<td>(exon 5)</td>
-<td>(mRNA-A)</td>
-<td>(part_of)</td>
-<td>0</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>594</td>
-<td>(exon 2)</td>
-<td>(mRNA-B)</td>
-<td>(part_of)</td>
-<td>0</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>595</td>
-<td>(exon 4)</td>
-<td>(mRNA-B)</td>
-<td>(part_of)</td>
-<td>0</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>596</td>
-<td>(exon 6)</td>
-<td>(mRNA-B)</td>
-<td>(part_of)</td>
-<td>0</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>597</td>
-<td>(exon 7)</td>
-<td>(mRNA-B)</td>
-<td>(part_of)</td>
-<td>0</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>598</td>
-<td>(protein-p2)</td>
-<td>(mRNA-A)</td>
-<td>(derives_from)</td>
-<td>0</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>599</td>
-<td>(protein-p1)</td>
-<td>(mRNA-B)</td>
-<td>(derives_from)</td>
-<td>0</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>600</td>
-<td>(mRNA-A)</td>
-<td>(gene X)</td>
-<td>(part_of)</td>
-<td>0</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>601</td>
-<td>(mRNA-B)</td>
-<td>(gene X)</td>
-<td>(part_of)</td>
-<td>0</td>
-<td></td>
-</tr>
-</tbody>
-</table></td>
-</tr>
-</tbody>
+
+&#10;</table></td>
+
 </table>
 
 ##### Example: Computational Analysis
 
 **Note:** This is example is based on an example by Scott Cain from an
-earlier <a href="/wiki/Image:ChadoWorkshopArthopod2008.pdf"
-class="external text" rel="nofollow">Chado workshop</a>.
+earlier <a href="/wiki/Image:ChadoWorkshopArthopod2008.pdf" class="external text" rel="nofollow">Chado workshop</a>.
 
 You can store the results of computational analysis such as BLAST or
 BLAT runs in the sequence module. Here's an example of you could store a
@@ -964,18 +732,12 @@ vertical line becomes a record in the feature_relationship table.
 
 ##### Other Feature Annotations
 
-Link to any feature via <a href="/wiki/Chado_Sequence_Module#Table:_feature"
-class="external text" rel="nofollow">feature_id</a>:
+Link to any feature via <a href="/wiki/Chado_Sequence_Module#Table:_feature" class="external text" rel="nofollow">feature_id</a>:
 
-- GO terms in <a href="/wiki/Chado_Sequence_Module#Table:_feature_cvterm"
- class="external text" rel="nofollow">feature_cvterm</a>
-- DB links in <a href="/wiki/Chado_Sequence_Module#Table:_feature_dbxref"
- class="external text" rel="nofollow">feature_dbxref</a>
-- Miscellaneous features in <a href="/wiki/Chado_Sequence_Module#Table:_featureprop"
- class="external text" rel="nofollow">featureprop</a>
-- Attribution in <a href="/wiki/Chado_Sequence_Module#Table:_feature_pub"
- class="external text" rel="nofollow">feature_pub</a>
-
+- GO terms in 
+- DB links in 
+- Miscellaneous features in 
+- Attribution in 
 ##### Extending Chado: Properties tables and new modules
 
 Chado was built to be easily extensible. New functionality can be added
@@ -1083,8 +845,7 @@ ready. Among other things it:
 
 - Sets up a variety of database user parameters
 - Prepares the SQL files for installation
-- It can rebuild <a href="http://search.cpan.org/perldoc?Class::DBI"
- class="external text" rel="nofollow">Class::DBI</a> api for
+- It can rebuild <a href="http://search.cpan.org/perldoc?Class::DBI" class="external text" rel="nofollow">Class::DBI</a> api for
  <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>, but isn't
  now (they are prebuilt for the default schema)
 - All the 'normal' stuff that would happen when running `Makefile.PL`,
@@ -1304,7 +1065,6 @@ this:
 <col style="width: 50%" />
 <col style="width: 50%" />
 </colgroup>
-<tbody>
 <tr class="odd">
 <td><img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/8/80/ZfinGSC.jpg/200px-ZfinGSC.jpg"
@@ -1316,19 +1076,15 @@ zdia2 sMO and 4 ng profilin I tMO (C and D). Embryos were incubated
 until tail bud stage (10 hpf), fixed and stained with ntl and gsc
 riboprobe. Photographs were taken for side view (A and C) and dorsal
 view (B and D) after WISH.
-<p>From <a href="http://dx.doi.org/10.1371/journal.pone.0003439"
-class="external text" rel="nofollow">Lai <em>et al.</em>, 2008 -
+<p>From 
 Diaphanous-related formin 2 and profilin I are required for gastrulation
 cell movements. PLoS One 3(10):e3439</a></p></td>
-</tr>
-</tbody>
+
 </table>
 
 Into this:
 
-| Gene | Fish | Stage | Anatomy | Assay | ---- | --------------------------------------- | ----- | ---------------- | ----- | gsc | wild type (unspecified), MO:diaph2,pfn1 | Bud | prechordal plate | ISH | gsc | wild type (unspecified), MO:diaph2 | Bud | prechordal plate | ISH | ntla | wild type (unspecified), MO:diaph2,pfn1 | Bud | notochord | ISH | ntla | wild type (unspecified), MO:diaph2,pfn1 | Bud | tail bud | ISH | ntla | wild type (unspecified), MO:diaph2 | Bud | notochord | ISH | ntla | wild type (unspecified), MO:diaph2 | Bud | tail bud | ISH | From <a
-href="http://zfin.org/cgi-bin/webdriver?MIval=aa-fxfigureview.apg&amp;OID=ZDB-FIG-081103-25"
-class="external text" rel="nofollow">ZFIN: Figure: <em>Lai et al.</em>,
+| Gene | Fish | Stage | Anatomy | Assay | ---- | --------------------------------------- | ----- | ---------------- | ----- | gsc | wild type (unspecified), MO:diaph2,pfn1 | Bud | prechordal plate | ISH | gsc | wild type (unspecified), MO:diaph2 | Bud | prechordal plate | ISH | ntla | wild type (unspecified), MO:diaph2,pfn1 | Bud | notochord | ISH | ntla | wild type (unspecified), MO:diaph2,pfn1 | Bud | tail bud | ISH | ntla | wild type (unspecified), MO:diaph2 | Bud | notochord | ISH | ntla | wild type (unspecified), MO:diaph2 | Bud | tail bud | ISH | From 
 2008, Fig. S5</a> | | #### What defines an expression pattern?
 
 Expression could include a lot of different things, and what it includes
@@ -1388,12 +1144,9 @@ _Post-composition_, which is a very Chadoish way of doing things.
 A specific example from FlyBase:
 
 Here is an example of a simple case of the sort of data that
-<a href="http://flybase.org" class="external text"
-
 The _dpp_ transcript is expressed in embryonic stage 13-15 in the
 cephalic segment as reported in a
-<a href="http://flybase.bio.indiana.edu/reports/FBrf0053806.html"
-class="external text" rel="nofollow">paper by Blackman <em>et al.</em>
+
 in 1991</a>.
 
 This would be implemented in the expression module by linking the _dpp_
@@ -1426,7 +1179,7 @@ And
 
 - 1 record saying this expression pattern is for _dpp_.
 - 1 record saying this expression pattern is from
- <a href="http://flybase.bio.indiana.edu/reports/FBrf0053806.html"
+ 
  class="external text" rel="nofollow">Blackman <em>et al.</em> in
  1991</a>.
 
@@ -1522,15 +1275,14 @@ constructs.
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>genotype_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>name</td>
@@ -1538,7 +1290,7 @@ constructs.
 <td><em></em><br />
 <br />
 Optional alternative name for a genotype, for display purposes.</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>uniquename</td>
@@ -1547,14 +1299,13 @@ Optional alternative name for a genotype, for display purposes.</td>
 <br />
 The unique name for a genotype; typically derived from the features
 making up the genotype.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>description</td>
 <td>character varying(255)</td>
 <td><em></em></td>
-</tr>
-</tbody>
+
 </table>
 
 genotype Structure
@@ -1584,37 +1335,34 @@ Tables referencing this one via Foreign Key Constraints:
 <th>Name</th>
 <th>Type</th>
 <th>Description</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd tr0">
 <td></td>
 <td>feature_genotype_id</td>
 <td>serial</td>
 <td><em>PRIMARY KEY</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_feature"
-title="Chado Tables">feature</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_feature" title="Chado Tables">feature</a></p></td>
 <td>feature_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="odd tr0">
 <td><p><a href="#Table:_genotype">genotype</a></p></td>
 <td>genotype_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
+
 <tr class="even tr1">
-<td><p><a href="/wiki/Chado_Tables#Table:_feature"
-title="Chado Tables">feature</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_feature" title="Chado Tables">feature</a></p></td>
 <td>chromosome_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1</em><br />
 <br />
 A feature of SO type "chromosome".</td>
-</tr>
+
 <tr class="odd tr0">
 <td></td>
 <td>rank</td>
@@ -1622,7 +1370,7 @@ A feature of SO type "chromosome".</td>
 <td><em>UNIQUE#1 NOT NULL</em><br />
 <br />
 rank can be used for n-ploid organisms or to preserve order.</td>
-</tr>
+
 <tr class="even tr1">
 <td></td>
 <td>cgroup</td>
@@ -1633,15 +1381,13 @@ Spatially distinguishable group. group can be used for distinguishing
 the chromosomal groups, for example (RNAi products and so on can be
 treated as different groups, as they do not fall on a particular
 chromosome).</td>
-</tr>
+
 <tr class="odd tr0">
-<td><p><a href="/wiki/Chado_Tables#Table:_cvterm"
-title="Chado Tables">cvterm</a></p></td>
+<td><p><a href="/wiki/Chado_Tables#Table:_cvterm" title="Chado Tables">cvterm</a></p></td>
 <td>cvterm_id</td>
 <td>integer</td>
 <td><em>UNIQUE#1 NOT NULL</em></td>
-</tr>
-</tbody>
+
 </table>
 
 feature_genotype Structure
@@ -1681,17 +1427,11 @@ frequently done in the plant community, and are increasingly done in
 animal communities as well.
 
 To address this there are several efforts currently underway. The
-<a href="http://aniseed-ibdm.univ-mrs.fr/" class="external text"
-
 expression, and cell fate graphical atlases. Aniseed is currently in the
 process of reimplementing itself to use Chado. This work is likely to
 lead to contributions back to GMOD (both in Chado and a web interface)
 to better support these types of atlases.
 
 Better natural diversity support will be added in the coming year.
-<a href="http://nescent.org" class="external text"
-
 Chado module based on the
-<a href="http://www.maizegenetics.net/gdpdm/" class="external text"
-
 diversity data.

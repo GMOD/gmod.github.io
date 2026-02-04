@@ -162,7 +162,7 @@ has been fully adopted.
  <th>Name</th>
  <th>Type</th>
  <th>Description</th>
- </tr>
+
  <!-- TMPL_LOOP name="columns" -->
  <tr class="<!-- TMPL_IF name="__odd__" -->tr0<!-- tmpl_else name="__odd__" -->tr1<!-- /TMPL_IF name="__odd__" -->"><td><!-- TMPL_LOOP name="column_constraints" --><!-- TMPL_IF name="column_fk" --><a href="/wiki/[Chado_Tables#Table:_<!-- TMPL_VAR ESCAPE="URL" name="column_fk_table" -->|"><!-- TMPL_IF name="column_fk_keygroup" -->#<!-- TMPL_VAR name="column_fk_keygroup" --><!-- /TMPL_IF name="column_fk_keygroup" --><!-- TMPL_VAR name="column_fk_table" -->]</a><!-- /TMPL_IF name="column_fk" --><!-- /TMPL_LOOP name="column_constraints" --></td><td><!-- TMPL_VAR ESCAPE="HTML" name="column" --></td><td><!-- TMPL_VAR ESCAPE="HTML" name="column_type" --></td>
  <td><i>
@@ -178,8 +178,7 @@ has been fully adopted.
  <!-- TMPL_IF name="column_default" -->DEFAULT <!-- TMPL_VAR ESCAPE="HTML" name="column_default" --><!-- /TMPL_IF name="column_default" -->
  </i>
  <!-- TMPL_IF name="column_comment" --><br><br><!-- TMPL_VAR ESCAPE="HTML" name="column_comment" --><!-- /TMPL_IF name="column_comment" -->
- </td>
- </tr>
+
  <!-- /TMPL_LOOP name="columns" -->
  </table>
 
@@ -204,14 +203,14 @@ has been fully adopted.
  <th>Active Space</th>
  <th>Dead Space</th>
  <th>Free Space</th>
- </tr>
+
  <tr class="tr0">
  <td><!-- TMPL_VAR ESCAPE="HTML" name="stats_table_bytes" --></td>
  <td><!-- TMPL_VAR ESCAPE="HTML" name="stats_tuple_count" --></td>
  <td><!-- TMPL_VAR ESCAPE="HTML" name="stats_tuple_bytes" --></td>
  <td><!-- TMPL_VAR ESCAPE="HTML" name="stats_dead_bytes" --></td>
  <td><!-- TMPL_VAR ESCAPE="HTML" name="stats_free_bytes" --></td>
- </tr>
+
  </table>
  <!-- /TMPL_IF name="stats_enabled" -->
  <!-- /TMPL_UNLESS name="view_definition" -->
@@ -224,12 +223,12 @@ has been fully adopted.
  <tr>
  <th>Name</th>
  <th>Constraint</th>
- </tr>
+
  <!-- TMPL_LOOP name="constraints" -->
  <tr class="<!-- TMPL_IF name="__odd__" -->tr0<!-- TMPL_ELSE name="__odd__" -->tr1<!-- /TMPL_IF name="__odd__" -->">
  <td><!-- TMPL_VAR ESCAPE="HTML" name="constraint_name" --></td>
  <td><!-- TMPL_VAR ESCAPE="HTML" name="constraint" --></td>
- </tr>
+
  <!-- /TMPL_LOOP name="constraints" -->
  </table>
  <!-- /TMPL_IF name="constraints" -->

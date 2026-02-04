@@ -27,8 +27,7 @@ database only and which must support legacy browsers.
 ### GitHub
 
 The GBrowse 1.x development branch is kept at the
-\[<a href="https://github.com/GMOD/GBrowse" class="external free"
-
+\[
 repository. To get the correct version, use the following commands to
 get the stable branch:
 
@@ -38,9 +37,7 @@ get the stable branch:
 
 ### Net-based Installer Script
 
-The net installer script, called <a
-href="http://github.com/GMOD/GBrowse/raw/master/bin/gbrowse_netinstall.pl"
-class="external text" rel="nofollow">gbrowse_netinstall.pl at the
+The net installer script, called 
 GBrowse GitHub repository</a> will automatically download and install
 GBrowse 1.70 (**NOT GBrowse2** and its Perl libraries for you. See
 [Installation](#Installation) for details on using this script.
@@ -57,8 +54,7 @@ GBrowse 1.70 (**NOT GBrowse2** and its Perl libraries for you. See
 
 ## Configuration
 
-- <a href="/wiki/GBrowse_Configuration_HOWTO" class="mw-redirect"
- title="GBrowse Configuration HOWTO">GBrowse Configuration HOWTO</a>
+- <a href="/wiki/GBrowse_Configuration_HOWTO" class="mw-redirect" title="GBrowse Configuration HOWTO">GBrowse Configuration HOWTO</a>
 
 See **** for more
 GBrowse documentation.

@@ -30,8 +30,7 @@ with a stable username and can be used to:
 
 The PamAuthenticate plugin is installed by default in
 /etc/gbrowse2/plugins, but is not activated. When activated, it uses the
-<a href="http://www.kernel.org/pub/linux/libs/pam/"
-class="external text" rel="nofollow">Pluggable Authentication Module
+
 (PAM)</a> to authenticate users, and /etc/nsswitch.conf to associate
 users with groups. This allows considerable flexibility in connecting
 GBrowse to enterprise authentication/authorization backends, and allows

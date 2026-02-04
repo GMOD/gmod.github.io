@@ -7,8 +7,6 @@ title: "VMware HOWTO"
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/ec/VmwareLogoSmall.jpg" width="100"
 height="26" alt="VMware" /></a>
 
-<a href="http://vmware.com" class="external text"
-
 GMOD software without installing it on your local machine. Instead, the
 software runs inside a virtual machine on your computer.
 
@@ -48,8 +46,6 @@ alt="Linux" />
 A free VMware player is available for and
  [operating
 systems](/wiki/Glossary#Operating_System) from
-<a href="http://vmware.com/products/player/" class="external text"
-
 There are multiple versions. Be sure to download a version that can run
 on your laptop.
 
@@ -70,12 +66,7 @@ VMware Fusion
 title="Fusion"><img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/02/VMWareFusionsLogo.jpg"
 width="48" height="48" alt="Fusion" /></a>
 
-<a href="http://www.vmware.com/products/fusion/" class="external text"
-
-(<a href="http://www.vmware.com/a/buylink/10" class="external text"
-
-<a href="http://www.vmware.com/vmwarestore/academicstore.html"
-class="external text" rel="nofollow">$40/Academic</a>) allows you to run
+(<a href="http://www.vmware.com/vmwarestore/academicstore.html" class="external text" rel="nofollow">$40/Academic</a>) allows you to run
 VMware images (as well as Windows and Linux) under Mac OS. **We
 recommend this option for Mac users. There is a fully functional, 30 day
 free trial version of VMware Fusion available for download.**
@@ -85,8 +76,6 @@ VirtualBox
 <img
 src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/fa/VirtualBox-logo.png" width="48"
 height="48" alt="VirtualBox" />
-
-<a href="http://www.virtualbox.org/wiki/Downloads" class="external text"
 
 Macs (and Windows, Linux and Solaris too). It claims to be capable of
 running VMware images, *but we have not tested this with our images.*
@@ -145,11 +134,7 @@ machine by typing
  ssh gmod@172.16.244.128
 
 You can also go to the web server running on this server by going to
-<a href="http://172.16.244.128" class="external free"
-
-Windows and would like to do this, you can get <a
-href="http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html"
-class="external text" rel="nofollow">putty</a>, which is a free ssh
+<a href="http://172.16.244.128" class="external free" Windows and would like to do this, you can get <a href="http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html" class="external text" rel="nofollow">putty</a>, which is a free ssh
 client for windows.
 
 # Fluxbox
@@ -157,9 +142,7 @@ client for windows.
 The images from most 2009
  pages include a
 basic *[graphical user interface](/wiki/Glossary#GUI)* called
-*<a href="http://fluxbox.org/" class="external text"
-
-If you want to use a graphical user interface on these images, using a
+*If you want to use a graphical user interface on these images, using a
 browser and terminal inside the VMware image, you can start X11/Fluxbox
 by typing:
 

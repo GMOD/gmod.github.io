@@ -8,8 +8,7 @@ title: "PubFetch"
 > This page is included only for reference purposes.
 
 PubFetch is part of the
-<a href="http://tesuque.stanford.edu/pubsearch.org/index.html"
-class="external text" rel="nofollow">PubSearch</a> web-based literature
+<a href="http://tesuque.stanford.edu/pubsearch.org/index.html" class="external text" rel="nofollow">PubSearch</a> web-based literature
 curation toolset and functions as the interface between the literature
 curation tools and the online literature databases, such as PubMed. The
 aim of PubFetch is to provide a generic way of searching and retrieving
@@ -18,14 +17,7 @@ downstream applications dont have to deal with the idiosyncrasies of the
 individual literature databases.
 
 Initially PubFetch will act as the interface between PubSearch and the
-<a href="http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?db=PubMed"
-class="external text" rel="nofollow">PubMed</a>\] and
-<a href="http://www.nal.usda.gov/ag98/" class="external text"
-
-<a href="http://rgd.mcw.edu/" class="external text"
-
-<a href="http://www.arabidopsis.org/" class="external text"
-
+<a href="http://www.ncbi.nlm.nih.gov/entrez/query.fcgi?db=PubMed" class="external text" rel="nofollow">PubMed</a>\] and
 to provide database queries and return results, popular existing formats
 and protocols will be used/supported wherever possible.
 
@@ -63,15 +55,12 @@ The fundamental actions required of PubFetch are:
  PMIDs) for matching references.
 - Retrieve the text information from the LitDb corresponding to a
  supplied accession number (e.g. *bring me the PubMed entry for
- <a href="http://www.ncbi.nlm.nih.gov/pubmed/12345?dopt=Abstract"
- class="external mw-magiclink-pmid" rel="nofollow">PMID 12345</a>*)
+ <a href="http://www.ncbi.nlm.nih.gov/pubmed/12345?dopt=Abstract" class="external mw-magiclink-pmid" rel="nofollow">PMID 12345</a>*)
 
 ### PubFetch as a BioMOBY webservice
 
 To provide generic access to PubFetch we intend to make the core
 functionality available as a webservice, following the
-<a href="http://www.biomoby.org/" class="external text"
-
 above will be implemented as two classes of Web services, the first
 taking keywords and returning PubMed IDs (or other LitDb accession) ,
 the second taking LitDb accessions and returning the text information in
@@ -82,6 +71,4 @@ other codebases
 
 ## Downloads
 
-The source code can be downloaded from <a
-href="http://sourceforge.net/project/showfiles.php?group_id=27707&amp;package_id=126656"
-class="external text" rel="nofollow">SourceForge</a>.
+The source code can be downloaded from <a href="http://sourceforge.net/project/showfiles.php?group_id=27707&amp;package_id=126656" class="external text" rel="nofollow">SourceForge</a>.

@@ -81,8 +81,6 @@ their data and produce output that can be loaded into a genome database.
 MWAS is build on the stand alone genome annotation pipeline
 [MAKER](/wiki/MAKER), and users who wish to annotate datasets that
 are too large to submit to MWAS are free to
-<a href="http://www.yandell-lab.org/software/" class="external text"
-
 ## Understanding MWAS
 
 The first half of this page gives general background to genome
@@ -224,37 +222,27 @@ tackle these issues.
 <tr class="header">
 <th>Classic Model Organisms</th>
 <th>Emerging Model Organisms</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <td data-valign="top"><p>Well developed experimental systems</p></td>
 <td><p>New experimental systems</p>
 <ul>
 <li>Genome will be the central resource for work in these systems</li>
 </ul></td>
-</tr>
+
 <tr class="even">
 <td data-valign="top"><p>Much prior knowledge about genome</p></td>
 <td><p>Little prior knowledge about genome</p>
 <ul>
 <li>Usually no genetics</li>
 </ul></td>
-</tr>
-<tr class="odd">
-<td>Large community</td>
-<td>Small communities</td>
-</tr>
-<tr class="even">
-<td>Big $</td>
-<td>Less $</td>
-</tr>
+
 <tr class="odd">
 <td>Examples: <em>D. melanogaster</em>, <em>C. elegans</em>, human,
 etc.</td>
 <td>Examples: oomycetes, flat worms, cone snail, etc.</td>
-</tr>
-</tbody>
+
 </table>
 
 #### Comparison of Algorithm Performance on Model vs. Emerging Genomes
@@ -281,56 +269,26 @@ prediction parameters.
 <tr class="header">
 <th colspan="5">Table: MAKER's Performance on the <em>C. elegans</em>
 genome</th>
-</tr>
+
 </thead>
-<tbody>
 <tr class="odd">
 <th rowspan="2"><p>Performance</p>
 <p>Category</p></th>
 <th colspan="2">Ab initio</th>
 <th colspan="2">Evidence Based</th>
-</tr>
+
 <tr class="header">
 <th>SNAP</th>
 <th>Augustus</th>
 <th>MAKER</th>
 <th>Gramene</th>
-</tr>
+
 &#10;<tr class="odd">
 <td colspan="5"><em>Genomic Overlap (gene)</em></td>
-</tr>
-<tr class="even">
-<td>SP</td>
-<td>82.48</td>
-<td>88.09</td>
-<td>91.69</td>
-<td>93.49</td>
-</tr>
-<tr class="odd">
-<td>SN</td>
-<td>95.44</td>
-<td>96.78</td>
-<td>89.81</td>
-<td>88.74</td>
-</tr>
+
 <tr class="even">
 <td colspan="5"><em>Exon Overlap</em></td>
-</tr>
-<tr class="odd">
-<td>SP</td>
-<td>18.88</td>
-<td>22.87</td>
-<td>25.58</td>
-<td>27.38</td>
-</tr>
-<tr class="even">
-<td>SN</td>
-<td>87.63</td>
-<td>93.09</td>
-<td>91.17</td>
-<td>94.84</td>
-</tr>
-</tbody>
+
 </table>
 
 What about emerging model organisms for which little data is available?

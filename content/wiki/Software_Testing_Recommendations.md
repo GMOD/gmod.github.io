@@ -14,13 +14,6 @@ General Information
 Links
 
 It won't hurt you to read the following up front:
-<a href="http://en.wikipedia.org/wiki/Unit_testing"
-
-<a href="http://en.wikipedia.org/wiki/Integration_testing"
-
-<a href="http://en.wikipedia.org/wiki/Regression_testing"
-
-<a href="http://en.wikipedia.org/wiki/Extreme_programming"
 
 Recommendations
 

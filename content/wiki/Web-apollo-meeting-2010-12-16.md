@@ -10,10 +10,7 @@ title: "Web-apollo-meeting-2010-12-16"
 - Review of action items
  - More data types in Trellis
  - Gregg has create the spreadsheet with all of these
- - <a
- href="https://spreadsheets.google.com/ccc?key=0Ag9y46wZI6EVdGFYa0V6WXhQaXRDMmhoQm9GRVBVMEE&amp;hl=en&amp;authkey=CJn73pAB"
- class="external text" rel="nofollow">UCSC genome database: track counts
- by type per genome assembly</a>
+ - 
  - Only high implementation priority to add are rmsk and wig
 - Gregg
  - Looking at different data types in terms of difficulty and priority
