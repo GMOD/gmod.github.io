@@ -4054,7 +4054,7 @@ internally consistent</td>
   FROM featureprop fp, feature f, cvterm cvt
   WHERE fp.feature_id=f.feature_id AND f.uniquename=&#39;FBti0000001&#39; AND
     f.is_obsolete=&#39;f&#39; AND fp.type_id=cvt.cvterm_id AND
-    cvt.name=&#39;derived_compute_cyto_location&#39;;</code></pre></td>
+    cvt.name=&#39;derived_comput_cyto_location&#39;;</code></pre></td>
 </tr>
 <tr>
 <td>Cytological location (reported)</td>

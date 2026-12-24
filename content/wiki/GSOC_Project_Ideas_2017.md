@@ -107,7 +107,7 @@ Here is a list of the proposed project ideas for 2017:
     - Josh <josh@intermine.org>
   - Guidance for applying: <https://intermineorg.wordpress.com/2017/02/28/google-summer-of-code-at-intermine/>
 
-- **Project Idea 9: Prototype a new RESTFull API querying Neo4j database (InterMine)**
+- **Project Idea 9: Prototype a new RESTful API querying Neo4j database (InterMine)**
 
   - *Brief explanation:* InterMine is a biological data warehouse, currently running with a PostgreSQL database. We'd like to prototype InterMine with Neo4j replacing PostgreSQL. The task: given an instance of Neo4j loaded with testmodel data, implement a new RESTful API which receives in input a query in Path-Query XML format and returns the result using Neo4j Java API or the traversal framework
   - *Knowledge prerequisites:*

@@ -985,7 +985,7 @@ Scott Cain</td>
         Methanosarcina acetivorans
     6   Joanne Luciano      BioPathways Consortium
         Prochlorococcus marinus MED4
-    7   Jasintha Maniraja   Universities Libre de Bruxelles
+    7   Jasintha Maniraja   Universite Libre de Bruxelles
         Mus musculus
     8   Linyong Mao     Pacific Northwest National Laboratory
         Shewanella oneidensis

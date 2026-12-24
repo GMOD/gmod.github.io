@@ -1214,7 +1214,7 @@ Now execute the following SQL statements
             WHERE CV.name = 'pub_demo' AND CVT.name = 'journal'));
  
    INSERT INTO pubauthor (pub_id,rank,surname,givennames)
-   VALUES ((SELECT pub_id FROM pub WHERE uniquename = 'demo_pub'),0,'Browser-Toland','et al.');
+   VALUES ((SELECT pub_id FROM pub WHERE uniquename = 'demo_pub'),0,'Brower-Toland','et al.');
  
    INSERT INTO feature_pub (feature_id,pub_id)
    VALUES ((SELECT feature_id FROM feature WHERE uniquename = 'FBgn0040037'),

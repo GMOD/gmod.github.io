@@ -1389,7 +1389,7 @@ Third on the configuration page are **Feature Browser** settings. By default, Tr
 
 If we then navigate to the organism page for *Drosophila melanogaster* and click the link on the right sidebar titled **Feature Browser** we can see the genes listed with links for each feature page.
 
-<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/1/19/Tripal_feature_browser.png/800px-Tripal_feature_browser.png" width="800" height="599" alt="Tripal feature browser.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/1/19/Tripal_feature_borwser.png/800px-Tripal_feature_borwser.png" width="800" height="599" alt="Tripal feature browser.png" />
 
 Fourth on the configuration page is the *Feature Summary'* setting. By default, on the organism page, Tripal will provide a list of all features associated with an organism and provide a pie-chart showing this list. You can turn this off by setting the appropriate radio button.
 

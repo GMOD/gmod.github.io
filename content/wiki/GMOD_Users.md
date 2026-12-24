@@ -665,7 +665,7 @@ Check out the map of GMOD users around the world!
 <tr>
 <td><a href="http://github.com/capsid">http://github.com/capsid</a></td>
 <td>CaPSID</td>
-<td>Computational Pathogen Sequence IIdentification - open source platform for pathogen sequence identification</td>
+<td>Computational Pathogen Sequence IDentification - open source platform for pathogen sequence identification</td>
 <td>JBrowse</td>
 <td>2013</td>
 </tr>
@@ -868,7 +868,7 @@ Produces <a href="http://www.gnpannot.org/content/chado-controller">Chado contro
 </tr>
 <tr>
 <td><a href="http://krithgenomics.drupalgardens.com/">http://krithgenomics.drupalgardens.com/</a></td>
-<td>K-WITH-Hopkins Genomics Web Portal</td>
+<td>K-RITH-Hopkins Genomics Web Portal</td>
 <td></td>
 <td>JBrowse</td>
 <td>2013</td>

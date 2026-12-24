@@ -185,7 +185,7 @@ Things we'll need provided either by Eric (the host) or various people coming:
 - Chinmay Patel, GeneDB
 - Sanjay Chellapilla, Kansas State University
 - Barry Wanner, Purdue University
-- Colonel Ghiban, CSHL, Dolan Center
+- Cornel Ghiban, CSHL, Dolan Center
 - David Sigfredo Angulo, DePaul University
   - <http://IllinoisBioGrid.org>
   - <http://facweb.cs.depaul.edu/bioinformatics/>

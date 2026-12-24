@@ -141,7 +141,7 @@ Noticed the above situation the cvterm is in column 3 (type), here the term is i
 | confirmed_EST           |
 | confirmed_UTR           |
 | confirmed_Homology      |
-| confirmed_inconsistency |
+| confirmed_inconsistence |
 | confirmed_false         |
 | used_for_training       |
 | predicted ncrna gene    |

@@ -28,9 +28,7 @@ The first annual [GMOD Summer School](/wiki/GMOD_Schools/) was a 2 1/2 day hands
 
 |  |  |
 |----|----|
-| The program featured two and half days of hands on training starting with an overview of GMOD and then covering installation and configuration of popular GMOD tools, include [Chado](/wiki/Chado/), [GBrowse](/wiki/GBrowse/), [CMap](/wiki/CMap/), [Apollo](/wiki/Apollo/), and the [Community Annotation System](/wiki/Community_Annotation_System/). | \<img |
-
-src="<https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/1d/SummerSchool2008GBrowse.jpg>" width="311" height="120" alt="SummerSchool2008GBrowse.jpg" /\> \|
+| The program featured two and half days of hands on training starting with an overview of GMOD and then covering installation and configuration of popular GMOD tools, include [Chado](/wiki/Chado/), [GBrowse](/wiki/GBrowse/), [CMap](/wiki/CMap/), [Apollo](/wiki/Apollo/), and the [Community Annotation System](/wiki/Community_Annotation_System/). | <img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/1d/SummerSchool2008GBrowse.jpg" width="311" height="120" alt="SummerSchool2008GBrowse.jpg" /> \|
 
 <table>
 <thead>

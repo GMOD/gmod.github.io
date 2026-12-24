@@ -81,8 +81,8 @@ Here is a list of the proposed project ideas for 2015:
 
 - **Project Idea 9: BioModels AnalysisTools**
 
-  - *Brief explanation:* Following the Reactome (<http://www.reactome.org>) recently launch "Analysis Service" (<http://www.reactome.org/AnalysisService/>) , the idea is to implement an analysis tool for BioModels (<http://www.ebi.ac.uk/biomodels-main/>) following a similar approach. The tool has two differentiated parts: (1) data filtering and intermediate data structure creation, (2) high performance analysis tool with a RESTFull Service API to allow programmatic access.
-  - *Expected results:* A java core package plus a Spring MVC RESTFull service to be installed in BioModels live site.
+  - *Brief explanation:* Following the Reactome (<http://www.reactome.org>) recently launch "Analysis Service" (<http://www.reactome.org/AnalysisService/>) , the idea is to implement an analysis tool for BioModels (<http://www.ebi.ac.uk/biomodels-main/>) following a similar approach. The tool has two differentiated parts: (1) data filtering and intermediate data structure creation, (2) high performance analysis tool with a RESTful Service API to allow programmatic access.
+  - *Expected results:* A java core package plus a Spring MVC RESTful service to be installed in BioModels live site.
   - *Knowledge prerequisites:* Java, SQL, XML, web services, Git.
   - *Skill level:* Medium/Advanced.
   - *Mentors:* Antonio Fabregat, Camille Laibe, Henning Hermjakob
