@@ -41,7 +41,7 @@ If you are giving a talk or a poster that either discusses or includes GMOD rela
 
 ### Graphics
 
-![GMOD Logos](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/d/d1/GMOD-three-cogs.png/300px-GMOD-three-cogs.pngGMOD-three-cogs-200.png) GMOD Project Logos - Logos related to the project as a whole.
+![GMOD Logos](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/d/d1/GMOD-three-cogs.png/300px-GMOD-three-cogs.png) GMOD Project Logos - Logos related to the project as a whole.
 
 <img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/3/33/CMapLogo.png/50px-CMapLogo.png" width="50" height="58" alt="Component Logos" /> Logos and Icons - Logos and icons, including [GMOD component](/wiki/GMOD_Components/) logos.
 

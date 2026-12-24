@@ -23,7 +23,7 @@ To see the detailed section for any question in the survey, click on the link in
   - [Blast Graphic Viewer](/extras/2008GMODCommunitySurvey.html#Blast_Graphic_Viewer)
   - [Caryoscope](/extras/2008GMODCommunitySurvey.html#Caryoscope)
   - [Chado](/extras/2008GMODCommunitySurvey.html#Chado)
-  - [Chado::AutoDBI](/extras/2008GMODCommunitySurvey.html#Chado%253A%253AAutoDBI)
+  - [Chado::AutoDBI](/extras/2008GMODCommunitySurvey.html#Chado::AutoDBI)
   - [CMap](/extras/2008GMODCommunitySurvey.html#CMap)
   - [Ergatis](/extras/2008GMODCommunitySurvey.html#Ergatis)
   - [Flash GViewer](/extras/2008GMODCommunitySurvey.html#Flash_GViewer)

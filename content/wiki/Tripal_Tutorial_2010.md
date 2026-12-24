@@ -865,7 +865,7 @@ First, enable the Blast module navigate to **Administer → Site Building → Mo
 
 Interpro analysis for feature 'FBgn0040037'. Download these results from this link and unzip:
 
-[JYalpha.fasta_vs_sprot.zip](http://www.gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/d2/JYalpha.fasta_vs_sprot.zip)
+`JYalpha.fasta_vs_sprot.zip` (this file is no longer available)
 
 ``` enter
    cd /home/gmod/Downloads
@@ -915,7 +915,7 @@ First, enable the Interpro module navigate to **Admminister → Site Building �
 
 Interpro analysis for feature 'FBgn0040037'. Download these results from this link and unzip:
 
-[JYalpha.fasta.ipr.zip](http://www.gmod.ohttps://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/32/JYalpha.fasta.ipr.zip)
+`JYalpha.fasta.ipr.zip` (this file is no longer available)
 
 ``` enter
    cd /home/gmod/Downloads
