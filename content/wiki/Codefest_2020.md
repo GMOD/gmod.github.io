@@ -1,61 +1,53 @@
 ---
 title: "Codefest 2020"
+date: 2021-02-16
 ---
-# Codefest 2020
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/df/Palms.jpg" width="1052" height="218"
-alt="Palms.jpg" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/df/Palms.jpg" width="1052" height="218" alt="Palms.jpg" />
 
-(down the street from the Town and Country Hotel)
-San Diego, California
+[Handlery Hotel in the Balboa room](https://sd.handlery.com/)\
+(down the street from the Town and Country Hotel)\
+San Diego, California\
 January 9-10, 2020
 
-Immediately before
-**<a href="https://docs.google.com/spreadsheets/d/1Kp-fGI0U88PtsbryP1j-BUGA4cduYvC2ojW9Mk0jwxU/edit#gid=0#gid=0" class="external text" rel="nofollow">Participant list now available</a>**
+Immediately before [Plant and Animal Genome XXVIII (PAG 2020)](https://www.intlpag.org/2020/)
 
-There will be a GMOD codefest occurring before the Plant and Animal
-Genomes meeting in San Diego. The codefest will be at the Town and
-Country hotel on January 9 and 10. If you would like to suggest a
-problem or project to address, add it to this <a href="https://docs.google.com/document/d/1_CnUW_W4tNyl7lSlihCwZDKT45VQQxcI3I-VgjnC2Dc/edit?usp=sharing" class="external text" rel="nofollow">Google Doc</a>. The codefest is
-open to anyone who'd like to work on any GMOD project (or, better yet,
-any combination of GMOD projects), including but not limited to
+**[Participant list now available](https://docs.google.com/spreadsheets/d/1Kp-fGI0U88PtsbryP1j-BUGA4cduYvC2ojW9Mk0jwxU/edit#gid=0#gid=0)**
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/7f/EvoHackLaptops2010.jpg/200px-EvoHackLaptops2010.jpg"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/7f/EvoHackLaptops2010.jpg/300px-EvoHackLaptops2010.jpg 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/7f/EvoHackLaptops2010.jpg 2x"
-width="200" height="119" alt="GMOD Hackathon" />
+There will be a GMOD codefest occurring before the Plant and Animal Genomes meeting in San Diego. The codefest will be at the Town and Country hotel on January 9 and 10. If you would like to suggest a problem or project to address, add it to this [Google Doc](https://docs.google.com/document/d/1_CnUW_W4tNyl7lSlihCwZDKT45VQQxcI3I-VgjnC2Dc/edit?usp=sharing). The codefest is open to anyone who'd like to work on any GMOD project (or, better yet, any combination of GMOD projects), including but not limited to
 
-- [Tripal](/wiki/Tripal)
-- <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>
-- [JBrowse](/wiki/JBrowse) (1 and 2)
-- [Apollo](/wiki/Apollo)
-- [Galaxy](/wiki/Galaxy)
-- [InterMine](/wiki/InterMine)
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/7f/EvoHackLaptops2010.jpg/200px-EvoHackLaptops2010.jpg" width="200" height="119" alt="GMOD Hackathon" />
 
-We already know that there will be Tripal, Chado, Apollo and JBrowse
-developers present.
+- [Tripal](/wiki/Tripal/)
+- [Chado](/wiki/Chado/)
+- [JBrowse](/wiki/JBrowse/) (1 and 2)
+- [Apollo](/wiki/Apollo/)
+- [Galaxy](/wiki/Galaxy/)
+- [InterMine](/wiki/InterMine/)
+
+We already know that there will be Tripal, Chado, Apollo and JBrowse developers present.
 
 ## Agenda
 
 Thursday:
 
+|             |                                             |
 |-------------|---------------------------------------------|
-| 9:00-10:00 | Introduction and working group organization |
-| 10:00-12:00 | Working groups |
-| 12:00-1:30 | Lunch (on your own) |
-| 1:30-4:00 | Working groups |
-| 4:00-5:00 | Report on progress |
+| 9:00-10:00  | Introduction and working group organization |
+| 10:00-12:00 | Working groups                              |
+| 12:00-1:30  | Lunch (on your own)                         |
+| 1:30-4:00   | Working groups                              |
+| 4:00-5:00   | Report on progress                          |
 
 Friday:
 
+|            |                     |
 |------------|---------------------|
-| 9:00-12:00 | Working groups |
+| 9:00-12:00 | Working groups      |
 | 12:00-1:30 | Lunch (on your own) |
-| 1:30-3:00 | Working groups |
-| 3:00-3:45 | Report on progress |
+| 1:30-3:00  | Working groups      |
+| 3:00-3:45  | Report on progress  |
 
-- Note: the Tripal steering committee will meet on Friday from 12:00 -
- 3:00 pm at the Postcard Bistro in the Handlery.
+- Note: the Tripal steering committee will meet on Friday from 12:00 - 3:00 pm at the Postcard Bistro in the Handlery.
 
-*Posted to the [GMOD News](/wiki/GMOD_News) on 2020/01/08*
+*Posted to the [GMOD News](/wiki/GMOD_News/) on 2020/01/08*

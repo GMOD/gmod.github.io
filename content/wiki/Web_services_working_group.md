@@ -1,41 +1,20 @@
 ---
 title: "Web services working group"
+date: 2009-08-19
 ---
-# Web services working group
-
- Us</span>](#About_Us)
-- [Members](#Members)
-- [Initiatives](#Initiatives)
- - [GMOD
- RESTful API](#GMOD_RESTful_API)
- - [GMOD
- semantic web services](#GMOD_semantic_web_services)
-- [Discussions](#Discussions)
-- [Links of
- interest](#Links_of_interest)
 
 ## About Us
 
-The GMOD web services working group was formed at the [January 2009 GMOD
-Meeting](/wiki/January_2009_GMOD_Meeting) after a
-consensus was reached about the need for a high level API that would be
-shared across all [MODs](/wiki/MOD). This working group was created to
-formalize these services in order to increase interoperability between
-the various MODs.
+The GMOD web services working group was formed at the [January 2009 GMOD Meeting](/wiki/January_2009_GMOD_Meeting/) after a consensus was reached about the need for a high level API that would be shared across all [MODs](/wiki/MOD/). This working group was created to formalize these services in order to increase interoperability between the various MODs.
 
 ## Members
 
-- Josh Goodman -
-
-- Robert Buels -
-
-- Ben Hitz are being developed in order to bring the full power of
-the semantic web to the rich information that all the model organism
-databases provide.
+- Josh Goodman - [FlyBase](http://flybase.org)
+- Robert Buels - [Sol Genomics Network](http://www.sgn.cornell.edu/)
+- Ben Hitz are being developed in order to bring the full power of the semantic web to the rich information that all the model organism databases provide.
 
 ## Discussions
 
-Please direct discussions about this group to the
-<a href="https://lists.sourceforge.net/lists/listinfo/gmod-devel" class="external text" rel="nofollow">GMOD-devel</a> mailing list.
+Please direct discussions about this group to the [GMOD-devel](https://lists.sourceforge.net/lists/listinfo/gmod-devel) mailing list.
 
 ## Links of interest

@@ -1,7 +1,7 @@
 ---
 title: "GMOD Mailing List Statistics"
+date: 2014-04-24
 ---
-# GMOD Mailing List Statistics
 
 Updated Apr 24 2014
 

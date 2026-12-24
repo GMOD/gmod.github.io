@@ -1,241 +1,61 @@
 ---
 title: "Tripal Tutorial (v0.3.1b)"
+date: 2012-09-05
+url: "/wiki/Tripal_Tutorial_(v0.3.1b)/"
+outputs: [html]
 ---
-# Tripal Tutorial (v0.3.1b)
-
- to Tripal</span>](#Introduction_to_Tripal)
- - [What is
- Tripal](#What_is_Tripal)
- - [Content
- Management System](#Content_Management_System)
- - [Drupal](#Drupal)
- - [Chado](#Chado)
- - [Goals of
- Tripal](#Goals_of_Tripal)
- - [Structure
- of Tripal](#Structure_of_Tripal)
- - [Sites
- Running Tripal](#Sites_Running_Tripal)
- - [Resources](#Resources)
- - [Contributing
- Organizations](#Contributing_Organizations)
- - [Funding](#Funding)
- - [Additional
- Support](#Additional_Support)
-- [Pre-planning](#Pre-planning)
- - [IT
- Infrastructure](#IT_Infrastructure)
- - [Technical
- Skills](#Technical_Skills)
- - [Why Use
- Tripal](#Why_Use_Tripal)
-- [Server
- Setup](#Server_Setup)
- - [Install
- the Apache Web Server](#Install_the_Apache_Web_Server)
- - [Install
- the PostgreSQL Server](#Install_the_PostgreSQL_Server)
- - [Install &
- Setup PHP](#Install_.26_Setup_PHP)
- - [Install
- phpPgAdmin](#Install_phpPgAdmin)
- - [Prepare
- Apache](#Prepare_Apache)
-- [Database
- Setup](#Database_Setup)
-- [Install
- Drupal](#Install_Drupal)
- - [Software
- Installation](#Software_Installation)
- - [Configuration
- File](#Configuration_File)
- - [Final
- directory creation](#Final_directory_creation)
- - [Compatibility with other
- tools](#Compatibility_with_other_tools)
- - [Web-based
- Steps](#Web-based_Steps)
- - [Drupal
- Cron Entry](#Drupal_Cron_Entry)
-- [Explore
- Drupal](#Explore_Drupal)
- - [User
- Account Page](#User_Account_Page)
- - [Creating
- Content](#Creating_Content)
- - [Site
- Administration](#Site_Administration)
- - [Content
- Management](#Content_Management)
- - [Site
- Building](#Site_Building)
- - [Modules](#Modules)
- - [Themes](#Themes)
- - [Blocks](#Blocks)
- - [Menus](#Menus)
- - [URL Path](#URL_Path)
- - [Site
- Configuration](#Site_Configuration)
- - [User
- Accounts](#User_Accounts)
-- [Prepare Drupal
- for Tripal](#Prepare_Drupal_for_Tripal)
- - [Theme
- Installation](#Theme_Installation)
- - [Theme
- Configuration](#Theme_Configuration)
- - [Module
- Installation](#Module_Installation)
-- [Tripal
- Installation](#Tripal_Installation)
- - [Main
- Package Installation](#Main_Package_Installation)
- - [Tripal
- Extension Module
- Installation](#Tripal_Extension_Module_Installation)
-- [Using
- Tripal](#Using_Tripal)
- - [Installing
- Chado](#Installing_Chado)
- - [Jobs
- Management](#Jobs_Management)
- - [Using
- PhpPgAdmin to View Chado/Drupal
- Tables](#Using_PhpPgAdmin_to_View_Chado.2FDrupal_Tables)
- - [Enable
- Additional Tripal Modules](#Enable_Additional_Tripal_Modules)
- - [Enable the
- Tripal Theme](#Enable_the_Tripal_Theme)
- - [Controlled
- Vocabularies: Installing
- CVs](#Controlled_Vocabularies:_Installing_CVs)
- - [Creating
- Organism Pages](#Creating_Organism_Pages)
- - [What
- if Our Organism is Already in
- Chado?](#What_if_Our_Organism_is_Already_in_Chado.3F)
- - [What
- if My Organism Is Not Present in
- Chado?](#What_if_My_Organism_Is_Not_Present_in_Chado.3F)
- - [Creating
- an Analysis](#Creating_an_Analysis)
- - [Creating a
- Database Cross
- Reference](#Creating_a_Database_Cross_Reference)
- - [Loading
- Feature Data](#Loading_Feature_Data)
- - [Loading a GFF3
- File](#Loading_a_GFF3_File)
- - [Loading FASTA
- files](#Loading_FASTA_files)
- - [Creating
- Feature Pages](#Creating_Feature_Pages)
- - [Materialized
- Views](#Materialized_Views)
- - [Feature
- Page Configuration](#Feature_Page_Configuration)
- - [Loading
- Functional Data Using Extension
- Modules](#Loading_Functional_Data_Using_Extension_Modules)
- - [Loading Blast
- Results](#Loading_Blast_Results)
- - [Loading InterProScan
- Results](#Loading_InterProScan_Results)
- - [Loading KEGG Analysis
- Results](#Loading_KEGG_Analysis_Results)
- - [Creating
- Stocks](#Creating_Stocks)
- - [Using the
- GBrowse Extension
- Module](#Using_the_GBrowse_Extension_Module)
- - [Drupal
- Taxonomy & Searching](#Drupal_Taxonomy_.26_Searching)
- - [Drupal Taxonomy](#Drupal_Taxonomy)
- - [Drupal Searching](#Drupal_Searching)
-- [Customizations](#Customizations)
- - [Panels &
- Custom Layouts](#Panels_.26_Custom_Layouts)
- - [Adding a GBrowse
- Image](#Adding_a_GBrowse_Image)
- - [Drupal
- Views](#Drupal_Views)
- - [Changing Tripal Default
- Views](#Changing_Tripal_Default_Views)
- - [Editing
- Template Files](#Editing_Template_Files)
- - [Adding a GBrowse
- Image](#Adding_a_GBrowse_Image_2)
 
 ## Introduction to Tripal
 
-This tutorial is for Tripal version v0.3.1b. This tutorial is designed
-to be used with a fresh install of Ubuntu 11.04 (although may work for
-earlier versions as well), with default service installation paths. For
-example, by default, the Apache document root is /var/www. If this is
-not the case for your server you will need to manually convert the paths
-shown in this tutorial to wherever your Apache document root may reside.
+This tutorial is for Tripal version v0.3.1b. This tutorial is designed to be used with a fresh install of Ubuntu 11.04 (although may work for earlier versions as well), with default service installation paths. For example, by default, the Apache document root is /var/www. If this is not the case for your server you will need to manually convert the paths shown in this tutorial to wherever your Apache document root may reside.
 
 ### What is Tripal
 
-Tripal is a suite of PHP5 modules that bridges the Drupal Content
-Management System (CMS) and GMOD Chado.
+Tripal is a suite of PHP5 modules that bridges the Drupal Content Management System (CMS) and GMOD Chado.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/e/ea/600px-WhatisTripal.png/400px-600px-WhatisTripal.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/ea/600px-WhatisTripal.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/ea/600px-WhatisTripal.png 2x"
-width="400" height="271" alt="600px-WhatisTripal.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/e/ea/600px-WhatisTripal.png/400px-600px-WhatisTripal.png" width="400" height="271" alt="600px-WhatisTripal.png" />
 
 ### Content Management System
 
 *Definition From Wikipedia:*
 
-A **content management system** (**CMS**) is the **collection of
-procedures** used to manage work flow in a collaborative environment.
-These procedures can be manual or computer-based. The procedures are
-designed to do the following:
+A **content management system** (**CMS**) is the **collection of procedures** used to manage work flow in a collaborative environment. These procedures can be manual or computer-based. The procedures are designed to do the following:
 
-- Allow for a large number of people to contribute to and share stored
- data
-- Control access to data, based on user roles (defining which
- information users or user groups can view, edit, publish, etc.)
+- Allow for a large number of people to contribute to and share stored data
+- Control access to data, based on user roles (defining which information users or user groups can view, edit, publish, etc.)
 - Aid in easy storage and retrieval of data
 - Reduce repetitive duplicate input
 - Improve the ease of report writing
 - Improve communication between users
 
-In a CMS, data can be defined as nearly anything: documents, movies,
-pictures, phone numbers, scientific data, and so forth. CMSs are
-frequently used for storing, controlling, revising, semantically
-enriching, and publishing documentation. Serving as a central
-repository, the CMS increases the version level of new updates to an
-already existing file. Version control is one of the primary advantages
-of a CMS.
+In a CMS, data can be defined as nearly anything: documents, movies, pictures, phone numbers, scientific data, and so forth. CMSs are frequently used for storing, controlling, revising, semantically enriching, and publishing documentation. Serving as a central repository, the CMS increases the version level of new updates to an already existing file. Version control is one of the primary advantages of a CMS.
 
 ### Drupal
 
-Drupal is an open-source freely available CMS with thousands of users
-and existing sites. Features of Drupal
+Drupal is an open-source freely available CMS with thousands of users and existing sites. Features of Drupal
 
 - A well-supporting community.
 - Books, tutorials and online forums for help .
-- Hundreds of user-contributed extension modules that are freely
- available.
-- Hundreds of user-contributed themes to instantly change the
- look-and-feel of the site
+- Hundreds of user-contributed extension modules that are freely available.
+- Hundreds of user-contributed themes to instantly change the look-and-feel of the site
 - User management infrastructure.
-- Allows for non-coding manipulation of the website contents. Anyone can
- edit content.
+- Allows for non-coding manipulation of the website contents. Anyone can edit content.
 - Easy to install and maintain
 
-Drupal website: <a href="http://www.drupal.org" class="external free" Drupal modules: <a href="http://www.drupal.org/project/modules" class="external free" Drupal themes: <a href="http://www.drupal.org/project/themes" class="external free" ### Chado The session for Chado was presented yesterday <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>, so no need
-for introductions. However, one thing to remember is that Chado has a
-modular structure:
+Drupal website: <http://www.drupal.org>
+
+Drupal modules: <http://www.drupal.org/project/modules>
+
+Drupal themes: <http://www.drupal.org/project/themes>
+
+### Chado
+
+The session for Chado was presented yesterday [Chado](/wiki/Chado/), so no need for introductions. However, one thing to remember is that Chado has a modular structure:
 
 - Audit - for database audits
 - Companalysis - for data from computational analysis
 - Contact - for people, groups, and organizations
-- Controlled Vocabulary (cv) - for controlled vocabularies and
- ontologies
+- Controlled Vocabulary (cv) - for controlled vocabularies and ontologies
 - Expression - for summaries of RNA and protein expression
 - General - for identifiers
 - Genetic - for genetic data and genotypes
@@ -255,34 +75,37 @@ Tripal is also modular along these same designations.
 ### Goals of Tripal
 
 - Simplify Construction of Biological Databases
- - Reduce time of development
- - Reduce costs
- - Reduce technical resources (i.e. programmers, systems admins).
- - A non-technical site administrator can add content without knowing
- PHP, HTML, JavaScript.
+  - Reduce time of development
+  - Reduce costs
+  - Reduce technical resources (i.e. programmers, systems admins).
+  - A non-technical site administrator can add content without knowing PHP, HTML, JavaScript.
+
+<!-- -->
+
 - Greater Flexibility of the Biological Website
- - Social Networking
- - Non-biological content
- - Outreach, tutorials, documentation, protocols, publications
+  - Social Networking
+  - Non-biological content
+  - Outreach, tutorials, documentation, protocols, publications
+
+<!-- -->
+
 - Expandability
- - Site can be programmatically expanded in any way
- - Changes to base-code are not needed but modules are added.
- - Availability of an Application Programmer Interface (API)
+  - Site can be programmatically expanded in any way
+  - Changes to base-code are not needed but modules are added.
+  - Availability of an Application Programmer Interface (API)
+
+<!-- -->
+
 - Reusability
- - All code can be shared. Expansion modules created by one group can
- be shared with all.
+  - All code can be shared. Expansion modules created by one group can be shared with all.
 
 ### Structure of Tripal
 
-Tripal is a collection of modules that integrate with Drupal. These
-modules are divided into hierarchical categories:
+Tripal is a collection of modules that integrate with Drupal. These modules are divided into hierarchical categories:
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/05/TripalLayers.png" width="393" height="411"
-alt="TripalLayers.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/05/TripalLayers.png" width="393" height="411" alt="TripalLayers.png" />
 
-The Tripal Core level contains supportive functionality for all other
-modules. It contains
+The Tripal Core level contains supportive functionality for all other modules. It contains
 
 - A jobs management utility
 - A utility to manage materialized views
@@ -299,127 +122,81 @@ The Chado-centric modules provide:
 
 Analysis modules provide
 
-- Custom visualization for specific analyses (e.g. Blast, KEGG,
- InterProScan, Unigene construction)
+- Custom visualization for specific analyses (e.g. Blast, KEGG, InterProScan, Unigene construction)
 - Uses the API from the Tripal Analysis (Chado-centric) module.
 
 Applications:
 
-- These are full blown applications that use Tripal, Drupal and Chado
- and typically consist of several Chado-centric modules, Analysis
- modules and custom built modules. (e.g. Breeders Toolbox currently
- under construction).
+- These are full blown applications that use Tripal, Drupal and Chado and typically consist of several Chado-centric modules, Analysis modules and custom built modules. (e.g. Breeders Toolbox currently under construction).
 
 ### Sites Running Tripal
 
-| Site Name | URL |
-|----|----|
-| Pulse Crops Genomics & Breeding | <a href="http://knowpulse2.usask.ca/portal/" class="external free" |
+| Site Name                        | URL                                  |
+|----------------------------------|--------------------------------------|
+| Pulse Crops Genomics & Breeding  | <http://knowpulse2.usask.ca/portal/> |
+| Genome Database for Vaccinium    | <http://www.vaccinium.org>           |
+| Cool Season Food Legume Database | <http://www.gabcsfl.org>             |
+| Cacao Genome Database            | <http://www.cacaogenomedb.org>       |
+| Fagaceae Genome Web              | <http://www.fagaceae.org>            |
+| Citrus Genome Database           | <http://www.citrusgenomedb.org>      |
+| Marine Genomics Project          | <http://www.marinegenomics.org>      |
 
 ### Resources
 
-The Tripal Sourceforge home site where you can find everything about
-Tripal: 
-GMOD Tripal mailing lists:
+The Tripal Sourceforge home site where you can find everything about Tripal: <http://tripal.sourceforge.net>
 
-GMOD Tutorials from previous GMOD schools:
+GMOD Tripal mailing lists: [http://gmod.org/wiki/GMOD_Mailing_Lists](/wiki/GMOD_Mailing_Lists/)
+
+GMOD Tutorials from previous GMOD schools: [http://gmod.org/wiki/Tripal](/wiki/Tripal/)
 
 ### Contributing Organizations
 
-Individuals from these organizations have provided design and coding for
-Tripal
+Individuals from these organizations have provided design and coding for Tripal
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/5c/150px-CUGILogo.png" width="150"
-height="85" alt="150px-CUGILogo.png" />
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/58/150px-USLogo.png" width="150" height="35"
-alt="150px-USLogo.png" />
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/ab/150px-WSULogo.png" width="150" height="44"
-alt="150px-WSULogo.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/5c/150px-CUGILogo.png" width="150" height="85" alt="150px-CUGILogo.png" /> <img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/58/150px-USLogo.png" width="150" height="35" alt="150px-USLogo.png" /> <img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/ab/150px-WSULogo.png" width="150" height="44" alt="150px-WSULogo.png" />
 
 ### Funding
 
-Funding for Tripal has been provided through various grants from the
-USDA, NSF, in-house funding from the Clemson University Genomics
-Institute (CUGI), and Clemson's Cyberinfrastructure and Technology
-Integration (CITI) group.
+Funding for Tripal has been provided through various grants from the USDA, NSF, in-house funding from the Clemson University Genomics Institute (CUGI), and Clemson's Cyberinfrastructure and Technology Integration (CITI) group.
 
 ### Additional Support
 
-- Logistical and community interaction support and has been provided by
- GMOD!!
-- The South Carolina Marine Genomics Consortium with researchers housed
- primarily at the NOAA Hollings Marine Lab in Charleston South Carolina
- provided input and direction for the first versions of Tripal.
+- Logistical and community interaction support and has been provided by GMOD!!
+- The South Carolina Marine Genomics Consortium with researchers housed primarily at the NOAA Hollings Marine Lab in Charleston South Carolina provided input and direction for the first versions of Tripal.
 
 ## Pre-planning
 
 ### IT Infrastructure
 
-Setup of the prerequisites for Tripal can be the most challenging part
-depending on the IT infrastructure currently available for your project.
-Tripal requires a server with adequate resources to handle the expected
-load and systems administration skills to get the machine up and
-running, applications installed and everything properly secure. Tripal
-requires a PostgreSQL databases server, Apache (or equivalent) web
-server, PHP5 and several configuration options to make it all work.
-However, once these prerequisites are met, working with Drupal and
-Tripal are quite easy.
+Setup of the prerequisites for Tripal can be the most challenging part depending on the IT infrastructure currently available for your project. Tripal requires a server with adequate resources to handle the expected load and systems administration skills to get the machine up and running, applications installed and everything properly secure. Tripal requires a PostgreSQL databases server, Apache (or equivalent) web server, PHP5 and several configuration options to make it all work. However, once these prerequisites are met, working with Drupal and Tripal are quite easy.
 
-There are three basic ways you could get a Tripal/Drupal/Chado database
-web server available for your site
+There are three basic ways you could get a Tripal/Drupal/Chado database web server available for your site
 
-1. **Option \#1 In-house dedicated servers:** You may have access to
- servers in your own department or group which you have
- administrative control and wish to install Tripal/Drupal/Chado on
- these.
-2. **Option \#2 Institutional IT support:** Your institution may
- provide IT servers and would support your efforts to install a
- website with database backend.
-3. **Option \#3 Commercial web-hosting:** If options \#1 and \#2 are
- not available to you, commercial web-hosting is an affordable
- option. For large databases you may require a dedicated server.
+1.  **Option \#1 In-house dedicated servers:** You may have access to servers in your own department or group which you have administrative control and wish to install Tripal/Drupal/Chado on these.
+2.  **Option \#2 Institutional IT support:** Your institution may provide IT servers and would support your efforts to install a website with database backend.
+3.  **Option \#3 Commercial web-hosting:** If options \#1 and \#2 are not available to you, commercial web-hosting is an affordable option. For large databases you may require a dedicated server.
 
-After selection of one of the options that works best for you you can
-arrange your database/webserver in the following ways:
+After selection of one of the options that works best for you you can arrange your database/webserver in the following ways:
 
-1. **Arrangement \#1:** The database and web server are housed on a
- single server. *This is the approach taken by this course*. It is
- necessary to gain access to a machine with enough memory (RAM), hard
- disk speed and space, and processor power to handle both services.
-2. **Arrangement \#2:** The database and web server are housed on
- different servers. This provides dedicated resources to each service
- (i.e. web and database).
+1.  **Arrangement \#1:** The database and web server are housed on a single server. *This is the approach taken by this course*. It is necessary to gain access to a machine with enough memory (RAM), hard disk speed and space, and processor power to handle both services.
+2.  **Arrangement \#2:** The database and web server are housed on different servers. This provides dedicated resources to each service (i.e. web and database).
 
 **Selection of an appropriate machine**
 
-Databases are typically bottlenecked by RAM and disk speed. Selection of
-the correct balance of RAM, disk speed, disk size and CPU speed is
-important and dependent on the size of the data. Unfortunately, we have
-only tested production installations of Tripal on a limited number of
-server configurations. The best advice is to consult an IT professional
-who can recommend a server installation tailored for the expected size
-of your data.
+Databases are typically bottlenecked by RAM and disk speed. Selection of the correct balance of RAM, disk speed, disk size and CPU speed is important and dependent on the size of the data. Unfortunately, we have only tested production installations of Tripal on a limited number of server configurations. The best advice is to consult an IT professional who can recommend a server installation tailored for the expected size of your data.
 
-**Note**: Tripal does require command-line access to the web server with
-adequate local file storage for loading of large data files. Be sure to
-check with your service provider to make sure command-line access is
-possible.
+**Note**: Tripal does require command-line access to the web server with adequate local file storage for loading of large data files. Be sure to check with your service provider to make sure command-line access is possible.
 
 ### Technical Skills
 
 Depending on your needs, you may need additional Technical support....
 
-**Tripal already supports my data, what personnel to I need to maintain
-it?**
+**Tripal already supports my data, what personnel to I need to maintain it?**
 
 - Someone to install/setup the IT infrastructure
 - Someone who understands the data to load it properly
 
-**Tripal does not yet support all of my data, but I want to use what's
-been done and expand on it....?**
+**Tripal does not yet support all of my data, but I want to use what's been done and expand on it....?**
 
 - Someone to install/setup the IT infrastructure
 - Someone who understands the data to load it properly
@@ -427,118 +204,89 @@ been done and expand on it....?**
 
 ### Why Use Tripal
 
-Tripal does not yet fully support Chado. We are getting closer, but as
-of now, it is still lacking in many areas... ***So why use Tripal?***
+Tripal does not yet fully support Chado. We are getting closer, but as of now, it is still lacking in many areas... ***So why use Tripal?***
 
-1. If you want to use Chado
-2. You need a web interface
-3. You need CMS capabilities (distributed content editing, user
- management, social networking... i.e. Drupal)
-4. You want to contribute to a community effort to help build a tool
- others can use.
-5. Participate in a community of other database developers using the
- same technology, confronting similar problems and helping each
- other.
-6. It is all open-source and free technology!
+1.  If you want to use Chado
+2.  You need a web interface
+3.  You need CMS capabilities (distributed content editing, user management, social networking... i.e. Drupal)
+4.  You want to contribute to a community effort to help build a tool others can use.
+5.  Participate in a community of other database developers using the same technology, confronting similar problems and helping each other.
+6.  It is all open-source and free technology!
 
 ## Server Setup
 
-The following instructions are for setup of a
-instructions should work for older versions of Ubuntu as well. When
-possible, alternative command-line statements have been added to this
-tutorial as users of other Linux version have provided feedback. Unless
-specifically identified, all commands are for Ubuntu linux.
+The following instructions are for setup of a [Ubuntu linux](http://www.ubuntu.com/) version 11.04 server, although these instructions should work for older versions of Ubuntu as well. When possible, alternative command-line statements have been added to this tutorial as users of other Linux version have provided feedback. Unless specifically identified, all commands are for Ubuntu linux.
 
-The following software packages are needed before installing Drupal or
-Tripal:
+The following software packages are needed before installing Drupal or Tripal:
 
-database. It is not required for successful operation of Tripal but is
-very useful.
+database. It is not required for successful operation of Tripal but is very useful.
 
 ``` enter
- sudo apt-get install phppgadmin
+   sudo apt-get install phppgadmin
 ```
 
-Now navigate to the URL
-\[
-following:
+Now navigate to the URL \[<http://localhost/phppgadmin>\] and you should see the following:
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/8/8f/Phppgadmin.png/800px-Phppgadmin.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/8/8f/Phppgadmin.png/1200px-Phppgadmin.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/8f/Phppgadmin.png 2x"
-width="800" height="669" alt="Phppgadmin.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/8/8f/Phppgadmin.png/800px-Phppgadmin.png" width="800" height="669" alt="Phppgadmin.png" />
 
-Before continuing, we want to password protect PhpPgAdmin using Apache's
-access control mechanisms. To do this, we will create two hidden files
-in the /usr/share/phppgadmin directory. First we need to instruct apache
-to use password protection for PhpPgAdmin. To do this, edit the
-phppgadmin config file for apache:
+Before continuing, we want to password protect PhpPgAdmin using Apache's access control mechanisms. To do this, we will create two hidden files in the /usr/share/phppgadmin directory. First we need to instruct apache to use password protection for PhpPgAdmin. To do this, edit the phppgadmin config file for apache:
 
 ``` enter
- cd /etc/apache2/conf.d
- sudo gedit phppgadmin
+   cd /etc/apache2/conf.d
+   sudo gedit phppgadmin
 ```
 
 Within the Directory stanza add the following:
 
 ``` enter
- AuthType Basic
- AuthName "Password Required"
- AuthUserFile /usr/share/phppgadmin/.htpasswd
- Require User tripaladmin
+   AuthType Basic
+   AuthName "Password Required"
+   AuthUserFile /usr/share/phppgadmin/.htpasswd
+   Require User tripaladmin
 ```
 
-Note: it is necessary that the preceding lines appear below the
-'Directory /usr/share/phppgadmin' line.
+Note: it is necessary that the preceding lines appear below the 'Directory /usr/share/phppgadmin' line.
 
-The lines above instruct apache to use basic authentication, that the
-password file is located at /usr/share/phppgadmin/.htpasswd and the only
-user allowed to login is 'tripaladmin'. Next we need to create the
-password file:
+The lines above instruct apache to use basic authentication, that the password file is located at /usr/share/phppgadmin/.htpasswd and the only user allowed to login is 'tripaladmin'. Next we need to create the password file:
 
 ``` enter
- cd /usr/share/phppgadmin
- sudo htpasswd -c .htpasswd tripaladmin
+   cd /usr/share/phppgadmin
+   sudo htpasswd -c .htpasswd tripaladmin
 ```
 
-The htpasswd command above will create the .htpasswd file and add the
-new user 'tripaladmin'. You will need to set a password when requested.
+The htpasswd command above will create the .htpasswd file and add the new user 'tripaladmin'. You will need to set a password when requested.
 
 Now, restart the webserver:
 
- sudo /etc/init.d/apache2 restart
+      sudo /etc/init.d/apache2 restart
 
 A password should now be required when accessing the PhpPgAdmin page.
 
 ### Prepare Apache
 
-Enable the rewrite module for apache. This is useful so that we can use
-Clean URLs with Drupal. Clean URLs are not required but make the page
-URLs easier to use. We'll discuss clean URLs later.
+Enable the rewrite module for apache. This is useful so that we can use Clean URLs with Drupal. Clean URLs are not required but make the page URLs easier to use. We'll discuss clean URLs later.
 
 ``` enter
- cd /etc/apache2/mods-enabled
- sudo ln -s ../mods-available/rewrite.load
+   cd /etc/apache2/mods-enabled
+   sudo ln -s ../mods-available/rewrite.load
 ```
 
-Next we need to edit the apache configuration file to give Drupal full
-controls of options within the directory root. Edit the
-/etc/apache2/sites-available/000-default file:
+Next we need to edit the apache configuration file to give Drupal full controls of options within the directory root. Edit the /etc/apache2/sites-available/000-default file:
 
 ``` enter
- cd /etc/apache2/sites-available/
- sudo gedit 000-default
+   cd /etc/apache2/sites-available/
+   sudo gedit 000-default
 ```
 
 And change the **AllowOverride** option from **None** to **All**:
 
 ``` enter
- <Directory /var/www/>
- Options Indexes FollowSymLinks MultiViews
- AllowOverride All
- Order allow,deny
- allow from all
- </Directory>
+   <Directory /var/www/>
+      Options Indexes FollowSymLinks MultiViews
+      AllowOverride All
+      Order allow,deny
+      allow from all
+   </Directory>
 ```
 
 Now restart your apache again.
@@ -549,10 +297,7 @@ sudo /etc/init.d/apache2 restart
 
 ## Database Setup
 
-Drupal can run on a MySQL or PostgreSQL database but Chado prefers
-PostgreSQL so that is what we will use for both Drupal and Chado. We
-need to create the Drupal database. The following command can be used to
-create a new database user and database.
+Drupal can run on a MySQL or PostgreSQL database but Chado prefers PostgreSQL so that is what we will use for both Drupal and Chado. We need to create the Drupal database. The following command can be used to create a new database user and database.
 
 First, become the 'postgres' user:
 
@@ -560,9 +305,7 @@ First, become the 'postgres' user:
 sudo su - postgres
 ```
 
-Next, create the new 'tripal' user account. This account will not be a
-"superuser' nor allowed to create new roles, but should be allowed to
-create a database.
+Next, create the new 'tripal' user account. This account will not be a "superuser' nor allowed to create new roles, but should be allowed to create a database.
 
 ``` enter
 createuser -P tripal
@@ -570,11 +313,11 @@ createuser -P tripal
 
 When requested, enter an appropriate password:
 
- Enter password for new role: *********
- Enter it again: *********
- Shall the new role be a superuser? (y/n) n
- Shall the new role be allowed to create databases? (y/n) y
- Shall the new role be allowed to create more new roles? (y/n) n
+      Enter password for new role: *********
+      Enter it again:  *********
+      Shall the new role be a superuser? (y/n) n
+      Shall the new role be allowed to create databases? (y/n) y
+      Shall the new role be allowed to create more new roles? (y/n) n
 
 Finally, create the new database:
 
@@ -592,44 +335,31 @@ exit
 
 ### Software Installation
 
-We want to install Drupal into our web document root (`/var/www`). We
-want to be able to do this as our 'tripal' user. So, first, let's set
-the directory permissions to allow this:
+We want to install Drupal into our web document root (`/var/www`). We want to be able to do this as our 'tripal' user. So, first, let's set the directory permissions to allow this:
 
 ``` enter
- cd /var
- sudo chgrp -R tripal www
- sudo chmod -R g+rw www
+  cd /var
+  sudo chgrp -R tripal www
+  sudo chmod -R g+rw www
 ```
 
-In the command above we set the group of the directory to be **tripal**
-(our user group) and we gave the directory read and write permissions
-for the group.
+In the command above we set the group of the directory to be **tripal** (our user group) and we gave the directory read and write permissions for the group.
 
-Tripal currently requires version 6 of Drupal. Drupal can be freely
-downloaded from the
-
-Tutorial the most recent version of Drupal is version 6.22. The software
-can be downloaded manually from the Drupal website through a web browser
-or we can use the 'wget' command to retrieve it:
+Tripal currently requires version 6 of Drupal. Drupal can be freely downloaded from the <http://www.drupal.org> website. At the writing of this Tutorial the most recent version of Drupal is version 6.22. The software can be downloaded manually from the Drupal website through a web browser or we can use the 'wget' command to retrieve it:
 
 ``` class
- cd /var/www
- wget http://ftp.drupal.org/files/projects/drupal-6.22.tar.gz
+   cd /var/www
+   wget http://ftp.drupal.org/files/projects/drupal-6.22.tar.gz
 ```
 
-Next, we want to install Drupal. We will use the **tar** command to
-uncompress the software:
+Next, we want to install Drupal. We will use the **tar** command to uncompress the software:
 
 ``` enter
- cd /var/www
- tar -zxvf drupal-6.22.tar.gz
+  cd /var/www
+  tar -zxvf drupal-6.22.tar.gz
 ```
 
-Notice that we now have a `drupal-6.22` directory with all of the Drupal
-files. We want the Drupal files to be in our document root, not in a
-'drupal-6.22' subdirectory. So, we'll move the contents of the directory
-up one level:
+Notice that we now have a `drupal-6.22` directory with all of the Drupal files. We want the Drupal files to be in our document root, not in a 'drupal-6.22' subdirectory. So, we'll move the contents of the directory up one level:
 
 ``` enter
 mv drupal-6.22/* ./
@@ -637,126 +367,97 @@ mv drupal-6.22/.htaccess ./
 mv index.html index.html.orig
 ```
 
-**Note:** It is extremely important the the hidden file `.htaccess` is
-also moved (note the second 'mv' command above. Check to make sure this
-file is there
+**Note:** It is extremely important the the hidden file `.htaccess` is also moved (note the second 'mv' command above. Check to make sure this file is there
 
 ``` enter
- ls -l .htaccess
+   ls -l .htaccess
 ```
 
-Notice that the last of the three `mv` commands renames the `index.html`
-file and calls it `index.html.orig`. The `index.html` file was serving
-as the home page for the website. Drupal uses an `index.php` page for
-it's home page but the web server has preference for the `index.html`
-page. So, we move it out of the way.
+Notice that the last of the three `mv` commands renames the `index.html` file and calls it `index.html.orig`. The `index.html` file was serving as the home page for the website. Drupal uses an `index.php` page for it's home page but the web server has preference for the `index.html` page. So, we move it out of the way.
 
 ### Configuration File
 
-Next, we need to tell Drupal how to connect to our database. To do this
-we have to setup a configuration file. Drupal comes with an example
-configuration file which we can borrow.
+Next, we need to tell Drupal how to connect to our database. To do this we have to setup a configuration file. Drupal comes with an example configuration file which we can borrow.
 
 First navigate to the location where the configuration file should go:
 
 ``` enter
- cd /var/www/sites/default/
+  cd /var/www/sites/default/
 ```
 
-Next, copy the example configuration that already exists in the
-directory to be our actual configuration file by renaming it to
-`settings.php`.
+Next, copy the example configuration that already exists in the directory to be our actual configuration file by renaming it to `settings.php`.
 
 ``` enter
- cp default.settings.php settings.php
+  cp default.settings.php settings.php
 ```
 
-Now, we need to edit the configuration file to tell Drupal how to
-connect to our database server. To do this we'll use an easy to use text
-editor **gedit**
+Now, we need to edit the configuration file to tell Drupal how to connect to our database server. To do this we'll use an easy to use text editor **gedit**
 
 ``` enter
- gedit settings.php
+  gedit settings.php
 ```
 
 Find the variable \$db_url and set it to this
 
 ``` enter
- $db_url = 'pgsql://tripal:********@localhost/tripal_demo';
+  $db_url = 'pgsql://tripal:********@localhost/tripal_demo';
 ```
 
-Replace the text '\*\*\*\*\*\*\*\*' with your database password for the
-user 'tripal' created previously.
+Replace the text '\*\*\*\*\*\*\*\*' with your database password for the user 'tripal' created previously.
 
 ### Final directory creation
 
-Finally, we need to create three new directories. The first is the
-`files` directory which Drupal uses for storing uploaded files.
+Finally, we need to create three new directories. The first is the `files` directory which Drupal uses for storing uploaded files.
 
 ``` enter
- cd /var/www/sites/default
- mkdir files
- sudo chown tripal:www-data files
- sudo chmod g+rw files
+  cd /var/www/sites/default
+  mkdir files
+  sudo chown tripal:www-data files
+  sudo chmod g+rw files
 ```
 
-The above command creates the directory but sets the group to be the web
-server (i.e. www) with read/write permissions. This way the web server
-can write to the directory but so can we.
+The above command creates the directory but sets the group to be the web server (i.e. www) with read/write permissions. This way the web server can write to the directory but so can we.
 
-Also, we need to create two new directories, one for storing module
-files we'll be installing and another for themes which we'll also be
-installing later:
+Also, we need to create two new directories, one for storing module files we'll be installing and another for themes which we'll also be installing later:
 
 Now create the modules and themes directory
 
 ``` enter
- cd /var/www/sites/all
- mkdir modules
- mkdir themes
+  cd /var/www/sites/all
+  mkdir modules
+  mkdir themes
 ```
 
 ### Compatibility with other tools
 
-We want to ensure that our Drupal installation doesn't interfere with
-other web-based tools, such as GBrowse. We need update a setting in the
-.htaccess file that came with Drupal which instructs the web server to
-look for both `index.php` and `index.html` files when serving pages.
+We want to ensure that our Drupal installation doesn't interfere with other web-based tools, such as GBrowse. We need update a setting in the .htaccess file that came with Drupal which instructs the web server to look for both `index.php` and `index.html` files when serving pages.
 
 Use 'gedit' to modify the `/var/www.htaccess` file.
 
 ``` enter
- cd /var/www
- gedit .htaccess
+   cd /var/www
+   gedit .htaccess
 ```
 
 Locate the line `DirectoryIndex` and change it to mach the following:
 
 ``` enter
- DirectoryIndex index.php index.html
+  DirectoryIndex index.php index.html
 ```
 
 ### Web-based Steps
 
-Navigate to the installation page of our new web site
+Navigate to the installation page of our new web site <http://localhost/install.php>
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e6/800px-Install1.png" width="800"
-height="475" alt="800px-Install1.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e6/800px-Install1.png" width="800" height="475" alt="800px-Install1.png" />
 
-Click the link in the middle section that reads **Install Drupal in
-English**
+Click the link in the middle section that reads **Install Drupal in English**
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/51/800px-Tripal_Install2.png" width="800"
-height="475" alt="800px-Tripal Install2.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/51/800px-Tripal_Install2.png" width="800" height="475" alt="800px-Tripal Install2.png" />
 
-When the progress bar shows completing the page will switch to a
-configuration page with some final settings.
+When the progress bar shows completing the page will switch to a configuration page with some final settings.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/53/800px-Tripal-install3.png" width="800"
-height="475" alt="800px-Tripal-install3.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/53/800px-Tripal-install3.png" width="800" height="475" alt="800px-Tripal-install3.png" />
 
 Set the following
 
@@ -769,233 +470,125 @@ Set the following
 - Clean URLs: enabled
 - Update Notification: check for updates automatically
 
-Now, click the **Save and Continue** button. You will see a message
-about unable to send an email. This is safe to ignore as email
-capabilities are not fully enabled on this VMWare image. Now, your site
-is enabled. Click the link **Your new site**:
+Now, click the **Save and Continue** button. You will see a message about unable to send an email. This is safe to ignore as email capabilities are not fully enabled on this VMWare image. Now, your site is enabled. Click the link **Your new site**:
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/8c/800px-Tripal_Install4.png" width="800"
-height="475" alt="800px-Tripal Install4.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/8c/800px-Tripal_Install4.png" width="800" height="475" alt="800px-Tripal Install4.png" />
 
 ### Drupal Cron Entry
 
-The last step for installing Drupal is setting up the automate Cron
-entry. The Drupal cron is used to automatically execute necessary
-housekeeping tasks on a regular interval. Cron is a UNIX facility for
-scheduling jobs to run at specific intervals.
+The last step for installing Drupal is setting up the automate Cron entry. The Drupal cron is used to automatically execute necessary housekeeping tasks on a regular interval. Cron is a UNIX facility for scheduling jobs to run at specific intervals.
 
-Drupal itself requires an entry in the crontab to function. To edit the
-cron launch the crontab editor:
+Drupal itself requires an entry in the crontab to function. To edit the cron launch the crontab editor:
 
 ``` enter
- sudo crontab -e
+  sudo crontab -e
 ```
 
-[A word on text editors such as
-nano](/wiki/Linux_Text_Editors).
+[A word on text editors such as nano](/wiki/Linux_Text_Editors/).
 
 Add this line to the crontab
 
 ``` enter
- 0,30 * * * * /usr/bin/wget -O - -q http://localhost/cron.php > /dev/null
+  0,30 * * * * /usr/bin/wget -O - -q http://localhost/cron.php > /dev/null
 ```
 
-Now save the changes. We have now added a UNIX cron job that will occur
-every 30 minutes that will execute the `cron.php` script and cause
-Drupal to perform housekeeping tasks.
+Now save the changes. We have now added a UNIX cron job that will occur every 30 minutes that will execute the `cron.php` script and cause Drupal to perform housekeeping tasks.
 
 ## Explore Drupal
 
 ### User Account Page
 
-All users have an account page. Currently, we are logged in as the
-administrator. The account page is simple for now. Click the **My
-account** link on the left sidebar. You'll see a brief history for the
-user and an **Edit** tab. Users can edit their own information using the
-edit interface:
+All users have an account page. Currently, we are logged in as the administrator. The account page is simple for now. Click the **My account** link on the left sidebar. You'll see a brief history for the user and an **Edit** tab. Users can edit their own information using the edit interface:
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/35/800px-ExplorDrupal1.png" width="800"
-height="475" alt="800px-ExplorDrupal1.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/35/800px-ExplorDrupal1.png" width="800" height="475" alt="800px-ExplorDrupal1.png" />
 
 ### Creating Content
 
-Creation of content in Drupal is very easy. Click the **Create content**
-link on the left sidebar.
+Creation of content in Drupal is very easy. Click the **Create content** link on the left sidebar.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3e/800px-ExplorDrupal2.png" width="800"
-height="475" alt="800px-ExplorDrupal2.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3e/800px-ExplorDrupal2.png" width="800" height="475" alt="800px-ExplorDrupal2.png" />
 
-You'll see two content types that come default with Drupal: Page and
-Story. Here is where a user can add simple new pages to the website
-without knowledge of HTML or CSS. Click the **Page** content type to see
-the interface for creating a new page:
+You'll see two content types that come default with Drupal: Page and Story. Here is where a user can add simple new pages to the website without knowledge of HTML or CSS. Click the **Page** content type to see the interface for creating a new page:
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/52/800px-ExploreDrupal3.png" width="800"
-height="475" alt="800px-ExploreDrupal3.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/52/800px-ExploreDrupal3.png" width="800" height="475" alt="800px-ExploreDrupal3.png" />
 
-You'll notice at the top a **Title** field and a **Body** text box. All
-pages require a title and typically have some sort of content entered in
-the body. Additionally, there are other options that allow someone to
-enter HTML if they would like, save revisions of a page to preserve a
-history and to set authoring and publishing information.
+You'll notice at the top a **Title** field and a **Body** text box. All pages require a title and typically have some sort of content entered in the body. Additionally, there are other options that allow someone to enter HTML if they would like, save revisions of a page to preserve a history and to set authoring and publishing information.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/fc/800px-ExploreDrupal4.png" width="800"
-height="475" alt="800px-ExploreDrupal4.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/fc/800px-ExploreDrupal4.png" width="800" height="475" alt="800px-ExploreDrupal4.png" />
 
-For practice, try to create two new pages. A **Home** page and an
-**About** page for our site. First create the home page and second
-create the about page. Add whatever text you like for the body.
+For practice, try to create two new pages. A **Home** page and an **About** page for our site. First create the home page and second create the about page. Add whatever text you like for the body.
 
 ### Site Administration
 
 #### Content Management
 
-There are many options under the **Administer** link on the left
-sidebar. Here you can manage the site setup, monitor and control
-content, manage users and view reports.
+There are many options under the **Administer** link on the left sidebar. Here you can manage the site setup, monitor and control content, manage users and view reports.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e8/800px-DrupalAdmin1.png" width="800"
-height="633" alt="800px-DrupalAdmin1.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e8/800px-DrupalAdmin1.png" width="800" height="633" alt="800px-DrupalAdmin1.png" />
 
-We will not explore all of the options here but will visit a few of the
-more important ones for this tutorial. First, click the **Content
-Management** link on the left sidebar. You'll see different options.
+We will not explore all of the options here but will visit a few of the more important ones for this tutorial. First, click the **Content Management** link on the left sidebar. You'll see different options.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/88/800px-DrupalAdminContent.png" width="800"
-height="633" alt="800px-DrupalAdminContent.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/88/800px-DrupalAdminContent.png" width="800" height="633" alt="800px-DrupalAdminContent.png" />
 
-Click the **Content** link. The page shows all content available on the
-site. You will see the "About" and "Home" pages you created previously:
+Click the **Content** link. The page shows all content available on the site. You will see the "About" and "Home" pages you created previously:
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/fd/800px-DrupalContent.png" width="800"
-height="633" alt="800px-DrupalContent.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/fd/800px-DrupalContent.png" width="800" height="633" alt="800px-DrupalContent.png" />
 
-You'll also notice a set of drop down boxes for filtering the content.
-For sites with many different content types and pages this helps to find
-content. You can use this list to click to view each page or to edit.
+You'll also notice a set of drop down boxes for filtering the content. For sites with many different content types and pages this helps to find content. You can use this list to click to view each page or to edit.
 
 #### Site Building
 
 ##### Modules
 
-Click the **Site Building** link on the let sidebar under the
-**Administer** link. You'll see several new menu options: Blocks, Menus,
-Modules and Themes. First click **Modules**
+Click the **Site Building** link on the let sidebar under the **Administer** link. You'll see several new menu options: Blocks, Menus, Modules and Themes. First click **Modules**
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/43/800px-AdminModules.png" width="800"
-height="633" alt="800px-AdminModules.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/43/800px-AdminModules.png" width="800" height="633" alt="800px-AdminModules.png" />
 
-Here is where you will see the various modules that make up Drupal. Take
-a minute to scroll through the list of these and read some of the
-descriptions. The modules you see here are core modules that come with
-Drupal. Those that are checked come pre-enabled. Those that are not
-checked we will need to install. For this tutorial we will need two
-additional modules that are not yet installed. Locate the modules
-**Path** and **Search** and check the box next to each of those. Scroll
-to the bottom and click 'Save configuration'.
+Here is where you will see the various modules that make up Drupal. Take a minute to scroll through the list of these and read some of the descriptions. The modules you see here are core modules that come with Drupal. Those that are checked come pre-enabled. Those that are not checked we will need to install. For this tutorial we will need two additional modules that are not yet installed. Locate the modules **Path** and **Search** and check the box next to each of those. Scroll to the bottom and click 'Save configuration'.
 
-The Path and Search modules are now installed. The Search module enables
-site-wide searching capabilities for our site and the Path module
-enables alternative naming of page URLs (we will discuss later).
+The Path and Search modules are now installed. The Search module enables site-wide searching capabilities for our site and the Path module enables alternative naming of page URLs (we will discuss later).
 
 ##### Themes
 
-Next, click the **Themes** link under **Administer** → **Site Building**
-on the left sidebar.
+Next, click the **Themes** link under **Administer** → **Site Building** on the left sidebar.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/1a/800px-DrupalThemes.png" width="800"
-height="633" alt="800px-DrupalThemes.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/1a/800px-DrupalThemes.png" width="800" height="633" alt="800px-DrupalThemes.png" />
 
-Here, you'll see a list of themes that come with Drupal by default. If
-you scroll down you'll see that one theme named **Garland** is enabled
-and set as default. The current look of the site is using the Garland
-them. Change the them by checking the **Enable** checkbox and the
-**default** radio button for the **Pushbutton** theme and then clicking
-**Save configuration**. Now you'll see that the theme has changed.
+Here, you'll see a list of themes that come with Drupal by default. If you scroll down you'll see that one theme named **Garland** is enabled and set as default. The current look of the site is using the Garland them. Change the them by checking the **Enable** checkbox and the **default** radio button for the **Pushbutton** theme and then clicking **Save configuration**. Now you'll see that the theme has changed.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/8d/800px-DrupalThemes2.png" width="800"
-height="522" alt="800px-DrupalThemes2.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/8d/800px-DrupalThemes2.png" width="800" height="522" alt="800px-DrupalThemes2.png" />
 
 ##### Blocks
 
-Blocks in Drupal are used to provide content in regions of a Drupal
-theme. For example, navigate to **Administer** → **Site Building** →
-**Blocks**.
+Blocks in Drupal are used to provide content in regions of a Drupal theme. For example, navigate to **Administer** → **Site Building** → **Blocks**.
 
-You'll see that regions of the theme have been identified. Within the
-**Sky** theme you can see the regions with dashed lines around them.
-Also, you'll see a list of available blocks. You can select where blocks
-will appear by selecting the region in the drop down list. Blocks may
-also be hidden, if desired, by selecting **\<none\>** in the dropdown.
+You'll see that regions of the theme have been identified. Within the **Sky** theme you can see the regions with dashed lines around them. Also, you'll see a list of available blocks. You can select where blocks will appear by selecting the region in the drop down list. Blocks may also be hidden, if desired, by selecting **\<none\>** in the dropdown.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/77/Drupal_blocks1.png/800px-Drupal_blocks1.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/77/Drupal_blocks1.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/77/Drupal_blocks1.png 2x"
-width="800" height="708" alt="Drupal blocks1.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/77/Drupal_blocks1.png/800px-Drupal_blocks1.png" width="800" height="708" alt="Drupal blocks1.png" />
 
-Take time to turn on and off blocks to see where they appear. Re-arrange
-blocks by dragging and dropping the cross-hairs beside each one. Be sure
-to leave the blocks in the configuration shown in the image below
-finished:
+Take time to turn on and off blocks to see where they appear. Re-arrange blocks by dragging and dropping the cross-hairs beside each one. Be sure to leave the blocks in the configuration shown in the image below finished:
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/3/3b/Drupal_blocks2.png/800px-Drupal_blocks2.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3b/Drupal_blocks2.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3b/Drupal_blocks2.png 2x"
-width="800" height="708" alt="Drupal blocks2.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/3/3b/Drupal_blocks2.png/800px-Drupal_blocks2.png" width="800" height="708" alt="Drupal blocks2.png" />
 
 ##### Menus
 
-Drupal provides an interface for working with menus, including adding
-new menu items to an existing menu or for creating new menus. For the
-exercise in the Blocks section above we added the **Primary links** menu
-to the **Content top** section of the Sky theme. To view the **Primary
-links** menu, navigate to **Administer** → **Site building** →
-**Menus**.
+Drupal provides an interface for working with menus, including adding new menu items to an existing menu or for creating new menus. For the exercise in the Blocks section above we added the **Primary links** menu to the **Content top** section of the Sky theme. To view the **Primary links** menu, navigate to **Administer** → **Site building** → **Menus**.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/2/2a/Drupal_menus1.png/800px-Drupal_menus1.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/2a/Drupal_menus1.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/2a/Drupal_menus1.png 2x"
-width="800" height="613" alt="Drupal menus1.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/2/2a/Drupal_menus1.png/800px-Drupal_menus1.png" width="800" height="613" alt="Drupal menus1.png" />
 
 Select the menu **Primary links**. You'll see it currently has no item.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/8/81/Drupal_menus2.png/800px-Drupal_menus2.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/81/Drupal_menus2.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/81/Drupal_menus2.png 2x"
-width="800" height="613" alt="Drupal menus2.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/8/81/Drupal_menus2.png/800px-Drupal_menus2.png" width="800" height="613" alt="Drupal menus2.png" />
 
-As a demonstration for working with menus we'll add two menu items for
-the Home and About pages we created earlier. To do so, click the **Add
-item** tab. You will see a form for providing information about the menu
-item to be added.
+As a demonstration for working with menus we'll add two menu items for the Home and About pages we created earlier. To do so, click the **Add item** tab. You will see a form for providing information about the menu item to be added.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/f/fd/Drupal_menus3.png/800px-Drupal_menus3.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/fd/Drupal_menus3.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/fd/Drupal_menus3.png 2x"
-width="800" height="613" alt="Drupal menus3.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/f/fd/Drupal_menus3.png/800px-Drupal_menus3.png" width="800" height="613" alt="Drupal menus3.png" />
 
 The first field is the path. We need to find the path for our home page.
 
-The path for a page can be found in the address bar for the page. In
-Drupal pages of content are generally referred to as **nodes**. So, in
-the address bar for our home page you'll see the address is
+The path for a page can be found in the address bar for the page. In Drupal pages of content are generally referred to as **nodes**. So, in the address bar for our home page you'll see the address is <http://localhost/node/1>. Our about page should be <http://localhost/node/2> (i.e the first and second pages we created).
 
-pages we created).
-
-The path for each of these nodes is simply `node/1` and `node/2`.
-Returning to our tab where we are adding a menu item, enter the path
-`node/1`. We will set the fields in this ways:
+The path for each of these nodes is simply `node/1` and `node/2`. Returning to our tab where we are adding a menu item, enter the path `node/1`. We will set the fields in this ways:
 
 - Path: node/1
 - Menu Link Title: Home
@@ -1005,300 +598,196 @@ Returning to our tab where we are adding a menu item, enter the path
 - Parent item: \<primary links\>
 - Weight: 0
 
-The settings above will give the menu link a title of **Home** and put
-it on the **Primary Links** menu. We now have a **Home** menu item in
-the top just under the header, and our **Home** menu item now appears in
-the list of menu items for the **Primary Links** menu
+The settings above will give the menu link a title of **Home** and put it on the **Primary Links** menu. We now have a **Home** menu item in the top just under the header, and our **Home** menu item now appears in the list of menu items for the **Primary Links** menu
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/73/Druapl_menus4.png/800px-Druapl_menus4.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/73/Druapl_menus4.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/73/Druapl_menus4.png 2x"
-width="800" height="613" alt="Druapl menus4.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/73/Druapl_menus4.png/800px-Druapl_menus4.png" width="800" height="613" alt="Druapl menus4.png" />
 
-Using the instructions above to add a second menu item for our about page
-and arrange. Use the 'weight' value so that our Home link appears first
-and the About link appears second.
+Using the instructions above to add a second menu item for our about page and arrange. Use the 'weight' value so that our Home link appears first and the About link appears second.
 
 ##### URL Path
 
-As mentioned previously, the URL paths for our pages have `node/1` and
-`node/2` in the address. This is not very intuitive for site visitors.
-Earlier we enabled the **Path** module. This module will allow us to set
-a more human-readable path for our pages.
+As mentioned previously, the URL paths for our pages have `node/1` and `node/2` in the address. This is not very intuitive for site visitors. Earlier we enabled the **Path** module. This module will allow us to set a more human-readable path for our pages.
 
-To set a path, click on our new **About** page in the new menu link at
-the top and click the **Edit** tab. Scroll to the bottom of the edit
-page and you'll see a section titled **URL path setting**. click to open
-this section.
+To set a path, click on our new **About** page in the new menu link at the top and click the **Edit** tab. Scroll to the bottom of the edit page and you'll see a section titled **URL path setting**. click to open this section.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/ad/Drupal_url.png/800px-Drupal_url.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/ad/Drupal_url.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/ad/Drupal_url.png 2x"
-width="800" height="336" alt="Drupal url.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/ad/Drupal_url.png/800px-Drupal_url.png" width="800" height="336" alt="Drupal url.png" />
 
-Since this is our about page, we simply want the URL to be
+Since this is our about page, we simply want the URL to be <http://localhost/about>. To do this, just add the word **about** in the text box. You will now notice that the URL for this page is no longer <http://localhost/node/2> but now <http://localhost/about>. Although, both links will still get you to our About page.
 
-**about** in the text box. You will now notice that the URL for this
-page is no longer
-
-still get you to our About page.
-
-Now, use the instructions described above to set a path of 'home' for
-our home page.
+Now, use the instructions described above to set a path of 'home' for our home page.
 
 ##### Site Configuration
 
-There are many options under the **Administer** → **Site configuration**
-page. Here we will only look at one of these at the moment--the **Site
-Information** page.
+There are many options under the **Administer** → **Site configuration** page. Here we will only look at one of these at the moment--the **Site Information** page.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/d/d3/Drupal_config.png/800px-Drupal_config.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/d3/Drupal_config.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/d3/Drupal_config.png 2x"
-width="800" height="613" alt="Drupal config.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/d/d3/Drupal_config.png/800px-Drupal_config.png" width="800" height="613" alt="Drupal config.png" />
 
-Here you will find the configuration options we set when installing the
-site. You can change the site name, add a slogan, mission and footer
-text to the. Towards the bottom there is a text box titled **Default
-front page**. This is where we can tell Drupal to use our new **Home**
-page we created as the first page visitors see when the view the site.
-In this text box enter the text `node/1`. This is the address of our
-home page. We must use the node number here and not our new URL pat of
-'home' that we just created. Let's change the name of our site from
-**Tripal demo** to **Fly Genes Database** and add a slogan: **Resources
-for Fly Genomics**.
+Here you will find the configuration options we set when installing the site. You can change the site name, add a slogan, mission and footer text to the. Towards the bottom there is a text box titled **Default front page**. This is where we can tell Drupal to use our new **Home** page we created as the first page visitors see when the view the site. In this text box enter the text `node/1`. This is the address of our home page. We must use the node number here and not our new URL pat of 'home' that we just created. Let's change the name of our site from **Tripal demo** to **Fly Genes Database** and add a slogan: **Resources for Fly Genomics**.
 
-Now, click the **Save configuration** button at the bottom. You'll see
-our site name has changed at the top. Also, if we click the logo image
-at the top of the site and it will take you to the front page with our
-new home page appearing.
+Now, click the **Save configuration** button at the bottom. You'll see our site name has changed at the top. Also, if we click the logo image at the top of the site and it will take you to the front page with our new home page appearing.
 
 ### User Accounts
 
-For this tutorial, we will not discuss in depth the user management
-infrastructure except to point out:
+For this tutorial, we will not discuss in depth the user management infrastructure except to point out:
 
 - User accounts can be created
 - Users are assigned to various roles
-- Permissions for those roles can be set to allow groups of users
- certain administrative rights or access to specific data.
+- Permissions for those roles can be set to allow groups of users certain administrative rights or access to specific data.
 
-Explore the Drupal **User Management** menu to see how users can be
-created, added to roles with specific permissions.
+Explore the Drupal **User Management** menu to see how users can be created, added to roles with specific permissions.
 
 ## Prepare Drupal for Tripal
 
 ### Theme Installation
 
-Drupal allows us to install new themes. Installation of themes involves
-these steps:
+Drupal allows us to install new themes. Installation of themes involves these steps:
 
-1. Locate and download a theme from the Drupal website
- (<a href="http://www.drupal.org/themes" class="external free" rel="nofollow">http://www.drupal.org/themes</a>)
-2. Unpack the theme in the /var/www/sites/all/themes directory
-3. Return to the Drupal **Administer** → **Site Building** → **Themes**
- page and enable the theme
+1.  Locate and download a theme from the Drupal website (<http://www.drupal.org/themes>)
+2.  Unpack the theme in the /var/www/sites/all/themes directory
+3.  Return to the Drupal **Administer** → **Site Building** → **Themes** page and enable the theme
 
-For this tutorial, we will use the Sky theme which is available from
+For this tutorial, we will use the Sky theme which is available from <http://drupal.org/project/sky>
 
 ``` enter
- cd /var/www/sites/all/themes
- wget http://ftp.drupal.org/files/projects/sky-6.x-3.11.tar.gz
- tar -zxvf sky-6.x-3.11.tar.gz
+  cd /var/www/sites/all/themes
+  wget http://ftp.drupal.org/files/projects/sky-6.x-3.11.tar.gz
+  tar -zxvf sky-6.x-3.11.tar.gz
 ```
 
-This should unpack the theme for us. Now, navigate to **Administer** →
-**Site Building** → **Themes** and enable the 'Sky' theme:
+This should unpack the theme for us. Now, navigate to **Administer** → **Site Building** → **Themes** and enable the 'Sky' theme:
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/2e/800px-DrupalThemes3.png" width="800"
-height="522" alt="800px-DrupalThemes3.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/2e/800px-DrupalThemes3.png" width="800" height="522" alt="800px-DrupalThemes3.png" />
 
-The sky theme was obtained at this address:
+The sky theme was obtained at this address: <http://drupal.org/project/sky>
 
 ### Theme Configuration
 
-Here we return to theming. There are several configuration options that
-are available to help customize the theme for your site. These can be
-found by navigating to the **Administer** → **Site Building** →
-**Themes** page and clicking the **Configure** tab near the top.
+Here we return to theming. There are several configuration options that are available to help customize the theme for your site. These can be found by navigating to the **Administer** → **Site Building** → **Themes** page and clicking the **Configure** tab near the top.
 
-Appearing under the **Configure** link will be small menu with a listing
-of every theme we have enabled. You should see the **Sky** theme at the
-end of this list. Click that theme because that is the one we are using
-and want to configure:
+Appearing under the **Configure** link will be small menu with a listing of every theme we have enabled. You should see the **Sky** theme at the end of this list. Click that theme because that is the one we are using and want to configure:
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/d5/800px-DrupalSkyTheme.png" width="800"
-height="477" alt="800px-DrupalSkyTheme.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/d5/800px-DrupalSkyTheme.png" width="800" height="477" alt="800px-DrupalSkyTheme.png" />
 
-Here you can turn on and off the presence of the logo, site name,
-slogan, mission statement, etc. For this particular theme we can also
-adjust background colors and images, link colors, font style and size,
-and more. Notice when we added a slogan in the previous step that it did
-not appear anywhere on the site. To make it appear, check the box next
-to **Slogan**.
+Here you can turn on and off the presence of the logo, site name, slogan, mission statement, etc. For this particular theme we can also adjust background colors and images, link colors, font style and size, and more. Notice when we added a slogan in the previous step that it did not appear anywhere on the site. To make it appear, check the box next to **Slogan**.
 
-We also want to add a new logo for our site. Since we'll be loading fly
-data we want to add a picture of a fruit fly as our logo. We will use
-the following image:
+We also want to add a new logo for our site. Since we'll be loading fly data we want to add a picture of a fruit fly as our logo. We will use the following image:
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/2d/Drosophila.png" width="123" height="75"
-alt="Drosophila.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/2d/Drosophila.png" width="123" height="75" alt="Drosophila.png" />
 
-This image was taken from Wikimedia Commons
-(
-Right-click on this image and download it somewhere on your machine.
-Next, return to our Drupal theme configuration page and use the Logo
-file upload interface on the page to upload this file as our logo.
+This image was taken from Wikimedia Commons (<http://commons.wikimedia.org/wiki/File:Drosophila.png>). Right-click on this image and download it somewhere on your machine. Next, return to our Drupal theme configuration page and use the Logo file upload interface on the page to upload this file as our logo.
 
 Also set the following for the theme:
 
-- The dark blue header is a bit too dark for our logo image. So, let's
- add a different color that. Find the text box for the header
- background color and enter this color: '#EE2222' (red color).
+- The dark blue header is a bit too dark for our logo image. So, let's add a different color that. Find the text box for the header background color and enter this color: '#EE2222' (red color).
 - Set the 'Custom Layout Width' to be 1200px to give us more room
-- Set the height of the header to be 120px to give a bit more room in
- the header as well.
+- Set the height of the header to be 120px to give a bit more room in the header as well.
 
-Then, click the **Save Configuration** button at the bottom. We now have
-a new logo and our slogan appears.
+Then, click the **Save Configuration** button at the bottom. We now have a new logo and our slogan appears.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/47/800px-DrupalLogo.png" width="800"
-height="477" alt="800px-DrupalLogo.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/47/800px-DrupalLogo.png" width="800" height="477" alt="800px-DrupalLogo.png" />
 
 ### Module Installation
 
-We can install new extension modules which we will need later. For this
-workshop we have several modules that we will need to install but which
-do not yet appear in the list of modules. To do this, we must follow
-these steps:
+We can install new extension modules which we will need later. For this workshop we have several modules that we will need to install but which do not yet appear in the list of modules. To do this, we must follow these steps:
 
-1. Locate and download the extension modules from the Drupal website
-2. Unpack the module in the /var/www/sites/all/modules directory
-3. Check for a README.txt or INSTALL.txt for any further instructions
- for installation of the module
-4. Return the the Drupal 'Administer' -\> 'Site Building' -\> 'Modules'
- page and enable the module.
+1.  Locate and download the extension modules from the Drupal website
+2.  Unpack the module in the /var/www/sites/all/modules directory
+3.  Check for a README.txt or INSTALL.txt for any further instructions for installation of the module
+4.  Return the the Drupal 'Administer' -\> 'Site Building' -\> 'Modules' page and enable the module.
 
-For an example, let's install the **Views** module needed for this
-workshop. The Views module can be found here:
-
-current version as of the writing of this tutorial:
+For an example, let's install the **Views** module needed for this workshop. The Views module can be found here: <http://drupal.org/project/views>. We will download the current version as of the writing of this tutorial:
 
 ``` enter
- cd /var/www/sites/all/modules
- wget http://ftp.drupal.org/files/projects/views-6.x-2.12.tar.gz
+  cd /var/www/sites/all/modules
+  wget http://ftp.drupal.org/files/projects/views-6.x-2.12.tar.gz
 ```
 
 Now unpack the module:
 
 ``` enter
- tar -zxvf views-6.x-2.12.tar.gz
+  tar -zxvf views-6.x-2.12.tar.gz
 ```
 
 Check the README for additional installation instructions
 
 ``` enter
- cd views
- ls
- less README.txt
+  cd views
+  ls
+  less README.txt
 ```
 
-*Use the space-bar to scroll through the README.txt file. Hit the 'q'
-key to quit*
+*Use the space-bar to scroll through the README.txt file. Hit the 'q' key to quit*
 
-There are no other installation steps besides what we've done. So return
-to the **Administer** → **Site Building** → **Modules** page and enable
-the module.
+There are no other installation steps besides what we've done. So return to the **Administer** → **Site Building** → **Modules** page and enable the module.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/03/800px-DrupalViews.png" width="800"
-height="491" alt="800px-DrupalViews.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/03/800px-DrupalViews.png" width="800" height="491" alt="800px-DrupalViews.png" />
 
-Notice that the Views package provided three different related modules
-and they all appear under a **Views** category.
+Notice that the Views package provided three different related modules and they all appear under a **Views** category.
 
-for this Tutorial, the Chaos tools, CCK, JQuery UI, Devel, Node Privacy
-by Role, and Panels modules should also be downloaded and installed
-following the same instructions above
+for this Tutorial, the Chaos tools, CCK, JQuery UI, Devel, Node Privacy by Role, and Panels modules should also be downloaded and installed following the same instructions above
 
 ``` enter
- cd /var/www/sites/all/modules
- wget http://ftp.drupal.org/files/projects/ctools-6.x-1.8.tar.gz
- wget http://ftp.drupal.org/files/projects/panels-6.x-3.9.tar.gz
- wget http://ftp.drupal.org/files/projects/jquery_ui-6.x-1.5.tar.gz
- wget http://ftp.drupal.org/files/projects/cck-6.x-2.9.tar.gz
- wget http://ftp.drupal.org/files/projects/devel-6.x-1.26.tar.gz
+   cd /var/www/sites/all/modules
+   wget http://ftp.drupal.org/files/projects/ctools-6.x-1.8.tar.gz
+   wget http://ftp.drupal.org/files/projects/panels-6.x-3.9.tar.gz
+   wget http://ftp.drupal.org/files/projects/jquery_ui-6.x-1.5.tar.gz
+   wget http://ftp.drupal.org/files/projects/cck-6.x-2.9.tar.gz
+   wget http://ftp.drupal.org/files/projects/devel-6.x-1.26.tar.gz
 ```
 
-For JQuery UI the README file indicates we need to install the JQuery UI
-package before we can enable this module. We must first get this package
-from online.
+For JQuery UI the README file indicates we need to install the JQuery UI package before we can enable this module. We must first get this package from online.
 
 Here is a quick command for downloading this file
 
 ``` enter
- cd /var/www/sites/all/modules/jquery_ui
- wget http://jquery-ui.googlecode.com/files/jquery.ui-1.6.zip
+  cd /var/www/sites/all/modules/jquery_ui
+  wget http://jquery-ui.googlecode.com/files/jquery.ui-1.6.zip
 ```
 
 Now unzip the package and rename it according to the instructions
 
 ``` enter
- unzip jquery.ui-1.6.zip
- mv jquery.ui-1.6 jquery.ui
+  unzip jquery.ui-1.6.zip
+  mv jquery.ui-1.6 jquery.ui
 ```
 
 Now, return to our Drupal website and enable the modules.
 
-For Chaos Tools, enable these modules under the *Chaos tool suite*
-category:
+For Chaos Tools, enable these modules under the *Chaos tool suite* category:
 
- * Chaos tools
- * Custom content panes
- * Page Manager
- * Views content panes
+     * Chaos tools
+     * Custom content panes
+     * Page Manager
+     * Views content panes
 
 Enables these modules under the **Panels** category:
 
- * Mini panels
- * Panel nodes
- * Panels
+     * Mini panels
+     * Panel nodes
+     * Panels
 
-Enable the JQuery module. which is found under the **User Interface**
-category.
+Enable the JQuery module. which is found under the **User Interface** category.
 
 Enable all modules under the **CCK** category.
 
 Enable these modules under the **Devel** category:
 
- * Devel
+      * Devel
 
 For reference, the modules installed above can be found here:
 
-- CTools:
- 
-- Views: 
-- Panels:
- 
-- JQuery-ui:
- 
-- CCK: 
-- Devel: 
+- CTools: <http://drupal.org/project/ctools>
+- Views: <http://drupal.org/project/views>
+- Panels: <http://drupal.org/project/panels>
+- JQuery-ui: <http://drupal.org/project/jquery_ui>
+- CCK: <http://drupal.org/project/cck>
+- Devel: <http://drupal.org/project/devel>
+
 ## Tripal Installation
 
 ### Main Package Installation
 
-First, we need to download Tripal. Tripal can be easily downloaded from
-the website
-
-download link at the top left of the home page, or by clicking the
-'Download' menu item. Installing the Tripal package is the same as for
-the other modules. In the example code below we retrieve the Tripal
-package using a 'wget' command:
+First, we need to download Tripal. Tripal can be easily downloaded from the website <http://tripal.sourceforge.net> by following the download link at the top left of the home page, or by clicking the 'Download' menu item. Installing the Tripal package is the same as for the other modules. In the example code below we retrieve the Tripal package using a 'wget' command:
 
 ``` enter
 cd /var/www/sites/all/modules
@@ -1306,61 +795,40 @@ wget http://sourceforge.net/projects/tripal/files/tripal-6.x-0.3.1b.tar.gz
 tar -zxvf tripal-6.x-0.3.1b.tar.gz
 ```
 
-Next, we need to move the Tripal base theme 'theme_tripal' directory to
-the /var/www/sites/all/themes directory so that Drupal can find it:
+Next, we need to move the Tripal base theme 'theme_tripal' directory to the /var/www/sites/all/themes directory so that Drupal can find it:
 
 ``` enter
 mv tripal-6.x-0.3.1b/theme_tripal /var/www/sites/all/themes
 ```
 
-There are no special instructions for installing Tripal other than
-copying the files so we will now navigate to the **Administer** → **Site
-Building** → **Modules** page to install Tripal. Here you'll see a set
-of modules under the category: **Tripal**.
+There are no special instructions for installing Tripal other than copying the files so we will now navigate to the **Administer** → **Site Building** → **Modules** page to install Tripal. Here you'll see a set of modules under the category: **Tripal**.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/ef/800px-TripalModules.png" width="800"
-height="477" alt="800px-TripalModules.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/ef/800px-TripalModules.png" width="800" height="477" alt="800px-TripalModules.png" />
 
-Enable the module **Tripal core** only. There is now a **Tripal
-Management** link under **Administer** with several sub items:
+Enable the module **Tripal core** only. There is now a **Tripal Management** link under **Administer** with several sub items:
 
 - Install Chado v1.11
 - Jobs
 - Materialized Views
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/c/c5/Tripal_management1.png/800px-Tripal_management1.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c5/Tripal_management1.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c5/Tripal_management1.png 2x"
-width="800" height="613" alt="Tripal management1.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/c/c5/Tripal_management1.png/800px-Tripal_management1.png" width="800" height="613" alt="Tripal management1.png" />
 
 ### Tripal Extension Module Installation
 
-In this tutorial we will also be using several of the Tripal extension
-modules. Extension modules provide additional functionality not provided
-by the main Tripal package. Anyone may create new extensions using the
-Tripal API. To install Extension modules we follow the same pattern as
-described previously for installing all modules. Exnteion modules can be
-download from the Tripal website's extension page:
+In this tutorial we will also be using several of the Tripal extension modules. Extension modules provide additional functionality not provided by the main Tripal package. Anyone may create new extensions using the Tripal API. To install Extension modules we follow the same pattern as described previously for installing all modules. Exnteion modules can be download from the Tripal website's extension page: <http://tripal.sourceforge.net/?q=extensions>.
 
-For this tutorial we will use four extension modules. Before proceeding,
-download and uncompress into the /var/www/sites/all/modules directory
-the following Tripal extensions
+For this tutorial we will use four extension modules. Before proceeding, download and uncompress into the /var/www/sites/all/modules directory the following Tripal extensions
 
 - tripal_analysis_blast-0.3.1b-0.1
 - tripal_analysis_go-0.3.1b-0.1
 - tripal_analysis_interpro-0.3.1b-0.1
 - tripal_analysis_kegg-0.3.1b-0.1
 
-Extension modules have one extra step after installation which is to
-copy any theme updates to the /var/www/sites/all/themes/theme_tripal
-directory. Each extension has it's own 'theme' directory that needs to
-be copied. The following command will copy all the theme files and place
-them in the correct location:
+Extension modules have one extra step after installation which is to copy any theme updates to the /var/www/sites/all/themes/theme_tripal directory. Each extension has it's own 'theme' directory that needs to be copied. The following command will copy all the theme files and place them in the correct location:
 
 ``` enter
- cd /var/www/sites/all/modules
- cp -R tripal_analysis*/theme/* /var/www/sites/all/themes/theme_tripal
+   cd /var/www/sites/all/modules
+   cp -R tripal_analysis*/theme/* /var/www/sites/all/themes/theme_tripal
 ```
 
 Do not enable these modules in Drupal just yet. We will do that later.
@@ -1369,108 +837,64 @@ Do not enable these modules in Drupal just yet. We will do that later.
 
 ### Installing Chado
 
-The first thing we want to do is install Chado. If Chado is already
-installed in another database then Tripal can use that Chado as well.
-However, for better compatibility with all functionality of Drupal it is
-best if Drupal and Chado live in the same database. Instructions for
-integrating Tripal with an external Chado database are provided on the
-Tripal website but will not be shown in this tutorial
+The first thing we want to do is install Chado. If Chado is already installed in another database then Tripal can use that Chado as well. However, for better compatibility with all functionality of Drupal it is best if Drupal and Chado live in the same database. Instructions for integrating Tripal with an external Chado database are provided on the Tripal website but will not be shown in this tutorial
 
-To install Chado, simply navigate to the page **Administer** → **Tripal
-Management** → **Install Chado v1.11**, read the warning message and
-click **Install Chado** when ready.
+To install Chado, simply navigate to the page **Administer** → **Tripal Management** → **Install Chado v1.11**, read the warning message and click **Install Chado** when ready.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a5/800px-TripalInstallChado.png" width="800"
-height="362" alt="800px-TripalInstallChado.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a5/800px-TripalInstallChado.png" width="800" height="362" alt="800px-TripalInstallChado.png" />
 
-A message will then be given that says
-`"Job 'Install Chado' submitted. Click the jobs page for status"`. If we
-then click the link *jobs page* we can then see our job in the list:
+A message will then be given that says `"Job 'Install Chado' submitted. Click the jobs page for status"`. If we then click the link *jobs page* we can then see our job in the list:
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/c/c8/Tripal_Jobs1.png/800px-Tripal_Jobs1.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c8/Tripal_Jobs1.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c8/Tripal_Jobs1.png 2x"
-width="800" height="613" alt="Tripal Jobs1.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/c/c8/Tripal_Jobs1.png/800px-Tripal_Jobs1.png" width="800" height="613" alt="Tripal Jobs1.png" />
 
 We will continue our installation of Chado in the next section.
 
 ### Jobs Management
 
-The jobs management subsystem allows modules to submit long-running
-jobs, on behalf of site administrators or site visitors. Often, long
-running jobs can time out on the web server and fail to complete. The
-jobs system runs separately in the background using the command-line on
-an automated schedule but jobs are submitted through the web interface
-by users.
+The jobs management subsystem allows modules to submit long-running jobs, on behalf of site administrators or site visitors. Often, long running jobs can time out on the web server and fail to complete. The jobs system runs separately in the background using the command-line on an automated schedule but jobs are submitted through the web interface by users.
 
-So, in the example above we now see a job for installing Chado. The job
-view page provides details such as the name of the job, The user who
-submitted the job, dates that the job was submitted and job status.
+So, in the example above we now see a job for installing Chado. The job view page provides details such as the name of the job, The user who submitted the job, dates that the job was submitted and job status.
 
 Jobs in the queue can be executed in two ways:
 
 - Manually through a command-line call
 - Using the UNIX cron to automatically launch the command-line
 
-When we installed Drupal we installed a Cron job to allow the software
-to run housekeeping tasks on a regular bases. Tripal needs a cron entry
-as well to allow for regular execution of jobs in the queue. We will
-need to add a second cron entry:
+When we installed Drupal we installed a Cron job to allow the software to run housekeeping tasks on a regular bases. Tripal needs a cron entry as well to allow for regular execution of jobs in the queue. We will need to add a second cron entry:
 
 ``` enter
- sudo crontab -e
+   sudo crontab -e
 ```
 
-[A word on text editors such as
-nano](/wiki/Linux_Text_Editors).
+[A word on text editors such as nano](/wiki/Linux_Text_Editors/).
 
 Add this line to the crontab
 
 ``` enter
- 0,15,30,45 * * * * (cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator ) > /dev/null
+   0,15,30,45 * * * * (cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator ) > /dev/null
 ```
 
-This entry will run the Tripal cron every 15 minutes as the
-administrator user. For this tutorial we do not want to wait 15 minutes
-at the most to execute our jobs. So, we will run the jobs manually. We
-will execute the same command that we used in the cron above:
+This entry will run the Tripal cron every 15 minutes as the administrator user. For this tutorial we do not want to wait 15 minutes at the most to execute our jobs. So, we will run the jobs manually. We will execute the same command that we used in the cron above:
 
 ``` enter
- cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
+  cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
 ```
 
 We should now see that Chado is being installed!
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/ae/800px-TripalChadoInstalled.png"
-width="800" height="360" alt="800px-TripalChadoInstalled.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/ae/800px-TripalChadoInstalled.png" width="800" height="360" alt="800px-TripalChadoInstalled.png" />
 
-Also, we see that the job has completed when refreshing the jobs
-management page:
+Also, we see that the job has completed when refreshing the jobs management page:
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/6/61/Tripal_Jobs2.png/800px-Tripal_Jobs2.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/61/Tripal_Jobs2.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/61/Tripal_Jobs2.png 2x"
-width="800" height="403" alt="Tripal Jobs2.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/6/61/Tripal_Jobs2.png/800px-Tripal_Jobs2.png" width="800" height="403" alt="Tripal Jobs2.png" />
 
 ### Using PhpPgAdmin to View Chado/Drupal Tables
 
-PhpPgAdmin is a freely available database management tool for PostgreSQL
-databases. It was installed earlier, password protected, and is
-accessible at this URL:
+PhpPgAdmin is a freely available database management tool for PostgreSQL databases. It was installed earlier, password protected, and is accessible at this URL: <http://localhost/phppgadmin/>. Log in using the username **tripaladmin** and the password created earlier.
 
-username **tripaladmin** and the password created earlier.
+Next log in to the PhpPgAdmin tool with the username **tripal** and password we created earlier for the database user. When the tool opens you'll see several databases listed down the left-hand side. Click the **tripal_demo** database and then **Schemas** to open the tree.
 
-Next log in to the PhpPgAdmin tool with the username **tripal** and
-password we created earlier for the database user. When the tool opens
-you'll see several databases listed down the left-hand side. Click the
-**tripal_demo** database and then **Schemas** to open the tree.
-
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/4/47/Tripal_databases.png/800px-Tripal_databases.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/47/Tripal_databases.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/47/Tripal_databases.png 2x"
-width="800" height="450" alt="Tripal databases.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/4/47/Tripal_databases.png/800px-Tripal_databases.png" width="800" height="450" alt="Tripal databases.png" />
 
 Under the **tripal_demo** database you'll see several different schemas:
 
@@ -1480,453 +904,265 @@ Under the **tripal_demo** database you'll see several different schemas:
 - public
 - so
 
-The **chado**, **frange**, **genetic_code** and **so** schemas were all
-installed by our Chado installation. The **public** schema is used by
-Drupal. All of the chado tables that we will be using are housed in the
-'chado' schema and all tables for Drupal are in the 'public' schema.
+The **chado**, **frange**, **genetic_code** and **so** schemas were all installed by our Chado installation. The **public** schema is used by Drupal. All of the chado tables that we will be using are housed in the 'chado' schema and all tables for Drupal are in the 'public' schema.
 
-Open the **chado** schema look at the Chado tables. Then open the
-**public** schema and take a look at the Drupal tables
+Open the **chado** schema look at the Chado tables. Then open the **public** schema and take a look at the Drupal tables
 
 The Chado database:
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/0/0d/Tripal_chado_tables.png/800px-Tripal_chado_tables.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0d/Tripal_chado_tables.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0d/Tripal_chado_tables.png 2x"
-width="800" height="679" alt="Tripal chado tables.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/0/0d/Tripal_chado_tables.png/800px-Tripal_chado_tables.png" width="800" height="679" alt="Tripal chado tables.png" />
 
 The Drupal database
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/c/c9/Tripal_drupal_tables.png/800px-Tripal_drupal_tables.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c9/Tripal_drupal_tables.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c9/Tripal_drupal_tables.png 2x"
-width="800" height="679" alt="Tripal drupal tables.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/c/c9/Tripal_drupal_tables.png/800px-Tripal_drupal_tables.png" width="800" height="679" alt="Tripal drupal tables.png" />
 
 ### Enable Additional Tripal Modules
 
-Now that we have the core module installed and enabled and the Chado
-database installed we can enable the other Tripal modules.
+Now that we have the core module installed and enabled and the Chado database installed we can enable the other Tripal modules.
 
-Return to the **Administer** → **Site building** → **Modules** page and
-turn on the following Tripal modules in the following order. Do not
-enable all of them at once. Use the following order:
+Return to the **Administer** → **Site building** → **Modules** page and turn on the following Tripal modules in the following order. Do not enable all of them at once. Use the following order:
 
-1. Tripal DB
-2. Tripal CV
-3. Tripal Organism
-4. Tripal Analysis
-5. Tripal Feature
-6. Tripal Stock
-7. Tripal Library
-8. Tripal Search
+1.  Tripal DB
+2.  Tripal CV
+3.  Tripal Organism
+4.  Tripal Analysis
+5.  Tripal Feature
+6.  Tripal Stock
+7.  Tripal Library
+8.  Tripal Search
 
-**Note**: It is not necessary to enable all Tripal modules. Only those
-you may want to use. For example, if you do not want to use the library
-module it is not necessary to enable.
+**Note**: It is not necessary to enable all Tripal modules. Only those you may want to use. For example, if you do not want to use the library module it is not necessary to enable.
 
-Now, when you visit the **Administer** → **Tripal Management** page you
-will see several more administrative options available to you.
+Now, when you visit the **Administer** → **Tripal Management** page you will see several more administrative options available to you.
 
-For this tutorial, we will also be using some of the extension modules
-we installed earlier. Therefore, we want to enable these extension
-modules as well:
+For this tutorial, we will also be using some of the extension modules we installed earlier. Therefore, we want to enable these extension modules as well:
 
 - Tripal Blast
 - Tripal GO
 - Tripal KEGG
 - Tripal Interpro
 
-You will notice that after installation, a set of new menu items have
-appeared in our primary menu at the top of the page. If you have Drupal
-Views installed the menu items will include:
+You will notice that after installation, a set of new menu items have appeared in our primary menu at the top of the page. If you have Drupal Views installed the menu items will include:
 
 - Analyses: provides a list of all analyses in Chado
 - Organisms: provides a list of all organisms in Chado
-- Sequence Features: provides a basic list and searching mechanism to
- find genomic features
-- Sequence Libraries: provides a basic list and searching mechanism to
- find libraries.
+- Sequence Features: provides a basic list and searching mechanism to find genomic features
+- Sequence Libraries: provides a basic list and searching mechanism to find libraries.
 - Stocks: provides a basic searching mechanism to find stocsk.
 
-Using the Drupal Views interface (to be discussed later), you can change
-the content and behavior of these lists. If you did not enable Drupal
-Views then then you will have a similar list of additional menu items,
-but the pages for those menu items can not be customized. Therefore, it
-is recommend to use Drupal Views.
+Using the Drupal Views interface (to be discussed later), you can change the content and behavior of these lists. If you did not enable Drupal Views then then you will have a similar list of additional menu items, but the pages for those menu items can not be customized. Therefore, it is recommend to use Drupal Views.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/e/e9/Tripal_afterinstall_menu.png/800px-Tripal_afterinstall_menu.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e9/Tripal_afterinstall_menu.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e9/Tripal_afterinstall_menu.png 2x"
-width="800" height="219" alt="Tripal afterinstall menu.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/e/e9/Tripal_afterinstall_menu.png/800px-Tripal_afterinstall_menu.png" width="800" height="219" alt="Tripal afterinstall menu.png" />
 
-You can use the menu administration pages of Drupal to remove these. If
-you enabled Drupal Views (as instructed previously), then you may change
-the content shown on each page when you click the
+You can use the menu administration pages of Drupal to remove these. If you enabled Drupal Views (as instructed previously), then you may change the content shown on each page when you click the
 
 ### Enable the Tripal Theme
 
-Tripal provides a theme for Drupal, but it is designed to be a **base
-theme**. This way the site can use any theme you want, but Tripal can
-still provide some theming support for the data components it generates.
-To enable the Tripal theme, Navigate to the **Administer** → **Site
-Building** → **Themes** page and click the checkbox to Enable the
-**Tripal** theme. DO NOT click the **default** radio button for the
-Tripal theme. We do not want it to be default. The **Sky** theme should
-remain as default.
+Tripal provides a theme for Drupal, but it is designed to be a **base theme**. This way the site can use any theme you want, but Tripal can still provide some theming support for the data components it generates. To enable the Tripal theme, Navigate to the **Administer** → **Site Building** → **Themes** page and click the checkbox to Enable the **Tripal** theme. DO NOT click the **default** radio button for the Tripal theme. We do not want it to be default. The **Sky** theme should remain as default.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/30/800px-TripalBaseTheme1.png" width="800"
-height="485" alt="800px-TripalBaseTheme1.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/30/800px-TripalBaseTheme1.png" width="800" height="485" alt="800px-TripalBaseTheme1.png" />
 
-Next we have to inform our default theme (a.k.a the **Sky** theme) that
-it should use Tripal as it's base theme. To do this, we need to edit the
-.info file in the **Sky** theme directory.
+Next we have to inform our default theme (a.k.a the **Sky** theme) that it should use Tripal as it's base theme. To do this, we need to edit the .info file in the **Sky** theme directory.
 
 ``` enter
- cd /var/www/sites/all/themes/sky
- gedit sky.info
+   cd /var/www/sites/all/themes/sky
+   gedit sky.info
 ```
 
 Scroll to the bottom of the file and add the following line
 
 ``` enter
- base theme = tripal
+   base theme = tripal
 ```
 
-If you do not wish to use the Sky theme, you simply need to find the
-corresponding .info file for your default theme and add the same line to
-the file.
+If you do not wish to use the Sky theme, you simply need to find the corresponding .info file for your default theme and add the same line to the file.
 
 ### Controlled Vocabularies: Installing CVs
 
-Before we can proceed with populating our Chado table with genomic data
-we must first load some controlled vocabularies (i.e. ontologies). To do
-this, navigate to **Administer** → **Tripal Management** → **Controlled
-Vocabularies**. You'll see a page describing the purpose of the module
-and how to use it. Click the link on the left sidebar titled 'Add/Update
-Ontology With OBO File'. You'll see the following page:
+Before we can proceed with populating our Chado table with genomic data we must first load some controlled vocabularies (i.e. ontologies). To do this, navigate to **Administer** → **Tripal Management** → **Controlled Vocabularies**. You'll see a page describing the purpose of the module and how to use it. Click the link on the left sidebar titled 'Add/Update Ontology With OBO File'. You'll see the following page:
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/76/800px-TripalAddOntology.png" width="800"
-height="485" alt="800px-TripalAddOntology.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/76/800px-TripalAddOntology.png" width="800" height="485" alt="800px-TripalAddOntology.png" />
 
-The Ontology loader will allow you to select a pre-defined ontology from
-the drop down list or allow you to provide your own to be loaded. If you
-provide your own, you give the remote URL of the OBO file or provide the
-full path on the local web server where the OBO file is located. In the
-case of a remote URL, Tripal first downloads and then parses the OBO
-file for loading. If you do provide your own OBO file it will appear in
-the saved drop down list for loading of future updates to the ontology.
+The Ontology loader will allow you to select a pre-defined ontology from the drop down list or allow you to provide your own to be loaded. If you provide your own, you give the remote URL of the OBO file or provide the full path on the local web server where the OBO file is located. In the case of a remote URL, Tripal first downloads and then parses the OBO file for loading. If you do provide your own OBO file it will appear in the saved drop down list for loading of future updates to the ontology.
 
 For this tutorial, we need to install these ontologies:
 
-1. Chado feature properties
-2. Relationship ontology
-3. Sequence ontology
-4. Gene ontology.
+1.  Chado feature properties
+2.  Relationship ontology
+3.  Sequence ontology
+4.  Gene ontology.
 
-Do so by selecting one and clicking the **Submit** button. Repeat this
-process for each of the three ontologies. You'll notice each time that a
-job is added to the jobs subsystem.
+Do so by selecting one and clicking the **Submit** button. Repeat this process for each of the three ontologies. You'll notice each time that a job is added to the jobs subsystem.
 
 Now manually launch these jobs
 
 ``` enter
- cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
+  cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
 ```
 
 **Note:** Loading the Gene Ontology will take several hours.
 
 ### Creating Organism Pages
 
-There are two ways to create pages for organism. If your organism is
-already in Chado then you can sync the organism. If it is not in Chado
-you will need manually create it using the Tripal web interface. The
-following two sections describe both methods.
+There are two ways to create pages for organism. If your organism is already in Chado then you can sync the organism. If it is not in Chado you will need manually create it using the Tripal web interface. The following two sections describe both methods.
 
 #### What if Our Organism is Already in Chado?
 
-Now that we have Chado loaded and populated we would like to create a
-home page for our species. Chado comes pre-loaded with a few species
-already, so we will check to see if our organism is already present. To
-do this navigate to **Administer** -\> **Tripal Management** →
-**Organisms** → **Configuration**
+Now that we have Chado loaded and populated we would like to create a home page for our species. Chado comes pre-loaded with a few species already, so we will check to see if our organism is already present. To do this navigate to **Administer** -\> **Tripal Management** → **Organisms** → **Configuration**
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/ec/800px-TripalOrganisms.png" width="800"
-height="485" alt="800px-TripalOrganisms.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/ec/800px-TripalOrganisms.png" width="800" height="485" alt="800px-TripalOrganisms.png" />
 
-This configuration page has several different options. We will discuss
-two of these here. The first is the top section labeled **Sync
-Organisms**. In this section is a list of organisms. These are the
-organisms that come by default with Chado. Fortunately, our organism is
-already in the list: *Drosophila melenogaster*
+This configuration page has several different options. We will discuss two of these here. The first is the top section labeled **Sync Organisms**. In this section is a list of organisms. These are the organisms that come by default with Chado. Fortunately, our organism is already in the list: *Drosophila melenogaster*
 
-We need to inform Drupal that we have data in Chado that we would like a
-web page for. This is what we call **Syncing**. We need to sync Drupal
-and Chado so that Drupal knows about our organism. To do this, click the
-check box next to **Drosophila melenogaster** and then click the
-**Submit Sync Job**.
+We need to inform Drupal that we have data in Chado that we would like a web page for. This is what we call **Syncing**. We need to sync Drupal and Chado so that Drupal knows about our organism. To do this, click the check box next to **Drosophila melenogaster** and then click the **Submit Sync Job**.
 
 As usual we want to run this job manually:
 
 ``` enter
- cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
+  cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
 ```
 
-Now that our organism is synced we should have a new page for
-*Drosophila melenogaster*. To find out, click the **Organisms** menu
-item at the top of the page. This menu item was automatically added when
-we installed the Tripal Organism module. On this page we see a list of
-organisms that are present in Chado. Notice that only the fruitfly is
-clickable because it is the only organism synced.
+Now that our organism is synced we should have a new page for *Drosophila melenogaster*. To find out, click the **Organisms** menu item at the top of the page. This menu item was automatically added when we installed the Tripal Organism module. On this page we see a list of organisms that are present in Chado. Notice that only the fruitfly is clickable because it is the only organism synced.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/a7/Tripal_orgnaisms1.png/800px-Tripal_orgnaisms1.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a7/Tripal_orgnaisms1.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a7/Tripal_orgnaisms1.png 2x"
-width="800" height="620" alt="Tripal orgnaisms1.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/a7/Tripal_orgnaisms1.png/800px-Tripal_orgnaisms1.png" width="800" height="620" alt="Tripal orgnaisms1.png" />
 
-Now if we click the 'fruitfly' link it should take us to our new
-organism page:
+Now if we click the 'fruitfly' link it should take us to our new organism page:
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/5/54/Tripal_organism3.png/800px-Tripal_organism3.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/5/54/Tripal_organism3.png/1200px-Tripal_organism3.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/54/Tripal_organism3.png 2x"
-width="800" height="466" alt="Tripal organism3.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/5/54/Tripal_organism3.png/800px-Tripal_organism3.png" width="800" height="466" alt="Tripal organism3.png" />
 
-By default all Tripal pages have a center content section and a right
-side-bar section with links for **Resources**. However, this page is a
-bit empty. We need to add some details. Click the **Edit** tab towards
-the top of the page. Notice two if the fields are missing content: the
-description and the organism image
+By default all Tripal pages have a center content section and a right side-bar section with links for **Resources**. However, this page is a bit empty. We need to add some details. Click the **Edit** tab towards the top of the page. Notice two if the fields are missing content: the description and the organism image
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/b1/800px-TripalOrganism4.png" width="800"
-height="485" alt="800px-TripalOrganism4.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/b1/800px-TripalOrganism4.png" width="800" height="485" alt="800px-TripalOrganism4.png" />
 
-For the description add the following text (taken from wikipedia:
+For the description add the following text (taken from wikipedia: <http://en.wikipedia.org/wiki/Drosophila_melanogaster>):
 
-"The genome of D. melanogaster (sequenced in 2000, and curated at the
-FlyBase database) contains four pairs of chromosomes: an X/Y pair, and
-three autosomes labeled 2, 3, and 4. The fourth chromosome is so tiny
-that it is often ignored, aside from its important eyeless gene. The D.
-melanogaster sequenced genome of 165 million base pairs has been
-annotated\[17\] and contains approximately 13,767 protein-coding genes,
-which comprise ~20% of the genome out of a total of an estimated 14,000
-genes. More than 60% of the genome appears to be functional
-non-protein-coding DNA involved in gene expression control.
-Determination of sex in Drosophila occurs by the ratio of X chromosomes
-to autosomes, not because of the presence of a Y chromosome as in human
-sex determination. Although the Y chromosome is entirely
-heterochromatic, it contains at least 16 genes, many of which are
-thought to have male-related functions."
+"The genome of D. melanogaster (sequenced in 2000, and curated at the FlyBase database) contains four pairs of chromosomes: an X/Y pair, and three autosomes labeled 2, 3, and 4. The fourth chromosome is so tiny that it is often ignored, aside from its important eyeless gene. The D. melanogaster sequenced genome of 165 million base pairs has been annotated\[17\] and contains approximately 13,767 protein-coding genes, which comprise ~20% of the genome out of a total of an estimated 14,000 genes. More than 60% of the genome appears to be functional non-protein-coding DNA involved in gene expression control. Determination of sex in Drosophila occurs by the ratio of X chromosomes to autosomes, not because of the presence of a Y chromosome as in human sex determination. Although the Y chromosome is entirely heterochromatic, it contains at least 16 genes, many of which are thought to have male-related functions."
 
-For the image, download this image below and upload it using the
-interface on the page.
+For the image, download this image below and upload it using the interface on the page.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/65/Dmel.jpg" width="250" height="196"
-alt="Dmel.jpg" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/65/Dmel.jpg" width="250" height="196" alt="Dmel.jpg" />
 
 Save the page. Now we have a more informative page:
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/3/35/Tripal_organism5.png/800px-Tripal_organism5.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/3/35/Tripal_organism5.png/1200px-Tripal_organism5.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/35/Tripal_organism5.png 2x"
-width="800" height="466" alt="Tripal organism5.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/3/35/Tripal_organism5.png/800px-Tripal_organism5.png" width="800" height="466" alt="Tripal organism5.png" />
 
 #### What if My Organism Is Not Present in Chado?
 
-If we have an organism that is not already present in Chado, we can
-easily add one using the **Create Content** page. You can find this link
-on the left side bar navigation menu. The **Create Content** page has
-many more content types than when we first saw it. Previously we only
-had **Page** and **Story** content types. Now we have three additional
-content types added by the Tripal Analysis, Organism and Feature
-modules.
+If we have an organism that is not already present in Chado, we can easily add one using the **Create Content** page. You can find this link on the left side bar navigation menu. The **Create Content** page has many more content types than when we first saw it. Previously we only had **Page** and **Story** content types. Now we have three additional content types added by the Tripal Analysis, Organism and Feature modules.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/b/bc/Tripal_create_content.png/800px-Tripal_create_content.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/b/bc/Tripal_create_content.png/1200px-Tripal_create_content.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/bc/Tripal_create_content.png 2x"
-width="800" height="466" alt="Tripal create content.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/b/bc/Tripal_create_content.png/800px-Tripal_create_content.png" width="800" height="466" alt="Tripal create content.png" />
 
-To add a new organism simply click the **Organism** link and and fill in
-the fields.
+To add a new organism simply click the **Organism** link and and fill in the fields.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/b2/800px-TripalOrganism6.png" width="800"
-height="485" alt="800px-TripalOrganism6.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/b2/800px-TripalOrganism6.png" width="800" height="485" alt="800px-TripalOrganism6.png" />
 
-Here you can create a new organism of your choice. Once complete, click
-the **Organism** menu item at the top to see it in the list.
+Here you can create a new organism of your choice. Once complete, click the **Organism** menu item at the top to see it in the list.
 
 ### Creating an Analysis
 
-For this tutorial, we will later import a set of genes, including
-associated mRNA, CDS, exons, etc. Tripal requires that an Analysis be
-associated with all imported features. This has several advantages,
-including:
+For this tutorial, we will later import a set of genes, including associated mRNA, CDS, exons, etc. Tripal requires that an Analysis be associated with all imported features. This has several advantages, including:
 
-- The source of features (sequences) can be traced. Even for feature
- simply downloaded from a database, it allows someone else to see where
- the features came from.
-- Provides a mechanism for describing how the features were created
- (e.g. whole genome structural and functional annotation description)
-- The analysis links all of the features together which can be useful
- for querying for specific features from an analysis.
+- The source of features (sequences) can be traced. Even for feature simply downloaded from a database, it allows someone else to see where the features came from.
+- Provides a mechanism for describing how the features were created (e.g. whole genome structural and functional annotation description)
+- The analysis links all of the features together which can be useful for querying for specific features from an analysis.
 
-To create an analysis for loading our genomic data, navigate to the
-**Create content**and click on the link: **Analysis**
+To create an analysis for loading our genomic data, navigate to the **Create content**and click on the link: **Analysis**
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/b/bc/Tripal_create_content.png/800px-Tripal_create_content.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/b/bc/Tripal_create_content.png/1200px-Tripal_create_content.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/bc/Tripal_create_content.png 2x"
-width="800" height="466" alt="Tripal create content.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/b/bc/Tripal_create_content.png/800px-Tripal_create_content.png" width="800" height="466" alt="Tripal create content.png" />
 
 The analysis creation page will appear:
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/e/eb/Tripal_createAnalysis.png/800px-Tripal_createAnalysis.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/e/eb/Tripal_createAnalysis.png/1200px-Tripal_createAnalysis.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/eb/Tripal_createAnalysis.png 2x"
-width="800" height="466" alt="Tripal createAnalysis.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/e/eb/Tripal_createAnalysis.png/800px-Tripal_createAnalysis.png" width="800" height="466" alt="Tripal createAnalysis.png" />
 
-Here you can provide the necessary details to help others understand the
-source of your data. For this tutorial, enter the following:
+Here you can provide the necessary details to help others understand the source of your data. For this tutorial, enter the following:
 
 - Analysis Name: Drosophila melanogaster genes from Flybase
 - Program: Web Download
 - Program Version: FlyBase r5.34
 - Source Name: FlyBase
-- Source URI: <a href="http://flybase.org/" class="external free" - Time Executed: (todays date) - Description: A subset of the gene list from the 2lHet chromosome of Drosophila melanogaster was downloaded from Flybase. The original GFF file can be obtained from here: \<a href="/wiki/<a href="ftp://ftp.flybase.net/genomes/Drosophila_melanogaster/dmel_r5.34_FB2011_02/gff/dmel-2LHet-r5.34.gff.gz" rel="nofollow">ftp://ftp.flybase.net/genomes/Drosophila_melanogaster/dmel_r5.34_FB2011_02/gff/dmel-2LHet-r5.34.gff.gz</a>"\>dmel-2LHet-r5.34.gff.gz\</a\>
+- Source URI: <http://flybase.org/>
+- Time Executed: (todays date)
+- Description: A subset of the gene list from the 2lHet chromosome of Drosophila melanogaster was downloaded from Flybase. The original GFF file can be obtained from here: [dmel-2LHet-r5.34.gff.gz](ftp://ftp.flybase.net/genomes/Drosophila_melanogaster/dmel_r5.34_FB2011_02/gff/dmel-2LHet-r5.34.gff.gz)
 
 After saving, you should have the following analysis page:
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/2/20/Tripal_analysis2.png/800px-Tripal_analysis2.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/2/20/Tripal_analysis2.png/1200px-Tripal_analysis2.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/20/Tripal_analysis2.png 2x"
-width="800" height="466" alt="Tripal analysis2.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/2/20/Tripal_analysis2.png/800px-Tripal_analysis2.png" width="800" height="466" alt="Tripal analysis2.png" />
 
 ### Creating a Database Cross Reference
 
-For our site, we want to create gene pages with sequences and have those
-pages link back to Flybase where we obtained the genes. Therefore, we
-want to add a database reference for FlyBase. To mange external
-databases, navigate to **Administer** → **Tripal Management** →
-**Databases** → **Update/Delete Database References**. On this page
-appears a singe drop down list of the available databases stored in
-Chado.
+For our site, we want to create gene pages with sequences and have those pages link back to Flybase where we obtained the genes. Therefore, we want to add a database reference for FlyBase. To mange external databases, navigate to **Administer** → **Tripal Management** → **Databases** → **Update/Delete Database References**. On this page appears a singe drop down list of the available databases stored in Chado.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/44/800px-TripalDBs.png" width="800"
-height="537" alt="800px-TripalDBs.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/44/800px-TripalDBs.png" width="800" height="537" alt="800px-TripalDBs.png" />
 
-Look in the drop down list for an existing **FlyBase** database. Most of
-these databases were added automatically by the Chado installation.
-However, some of these, including the 'FlyAtlas' and
-'FlyBase_Annotation_ID' database were added automatically by the GFF
-loader. Since we do not find a database that matches what we want, we
-will add our own. To do this, click the link **Add a new external
-database**. Enter the following values for the fields:
+Look in the drop down list for an existing **FlyBase** database. Most of these databases were added automatically by the Chado installation. However, some of these, including the 'FlyAtlas' and 'FlyBase_Annotation_ID' database were added automatically by the GFF loader. Since we do not find a database that matches what we want, we will add our own. To do this, click the link **Add a new external database**. Enter the following values for the fields:
 
 - Name: FlyBase
-- Description: FlyBase: a database for drosophila genetics and molecular
- biology
-- URL: <a href="http://flybase.org/" class="external free" - URL prefix: <a href="http://flybase.org/reports/" class="external free" The URL prefix is important as it will be used to create the links on our gene pages. Our gene name will be appended to this URL to create the link that will take us to the corresponding gene page on Flybase. Click **Add**. We now have added a new database! ### Loading Feature Data Now that we have our organism ready, we can being loading genomic data. For this tutorial only a few genomic features from the genome of *Drosophila melenogaster* (obtained from FlyBase) have been selected. This is to ensure we can move through the tutorial rather quickly. But Tripal can support larger datasets. Links to download the feature data are provided in the text below. Also, we are not loading the entire compendium of data for these genomic features. Tripal does not have loaders or visualization pages for all of the data types available on FlyBase. #### Loading a GFF3 File A GFF3 file containing the genes and mRNA sequences we will be using can be downloaded here: <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/6e/Flybase-tripal-demo.gff" class="internal" title="Flybase-tripal-demo.gff">Flybase demo data</a>
-(Aside from filtering the original FlyBase GFF file, no alterations have
-been made to this file). Right-click and download this data. Save the
-file in the directory `/var/www/sites/default/files`. The
-`/var/www/sites/default/files` is the default directory for Drupal where
-you can put files that can be shared through your website. We will store
-our GFF file here so that we can easily link to it later and make it
-available to our site visitors.
+- Description: FlyBase: a database for drosophila genetics and molecular biology
+- URL: <http://flybase.org/>
+- URL prefix: <http://flybase.org/reports/>
 
-Now, navigate to **Administer** → **Tripal Management** → **Features** →
-**Import a GFF3 file**.
+The URL prefix is important as it will be used to create the links on our gene pages. Our gene name will be appended to this URL to create the link that will take us to the corresponding gene page on Flybase.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/7d/Tripal-importGFF.png/800px-Tripal-importGFF.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/7d/Tripal-importGFF.png/1200px-Tripal-importGFF.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/7d/Tripal-importGFF.png 2x"
-width="800" height="466" alt="Tripal-importGFF.png" />
+Click **Add**.
+
+We now have added a new database!
+
+### Loading Feature Data
+
+Now that we have our organism ready, we can being loading genomic data. For this tutorial only a few genomic features from the genome of *Drosophila melenogaster* (obtained from FlyBase) have been selected. This is to ensure we can move through the tutorial rather quickly. But Tripal can support larger datasets. Links to download the feature data are provided in the text below. Also, we are not loading the entire compendium of data for these genomic features. Tripal does not have loaders or visualization pages for all of the data types available on FlyBase.
+
+#### Loading a GFF3 File
+
+A GFF3 file containing the genes and mRNA sequences we will be using can be downloaded here: [Flybase demo data](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/6e/Flybase-tripal-demo.gff) (Aside from filtering the original FlyBase GFF file, no alterations have been made to this file). Right-click and download this data. Save the file in the directory `/var/www/sites/default/files`. The `/var/www/sites/default/files` is the default directory for Drupal where you can put files that can be shared through your website. We will store our GFF file here so that we can easily link to it later and make it available to our site visitors.
+
+Now, navigate to **Administer** → **Tripal Management** → **Features** → **Import a GFF3 file**.
+
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/7/7d/Tripal-importGFF.png/800px-Tripal-importGFF.png" width="800" height="466" alt="Tripal-importGFF.png" />
 
 Perform the following:
 
-1. Choose the organism to which the GFF3 file belongs (in this case
- *Drosophila melanogaster (fruitfly)*
-2. Enter the path on the file system where our GFF file resides
- (`/var/www/sites/default/files/Flybase-tripal-demo.gff`)
-3. Select the analysis named "Drosophila melanogaster genes from
- Flybase".
-4. Select the check box "Import all and update"
+1.  Choose the organism to which the GFF3 file belongs (in this case *Drosophila melanogaster (fruitfly)*
+2.  Enter the path on the file system where our GFF file resides (`/var/www/sites/default/files/Flybase-tripal-demo.gff`)
+3.  Select the analysis named "Drosophila melanogaster genes from Flybase".
+4.  Select the check box "Import all and update"
 
-Finally, click the **Import GFF3 button**. You'll notice a job was
-submitted to the jobs subsystem. Now, to complete the process we need
-the job to run. We'll do this manually:
+Finally, click the **Import GFF3 button**. You'll notice a job was submitted to the jobs subsystem. Now, to complete the process we need the job to run. We'll do this manually:
 
 ``` enter
- cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
+  cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
 ```
 
 The final text on the screen should look like the following:
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/2/20/Tripal-loadGFF.png/800px-Tripal-loadGFF.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/2/20/Tripal-loadGFF.png/1200px-Tripal-loadGFF.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/20/Tripal-loadGFF.png 2x"
-width="800" height="489" alt="Tripal-loadGFF.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/2/20/Tripal-loadGFF.png/800px-Tripal-loadGFF.png" width="800" height="489" alt="Tripal-loadGFF.png" />
 
-**Note**: You may notice as the output scrolls by in the terminal a few
-"Error" lines. These lines can be safely ignored for this tutorial.
+**Note**: You may notice as the output scrolls by in the terminal a few "Error" lines. These lines can be safely ignored for this tutorial.
 
-**Note**: For very large GFF files the loader can take quite a while to
-complete. If you find the loader is taking too long you can improve
-performance by using the Perl-based Chado loaders to load your GFF file.
+**Note**: For very large GFF files the loader can take quite a while to complete. If you find the loader is taking too long you can improve performance by using the Perl-based Chado loaders to load your GFF file.
 
 #### Loading FASTA files
 
-Using the Tripal GFF loader we were able to populate the database with
-the genomic features for our organism. However, those features now need
-nucleotide and protein sequence data. To do this, we will load three
-FASTA files which you can download from the following links. Save these
-files in the `/var/www/sites/default/files` directory
+Using the Tripal GFF loader we were able to populate the database with the genomic features for our organism. However, those features now need nucleotide and protein sequence data. To do this, we will load three FASTA files which you can download from the following links. Save these files in the `/var/www/sites/default/files` directory
 
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/36/Flybase-tripal-demo.2LHet.fna.txt" class="internal" title="Flybase-tripal-demo.2LHet.fna.txt">Media:Flybase-tripal-demo.2LHet.fna.txt</a>:
- 2LHet chromosomal sequence
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/f4/Flybase-tripal-demo.genes.fna.txt" class="internal" title="Flybase-tripal-demo.genes.fna.txt">Media:Flybase-tripal-demo.genes.fna.txt</a>:
- nucleotide sequences for genes
-- <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a2/Flybase-tripal-demo.peptides.fna.txt" class="internal" title="Flybase-tripal-demo.peptides.fna.txt">Media:Flybase-tripal-demo.peptides.fna.txt</a>:
- translated peptide sequences
+- [Media:Flybase-tripal-demo.2LHet.fna.txt](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/36/Flybase-tripal-demo.2LHet.fna.txt): 2LHet chromosomal sequence
+- [Media:Flybase-tripal-demo.genes.fna.txt](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/f4/Flybase-tripal-demo.genes.fna.txt): nucleotide sequences for genes
+- [Media:Flybase-tripal-demo.peptides.fna.txt](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a2/Flybase-tripal-demo.peptides.fna.txt): translated peptide sequences
 
-Now,navigate to the **Administer** → **Tripal Management** →
-**Features** → **Import a Multi-FASTA file** Page
+Now,navigate to the **Administer** → **Tripal Management** → **Features** → **Import a Multi-FASTA file** Page
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/9/93/Tripal-import_fasta.png/800px-Tripal-import_fasta.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/9/93/Tripal-import_fasta.png/1200px-Tripal-import_fasta.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/9/93/Tripal-import_fasta.png 2x"
-width="800" height="466" alt="Tripal-import fasta.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/9/93/Tripal-import_fasta.png/800px-Tripal-import_fasta.png" width="800" height="466" alt="Tripal-import fasta.png" />
 
-Before loading the FASTA file we must first know the Sequence Ontology
-(SO) term that describes the sequences we are about to upload. We can
-find the appropriate SO terms from our GFF file. In the GFF file we see
-the SO terms that correspond to our FASTA files are 'chromosome_arm' and
-'gene'. However, the protein sequences were not present in our GFF file
-so these will need to be added as new features of type 'peptide'.
+Before loading the FASTA file we must first know the Sequence Ontology (SO) term that describes the sequences we are about to upload. We can find the appropriate SO terms from our GFF file. In the GFF file we see the SO terms that correspond to our FASTA files are 'chromosome_arm' and 'gene'. However, the protein sequences were not present in our GFF file so these will need to be added as new features of type 'peptide'.
 
-We will load our FASTA files in the order they appear for download
-above.
+We will load our FASTA files in the order they appear for download above.
 
-**IMPORTANT:** It is important to ensure prior to importing, that the
-FASTA loader will be able to appropriately match the sequence in the
-FASTA file with existing sequences in the database. Before loading FASTA
-files take special care to ensure the definition line of your FASTA file
-can uniquely identify the feature for the specific organism and sequence
-type. For example, in our GFF file the chromosome's are of type
-'chromosome_arm' and have an ID of '2LHet' and a Name of '2LHet':
+**IMPORTANT:** It is important to ensure prior to importing, that the FASTA loader will be able to appropriately match the sequence in the FASTA file with existing sequences in the database. Before loading FASTA files take special care to ensure the definition line of your FASTA file can uniquely identify the feature for the specific organism and sequence type. For example, in our GFF file the chromosome's are of type 'chromosome_arm' and have an ID of '2LHet' and a Name of '2LHet':
 
 ``` enter
-2LHet FlyBase chromosome_arm 1 368872 . . . ID=2LHet;Name=2LHet;Dbxref=REFSEQ:NW_001848855,GB:CM000456
+2LHet   FlyBase chromosome_arm  1       368872  .       .       .       ID=2LHet;Name=2LHet;Dbxref=REFSEQ:NW_001848855,GB:CM000456
 ```
 
-In our FASTA file for the chromosomes, the first few line are as
-follows:
+In our FASTA file for the chromosomes, the first few line are as follows:
 
 ``` enter
 >2LHet
@@ -1934,19 +1170,12 @@ TTCATCTTTCGTCTTTATGAAAAACACAAACATGTATCTCGATTTGTCATCTACGAAGGTGACAAAATAGCGTGCACCTC
 CAACAGACGTCGTTTGTATTGGACCACAGATGTCACTATGCACAGTACTTCATTTGTGCGATTTCCAGAGGCTTTTGGGA
 ```
 
-When loading a FASTA file you must specify if the definition line (e.g.
-"\>2LHet") matches either the Name or Unique Name. In Chado, features
-always have a human readable name which does not need to be unique, and
-also a unique name which must be unique for the organism and SO type. In
-the GFF file, the ID becomes the unique name and the Name becomes the
-human readable name. They are identical in this case and our definition
-line properly identifies the feature. Therefore we can specify to match
-on the name or the unique name when loading this file.
+When loading a FASTA file you must specify if the definition line (e.g. "\>2LHet") matches either the Name or Unique Name. In Chado, features always have a human readable name which does not need to be unique, and also a unique name which must be unique for the organism and SO type. In the GFF file, the ID becomes the unique name and the Name becomes the human readable name. They are identical in this case and our definition line properly identifies the feature. Therefore we can specify to match on the name or the unique name when loading this file.
 
 In another example, here is an entry from the GFF file for a gene:
 
 ``` enter
-2LHet FlyBase gene 19633 32995 . - . ID=FBgn0039958;Name=CG12567;Alias=FBan0012567;
+2LHet   FlyBase gene    19633   32995   .   -   .   ID=FBgn0039958;Name=CG12567;Alias=FBan0012567;
 ```
 
 And here is the corresponding part of the FASTA file:
@@ -1957,274 +1186,173 @@ AACACGCAAACGAACTTTCAAATATGTTACTTATTAATATTGTAGTGCCAACAGAGCATC
 TCTTTGTCCTCAGTAAGTGCTGGAAAACGGACCATTGAGTGATGCTCTACATTACTCACC
 ```
 
-Here, the name and unique name are different in the GFF file. However,
-we can see that the first word in the definition line of the FASTA file
-is the unique name. So, we can specify the unique name for matching when
-loading the FASTA file for genes.
+Here, the name and unique name are different in the GFF file. However, we can see that the first word in the definition line of the FASTA file is the unique name. So, we can specify the unique name for matching when loading the FASTA file for genes.
 
-By default, Tripal will match the first word using either the name or
-unique name as indicated by the user. If however, the feature name is
-not the first word you may use regular expressions in the "Advanced
-Options" to tell Tripal where to find the name or unique name in the
-definition line of your FASTA file.
+By default, Tripal will match the first word using either the name or unique name as indicated by the user. If however, the feature name is not the first word you may use regular expressions in the "Advanced Options" to tell Tripal where to find the name or unique name in the definition line of your FASTA file.
 
-**IMPORTANT:** When loading FASTA files to update existing features,
-always choose "Update only" as the import method. Otherwise, Tripal may
-add the features in the FASTA file as new features if it cannot properly
-match them to existing features.
+**IMPORTANT:** When loading FASTA files to update existing features, always choose "Update only" as the import method. Otherwise, Tripal may add the features in the FASTA file as new features if it cannot properly match them to existing features.
 
 ***Loading Flybase-tripal-demo.2LHet.fna.txt (chromosomal sequence)***
 
 Load the FASTA file for the chromosomes by specifying the following:
 
-- FASTA file:
- /var/www/sites/default/files/Flybase-tripal-demo.2LHet.fna.txt
+- FASTA file: /var/www/sites/default/files/Flybase-tripal-demo.2LHet.fna.txt
 - Organism: Drosophila melenogaster (fruitfly)
 - Sequence type: chromosome_arm
-- Method: Update only (we do not want to insert these are they should
- already be there)
+- Method: Update only (we do not want to insert these are they should already be there)
 - Name Match: Unique name
 - Analysis: Drosophila melanogaster genes from Flybase
 
-Click the **Import Fasta File**, and a job will be added to the jobs
-system. Run the job:
+Click the **Import Fasta File**, and a job will be added to the jobs system. Run the job:
 
 ``` enter
- cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
+   cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
 ```
 
 ***Loading Flybase-tripal-demo.genes.fna.txt***
 
 Load the FASTA file for the chromosomes by specifying the following:
 
-- FASTA file:
- /var/www/sites/default/files/Flybase-tripal-demo.genes.fna.txt
+- FASTA file: /var/www/sites/default/files/Flybase-tripal-demo.genes.fna.txt
 - Organism: Drosophila melanogaster (fruitfly)
 - Sequence type: gene
 - Method: Update only
 - Name Match Type: Unique name
 - Under advanced options set the following
- - External database: FlyBase (the database we created earlier)
- - Regular expression for the accession: ^(.\*?)\s.\*\$
+  - External database: FlyBase (the database we created earlier)
+  - Regular expression for the accession: ^(.\*?)\s.\*\$
 
-We set the "External database" and "Regular expression for the
-accession" fields because we want to link our genes to Flybase. Earlier,
-we created a database entry for FlyBase which has the proper URL prefix
-needed. But also we need to provide the database 'accession' name to be
-used when constructing the link. For Flybase, the accession name needed
-to construct the link is the same as the unique name and we use a
-regular expression to extract this name.
+We set the "External database" and "Regular expression for the accession" fields because we want to link our genes to Flybase. Earlier, we created a database entry for FlyBase which has the proper URL prefix needed. But also we need to provide the database 'accession' name to be used when constructing the link. For Flybase, the accession name needed to construct the link is the same as the unique name and we use a regular expression to extract this name.
 
 Here is the meaning of the characters in the regular expression:
 
 ``` enter
- ^ matches the beginning of the line
- $ matches the end of the line
- . matches any character
- \s matches a space
- (.*?)\s matches all characters up to the first space. The text in parenthesis will be the accession
+  ^         matches the beginning of the line
+  $         matches the end of the line
+  .         matches any character
+  \s        matches a space
+  (.*?)\s   matches all characters up to the first space.  The text in parenthesis will be the accession
 ```
 
-Click the **Import Fasta File**, and a job will be added to the jobs
-system. Run the job:
+Click the **Import Fasta File**, and a job will be added to the jobs system. Run the job:
 
 ``` enter
- cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
+   cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
 ```
 
-You should see output from the jobs similar to the following indicating
-that the gene sequences were updated and the database cross references
-were added:
+You should see output from the jobs similar to the following indicating that the gene sequences were updated and the database cross references were added:
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/8b/800px-TripalFastaLoad2.png" width="800"
-height="322" alt="800px-TripalFastaLoad2.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/8b/800px-TripalFastaLoad2.png" width="800" height="322" alt="800px-TripalFastaLoad2.png" />
 
 ***Loading Flybase-tripal-demo.peptides.fna.txt***
 
-The features present in the other FASTA files were already added to
-Chado by the GFF loader, so the FASTA loader simply updated those
-features by added the sequence information. Their relationships and
-database references were already in the database so we didn't need to
-use the advanced options of the FASTA loader to add this information.
-However, the protein sequences were not added by the GFF loader as they
-were not present in the GFF file. We will need to use the advanced
-options to associate these protein sequences with the mRNA features from
-which they are derived. We also want to have links for these features to
-FlyBase.
+The features present in the other FASTA files were already added to Chado by the GFF loader, so the FASTA loader simply updated those features by added the sequence information. Their relationships and database references were already in the database so we didn't need to use the advanced options of the FASTA loader to add this information. However, the protein sequences were not added by the GFF loader as they were not present in the GFF file. We will need to use the advanced options to associate these protein sequences with the mRNA features from which they are derived. We also want to have links for these features to FlyBase.
 
-We will need to use the advanced options to associate relationships and
-a database reference with these peptides. Here is an example of a
-definition line in the FASTA file:
+We will need to use the advanced options to associate relationships and a database reference with these peptides. Here is an example of a definition line in the FASTA file:
 
 ` `
 
-\>FBpp0112427 type=protein;
-loc=2LHet:complement(20469..20650,20723..21383,21436..21569,32573..32645);
-ID=FBpp0112427; name=CG12567-PA; parent=FBgn0039958,FBtr0113704;
-dbxref=FlyBase_Annotation_IDs:CG12567-PA,FlyBase:FBpp0112427,REFSEQ:NP_001015384,GB_protein:EAA46065,FlyMine:FBpp0112427,modMine:FBpp0112427;
-MD5=246ea191b614901ccb7ba87d545d6308; length=349; release=r5.34;
-species=Dmel;
+\>FBpp0112427 type=protein; loc=2LHet:complement(20469..20650,20723..21383,21436..21569,32573..32645); ID=FBpp0112427; name=CG12567-PA; parent=FBgn0039958,FBtr0113704; dbxref=FlyBase_Annotation_IDs:CG12567-PA,FlyBase:FBpp0112427,REFSEQ:NP_001015384,GB_protein:EAA46065,FlyMine:FBpp0112427,modMine:FBpp0112427; MD5=246ea191b614901ccb7ba87d545d6308; length=349; release=r5.34; species=Dmel;
 
-We will use regular expressions to pull out the necessary information.
-Use these values when loading this FASTA file:
+We will use regular expressions to pull out the necessary information. Use these values when loading this FASTA file:
 
-- FASTA file:
- /var/www/sites/default/files/Flybase-tripal-demo.peptides.fna.txt
+- FASTA file: /var/www/sites/default/files/Flybase-tripal-demo.peptides.fna.txt
 - Organism: Drosophila melanogaster (fruitfly)
 - Sequence type: protein
 - Method: Insert and update
 - Name match Type: Unique name
 - Analysis: Drosophila melanogaster genes from Flybase
 - Under advanced options set the following
- - Regular expression for the name: name=(.\*?);
- - Regular expression for the unique name: ID=(.\*?);
- - External Database Reference:
- - External Database: FlyBase
- - Regular expression for the accession: ID=(.\*?);
- - Relationships
- - Relationship type: produced by
- - Regular expression for the parent: parent=.\*?,(.\*?);
- - Parent type: mRNA
+  - Regular expression for the name: name=(.\*?);
+  - Regular expression for the unique name: ID=(.\*?);
+  - External Database Reference:
+    - External Database: FlyBase
+    - Regular expression for the accession: ID=(.\*?);
+  - Relationships
+    - Relationship type: produced by
+    - Regular expression for the parent: parent=.\*?,(.\*?);
+    - Parent type: mRNA
 
 Click the **Import FASTA file** button and then run the job:
 
 ``` enter
- cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
+   cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
 ```
 
-You should see output where the protein feature was added, along with
-relationship information and database cross-reference information:
+You should see output where the protein feature was added, along with relationship information and database cross-reference information:
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/20/800px-TripalFastaLoader2.png" width="800"
-height="478" alt="800px-TripalFastaLoader2.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/20/800px-TripalFastaLoader2.png" width="800" height="478" alt="800px-TripalFastaLoader2.png" />
 
 ### Creating Feature Pages
 
-Now that we've loaded our feature data, we must "sync" them. Loading of
-the GFF file in the previous step has populated the feature tables of
-Chado for us, but now Drupal must know about these features. To sync
-features, navigating to **Administer** → **Tripal Management** →
-**Features** → **Sync Features** (unlike for syncing organisms, features
-have a separate page for syncing).
+Now that we've loaded our feature data, we must "sync" them. Loading of the GFF file in the previous step has populated the feature tables of Chado for us, but now Drupal must know about these features. To sync features, navigating to **Administer** → **Tripal Management** → **Features** → **Sync Features** (unlike for syncing organisms, features have a separate page for syncing).
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/af/Tripal-sync_features.png/800px-Tripal-sync_features.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/af/Tripal-sync_features.png/1200px-Tripal-sync_features.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/af/Tripal-sync_features.png 2x"
-width="800" height="466" alt="Tripal-sync features.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/af/Tripal-sync_features.png/800px-Tripal-sync_features.png" width="800" height="466" alt="Tripal-sync features.png" />
 
-Here we can specify the types of features to sync and the organism. This
-allows us to create feature pages for different types of features for
-different organisms. Enter into the **Feature Types** the features that
-should have pages on the site. In this case, we want gene and mRNA
-pages. Features of these types were present in our GFF file. So, add the
-SO terms 'gene' and 'mRNA' to the this box.
+Here we can specify the types of features to sync and the organism. This allows us to create feature pages for different types of features for different organisms. Enter into the **Feature Types** the features that should have pages on the site. In this case, we want gene and mRNA pages. Features of these types were present in our GFF file. So, add the SO terms 'gene' and 'mRNA' to the this box.
 
-Next, select the organism "Drosophila Melenogaster", and click the "Sync
-all features" button. A job is then added to the jobs management system
-which we need to manually run rather than wait on the cron entry to run
-it.
+Next, select the organism "Drosophila Melenogaster", and click the "Sync all features" button. A job is then added to the jobs management system which we need to manually run rather than wait on the cron entry to run it.
 
 ``` enter
- cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
+  cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
 ```
 
 Our features are now synced:
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c8/800px-TripalFeatureSync.png" width="800"
-height="384" alt="800px-TripalFeatureSync.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c8/800px-TripalFeatureSync.png" width="800" height="384" alt="800px-TripalFeatureSync.png" />
 
-Below are some screen shots of the the various data types available for
-the feature:
+Below are some screen shots of the the various data types available for the feature:
 
 **Feature Details**
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/b/b0/Tripal_feature_details.png/900px-Tripal_feature_details.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/b/b0/Tripal_feature_details.png/1350px-Tripal_feature_details.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/b0/Tripal_feature_details.png 2x"
-width="900" height="674" alt="Tripal feature details.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/b/b0/Tripal_feature_details.png/900px-Tripal_feature_details.png" width="900" height="674" alt="Tripal feature details.png" />
 
 **References**
 
-Not shown, but at the bottom of the page is the link to FlyBase that we
-added using the FASTA loader. If clicked it will take you to the FlyBase
-record <img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/1/1f/Tripal_feature_references.png/900px-Tripal_feature_references.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/1/1f/Tripal_feature_references.png/1350px-Tripal_feature_references.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/1f/Tripal_feature_references.png 2x"
-width="900" height="674" alt="Tripal feature references.png" />
+Not shown, but at the bottom of the page is the link to FlyBase that we added using the FASTA loader. If clicked it will take you to the FlyBase record <img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/1/1f/Tripal_feature_references.png/900px-Tripal_feature_references.png" width="900" height="674" alt="Tripal feature references.png" />
 
 **Relationships**
 
-This gene is the parent of several mRNA sequences
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/e/e7/Tripal_feature_relation.png/900px-Tripal_feature_relation.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/e/e7/Tripal_feature_relation.png/1350px-Tripal_feature_relation.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e7/Tripal_feature_relation.png 2x"
-width="900" height="674" alt="Tripal feature relation.png" />
+This gene is the parent of several mRNA sequences <img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/e/e7/Tripal_feature_relation.png/900px-Tripal_feature_relation.png" width="900" height="674" alt="Tripal feature relation.png" />
 
 **Alignments**
 
-This gene is aligned to Chromosome 2LHet
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/e/ea/Tripal-feature_aligns.png/900px-Tripal-feature_aligns.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/e/ea/Tripal-feature_aligns.png/1350px-Tripal-feature_aligns.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/ea/Tripal-feature_aligns.png 2x"
-width="900" height="674" alt="Tripal-feature aligns.png" />
+This gene is aligned to Chromosome 2LHet <img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/e/ea/Tripal-feature_aligns.png/900px-Tripal-feature_aligns.png" width="900" height="674" alt="Tripal-feature aligns.png" />
 
 **GO Assignments**
 
-This gene is annotated with the following GO terms (obtained when
-loading the GFF file)
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/9/91/Tripal-feature_go.png/900px-Tripal-feature_go.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/9/91/Tripal-feature_go.png/1350px-Tripal-feature_go.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/9/91/Tripal-feature_go.png 2x"
-width="900" height="674" alt="Tripal-feature go.png" />
+This gene is annotated with the following GO terms (obtained when loading the GFF file) <img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/9/91/Tripal-feature_go.png/900px-Tripal-feature_go.png" width="900" height="674" alt="Tripal-feature go.png" />
 
 ### Materialized Views
 
-Chado is very efficient as a data warehouse but queries can become slow
-depending on the number of table joins and amount of data. To help
-simplify and speed these queries, materialized views were introduced
-into Chado by the GMOD folks.
+Chado is very efficient as a data warehouse but queries can become slow depending on the number of table joins and amount of data. To help simplify and speed these queries, materialized views were introduced into Chado by the GMOD folks.
 
 A materialized views will take an SQL query like this
 
 ``` enter
- SELECT DISTINCT CVT.name,CVT.cvterm_id, CV.cv_id, CV.name
- FROM {cvterm_relationship} CVTR
- INNER JOIN cvterm CVT on CVTR.object_id = CVT.cvterm_id
- INNER JOIN CV on CV.cv_id = CVT.cv_id
- WHERE CVTR.object_id not in
- (SELECT subject_id FROM {cvterm_relationship})
+   SELECT DISTINCT CVT.name,CVT.cvterm_id, CV.cv_id, CV.name
+   FROM {cvterm_relationship} CVTR
+     INNER JOIN cvterm CVT on CVTR.object_id = CVT.cvterm_id
+     INNER JOIN CV on CV.cv_id = CVT.cv_id
+   WHERE CVTR.object_id not in
+        (SELECT subject_id FROM {cvterm_relationship})
 ```
 
 And reduce it into this:
 
 ``` enter
- SELECT * FROM cv_root_mview WHERE cvterm_id = 100
+     SELECT * FROM cv_root_mview WHERE cvterm_id = 100
 ```
 
-For this to work a table named **cv_root_mview** is created and
-populated with the results of the larger query. The query on the
-materialized view is more simple and faster. A side effect, however is
-redundant data, with the materialized view becoming stale if not updated
-regularly.
+For this to work a table named **cv_root_mview** is created and populated with the results of the larger query. The query on the materialized view is more simple and faster. A side effect, however is redundant data, with the materialized view becoming stale if not updated regularly.
 
-Tripal provides a mechanism for populating and updating these
-materialized views. These can be found on the **Administer** → **Tripal
-Management** → **Materialized Views** page.
+Tripal provides a mechanism for populating and updating these materialized views. These can be found on the **Administer** → **Tripal Management** → **Materialized Views** page.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/4/45/Tripal_mviews1.png/800px-Tripal_mviews1.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/45/Tripal_mviews1.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/45/Tripal_mviews1.png 2x"
-width="800" height="620" alt="Tripal mviews1.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/4/45/Tripal_mviews1.png/800px-Tripal_mviews1.png" width="800" height="620" alt="Tripal mviews1.png" />
 
-Here we see several materialized views. These were installed
-automatically by the various modules. To update these views, click the
-**Update** button for each one.
+Here we see several materialized views. These were installed automatically by the various modules. To update these views, click the **Update** button for each one.
 
-So, let's run these two jobs by clicking the **Update** button next to
-the name:
+So, let's run these two jobs by clicking the **Update** button next to the name:
 
 - cv_root_mview
 - organism_feature_count
@@ -2232,114 +1360,58 @@ the name:
 Run these jobs manually:
 
 ``` enter
- cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
+  cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
 ```
 
-You can now see that both views are up-to-date on the **Materialized
-Views** Page
+You can now see that both views are up-to-date on the **Materialized Views** Page
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/ab/Tripal-vmiews2.png/800px-Tripal-vmiews2.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/ab/Tripal-vmiews2.png/1200px-Tripal-vmiews2.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/ab/Tripal-vmiews2.png 2x"
-width="800" height="514" alt="Tripal-vmiews2.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/ab/Tripal-vmiews2.png/800px-Tripal-vmiews2.png" width="800" height="514" alt="Tripal-vmiews2.png" />
 
 ### Feature Page Configuration
 
-Before viewing our Feature pages, we need to make a few configuration
-settings. Navigate to the **Administer** → **Tripal Management** →
-**Features** %rarr; **Feature Configuration** page.
+Before viewing our Feature pages, we need to make a few configuration settings. Navigate to the **Administer** → **Tripal Management** → **Features** %rarr; **Feature Configuration** page.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/2/23/Tripal_feature_config.png/800px-Tripal_feature_config.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/2/23/Tripal_feature_config.png/1200px-Tripal_feature_config.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/23/Tripal_feature_config.png 2x"
-width="800" height="599" alt="Tripal feature config.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/2/23/Tripal_feature_config.png/800px-Tripal_feature_config.png" width="800" height="599" alt="Tripal feature config.png" />
 
-First, we can alter the feature URL path. This is the URL path that
-visitors can bookmark or link to for each feature. The URL would be
+First, we can alter the feature URL path. This is the URL path that visitors can bookmark or link to for each feature. The URL would be <http://localhost/>\[identifier\] where \[identifier\] could be the name of the feature, unique name or internal ID number. If you are certain that all features can be uniquely identified by a name or unique name then select one of those, otherwise the internal ID is guaranteed to always be unique.
 
-could be the name of the feature, unique name or internal ID number. If
-you are certain that all features can be uniquely identified by a name
-or unique name then select one of those, otherwise the internal ID is
-guaranteed to always be unique.
+For this tutorial we will select the "feature unique name" as we will not have any pages for features with the same unique name.
 
-For this tutorial we will select the "feature unique name" as we will
-not have any pages for features with the same unique name.
+Second, we can specify a prefix for the internal ID number when it appears on the URL path. For example, if we leave the default prefix of 'ID' and have a feature ID number of 283942, the feature ID would appear as 'ID283942'. If we set this ID to be 'FLY' then the internal ID will by 'FLY283942'. For this tutorial we will leave the ID prefix set to 'ID'.
 
-Second, we can specify a prefix for the internal ID number when it
-appears on the URL path. For example, if we leave the default prefix of
-'ID' and have a feature ID number of 283942, the feature ID would appear
-as 'ID283942'. If we set this ID to be 'FLY' then the internal ID will
-by 'FLY283942'. For this tutorial we will leave the ID prefix set to
-'ID'.
-
-We want to set the URL for all of the features we loaded previously. To
-do this, click the button 'Set Feature URLs'. This will add a job to the
-jobs subsystem. We want to execute this job manually:
+We want to set the URL for all of the features we loaded previously. To do this, click the button 'Set Feature URLs'. This will add a job to the jobs subsystem. We want to execute this job manually:
 
 ``` enter
- cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
+  cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
 ```
 
-Third on the configuration page are **Feature Browser** settings. By
-default, Tripal will provide a browser on the organism page that allows
-a visitor to easily find a feature. For large sites with many features
-this would be an inefficient way to find a specific feature, but it does
-allow visitors who simply want to explore the site to quickly find
-example pages. This browser will only show synced features and will only
-show features of the type specified in the **Feature Types** box. We
-want to show 'genes' pages so alter the contents of this box to contain
-only the word 'gene'. Optionally, you can turn this browser off by
-setting the appropriate radio buttons.
+Third on the configuration page are **Feature Browser** settings. By default, Tripal will provide a browser on the organism page that allows a visitor to easily find a feature. For large sites with many features this would be an inefficient way to find a specific feature, but it does allow visitors who simply want to explore the site to quickly find example pages. This browser will only show synced features and will only show features of the type specified in the **Feature Types** box. We want to show 'genes' pages so alter the contents of this box to contain only the word 'gene'. Optionally, you can turn this browser off by setting the appropriate radio buttons.
 
-If we then navigate to the organism page for *Drosophila melanogaster*
-and click the link on the right sidebar titled **Feature Browser** we
-can see the genes listed with links for each feature page.
+If we then navigate to the organism page for *Drosophila melanogaster* and click the link on the right sidebar titled **Feature Browser** we can see the genes listed with links for each feature page.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/1/19/Tripal_feature_browser.png/800px-Tripal_feature_browser.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/1/19/Tripal_feature_browser.png/1200px-Tripal_feature_browser.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/19/Tripal_feature_browser.png 2x"
-width="800" height="599" alt="Tripal feature browser.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/1/19/Tripal_feature_browser.png/800px-Tripal_feature_browser.png" width="800" height="599" alt="Tripal feature browser.png" />
 
-Fourth on the configuration page is the *Feature Summary'* setting. By
-default, on the organism page, Tripal will provide a list of all
-features associated with an organism and provide a pie-chart showing
-this list. You can turn this off by setting the appropriate radio
-button.
+Fourth on the configuration page is the *Feature Summary'* setting. By default, on the organism page, Tripal will provide a list of all features associated with an organism and provide a pie-chart showing this list. You can turn this off by setting the appropriate radio button.
 
-Below is a screen shot of the **Date Type Summary** available for the
-data we loaded. This is accessed by clicking on the link on the right
-side bar of the *Drosophila melanogaster* organism page.
+Below is a screen shot of the **Date Type Summary** available for the data we loaded. This is accessed by clicking on the link on the right side bar of the *Drosophila melanogaster* organism page.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/0/05/Tripal-feature_type_summary.png/800px-Tripal-feature_type_summary.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/0/05/Tripal-feature_type_summary.png/1200px-Tripal-feature_type_summary.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/05/Tripal-feature_type_summary.png 2x"
-width="800" height="599" alt="Tripal-feature type summary.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/0/05/Tripal-feature_type_summary.png/800px-Tripal-feature_type_summary.png" width="800" height="599" alt="Tripal-feature type summary.png" />
 
-**Note** The data type summary is only available when the
-**organism_feature_count** materialized view is populated. Each time new
-data is added, this materialized view should be updated to capture the
-changes and have those shown in the summary.
+**Note** The data type summary is only available when the **organism_feature_count** materialized view is populated. Each time new data is added, this materialized view should be updated to capture the changes and have those shown in the summary.
 
 ### Loading Functional Data Using Extension Modules
 
-For this tutorial we will be loading functional data for our genes. To
-do this we will use several extension modules. These modules were
-previously installed with this Tutorial.
+For this tutorial we will be loading functional data for our genes. To do this we will use several extension modules. These modules were previously installed with this Tutorial.
 
 #### Loading Blast Results
 
-Now that we have our features loaded we want to add some functional data
-as well. A blastx analysis was performed for the gene sequences against
-the ExPASy SwissProt database. You can find the results from that job
-here:
+Now that we have our features loaded we want to add some functional data as well. A blastx analysis was performed for the gene sequences against the ExPASy SwissProt database. You can find the results from that job here:
 
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/56/Flybase-tripal-demo.genes.blastx.xml.txt" title="Flybase-tripal-demo.genes.blastx.xml.txt">Media:Flybase-tripal-demo.genes.blastx.xml.txt</a>.
+[Media:Flybase-tripal-demo.genes.blastx.xml.txt](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/56/Flybase-tripal-demo.genes.blastx.xml.txt).
 
 Download this file and save it in `/var/www/sites/default/files`
 
-Before we load our blast data, we must first create an analysis,
-navigate to the **Create Content** page and select the content type
-**Blast Analysis**. Add the following values for this analysis
+Before we load our blast data, we must first create an analysis, navigate to the **Create Content** page and select the content type **Blast Analysis**. Add the following values for this analysis
 
 - Analysis Name: blastx Dmel genes vs ExPASy SwissProt
 - Program: blastx
@@ -2347,58 +1419,39 @@ navigate to the **Create Content** page and select the content type
 - Source name: FlyBase 2LHet genes FASTA file
 - Source version: FB2011_02
 - Time Executed: Mar 6 2011
-- Description: blastx vs ExPASy SwissProt of four genes from the Dmel
- 2LHet chromosomal region to provide evidence of function
- - Blast Settings
- - Database: DB:swisprot:display
- - Blast XML File/Directory:
- /var/www/sites/default/files/Flybase-tripal-demo.genes.blastx.xml.txt
- - Check the box 'Use Unique Name'
- - Parameters: -e 1e-6
- - Submit a job to parse the XML output: checked
+- Description: blastx vs ExPASy SwissProt of four genes from the Dmel 2LHet chromosomal region to provide evidence of function
+  - Blast Settings
+    - Database: DB:swisprot:display
+    - Blast XML File/Directory: /var/www/sites/default/files/Flybase-tripal-demo.genes.blastx.xml.txt
+    - Check the box 'Use Unique Name'
+    - Parameters: -e 1e-6
+    - Submit a job to parse the XML output: checked
 
 Click the **Save** button. You can now see our new Analysis.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/9/91/Tripal-blast1.png/800px-Tripal-blast1.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/9/91/Tripal-blast1.png/1200px-Tripal-blast1.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/9/91/Tripal-blast1.png 2x"
-width="800" height="599" alt="Tripal-blast1.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/9/91/Tripal-blast1.png/800px-Tripal-blast1.png" width="800" height="599" alt="Tripal-blast1.png" />
 
-The analysis also appears under the **Analysis** menu item at the top of
-the page.
+The analysis also appears under the **Analysis** menu item at the top of the page.
 
 Now we need to manually run the job to parse the Blast results:
 
 ``` enter
- cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
+  cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
 ```
 
-The results should now be loaded. if we visit our feature page, for
-feature 'FBgn0063368'
-(
-results by clicking the 'ExPASy SwissProt' link on the right sidebar:
+The results should now be loaded. if we visit our feature page, for feature 'FBgn0063368' (<http://localhost/FBgn0063368>) we should now see blast results by clicking the 'ExPASy SwissProt' link on the right sidebar:
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/2/26/Tripal-blast2.png/800px-Tripal-blast2.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/2/26/Tripal-blast2.png/1200px-Tripal-blast2.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/26/Tripal-blast2.png 2x"
-width="800" height="599" alt="Tripal-blast2.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/2/26/Tripal-blast2.png/800px-Tripal-blast2.png" width="800" height="599" alt="Tripal-blast2.png" />
 
 #### Loading InterProScan Results
 
-Now we want to load results from an InterProScan. For this tutorial,
-these results were obtained by using a local installation of
-InterProScan installed on a computational cluster. However, you may
-choose to use Blast2GO or the online InterProScan utility. Results
-should be saved in XML format. You can download the example results
-here:
+Now we want to load results from an InterProScan. For this tutorial, these results were obtained by using a local installation of InterProScan installed on a computational cluster. However, you may choose to use Blast2GO or the online InterProScan utility. Results should be saved in XML format. You can download the example results here:
 
-<a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3a/Flybase-tripal-demo.iprscan.xml.txt" title="Flybase-tripal-demo.iprscan.xml.txt">Media:Flybase-tripal-demo.iprscan.xml.txt</a>
+[Media:Flybase-tripal-demo.iprscan.xml.txt](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3a/Flybase-tripal-demo.iprscan.xml.txt)
 
 Download this file and save it in `/var/www/sites/default/files`
 
-To create an analysis, navigate to the **Create Content** page and
-select the content type **Analysis: Interpro**. Add the following values
-for this analysis
+To create an analysis, navigate to the **Create Content** page and select the content type **Analysis: Interpro**. Add the following values for this analysis
 
 - Analysis Name: InterProScan of Dmel genes
 - Program: iprscan
@@ -2408,46 +1461,36 @@ for this analysis
 - Time Executed: Aug 18, 2011
 - Description: InterProScan search of Dmel genes against all databases
 - InterPro Settings
- - InterProScan XML File/Directory:
- /var/www/sites/default/files/Flybase-tripal-demo.iprscan.xml.txt
- - Check the box 'Submit a job to parse the Interpro XML output'
- - Check the box 'Load GO terms'
- - Parameters: -goterms -ipr -format xml
- - Check the box 'Use Unique Name'
- - Query type: gene
+  - InterProScan XML File/Directory: /var/www/sites/default/files/Flybase-tripal-demo.iprscan.xml.txt
+  - Check the box 'Submit a job to parse the Interpro XML output'
+  - Check the box 'Load GO terms'
+  - Parameters: -goterms -ipr -format xml
+  - Check the box 'Use Unique Name'
+  - Query type: gene
 
 Click the **Save** button. You can now see our new Analysis.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/0/01/Traipal-Interpro_analysis.png/800px-Traipal-Interpro_analysis.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/0/01/Traipal-Interpro_analysis.png/1200px-Traipal-Interpro_analysis.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/01/Traipal-Interpro_analysis.png 2x"
-width="800" height="484" alt="Traipal-Interpro analysis.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/0/01/Traipal-Interpro_analysis.png/800px-Traipal-Interpro_analysis.png" width="800" height="484" alt="Traipal-Interpro analysis.png" />
 
 Now we need to manually run the job to parse the Inetpro results:
 
 ``` enter
- cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
+  cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
 ```
 
-The results should now be loaded. if we visit our feature page, for
-feature 'FBgn0039958' we should now see interpro results by clicking on
-the "Interpro Report" link on the right sidebar.
+The results should now be loaded. if we visit our feature page, for feature 'FBgn0039958' we should now see interpro results by clicking on the "Interpro Report" link on the right sidebar.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/5/5a/Triapl-Interpro.png/800px-Triapl-Interpro.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/5/5a/Triapl-Interpro.png/1200px-Triapl-Interpro.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/5a/Triapl-Interpro.png 2x"
-width="800" height="484" alt="Triapl-Interpro.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/5/5a/Triapl-Interpro.png/800px-Triapl-Interpro.png" width="800" height="484" alt="Triapl-Interpro.png" />
 
 #### Loading KEGG Analysis Results
 
-Now we want to load results from a KEGG/KAAS analysis
-(<a href="http://www.genome.ad.jp/tools/kaas/" class="external free" receives as input a FASTA file of genes and annotates those with KEGG terms. The tool also generates an hierarchy (heir) outputfile. This output file can be read directly by the Tripal Analysis KEGG module. This analysis has been performed previously. You can download the results here: <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/19/Flybase-tripal-demo.kegg.heir.tar.gz" title="Flybase-tripal-demo.kegg.heir.tar.gz">Media:Flybase-tripal-demo.kegg.heir.tar.gz</a>
+Now we want to load results from a KEGG/KAAS analysis (<http://www.genome.ad.jp/tools/kaas/>). The KAAS server receives as input a FASTA file of genes and annotates those with KEGG terms. The tool also generates an hierarchy (heir) outputfile. This output file can be read directly by the Tripal Analysis KEGG module. This analysis has been performed previously. You can download the results here:
+
+[Media:Flybase-tripal-demo.kegg.heir.tar.gz](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/19/Flybase-tripal-demo.kegg.heir.tar.gz)
 
 Download this file and save it in `/var/www/sites/default/files `
 
-To create an analysis, navigate to the **Create Content** page and
-select the content type **Analysis: KEGG**. Add the following values for
-this analysis
+To create an analysis, navigate to the **Create Content** page and select the content type **Analysis: KEGG**. Add the following values for this analysis
 
 - Analysis Name: KEGG analysis of Dmel genes
 - Program: KEGG Automatic Annotation Server (KAAS)
@@ -2455,40 +1498,29 @@ this analysis
 - Source name: FlyBase 2LHet genes FASTA file
 - Source version: FB2011_02
 - Time Executed: Aug 18, 2011
-- Description: Drosophila melanogaster gene sequences were uploaded to
- the KEGG / KASS server at \<a href="/wiki/<a href="http://www.genome.ad.jp/tools/kaas/" class="external free" rel="nofollow">http://www.genome.ad.jp/tools/kaas/</a>"\><a href="http://www.genome.ad.jp/tools/kaas/" class="external free" rel="nofollow">http://www.genome.ad.jp/tools/kaas/</a>\</a\>.   The
- SBH method was selected.  Results were downloaded in the heir.tar.gz
- hierarchy file and uploaded to the website.
+- Description: Drosophila melanogaster gene sequences were uploaded to the KEGG / KASS server at <http://www.genome.ad.jp/tools/kaas/>.   The SBH method was selected.  Results were downloaded in the heir.tar.gz hierarchy file and uploaded to the website.
 
 \<meta content="text/html; charset=utf-8" http-equiv="content-type" /\>
 
 - KEGG Settings
- - KAAS hier.tar.gz Output File:
- /var/www/sites/default/files/Flybase-tripal-demo.kegg.heir.tar.gz
- - Check the box "use unique name"
- - Check the box "Submit a job to parse the kegg output into Chado"
+  - KAAS hier.tar.gz Output File: /var/www/sites/default/files/Flybase-tripal-demo.kegg.heir.tar.gz
+  - Check the box "use unique name"
+  - Check the box "Submit a job to parse the kegg output into Chado"
 
 Click the **Save** button. You can now see our new Analysis.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/4/49/Tripal-kegg1.png/800px-Tripal-kegg1.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/4/49/Tripal-kegg1.png/1200px-Tripal-kegg1.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/49/Tripal-kegg1.png 2x"
-width="800" height="484" alt="Tripal-kegg1.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/4/49/Tripal-kegg1.png/800px-Tripal-kegg1.png" width="800" height="484" alt="Tripal-kegg1.png" />
 
 Now we need to manually run the job to parse the Blast results:
 
 ``` enter
- cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
+  cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
 ```
 
-To make the KEGG reports appear on the Organism page, we must populate
-the **kegg_by_organism** materialized view. To do this, navigate to
-**Administer** → **Tripal Management** → **Materialized Views**. Find
-the **kegg_by_organism** view and click the **update** link. Manually
-run the job to populate the view:
+To make the KEGG reports appear on the Organism page, we must populate the **kegg_by_organism** materialized view. To do this, navigate to **Administer** → **Tripal Management** → **Materialized Views**. Find the **kegg_by_organism** view and click the **update** link. Manually run the job to populate the view:
 
 ``` enter
- cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
+  cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
 ```
 
 You should now return to the organism page and see the KEGG report.
@@ -2501,215 +1533,110 @@ You should now return to the organism page and see the KEGG report.
 
 #### Drupal Taxonomy
 
-Drupal provides a tagging mechanism that allows the site creator to tag
-pages with certain words that categorize the page. Drupal calls this
-categorizing mechanism **Taxonomy**. This allows users to search for and
-find pages with certain tag words on them.
+Drupal provides a tagging mechanism that allows the site creator to tag pages with certain words that categorize the page. Drupal calls this categorizing mechanism **Taxonomy**. This allows users to search for and find pages with certain tag words on them.
 
-Similar to the controlled vocabularies we loaded earlier, Drupal
-maintains it's own vocabularies for these categories. You can find this
-interface by navigating to **Administer** → **Content Management** →
-**Taxonomy**.
+Similar to the controlled vocabularies we loaded earlier, Drupal maintains it's own vocabularies for these categories. You can find this interface by navigating to **Administer** → **Content Management** → **Taxonomy**.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/34/800px-DrupalTaxonomy.png" width="800"
-height="507" alt="800px-DrupalTaxonomy.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/34/800px-DrupalTaxonomy.png" width="800" height="507" alt="800px-DrupalTaxonomy.png" />
 
-Here you will see some existing vocabularies for **Feature Type**,
-**Organism**, **Library** and **Analysis**. If you click the link 'list
-terms' you will see that we have no terms in any of the vocabularies.
+Here you will see some existing vocabularies for **Feature Type**, **Organism**, **Library** and **Analysis**. If you click the link 'list terms' you will see that we have no terms in any of the vocabularies.
 
-We would like to tag all of our gene pages to enable searching by
-category for our feature pages using Drupal's built-in searching
-mechanism. To do this, navigate to **Administer** → **Tripal
-Management** → **Features** → **Configuration**. Look for the section
-titled **Set Taxonomy**. Check the boxes next to **Organism name** and
-**Feature type** and then click the **Set/Reset Taxonomy for all
-features** button.
+We would like to tag all of our gene pages to enable searching by category for our feature pages using Drupal's built-in searching mechanism. To do this, navigate to **Administer** → **Tripal Management** → **Features** → **Configuration**. Look for the section titled **Set Taxonomy**. Check the boxes next to **Organism name** and **Feature type** and then click the **Set/Reset Taxonomy for all features** button.
 
 This will add a job to our jobs subsystem which we want to run manually:
 
 ``` enter
- cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
+  cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
 ```
 
-Now, all of our synced features are annotated with Drupal taxonomy
-(cateory) terms. These can now be used for filtering the search as
-described in the next section.
+Now, all of our synced features are annotated with Drupal taxonomy (cateory) terms. These can now be used for filtering the search as described in the next section.
 
 #### Drupal Searching
 
-Now that we have added taxonomy terms to our feature pages we want to
-enable searching using Drupal's full text searching mechanism. The first
-step is to index our feature pages for searching. Drupal will do this
-automatically each time the Drupal cron is run (which was setup when we
-installed Drupal). This is one of the housekeeping tasks that Drupal
-performs. However, when syncing large data sets we can generate
-thousands of pages at a time. The Drupal cron will only index 500 pages
-at a time. If we rely on Drupal cron it will take an extreme amount of
-time to index all of our new pages.
+Now that we have added taxonomy terms to our feature pages we want to enable searching using Drupal's full text searching mechanism. The first step is to index our feature pages for searching. Drupal will do this automatically each time the Drupal cron is run (which was setup when we installed Drupal). This is one of the housekeeping tasks that Drupal performs. However, when syncing large data sets we can generate thousands of pages at a time. The Drupal cron will only index 500 pages at a time. If we rely on Drupal cron it will take an extreme amount of time to index all of our new pages.
 
-Therefore, we can submit an indexing job using Tripal which will index
-all of our features pages in one step. This can take quite a bit of time
-for very large datasets, but once it completes it does not need to be
-repeated very often. For small dataset, indexing should complete
-quickly.
+Therefore, we can submit an indexing job using Tripal which will index all of our features pages in one step. This can take quite a bit of time for very large datasets, but once it completes it does not need to be repeated very often. For small dataset, indexing should complete quickly.
 
-To submit an job for indexing, Navigate to the **Administer** → **Tripal
-Management** → **Features** → **Feature Configuration** page and look
-for the section titled **Index/Reindex** and click the **Reindex All
-Feature nodes** button.
+To submit an job for indexing, Navigate to the **Administer** → **Tripal Management** → **Features** → **Feature Configuration** page and look for the section titled **Index/Reindex** and click the **Reindex All Feature nodes** button.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/1/14/Tripal-reindex.png/800px-Tripal-reindex.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/1/14/Tripal-reindex.png/1200px-Tripal-reindex.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/14/Tripal-reindex.png 2x"
-width="800" height="213" alt="Tripal-reindex.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/1/14/Tripal-reindex.png/800px-Tripal-reindex.png" width="800" height="213" alt="Tripal-reindex.png" />
 
 Then manually run the job:
 
 ``` enter
- cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
+  cd /var/www; php ./sites/all/modules/tripal-6.x-0.3.1b/tripal_core/tripal_launch_jobs.php administrator
 ```
 
-Drupal searching will not work unless all of the pages are indexed. To
-see if the site is fully index, navigate to **Administer** -\> **Site
-Configuration** -\> **Search Settings**
+Drupal searching will not work unless all of the pages are indexed. To see if the site is fully index, navigate to **Administer** -\> **Site Configuration** -\> **Search Settings**
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0f/800px-DrupalSearchSettings.png"
-width="800" height="515" alt="800px-DrupalSearchSettings.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0f/800px-DrupalSearchSettings.png" width="800" height="515" alt="800px-DrupalSearchSettings.png" />
 
-If the indexing status says 100% then all is well and searching will
-work. If it is less than 100% then most likely there are other
-pages,such as our About page which have not yet been indexed. To quickly
-index these we can manually run the Drupal cron. The Drupal cron can
-easily be run by going to this URL:
+If the indexing status says 100% then all is well and searching will work. If it is less than 100% then most likely there are other pages,such as our About page which have not yet been indexed. To quickly index these we can manually run the Drupal cron. The Drupal cron can easily be run by going to this URL:
 
-When the cron completes there will be no output to the browser, but the
-page load will stop, indicating the cron is complete. Now, return to the
-**Administer** → **Site Configuration** → **Search Settings** to see if
-the search status is 100%. If not, keep updating the Drupal cron until
-it reaches 100%.
+<http://localhost/cron.php>
 
-Next, we need to expose the search box. Drupal provides a "Search" block
-which is not enabled by default. This can be turned on by navigating to
-**Administer** → **Site building** → **Blocks**. Enable the block by
-searching for **Search form** and setting it to appear on the **Left
-sidebar**. Save the changes.
+When the cron completes there will be no output to the browser, but the page load will stop, indicating the cron is complete. Now, return to the **Administer** → **Site Configuration** → **Search Settings** to see if the search status is 100%. If not, keep updating the Drupal cron until it reaches 100%.
+
+Next, we need to expose the search box. Drupal provides a "Search" block which is not enabled by default. This can be turned on by navigating to **Administer** → **Site building** → **Blocks**. Enable the block by searching for **Search form** and setting it to appear on the **Left sidebar**. Save the changes.
 
 The site should now appear with a search box on the left:
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/0/0a/Tripal-search1.png/800px-Tripal-search1.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/0/0a/Tripal-search1.png/1200px-Tripal-search1.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0a/Tripal-search1.png 2x"
-width="800" height="497" alt="Tripal-search1.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/0/0a/Tripal-search1.png/800px-Tripal-search1.png" width="800" height="497" alt="Tripal-search1.png" />
 
-We can now perform searches. For example, to find the gene with the
-GenBank accession 'AA439562', enter the accession in the search box and
-click Search.
+We can now perform searches. For example, to find the gene with the GenBank accession 'AA439562', enter the accession in the search box and click Search.
 
-Click the **Advanced search** link to open additional searching options
-that can be used to refine a search. Notice that the taxonomy terms for
-our synced organism and features appears in the list. You can therefore
-limit your search results to specific organisms or feature types.
+Click the **Advanced search** link to open additional searching options that can be used to refine a search. Notice that the taxonomy terms for our synced organism and features appears in the list. You can therefore limit your search results to specific organisms or feature types.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/f1/800px-DrupalAdvancedSearch.png"
-width="800" height="515" alt="800px-DrupalAdvancedSearch.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/f1/800px-DrupalAdvancedSearch.png" width="800" height="515" alt="800px-DrupalAdvancedSearch.png" />
 
 ## Customizations
 
 ### Panels & Custom Layouts
 
-Suppose we do not like the way the feature page looks. Right now, all
-content is presented in the default Tripal style with a content box and
-right sidebar box. We can use the **Panels** module to change this.
-Earlier, we installed the 'Panels' module. To begin using Panels,
-navigate to **Administer** → **Site Building** → **Panels**.
+Suppose we do not like the way the feature page looks. Right now, all content is presented in the default Tripal style with a content box and right sidebar box. We can use the **Panels** module to change this. Earlier, we installed the 'Panels' module. To begin using Panels, navigate to **Administer** → **Site Building** → **Panels**.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e9/800px-DrupalPanels.png" width="800"
-height="500" alt="800px-DrupalPanels.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e9/800px-DrupalPanels.png" width="800" height="500" alt="800px-DrupalPanels.png" />
 
-The Panels configuration page has many options. For brevity we will not
-discuss them all. But in short, we want to alter the layout of our
-feature pages. We can do this by first enabling the **Node template**.
-We can do this by clicking the **Enable** link next to **Node template**
-under the '**Manage Pages** at the bottom right of the screen. This will
-take you to the **Pages** configuration page where you'll see that the
-**Node template** is now Enabled.
+The Panels configuration page has many options. For brevity we will not discuss them all. But in short, we want to alter the layout of our feature pages. We can do this by first enabling the **Node template**. We can do this by clicking the **Enable** link next to **Node template** under the '**Manage Pages** at the bottom right of the screen. This will take you to the **Pages** configuration page where you'll see that the **Node template** is now Enabled.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/71/800px-DrupalPages.png" width="800"
-height="500" alt="800px-DrupalPages.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/71/800px-DrupalPages.png" width="800" height="500" alt="800px-DrupalPages.png" />
 
-Next, return to the Panels configuration page at **Administer** → **Site
-Building** → **Panels**. We now want to create the page layout. We begin
-this step by clicking **Node Template** under the **Page wizards**
-section.
+Next, return to the Panels configuration page at **Administer** → **Site Building** → **Panels**. We now want to create the page layout. We begin this step by clicking **Node Template** under the **Page wizards** section.
 
-Here, you should select the node type to be 'Feature' because this is
-the content type for which we want a custom layout. Next, select the
-category. This is where you choose the layout type. Choose the category
-**Columns: 2** and then select the second layout named **Two column
-bricks**. Click the continue button.
+Here, you should select the node type to be 'Feature' because this is the content type for which we want a custom layout. Next, select the category. This is where you choose the layout type. Choose the category **Columns: 2** and then select the second layout named **Two column bricks**. Click the continue button.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/f8/800px-DrupalNodeWizard.png" width="800"
-height="366" alt="800px-DrupalNodeWizard.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/f/f8/800px-DrupalNodeWizard.png" width="800" height="366" alt="800px-DrupalNodeWizard.png" />
 
-The following configuration page will appear. Simply click the
-**Finish** button.
+The following configuration page will appear. Simply click the **Finish** button.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/ce/800px-DrupalPanelsConfig1.png" width="800"
-height="495" alt="800px-DrupalPanelsConfig1.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/ce/800px-DrupalPanelsConfig1.png" width="800" height="495" alt="800px-DrupalPanelsConfig1.png" />
 
-Finally, we are taken to the Panel configuration page where we can set
-all of the parameters. Notice that we are currently set on the
-**Layout** section of the configuration.
+Finally, we are taken to the Panel configuration page where we can set all of the parameters. Notice that we are currently set on the **Layout** section of the configuration.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/2a/800px-DrupalPanelsConfig3.png" width="800"
-height="495" alt="800px-DrupalPanelsConfig3.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/2a/800px-DrupalPanelsConfig3.png" width="800" height="495" alt="800px-DrupalPanelsConfig3.png" />
 
-Using the layout interface, the following will be demonstrated (but not
-shown here in this tutorial). But first, open to the feature page
-'CG40042' so we can watch the changes as we proceed:
+Using the layout interface, the following will be demonstrated (but not shown here in this tutorial). But first, open to the feature page 'CG40042' so we can watch the changes as we proceed:
 
 - How to remove default content from the panel regions
 - How to add content to each panel region
 - Adding of blocks in this order:
- - Feature Details in the **Left Above** section
- - Feature Synonyms in the **Left Above** section, just below the
- feature details.
- - Feature References in the **Right Above** section
- - Feature Relationships as Object in the **Middle** section
- - Add any other blocks desired to the **Middle** or lower sections
+  - Feature Details in the **Left Above** section
+  - Feature Synonyms in the **Left Above** section, just below the feature details.
+  - Feature References in the **Right Above** section
+  - Feature Relationships as Object in the **Middle** section
+  - Add any other blocks desired to the **Middle** or lower sections
 
 When finished our page now looks like this:
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/75/800px-DrupalCustomPage.png" width="800"
-height="495" alt="800px-DrupalCustomPage.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/75/800px-DrupalCustomPage.png" width="800" height="495" alt="800px-DrupalCustomPage.png" />
 
 #### Adding a GBrowse Image
 
-We would now like to add a GBrowse image onto our gene page. Tripal does
-not support this directly, but can facilitate this. The easiest way to
-add this content is to create a new **Block**. But, we'll have to code a
-bit of PHP to do it. So, we need to first turn on the **PHP filter**
-module. Navigate to the **Administer** → **Site building** → **Mouldes**
-to enable this module.
+We would now like to add a GBrowse image onto our gene page. Tripal does not support this directly, but can facilitate this. The easiest way to add this content is to create a new **Block**. But, we'll have to code a bit of PHP to do it. So, we need to first turn on the **PHP filter** module. Navigate to the **Administer** → **Site building** → **Mouldes** to enable this module.
 
-Next, we want to create our block. To do this, navigate to **Administer'
-*→*** *Site Building **→** Blocks**, then click on the tab,** Add
-Block*.
+Next, we want to create our block. To do this, navigate to **Administer' *→*** *Site Building **→** Blocks*\*, then click on the tab,\*\* Add Block\*.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/9/9a/Tripal-GBrowse_block.png/800px-Tripal-GBrowse_block.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/9/9a/Tripal-GBrowse_block.png/1200px-Tripal-GBrowse_block.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/9/9a/Tripal-GBrowse_block.png 2x"
-width="800" height="497" alt="Tripal-GBrowse block.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/9/9a/Tripal-GBrowse_block.png/800px-Tripal-GBrowse_block.png" width="800" height="497" alt="Tripal-GBrowse block.png" />
 
 Enter the values, as shown in the image above:
 
@@ -2724,33 +1651,24 @@ $node = node_load($nid);
 $feature = $node->feature;
 
 if($feature->type_id->name == 'gene' or $feature->type_id->name == 'mRNA'){
- print "<img src=\"http://flybase.org/cgi-bin/gbrowse_img/dmel/?name=$feature->uniquename\">";
+   print "<img src=\"http://flybase.org/cgi-bin/gbrowse_img/dmel/?name=$feature->uniquename\">";
 }
 ?>
 ```
 
-The PHP code above uses the Tripal API to access feature information.
-See the Tripal website for more information about using the Tripal API.
+The PHP code above uses the Tripal API to access feature information. See the Tripal website for more information about using the Tripal API.
 
-**Note** The URL used for the link in the `img` tag may not work. In
-that case, we can change the print statement to use the Metazome GBrowse
-(Ideally we would want to use GBrowse installed on our own system):
+**Note** The URL used for the link in the `img` tag may not work. In that case, we can change the print statement to use the Metazome GBrowse (Ideally we would want to use GBrowse installed on our own system):
 
- print "<img src=\"http://www.metazome.net/cgi-bin/gbrowse_img/Dmelanogaster/?name=$feature->name\">";
+       print "<img src=\"http://www.metazome.net/cgi-bin/gbrowse_img/Dmelanogaster/?name=$feature->name\">";
 
-We'll try the flybase link first. If it doesn't work we can return here
-to switch it out for the Metazome URL.
+We'll try the flybase link first. If it doesn't work we can return here to switch it out for the Metazome URL.
 
-Then, under the **Input Format** section, select the radio button **PHP
-code**. Now click **Save Block**
+Then, under the **Input Format** section, select the radio button **PHP code**. Now click **Save Block**
 
-Return to the Panels configuration page for the node template and add
-this new block to our feature page in the Middle section and place it as
-the first item in the Middle section.
+Return to the Panels configuration page for the node template and add this new block to our feature page in the Middle section and place it as the first item in the Middle section.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e8/800px-TripalGBrowseImg.png" width="800"
-height="495" alt="800px-TripalGBrowseImg.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e8/800px-TripalGBrowseImg.png" width="800" height="495" alt="800px-TripalGBrowseImg.png" />
 
 If you are using the default Tripal view
 

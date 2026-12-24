@@ -1,68 +1,34 @@
 ---
 title: "GMOD Help Desk"
+date: 2012-08-24
 ---
-# GMOD Help Desk
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/3/33/GMODHelpDeskLogo.jpg/400px-GMODHelpDeskLogo.jpg"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/3/33/GMODHelpDeskLogo.jpg/600px-GMODHelpDeskLogo.jpg 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/3/33/GMODHelpDeskLogo.jpg/800px-GMODHelpDeskLogo.jpg 2x"
-width="400" height="196" alt="GMOD Help Desk" />
-
- Desk</span>](#GMOD_Help_Desk)
- - [Help Desk
- Services](#Help_Desk_Services)
- - [User
- Help](#User_Help)
- - [GMOD
- Web Site and
- Documentation](#GMOD_Web_Site_and_Documentation)
- - [Developer
- Support](#Developer_Support)
- - [Acknowledgements](#Acknowledgements)
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/3/33/GMODHelpDeskLogo.jpg/400px-GMODHelpDeskLogo.jpg" width="400" height="196" alt="GMOD Help Desk" />
 
 # GMOD Help Desk
 
-The **G**eneric **M**odel **O**rganism **D**atabase (GMOD) Help Desk is
-part of [GMOD's Community
-Support](/wiki/GMOD_Community_Support). The Help Desk
-provides [support](/wiki/Support) to both GMOD users and developers.
-The best place to start with any questions is probably the
-<a href="/wiki/GMOD" class="mw-redirect" title="GMOD">GMOD web site</a> or one
-of the [GMOD Mailing Lists](/wiki/GMOD_Mailing_Lists).
+The **G**eneric **M**odel **O**rganism **D**atabase (GMOD) Help Desk is part of [GMOD's Community Support](/wiki/GMOD_Community_Support/). The Help Desk provides [support](/wiki/Support/) to both GMOD users and developers. The best place to start with any questions is probably the [GMOD web site](/) or one of the [GMOD Mailing Lists](/wiki/GMOD_Mailing_Lists/).
 
-Any question from general to specific can also be sent to the GMOD Help
-Desk. The Help Desk will either answer your question, find someone who
-can, or redirect it to the appropriate mailing list.
+Any question from general to specific can also be sent to the GMOD Help Desk. The Help Desk will either answer your question, find someone who can, or redirect it to the appropriate mailing list.
 
-You can contact the Help Desk by writing to
-**## Help Desk Services
+You can contact the Help Desk by writing to **<help@gmod.org>**.
+
+## Help Desk Services
 
 The GMOD Help Desk provides several services to the GMOD community.
 
 ### User Help
 
-The Help Desk responds to any e-mails sent to
-**[GMOD Mailing Lists](/wiki/GMOD_Mailing_Lists) for
-recurring issues and addresses those in the GMOD documentation.
+The Help Desk responds to any e-mails sent to **<help@gmod.org>**. The help desk also monitors the [GMOD Mailing Lists](/wiki/GMOD_Mailing_Lists/) for recurring issues and addresses those in the GMOD documentation.
 
 ### GMOD Web Site and Documentation
 
-The Help Desk maintains the GMOD web site (this site), writes
-documentation on [GMOD Components](/wiki/GMOD_Components),
-and disseminates best practices. The Help Desk also writes online
-tutorials for [GMOD Components](/wiki/GMOD_Components).
+The Help Desk maintains the GMOD web site (this site), writes documentation on [GMOD Components](/wiki/GMOD_Components/), and disseminates best practices. The Help Desk also writes online tutorials for [GMOD Components](/wiki/GMOD_Components/).
 
 ### Developer Support
 
-The Help Desk also assists GMOD developers, at present primarily by
-integrating and polishing developer-generated documentation. In the
-longer term, the Help Desk plans to provide integration and beta testing
-services.
+The Help Desk also assists GMOD developers, at present primarily by integrating and polishing developer-generated documentation. In the longer term, the Help Desk plans to provide integration and beta testing services.
 
 ## Acknowledgements
 
-See the [GMOD Community
-Support](/wiki/GMOD_Community_Support), of which the
-Help Desk is a part, for history and funding. The Help Desk is a
-collaboration between GMOD and the
-is managed by NESCent.
+See the [GMOD Community Support](/wiki/GMOD_Community_Support/), of which the Help Desk is a part, for history and funding. The Help Desk is a collaboration between GMOD and the [National Evolutionary Synthesis Center (NESCent)](http://www.nescent.org), and is managed by NESCent.

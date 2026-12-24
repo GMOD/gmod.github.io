@@ -1,12 +1,11 @@
 ---
 title: "Precompiled Chado Databases"
+date: 2017-09-11
 ---
-# Precompiled Chado Databases
 
-ontologies are publicly available</a> to save Chado users the time and
-hassle of downloading and compiling the ontologies themselves.
+[Chado database dumps of precompiled ontologies are publicly available](https://cpt.tamu.edu/chado-prebuilt-schema/) to save Chado users the time and hassle of downloading and compiling the ontologies themselves.
 
-Go to the <a href="https://cpt.tamu.edu/chado-prebuilt-schema/" class="external text" rel="nofollow">download site</a>.
+Go to the [download site](https://cpt.tamu.edu/chado-prebuilt-schema/).
 
 The ontologies currently available are:
 
@@ -24,14 +23,9 @@ These are updated weekly; the workflow is as follows:
 - dump database as SQL
 - upload to a publicly accessible webserver
 
-Note that none of the Chado-related scripts are installed, and the GMOD
-conf files are not created in GMOD_ROOT. For remote access (e.g., via
-Artemis), and tools that do not make use of GMOD_ROOT locally, this is
-not a problem.
+Note that none of the Chado-related scripts are installed, and the GMOD conf files are not created in GMOD_ROOT. For remote access (e.g., via Artemis), and tools that do not make use of GMOD_ROOT locally, this is not a problem.
 
-These database dumps are provided by Eric Rasche and the
-<a href="https://github.com/erasche/chado-schema-builder/issues/new" class="external text" rel="nofollow">open an issue</a> if you are
-interested in having:
+These database dumps are provided by Eric Rasche and the [Center for Phage Technology at Texas A&M University](https://cpt.tamu.edu/). Please [open an issue](https://github.com/erasche/chado-schema-builder/issues/new) if you are interested in having:
 
 - other ontologies added to the dumps
 - other builds with different (sub)sets of ontologies

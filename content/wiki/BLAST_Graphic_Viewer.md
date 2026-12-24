@@ -1,16 +1,32 @@
 ---
 title: "BLAST Graphic Viewer"
+date: 2013-12-04
+aliases:
+  - "/wiki/BLAST_Graphic_Viewer.1"
+  - "/wiki/BLAST_Graphic_Viewer/tool_data"
 ---
-# BLAST Graphic Viewer
 
-Status
+**Status when last edited:** Mature release; Development: inactive; Support: active
 
-- Mature release
-- Development: inactive
-- Support: active
+BLAST Graphic Viewer provides a graphical visualization of the regions contained within HSPs relative to the query sequence. BLAST Graphic Viewer is also known as blastGraphic.
 
-<a href="http://opensource.org/" rel="nofollow"><img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/6/66/Osi_symbol.png/40px-Osi_symbol.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/6/66/Osi_symbol.png/60px-Osi_symbol.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/6/66/Osi_symbol.png/80px-Osi_symbol.png 2x"
-width="40" height="39" alt=" is open source" /></a>
+Home page: <http://www.yeastgenome.org/cgi-bin/blast-sgd.pl>
 
+## Downloads
+
+- Download: <http://sourceforge.net/projects/gmod/files/blastGraphic/>
+
+### Requirements
+
+- [Apache web server](http://www.apache.org)
+- Perl 5.005 or higher
+- Perl modules from CPAN: [Bio::GMOD::Blast::Graph](http://search.cpan.org/perldoc?Bio%253A%253AGMOD::Blast::Graph), Bio::Perl
+- BLAST or BLAT applications
+
+### Installation
+
+See the INSTALL file in the [blastGraphic download](http://sourceforge.net/projects/gmod/files/blastGraphic/) for full details.
+
+## Contact
+
+[Shuai Weng](mailto:sweng@stanford.edu)

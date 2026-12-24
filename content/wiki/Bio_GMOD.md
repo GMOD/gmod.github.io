@@ -1,18 +1,12 @@
 ---
-title: "Bio%253A%253AGMOD"
+title: "Bio::GMOD"
+date: 2007-12-28
 ---
-# Bio%253A%253AGMOD
 
-> The item described in this page is not (or is no longer) supported by
-> the GMOD project.
+> The item described in this page is not (or is no longer) supported by the GMOD project.\
 > This page is included only for reference purposes.
 
-Perl modules initially developed for general use, now maintained at
- Screenshots</span>](#Demo_.26_Screenshots)
-- [Requirements](#Requirements)
-- [Documentation](#Documentation)
-- [Contact](#Contact)
-- [Downloads](#Downloads)
+Perl modules initially developed for general use, now maintained at [Wormbase](http://www.wormbase.org).
 
 ## Demo & Screenshots
 

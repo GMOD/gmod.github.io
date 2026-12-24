@@ -1,7 +1,7 @@
 ---
 title: "GMOD Online Training 2014/Schedule"
+date: 2014-05-22
 ---
-# GMOD Online Training 2014/Schedule
 
 ## Schedule
 
@@ -9,97 +9,103 @@ Classes start at 9am Eastern Daylight Time (UTC-4).
 
 The course covers the following topics in detail:
 
-<table class="wikitable">
-<colgroup>
-<col style="width: 25%" />
-<col style="width: 25%" />
-<col style="width: 25%" />
-<col style="width: 25%" />
-</colgroup>
+<table>
 <thead>
-<tr class="header">
+<tr>
 <th>Time slot</th>
 <th>Topic</th>
 <th>Instructor</th>
 <th>Affiliation; GMOD role</th>
-
+</tr>
 </thead>
-<tr class="odd">
+<tbody>
+<tr>
 <td>Day 1, AM</td>
-<td><a href="../Cloud.1" title="Cloud">GMOD in the Cloud</a>, <a href="../AWS_walkthrough" title="AWS walkthrough">AWS walkthrough</a></td>
-<td><a href="../User%253AScott" title="User%253AScott">Scott Cain</a></td>
-<td>GMOD Project Coordinator; <a href="../Chado" class="mw-redirect" title="Chado">Chado</a>, <a href="../GBrowse.1" title="GBrowse">GBrowse</a></td>
-
-<tr class="even">
+<td><a href="/wiki/Cloud/">GMOD in the Cloud</a>, <a href="/wiki/AWS_walkthrough/">AWS walkthrough</a></td>
+<td>Scott Cain</td>
+<td><a href="http://oicr.on.ca/">Ontario Institute for Cancer Research</a><br />
+GMOD Project Coordinator; <a href="/wiki/Chado/">Chado</a>, <a href="/wiki/GBrowse/">GBrowse</a></td>
+</tr>
+<tr>
 <td>Day 1, AM</td>
-<td><a href="/wiki/GFF3_Tutorial" title="GMOD Online Training 2014/GFF3 Tutorial">GFF3</a></td>
-<td><a href="../User%253AScott" title="User%253AScott">Scott Cain</a></td>
-<td>GMOD Project Coordinator; <a href="../Chado" class="mw-redirect" title="Chado">Chado</a>, <a href="../GBrowse.1" title="GBrowse">GBrowse</a></td>
-
-<tr class="odd">
+<td>GFF3</td>
+<td>Scott Cain</td>
+<td><a href="http://oicr.on.ca/">Ontario Institute for Cancer Research</a><br />
+GMOD Project Coordinator; <a href="/wiki/Chado/">Chado</a>, <a href="/wiki/GBrowse/">GBrowse</a></td>
+</tr>
+<tr>
 <td>Day 1, AM/PM</td>
-<td><a href="http://gmod.org/wiki/GMOD_Online_Training_2014/SOBA_Tutorial" title="GMOD Online Training 2014//SOBA Tutorial">SOBA</a></td>
-<td><a href="../User%253ABmoore" title="User%253ABmoore">Barry Moore</a></td>
-<td></td>
-
-<tr class="even">
+<td>SOBA</td>
+<td>Barry Moore</td>
+<td><a href="http://www.sequenceontology.org">Sequence Ontology</a><br />
+</td>
+</tr>
+<tr>
 <td>Day 1, PM</td>
-<td><a href="http://weatherby.genetics.utah.edu/MAKER/wiki/index.php/MAKER_Tutorial_for_GMOD_Online_Training_2014" class="external text" rel="nofollow">MAKER</a></td>
-<td><a href="../User%253ABmoore" title="User%253ABmoore">Barry Moore</a> / <a href="../User%253ACarsonholt" title="User%253ACarsonholt">Carson Holt</a></td>
-<td><a href="../MAKER.1" title="MAKER">MAKER</a></td>
-
-<tr class="odd">
+<td><a href="http://weatherby.genetics.utah.edu/MAKER/wiki/index.php/MAKER_Tutorial_for_GMOD_Online_Training_2014">MAKER</a></td>
+<td>Barry Moore / Carson Holt</td>
+<td><a href="http://www.yandell-lab.org">Yandell Lab</a><br />
+<a href="/wiki/MAKER/">MAKER</a></td>
+</tr>
+<tr>
 <td>Day 2, AM</td>
-<td><a href="/wiki/Chado_Tutorial" title="GMOD Online Training 2014/Chado Tutorial">Chado</a></td>
-<td><a href="../User%253AScott" title="User%253AScott">Scott Cain</a></td>
-<td>GMOD Project Coordinator; <a href="../Chado" class="mw-redirect" title="Chado">Chado</a>, <a href="../GBrowse.1" title="GBrowse">GBrowse</a></td>
-
-<tr class="even">
+<td><a href="/wiki/Chado_Tutorial/">Chado</a></td>
+<td>Scott Cain</td>
+<td><a href="http://oicr.on.ca/">Ontario Institute for Cancer Research</a><br />
+GMOD Project Coordinator; <a href="/wiki/Chado/">Chado</a>, <a href="/wiki/GBrowse/">GBrowse</a></td>
+</tr>
+<tr>
 <td>Day 2, PM</td>
-<td><a href="../Tripal_Tutorial_v2.0" title="Tripal Tutorial v2.0">Tripal</a></td>
-<td><a href="../User%253ASficklin" title="User%253ASficklin">Stephen Ficklin</a></td>
-<td><a href="../Tripal.1" title="Tripal">Tripal</a></td>
-
-<tr class="odd">
+<td><a href="/wiki/Tripal/">Tripal</a></td>
+<td>Stephen Ficklin</td>
+<td><a href="http://www.wsu.edu">Washington State University</a><br />
+<a href="/wiki/Tripal/">Tripal</a></td>
+</tr>
+<tr>
 <td>Day 3, AM</td>
-<td><a href="/wiki/JBrowse_Tutorial" title="GMOD Online Training 2014/JBrowse Tutorial">JBrowse</a></td>
-<td><a href="../User%253AScott" title="User%253AScott">Scott Cain</a></td>
-<td>GMOD Project Coordinator; <a href="../Chado" class="mw-redirect" title="Chado">Chado</a>, <a href="../GBrowse.1" title="GBrowse">GBrowse</a></td>
-
-<tr class="even">
+<td><a href="/wiki/JBrowse_Tutorial/">JBrowse</a></td>
+<td>Scott Cain</td>
+<td><a href="http://oicr.on.ca/">Ontario Institute for Cancer Research</a><br />
+GMOD Project Coordinator; <a href="/wiki/Chado/">Chado</a>, <a href="/wiki/GBrowse/">GBrowse</a></td>
+</tr>
+<tr>
 <td>Day 3, PM</td>
-<td><a href="/wiki/WebApollo_Tutorial" title="GMOD Online Training 2014/WebApollo Tutorial">WebApollo</a></td>
-<td><a href="../User%253AElee" title="User%253AElee">Ed Lee</a></td>
-<td><a href="../Apollo.1" title="Apollo">Apollo</a>, <a href="../WebApollo.1" title="WebApollo">WebApollo</a></td>
-
-<tr class="odd">
+<td><a href="/wiki/WebApollo_Tutorial/">WebApollo</a></td>
+<td>Ed Lee</td>
+<td><a href="http://www.berkeleybop.org/">Berkeley Bioinformatics Open-Source Projects</a><br />
+<a href="/wiki/Apollo/">Apollo</a>, <a href="/wiki/WebApollo/">WebApollo</a></td>
+</tr>
+<tr>
 <td>Day 4, AM</td>
 <td>GBrowse</td>
-<td><a href="../User%253AScott" title="User%253AScott">Scott Cain</a></td>
-<td>GMOD Project Coordinator; <a href="../Chado" class="mw-redirect" title="Chado">Chado</a>, <a href="../GBrowse.1" title="GBrowse">GBrowse</a></td>
-
-<tr class="even">
+<td>Scott Cain</td>
+<td><a href="http://oicr.on.ca/">Ontario Institute for Cancer Research</a><br />
+GMOD Project Coordinator; <a href="/wiki/Chado/">Chado</a>, <a href="/wiki/GBrowse/">GBrowse</a></td>
+</tr>
+<tr>
 <td>Day 4, PM</td>
-<td><a href="/wiki/GBrowse_syn_Tutorial" title="GMOD Online Training 2014/GBrowse syn Tutorial">GBrowse syn</a></td>
-<td><a href="../User%253AMckays" title="User%253AMckays">Sheldon McKay</a></td>
-<td>
-<a href="../GBrowse_syn.1" title="GBrowse syn">GBrowse_syn</a>, <a href="../GBrowse.1" title="GBrowse">GBrowse</a></td>
-
-<tr class="odd">
+<td><a href="/wiki/GBrowse_syn_Tutorial/">GBrowse syn</a></td>
+<td>Sheldon McKay</td>
+<td><a href="http://oicr.on.ca/">Ontario Institute for Cancer Research</a>, <a href="http://www.reactome.org">Reactome</a><br />
+<a href="/wiki/GBrowse_syn/">GBrowse_syn</a>, <a href="/wiki/GBrowse/">GBrowse</a></td>
+</tr>
+<tr>
 <td>Day 5, PM</td>
-<td><a href="https://wiki.galaxyproject.org/Events/GMODSummerSchool2014" class="external text" rel="nofollow">Galaxy</a></td>
-<td><a href="https://wiki.galaxyproject.org/CarlEberhard" class="external text" rel="nofollow">Carl Eberhard</a></td>
-<td><a href="../Galaxy.1" title="Galaxy">Galaxy</a></td>
-
-<tr class="even">
+<td><a href="https://wiki.galaxyproject.org/Events/GMODSummerSchool2014">Galaxy</a></td>
+<td><a href="https://wiki.galaxyproject.org/CarlEberhard">Carl Eberhard</a></td>
+<td><a href="http://galaxyproject.org/">Galaxy Project</a><br />
+<a href="/wiki/Galaxy/">Galaxy</a></td>
+</tr>
+<tr>
 <td>Day 5, AM</td>
 <td>InterMine</td>
 <td>Alex Kalderimis</td>
-<td><a href="../InterMine" title="InterMine">InterMine</a></td>
-
+<td><a href="http://cam.ac.uk">University of Cambridge, UK</a><br />
+<a href="/wiki/InterMine/">InterMine</a></td>
+</tr>
+</tbody>
 </table>
 
 ## Sponsors
 
-GMOD thanks the generous grant from the Amazon
-time on Amazon Web Services for the course tutors and participants.
+GMOD thanks the generous grant from the Amazon [AWS in Education program](http://aws.amazon.com/grants/), which provided free compute time on Amazon Web Services for the course tutors and participants.

@@ -1,7 +1,7 @@
 ---
-title: "Chado Naural Diversity Module/natdiv props call notes"
+title: "Chado Natural Diversity Module: natdiv props call notes"
+date: 2011-06-01
 ---
-# Chado Naural Diversity Module/natdiv props call notes
 
 ## Date
 

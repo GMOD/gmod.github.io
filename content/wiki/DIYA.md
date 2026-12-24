@@ -1,22 +1,10 @@
 ---
 title: "DIYA"
+date: 2013-10-17
 ---
-# DIYA
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/57/DIYALogo.png" width="400" height="400"
-alt="DIYA logo" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/57/DIYALogo.png" width="400" height="400" alt="DIYA logo" />
 
-Status
+**Status when last edited:** Beta release; Development: inactive; Support: inactive
 
-- Beta release
-- Development: inactive
-- Support: inactive
-
-Licence
-
-<a href="http://opensource.org/" rel="nofollow"><img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/6/66/Osi_symbol.png/40px-Osi_symbol.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/6/66/Osi_symbol.png/60px-Osi_symbol.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/6/66/Osi_symbol.png/80px-Osi_symbol.png 2x"
-width="40" height="39" alt=" is open source" /></a>
-
+**Licence:** [Gnu GPL](http://opensource.org/licenses/gpl-license)

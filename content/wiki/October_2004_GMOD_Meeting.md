@@ -1,7 +1,7 @@
 ---
 title: "October 2004 GMOD Meeting"
+date: 2007-04-06
 ---
-# October 2004 GMOD Meeting
 
 Generic Model Organism Database Construction Set
 
@@ -13,99 +13,94 @@ Cold Spring Harbor Laboratory
 
 ## Agenda
 
-<table data-cellpadding="6" width="75%">
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 50%" />
-</colgroup>
-<tr class="odd">
-<td data-valign="top" width="15%">9:00am</td>
-<td width="85%">Introductions<br />
+<table>
+<tbody>
+<tr>
+<td>9:00am</td>
+<td>Introductions<br />
 Scott Cain, GMOD coordinator</td>
-
-<tr class="even">
-<td data-valign="top" width="15%">9:15</td>
-<td width="85%">Project updates (short!)<br />
+</tr>
+<tr>
+<td>9:15</td>
+<td>Project updates (short!)<br />
 &#10;<ul>
 <li>CMAP</li>
 <li>Flybase tools (other than Apollo and chado)</li>
 <li>GBrowse</li>
-<li>
-Pathways tools</li>
-<li>
-PubSearch/Fetch/Track</li>
+<li><a href="http://brebiou.cshl.org/gmod/meetings/oct-2004/gmod-041004-kr.ppt">http://brebiou.cshl.org/gmod/meetings/oct-2004/gmod-041004-kr.ppt</a> Pathways tools</li>
+<li><a href="http://brebiou.cshl.org/gmod/meetings/oct-2004/04_10_1_GMOD_presentation.ppt">http://brebiou.cshl.org/gmod/meetings/oct-2004/04_10_1_GMOD_presentation.ppt</a> PubSearch/Fetch/Track</li>
 <li>Textpresso</li>
 <li>WormBase</li>
 </ul></td>
-
-<tr class="odd">
-<td data-valign="top" width="15%">10:45</td>
-<td width="85%">Break<br />
-
-<tr class="even">
-<td data-valign="top" width="15%">11:00</td>
-<td width="85%">gmod, gmod-web and future directions<br />
+</tr>
+<tr>
+<td>10:45</td>
+<td>Break<br />
+</td>
+</tr>
+<tr>
+<td>11:00</td>
+<td>gmod, gmod-web and future directions<br />
 Scott Cain</td>
-
-<tr class="odd">
-<td data-valign="top" width="15%">12:00</td>
-<td width="85%">Lunch<br />
-
-<tr class="even">
-<td data-valign="top" width="15%">1:00</td>
-<td width="85%">Progress on Apollo and chado<br />
+</tr>
+<tr>
+<td>12:00</td>
+<td>Lunch<br />
+</td>
+</tr>
+<tr>
+<td>1:00</td>
+<td>Progress on Apollo and chado<br />
 Mark Gibson, BDGP<br />
 Guanming Wu, CSHL</td>
-
-<tr class="odd">
-<td data-valign="top" width="15%">2:30</td>
-<td width="85%">Break<br />
-
-<tr class="even">
-<td data-valign="top" width="15%">3:00</td>
-<td width="85%">EST Clustering tools<br />
+</tr>
+<tr>
+<td>2:30</td>
+<td>Break<br />
+</td>
+</tr>
+<tr>
+<td>3:00</td>
+<td>EST Clustering tools<br />
 Feng Sun, Pratt Lab, University of Georgia<br />
-
-Huang Yecheng, Gingle Lab, University of Georgia</td>
-
+<a href="http://brebiou.cshl.org/gmod/meetings/oct-2004/ESTminer.ppt">http://brebiou.cshl.org/gmod/meetings/oct-2004/ESTminer.ppt</a> Huang Yecheng, Gingle Lab, University of Georgia</td>
+</tr>
+</tbody>
 </table>
 
 #### October 5, Gerry Conference room, Marks Laboratory
 
-<table data-cellpadding="6" width="75%">
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 50%" />
-</colgroup>
-<tr class="odd">
-<td data-valign="top" width="15%">9:30</td>
-<td width="85%">
-GenePattern for MicroArray analysis<br />
+<table>
+<tbody>
+<tr>
+<td>9:30</td>
+<td><a href="http://brebiou.cshl.org/gmod/meetings/oct-2004/GenePattern_GMOD.ppt">http://brebiou.cshl.org/gmod/meetings/oct-2004/GenePattern_GMOD.ppt</a> GenePattern for MicroArray analysis<br />
 Ted Liefeld, Broad Institute</td>
-
-<tr class="even">
-<td data-valign="top" width="15%">10:30</td>
-<td width="85%">Break<br />
-
-<tr class="odd">
-<td data-valign="top" width="15%">11:00</td>
-<td width="85%">
-SynBrowse: A Synteny Browser for Comparative Sequence Analysis<br />
+</tr>
+<tr>
+<td>10:30</td>
+<td>Break<br />
+</td>
+</tr>
+<tr>
+<td>11:00</td>
+<td><a href="http://brebiou.cshl.org/gmod/meetings/oct-2004/GMOD_SynBrowse1.ppt">http://brebiou.cshl.org/gmod/meetings/oct-2004/GMOD_SynBrowse1.ppt</a> SynBrowse: A Synteny Browser for Comparative Sequence Analysis<br />
 Xiaokang Pan, Iowa State University</td>
-
-<tr class="even">
-<td data-valign="top" width="15%">12:00</td>
-<td width="85%">Lunch<br />
-
-<tr class="odd">
-<td data-valign="top" width="15%">1:00</td>
-<td width="85%">
-GMDOTools<br />
+</tr>
+<tr>
+<td>12:00</td>
+<td>Lunch<br />
+</td>
+</tr>
+<tr>
+<td>1:00</td>
+<td><a href="http://brebiou.cshl.org/gmod/meetings/oct-2004/gmod-oct04.ppt">http://brebiou.cshl.org/gmod/meetings/oct-2004/gmod-oct04.ppt</a> GMDOTools<br />
 Don Gilbert, Indiana University</td>
-
-<tr class="even">
-<td data-valign="top" width="15%">2:30</td>
-<td width="85%">Discussion, wrap up, and what to do next<br />
+</tr>
+<tr>
+<td>2:30</td>
+<td>Discussion, wrap up, and what to do next<br />
 Scott Cain</td>
-
+</tr>
+</tbody>
 </table>

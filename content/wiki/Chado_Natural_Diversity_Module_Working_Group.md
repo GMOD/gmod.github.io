@@ -1,53 +1,30 @@
 ---
 title: "Chado Natural Diversity Module Working Group"
+date: 2012-02-04
+aliases:
+  - "/wiki/Chado_Natural_Diversity"
 ---
-# Chado Natural Diversity Module Working Group
 
-The **[Chado Natural Diversity
-Module](/wiki/Chado_Natural_Diversity_Module)
-Working Group** was established with the aim of getting the Chado
-Natural Diversity Module into the production version of
-<a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>.
-
- Discussion](#Discussion)
-- [History](#History)
- - [2007](#2007)
- - [Links](#Links)
- - [2009](#2009)
- - [2010](#2010)
-- [Participation](#Participation)
-- [Stock
- Relationship Ontology](#Stock_Relationship_Ontology)
+The **[Chado Natural Diversity Module](/wiki/Chado_Natural_Diversity_Module/) Working Group** was established with the aim of getting the Chado Natural Diversity Module into the production version of [Chado](/wiki/Chado/).
 
 # Discussion
 
-See the discussion
-page
-for notes on what we've talked about and where we are heading. Once the
-discussion settle, a summary of decisions will appear here.
+See the discussion page for notes on what we've talked about and where we are heading. Once the discussion settle, a summary of decisions will appear here.
 
-- See <a href="http://www.ncbi.nlm.nih.gov/pubmed/22120662" class="external text" rel="nofollow">the publication</a>.
+- See [the publication](http://www.ncbi.nlm.nih.gov/pubmed/22120662).
 
 # History
 
-This section describes important events in the development of the
-module. Detailed discussion of functionality is a separate section
-below.
+This section describes important events in the development of the module. Detailed discussion of functionality is a separate section below.
 
 ## 2007
 
-The <a href="http://sourceforge.net/projects/heliconiusdb/develop" class="external text" rel="nofollow">initial version</a> of the Natural
-Diversity Module was developed by several people associated with
-research. This first version was directly inspired by the
-which comes out of Cornell. The GDPDM has great documentation and is
-also described in [this
-presentation](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3f/GDPDM_GMOD_presentation20060630.ppt).
+The [initial version](http://sourceforge.net/projects/heliconiusdb/develop) of the Natural Diversity Module was developed by several people associated with [NESCent](http://nescent.org). The initial application was *heliconius* research. This first version was directly inspired by the [Genomic Diversity and Phenotype Data Model (GDPDM)](http://www.maizegenetics.net/gdpdm/), which comes out of Cornell. The GDPDM has great documentation and is also described in [this presentation](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3f/GDPDM_GMOD_presentation20060630.ppt).
 
 ### Links
 
-- The <a href="http://sourceforge.net/projects/heliconiusdb/develop" is in <a href="http://sourceforge.net/projects/heliconiusdb/develop" class="external text" rel="nofollow">Soureforge</a>.
+- The [beta natural diversity module](http://sourceforge.net/projects/heliconiusdb/develop) is in [Soureforge](http://sourceforge.net/projects/heliconiusdb/develop).
 
 # Stock Relationship Ontology
 
-[Stock Relationship
-Ontology](/wiki/Stock_Relationship_Ontology)
+[Stock Relationship Ontology](/wiki/Stock_Relationship_Ontology/)

@@ -1,16 +1,13 @@
 ---
 title: "News/JBrowse 2 release"
+date: 2020-11-09
 ---
-# News/JBrowse 2 release
 
-<a href="https://jbrowse.org/jb2/" rel="nofollow" title="JBrowse"><img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/5/5a/Jbrowse2_logo.png/200px-Jbrowse2_logo.png"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/5/5a/Jbrowse2_logo.png/300px-Jbrowse2_logo.png 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/5/5a/Jbrowse2_logo.png/400px-Jbrowse2_logo.png 2x"
-width="200" height="67" alt="JBrowse" /></a>
+[<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/5/5a/Jbrowse2_logo.png/200px-Jbrowse2_logo.png" width="200" height="67" alt="JBrowse" />](https://jbrowse.org/jb2/)
 
-We are pleased to announce the first public release of
-JBrowse 2 is the successor to JBrowse, but is a completely new
-application written with modern web standards and frameworks.
+We are pleased to announce the first public release of [JBrowse 2](https://jbrowse.org/jb2/)!
+
+JBrowse 2 is the successor to JBrowse, but is a completely new application written with modern web standards and frameworks.
 
 Some of the features new to JBrowse 2 include:
 
@@ -18,13 +15,10 @@ Some of the features new to JBrowse 2 include:
 - Graphical configuration editing
 - Connections to resources such as UCSC Track Hubs
 
-You can see some demos of JBrowse 2 in action
-quickstart guide <a href="https://jbrowse.org/jb2/docs/quickstart_web/" class="external text" rel="nofollow">here</a>.
+You can see some demos of JBrowse 2 in action [here](https://jbrowse.org/jb2/demos/). To get started using JBrowse 2, visit our quickstart guide [here](https://jbrowse.org/jb2/docs/quickstart_web/).
 
-We'd love to hear what you think! You can find information about how to
-contact us
+We'd love to hear what you think! You can find information about how to contact us [here](https://jbrowse.org/jb2/contact/).
+
 The JBrowse Team
 
-*Posted to the [GMOD News](../GMOD_News) on 2020/11/09*
-
-- [News Items](../Category:News_Items)
+*Posted to the [GMOD News](/wiki/GMOD_News/) on 2020/11/09*

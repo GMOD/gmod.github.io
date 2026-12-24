@@ -1,14 +1,11 @@
 ---
 title: "SourceForge Download Statistics"
+date: 2013-04-01
 ---
-# SourceForge Download Statistics
 
-Raw data on file downloads for software hosted on the
-<a href="https://sourceforge.net/projects/gmod/files/" class="external text" rel="nofollow">GMOD project on SourceForge</a>.
+Raw data on file downloads for software hosted on the [GMOD project on SourceForge](https://sourceforge.net/projects/gmod/files/).
 
-Please note that many of these tools can be downloaded from numerous
-locations, so these figures only provide an indication of the download
-numbers.
+Please note that many of these tools can be downloaded from numerous locations, so these figures only provide an indication of the download numbers.
 
 | name | 2001-1 | 2001-2 | 2002-1 | 2002-2 | 2003-1 | 2003-2 | 2004-1 | 2004-2 | 2005-1 | 2005-2 | 2006-1 | 2006-2 | 2007-1 | 2007-2 | 2008-1 | 2008-2 | 2009-1 | 2009-2 | 2010-1 | 2010-2 | 2011-1 | 2011-2 | 2012-1 | 2012-2 | 2013-1 |
 |----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|

@@ -1,72 +1,40 @@
 ---
 title: "GBrowse PAG 2010 Workshop"
+date: 2012-10-08
 ---
-# GBrowse PAG 2010 Workshop
 
-<table
-style="font-size: 140%; vertical-align: middle; border: 2px solid #A6A6BC; line-height: 120%"
-data-cellpadding="10">
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 50%" />
-</colgroup>
-<tr class="odd">
-<td><a href="http://www.intl-pag.org/" rel="nofollow"
-title="PAG 2009"><img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c2/Paglogo.gif"
-width="114" height="107" alt="PAG 2009" /></a></td>
-<td data-valign="center"><strong><br />
+<table>
+<tbody>
+<tr>
+<td><a href="http://www.intl-pag.org/"><img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c2/Paglogo.gif" width="114" height="107" alt="PAG 2009" /></a></td>
+<td><strong><a href="http://www.intl-pag.org/18/18-gbrowse.html">The Generic Genome Browser: A Hands on Workshop for Installing, Configuring and Using Your Own GBrowse</a></strong><br />
+<br />
 January 9-13, 2010<br />
+<a href="http://www.intl-pag.org/">Plant and Animal Genome Conference</a><br />
 San Diego, California, USA</td>
-
+</tr>
+</tbody>
 </table>
 
-This page provides additional information about the
-<a href="http://www.intl-pag.org/18/18-gbrowse.html" class="external text" rel="nofollow">GBrowse workshop</a> at the
-2010](/wiki/PAG_2010)) held in San Diego on January 9-13, 2009.
-
- Overview](#Overview)
-- [Tutorial
- Level](#Tutorial_Level)
-- [Intended
- Audience](#Intended_Audience)
-- [Prerequisite
- Software and Conference
- PCs](#Prerequisite_Software_and_Conference_PCs)
-- [Outline](#Outline)
-- [Workshop
- Instructor](#Workshop_Instructor)
-- [Other GMOD
- Presentations and
- Meetings](#Other_GMOD_Presentations_and_Meetings)
+This page provides additional information about the [GBrowse workshop](http://www.intl-pag.org/18/18-gbrowse.html) at the [Plant and Animal Genome XVIII Conference](http://www.intl-pag.org/) ([PAG 2010](/wiki/PAG_2010/)) held in San Diego on January 9-13, 2009.
 
 ## Overview
 
-This will be a hands-on tutorial on how to install and use the
-[GBrowse](/wiki/GBrowse) genome browser.
+This will be a hands-on tutorial on how to install and use the [GBrowse](/wiki/GBrowse/) genome browser.
 
 ## Tutorial Level
 
-*Beginner to Intermediate:* Students should be comfortable performing
-simple system administration tasks like stopping and starting services.
+*Beginner to Intermediate:* Students should be comfortable performing simple system administration tasks like stopping and starting services.
 
 ## Intended Audience
 
-[GBrowse](/wiki/GBrowse) is sufficiently easy to install that a
-biologist can easily set up and configure a GBrowse server after the
-initial hurdles of learning about configuration options and file formats
-are overcome. This class is intended to help them over those hurdles.
+[GBrowse](/wiki/GBrowse/) is sufficiently easy to install that a biologist can easily set up and configure a GBrowse server after the initial hurdles of learning about configuration options and file formats are overcome. This class is intended to help them over those hurdles.
 
 ## Prerequisite Software and Conference PCs
 
-Prerequisite software for [GBrowse](/wiki/GBrowse) will be
-pre-installed on the conference PCs in the classroom area of the
-California Room. Participants using these PCs will be able to setup and
-configure GBrowse during the workshop.
+Prerequisite software for [GBrowse](/wiki/GBrowse/) will be pre-installed on the conference PCs in the classroom area of the California Room. Participants using these PCs will be able to setup and configure GBrowse during the workshop.
 
-After the workshop, workshop materials and a VMware system image
-with GBrowse prerequisite software pre-installed will be linked to
-**from this page**. You can use VMware image to walk through the
-material presented at this workshop.
+After the workshop, workshop materials and a VMware system image with GBrowse prerequisite software pre-installed will be linked to **from this page**. You can use VMware image to walk through the material presented at this workshop.
 
 ## Outline
 
@@ -82,27 +50,18 @@ material presented at this workshop.
 - Creating Custom Aggregators
 - Showing Quantitative Data
 - Displaying DNA and 3-frame translations
-- Features added in latest release, including draggable and collapsible
- tracks, and [popup
- balloons](/wiki/GBrowse_Popup_Balloons)
+- Features added in latest release, including draggable and collapsible tracks, and [popup balloons](/wiki/GBrowse_Popup_Balloons/)
 
 ## Workshop Instructor
 
-- Scott Cain, GMOD Project Coordinator,
+- Scott Cain, GMOD Project Coordinator, [Ontario Institute for Cancer Research](http://www.oicr.on.ca/)
 
 ## Other GMOD Presentations and Meetings
 
-GMOD will have a [strong presence](/wiki/PAG_2010) at PAG 2010,
-including
+GMOD will have a [strong presence](/wiki/PAG_2010/) at PAG 2010, including
 
-- A
- [workshop](/wiki/GBrowse_syn_PAG_2010_Workshop)
- on [GBrowse_syn](/wiki/GBrowse_syn), a comparative genomics
- viewer built on [GBrowse](/wiki/GBrowse)
-- A [workshop](/wiki/MAKER_PAG_2010_Workshop) on
- [MAKER](/wiki/MAKER), a genome annotation pipeline.
-- The <a href="http://www.intl-pag.org/18/18-gramene.html" class="external text" rel="nofollow">Gramene Workshop</a> will include
- a section on the [CMap](/wiki/CMap) comparative map viewer.
+- A [workshop](/wiki/GBrowse_syn_PAG_2010_Workshop/) on [GBrowse_syn](/wiki/GBrowse_syn/), a comparative genomics viewer built on [GBrowse](/wiki/GBrowse/)
+- A [workshop](/wiki/MAKER_PAG_2010_Workshop/) on [MAKER](/wiki/MAKER/), a genome annotation pipeline.
+- The [Gramene Workshop](http://www.intl-pag.org/18/18-gramene.html) will include a section on the [CMap](/wiki/CMap/) comparative map viewer.
 
-See [PAG 2010](/wiki/PAG_2010) for a more complete list of
-GMOD-related presentations at PAG XVIII.
+See [PAG 2010](/wiki/PAG_2010/) for a more complete list of GMOD-related presentations at PAG XVIII.

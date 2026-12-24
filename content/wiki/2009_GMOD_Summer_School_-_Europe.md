@@ -1,342 +1,288 @@
 ---
 title: "2009 GMOD Summer School - Europe"
+date: 2014-04-16
 ---
-# 2009 GMOD Summer School - Europe
 
-<table style="vertical-align: middle; border: 2px solid #A6A6BC"
-data-cellpadding="10">
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 50%" />
-</colgroup>
-<tr class="odd">
-<td><a href="/wiki/GMOD_Europe_2009" title="GMOD Europe 2009"><img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/2f/GMOD2009Europe300.png" width="300"
-height="256" alt="GMOD Europe 2009" /></a></td>
-<td><span style="font-size: 200%; line-height: 120%"><strong>2009 GMOD
-Summer School - Europe</strong><br />
+<table>
+<tbody>
+<tr>
+<td><a href="/wiki/GMOD_Europe_2009/"><img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/2/2f/GMOD2009Europe300.png" width="300" height="256" alt="GMOD Europe 2009" /></a></td>
+<td><strong>2009 GMOD Summer School - Europe</strong><br />
 3-6 August, 2009<br />
-Oxford UK</span>
+Oxford UK
 <p><br />
-<span style="font-size: 160%; line-height: 120%">Part of <a href="/wiki/GMOD_Europe_2009" title="GMOD Europe 2009">GMOD Europe 2009</a>,
-five days of GMOD including a <a href="/wiki/August_2009_GMOD_Meeting" title="August 2009 GMOD Meeting">Community Meeting</a></span></p></td>
-
+Part of <a href="/wiki/GMOD_Europe_2009/">GMOD Europe 2009</a>, five days of GMOD including a <a href="/wiki/August_2009_GMOD_Meeting/">Community Meeting</a></p></td>
+</tr>
+</tbody>
 </table>
 
-The ***2009 GMOD Summer School - Europe*** was held 3-6 August in
-Oxford, UK. Like the [2008 GMOD Summer
-School](/wiki/2008_GMOD_Summer_School), this course
-focused on installing, configuring and integrating popular [GMOD
-Components](/wiki/GMOD_Components).
+The ***2009 GMOD Summer School - Europe*** was held 3-6 August in Oxford, UK. Like the [2008 GMOD Summer School](/wiki/2008_GMOD_Summer_School/), this course focused on installing, configuring and integrating popular [GMOD Components](/wiki/GMOD_Components/).
 
-The summer school was a part of ***[GMOD Europe
-2009](/wiki/GMOD_Europe_2009)*** a week long event that
-also included the [August 2009 GMOD
-Meeting](/wiki/August_2009_GMOD_Meeting). Another
-<a href="/wiki/GMOD_Summer_School" class="mw-redirect" title="GMOD Summer School">GMOD Summer School</a> was offered in
-[Durham, North Carolina in July
-2009](/wiki/2009_GMOD_Summer_School_-_Americas).
-
- Program](#Program)
-- [Instructors](#Instructors)
-- [Prerequisites](#Prerequisites)
- - [System
- Requirements](#System_Requirements)
-- [Cost](#Cost)
-- [Location](#Location)
-- [Transportation, Lodging,
- Meals](#Transportation.2C_Lodging.2C_Meals)
-- [Sponsors](#Sponsors)
-- [Feedback](#Feedback)
+The summer school was a part of ***[GMOD Europe 2009](/wiki/GMOD_Europe_2009/)*** a week long event that also included the [August 2009 GMOD Meeting](/wiki/August_2009_GMOD_Meeting/). Another [GMOD Summer School](/wiki/GMOD_Schools/) was offered in [Durham, North Carolina in July 2009](/wiki/2009_GMOD_Summer_School_-_Americas/).
 
 ## Program
 
-The program featured 3 ½ days of hands-on training starting with an
-overview of GMOD, and then covering the installation, configuration, and
-administration of several popular [GMOD
-Components](/wiki/GMOD_Components).
+The program featured 3 ½ days of hands-on training starting with an overview of GMOD, and then covering the installation, configuration, and administration of several popular [GMOD Components](/wiki/GMOD_Components/).
 
-The summer school GMOD component sessions are available as [online
-tutorials](/wiki/Training_and_Outreach#Online_Tutorials).
-To access the tutorials, follow the links for
-<a href="/wiki/Chado_Tutorial" class="mw-redirect" title="Chado Tutorial">Chado</a>,
-[GBrowse](/wiki/GBrowse_Tutorial),
-<a href="/wiki/GBrowse_syn_Tutorial" class="mw-redirect" title="GBrowse syn Tutorial">GBrowse_syn</a>,
-[BioMart](/wiki/BioMart_Tutorial),
-<a href="/wiki/Apollo_Tutorial" class="mw-redirect" title="Apollo Tutorial">Apollo</a>, [Artemis-Chado
-Integration](/wiki/Artemis-Chado_Integration_Tutorial),
-and <a href="/wiki/JBrowse_Tutorial" class="mw-redirect" title="JBrowse Tutorial">JBrowse</a>.
+The summer school GMOD component sessions are available as [online tutorials](/wiki/Training_and_Outreach/#online-tutorials). To access the tutorials, follow the links for [Chado](/wiki/Chado_Tutorial/), [GBrowse](/wiki/GBrowse_Tutorial/), [GBrowse_syn](/wiki/GBrowse_syn_Tutorial/), [BioMart](/wiki/BioMart/), [Apollo](/wiki/Apollo_Tutorial/), [Artemis-Chado Integration](/wiki/Artemis-Chado_Integration_Tutorial/), and [JBrowse](/wiki/JBrowse_Tutorial/).
 
-<table class="wikitable" data-border="1" data-cellpadding="5"
-data-cellspacing="0">
-<colgroup>
-<col style="width: 33%" />
-<col style="width: 33%" />
-<col style="width: 33%" />
-</colgroup>
+<table>
 <thead>
-<tr class="header">
-<th width="8%" style="background-color: #99ccff">Time</th>
-<th width="75%" style="background-color: #99ccff">Session</th>
+<tr>
+<th>Time</th>
+<th>Session</th>
 <th></th>
-
+</tr>
 </thead>
-<tr class="odd">
-<td style="background-color: #ccffff">8:30</td>
-<td
-style="text-align: center; background-color: #ddffff;"><strong>Introduction
-and Overview</strong><br />
+<tbody>
+<tr>
+<td colspan="3"></td>
+</tr>
+<tr>
+<td colspan="2">Monday 3 August</td>
+<td></td>
+</tr>
+<tr>
+<td>8:30</td>
+<td><strong>Introduction and Overview</strong><br />
 Scott Cain and Dave Clements<br />
-Participant and instructor introductions, how the GMOD project works,
-what software tools are available in GMOD, how they interoperate, what
-resources are needed to get a GMOD installation up and running, and
-course overview.</td>
+Participant and instructor introductions, how the GMOD project works, what software tools are available in GMOD, how they interoperate, what resources are needed to get a GMOD installation up and running, and course overview.</td>
 <td></td>
-
-<tr class="even">
-<td style="background-color: #ccffff">10:10</td>
-<td
-style="text-align: center; background-color: #ddffff;"><strong>VMware
-and BioPerl Setup</strong><br />
+</tr>
+<tr>
+<td>10:10</td>
+<td><strong>VMware and BioPerl Setup</strong><br />
 <strong>Everyone</strong><br />
-Get the GMOD Summer School <a href="#System_Requirements">VMware</a>
-image up and running on your laptop, and then finish installation of <a href="/wiki/BioPerl" title="BioPerl">BioPerl</a>.</td>
+Get the GMOD Summer School <a href="#system-requirements">VMware</a> image up and running on your laptop, and then finish installation of <a href="/wiki/BioPerl/">BioPerl</a>.</td>
 <td></td>
-
-<tr class="odd">
-<td style="background-color: #ccffff">12:00</td>
-<td
-style="text-align: center; background-color: #ddffff;"><strong>Catered
-Lunch</strong></td>
+</tr>
+<tr>
+<td>12:00</td>
+<td><strong>Catered Lunch</strong></td>
 <td></td>
-
-<tr class="even">
-<td style="background-color: #ccffff">13:00</td>
-<td style="text-align: center; background-color: #ddffff;"><strong><a href="/wiki/Chado_Tutorial" class="mw-redirect" title="Chado Tutorial">Chado</a></strong><br />
+</tr>
+<tr>
+<td>13:00</td>
+<td><strong><a href="/wiki/Chado_Tutorial/">Chado</a></strong><br />
 Scott Cain and Dave Clements</td>
 <td></td>
-
-<tr class="even">
-<td style="background-color: #ccffdd">8:30</td>
-<td style="text-align: center; background-color: #ddffdd;"><strong><a href="/wiki/GBrowse_Tutorial" title="GBrowse Tutorial">GBrowse</a></strong><br />
+</tr>
+<tr>
+<td>18:00</td>
+<td>Day ends</td>
+<td></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+</tr>
+<tr>
+<td colspan="2">Tuesday 4 August</td>
+<td></td>
+</tr>
+<tr>
+<td>8:30</td>
+<td><strong><a href="/wiki/GBrowse_Tutorial/">GBrowse</a></strong><br />
 Scott Cain and Sheldon McKay</td>
 <td></td>
-
-<tr class="odd">
-<td style="background-color: #ccffdd">12:30</td>
-<td
-style="text-align: center; background-color: #ddffdd;"><strong>Catered
-Lunch</strong></td>
+</tr>
+<tr>
+<td>12:30</td>
+<td><strong>Catered Lunch</strong></td>
 <td></td>
-
-<tr class="even">
-<td style="background-color: #ccffdd">13:30</td>
-<td style="text-align: center; background-color: #ddffdd;"><strong><a href="/wiki/GBrowse_syn_Tutorial" class="mw-redirect" title="GBrowse syn Tutorial">GBrowse_syn</a></strong><br />
+</tr>
+<tr>
+<td>13:30</td>
+<td><strong><a href="/wiki/GBrowse_syn_Tutorial/">GBrowse_syn</a></strong><br />
 Sheldon McKay</td>
 <td></td>
-
-<tr class="even">
-<td style="background-color: #ffffbb">8:30</td>
-<td style="text-align: center; background-color: #ffffcc;"><strong><a href="/wiki/BioMart_Tutorial" title="BioMart Tutorial">BioMart</a></strong><br />
+</tr>
+<tr>
+<td>18:00</td>
+<td>Day ends</td>
+<td></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+</tr>
+<tr>
+<td colspan="2">Wednesday 5 August</td>
+<td></td>
+</tr>
+<tr>
+<td>8:30</td>
+<td><strong><a href="/wiki/BioMart/">BioMart</a></strong><br />
 Junjun Zhang and Syed Haider<br />
-Introduction; exploring over 20 public databases through <a href="/wiki/BioMart" title="BioMart">BioMart</a> central portal; system
-installation; accessing BioMart server via API, webservice and <a href="/wiki/DAS" class="mw-redirect" title="DAS">DAS</a>; configuration of
-BioMart server including federation; demonstration of creating data
-mart.</td>
+Introduction; exploring over 20 public databases through <a href="/wiki/BioMart/">BioMart</a> central portal; system installation; accessing BioMart server via API, webservice and <a href="/wiki/DAS/">DAS</a>; configuration of BioMart server including federation; demonstration of creating data mart.</td>
 <td></td>
-
-<tr class="odd">
-<td style="background-color: #ffffbb">12:30</td>
-<td style="text-align: center; background-color: #ffffcc;"><strong>Lunch
-on your own</strong></td>
+</tr>
+<tr>
+<td>12:30</td>
+<td><strong>Lunch on your own</strong></td>
 <td></td>
-
-<tr class="even">
-<td style="background-color: #ffffbb">13:45</td>
-<td style="text-align: center; background-color: #ffffcc;"><strong><a href="/wiki/Apollo_Tutorial" class="mw-redirect" title="Apollo Tutorial">Apollo</a></strong><br />
+</tr>
+<tr>
+<td>13:45</td>
+<td><strong><a href="/wiki/Apollo_Tutorial/">Apollo</a></strong><br />
 Ed Lee<br />
-Overview, installation (from installers and from source), configuration,
-reading/writing data, remote analyses, and setting up a customized Java
-Web Start instance.</td>
+Overview, installation (from installers and from source), configuration, reading/writing data, remote analyses, and setting up a customized Java Web Start instance.</td>
 <td></td>
-
-<tr class="even">
-<td style="background-color: #ffddcc">8:30</td>
-<td style="text-align: center; background-color: #ffeedd;"><strong><a href="/wiki/Artemis-Chado_Integration_Tutorial" title="Artemis-Chado Integration Tutorial">Artemis-Chado Integration</a></strong><br />
-Robin Houston,
-Tim Carver and Giles Velarde<br />
-<a href="/wiki/Artemis" title="Artemis">Artemis</a> and ACT: Overview,
-installation, configuration, reading &amp; writing data to <a href="/wiki/Chado" class="mw-redirect" title="Chado">Chado</a>.</td>
+</tr>
+<tr>
+<td>18:00</td>
+<td>Day ends</td>
 <td></td>
-
-<tr class="odd">
-<td style="background-color: #ffddcc">10:10</td>
-<td style="text-align: center; background-color: #ffeedd;"><strong><a href="/wiki/JBrowse_Tutorial" class="mw-redirect" title="JBrowse Tutorial">JBrowse</a></strong><br />
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+</tr>
+<tr>
+<td colspan="2">Thursday 6 August</td>
+<td></td>
+</tr>
+<tr>
+<td>8:30</td>
+<td><strong><a href="/wiki/Artemis-Chado_Integration_Tutorial/">Artemis-Chado Integration</a></strong><br />
+Robin Houston, Tim Carver and Giles Velarde<br />
+<a href="/wiki/Artemis/">Artemis</a> and ACT: Overview, installation, configuration, reading &amp; writing data to <a href="/wiki/Chado/">Chado</a>.</td>
+<td></td>
+</tr>
+<tr>
+<td>10:10</td>
+<td><strong><a href="/wiki/JBrowse_Tutorial/">JBrowse</a></strong><br />
 Ian Holmes</td>
 <td></td>
-
-<tr class="even">
-<td style="background-color: #ffddcc">11:30</td>
-<td
-style="text-align: center; background-color: #ffeedd;"><strong>Wrapup
-and Resources</strong><br />
+</tr>
+<tr>
+<td>11:30</td>
+<td><strong>Wrapup and Resources</strong><br />
 Dave Clements and Scott Cain</td>
 <td></td>
-
-<tr class="odd">
-<td style="color: #aaaaaa">13:30-<br />
+</tr>
+<tr>
+<td>12:00</td>
+<td>Summer School Ends</td>
+<td></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+</tr>
+<tr>
+<td>13:30-<br />
 18:00</td>
-<td colspan="2" style="text-align: center; color: #aaaaaa;"><a href="/wiki/August_2009_GMOD_Meeting" title="August 2009 GMOD Meeting"><span
-style="color: #aaaaff">August 2009 GMOD Meeting</span></a></td>
-
-<tr class="even">
-<td style="color: #aaaaaa">8:30-<br />
+<td colspan="2"><a href="/wiki/August_2009_GMOD_Meeting/">August 2009 GMOD Meeting</a></td>
+</tr>
+<tr>
+<td colspan="2"></td>
+<td></td>
+</tr>
+<tr>
+<td colspan="2">Friday 7 August</td>
+<td></td>
+</tr>
+<tr>
+<td>8:30-<br />
 18:00</td>
-<td colspan="2" style="text-align: center; color: #aaaaaa;"><a href="/wiki/August_2009_GMOD_Meeting" title="August 2009 GMOD Meeting"><span
-style="color: #aaaaff">August 2009 GMOD Meeting</span></a></td>
-
+<td colspan="2"><a href="/wiki/August_2009_GMOD_Meeting/">August 2009 GMOD Meeting</a></td>
+</tr>
+</tbody>
 </table>
 
 ## Instructors
 
 | Instructor | GMOD Contribution | Affiliation |
 |----|----|----|
-| Scott Cain | GMOD Project Coordinator | <a href="http://www.oicr.on.ca/" class="external text" |
+| Scott Cain | GMOD Project Coordinator | [Ontario Institute for Cancer Research (OICR)](http://www.oicr.on.ca/) |
+| Tim Carver | [Artemis](/wiki/Artemis/) lead developer | [Wellcome Trust Sanger Institute](http://www.sanger.ac.uk/) |
+| Dave Clements | [GMOD Help Desk](/wiki/GMOD_Help_Desk/) | [National Evolutionary Synthesis Center (NESCent)](http://nescent.org/) |
+| Syed Haider | [BioMart](/wiki/BioMart/) developer | [European Bioinformatics Institute](http://www.ebi.ac.uk/) |
+| Ian Holmes | [JBrowse](/wiki/JBrowse/) PI | [University of California, Berkeley](http://berkeley.edu) |
+| Robin Houston | [Artemis](/wiki/Artemis/) manager | [Wellcome Trust Sanger Institute](http://www.sanger.ac.uk/) |
+| Ed Lee | Lead [Apollo](/wiki/Apollo/) developer | [Berkeley Bioinformatics Open-source Projects (BBOP)](http://www.berkeleybop.org/) |
+| Sheldon McKay | Lead [GBrowse_syn](/wiki/GBrowse_syn/) developer, [GBrowse](/wiki/GBrowse/) developer | [Cold Spring Harbor Laboratory](http://cshl.edu) |
+| Giles Velarde | Developer | [Wellcome Trust Sanger Institute](http://www.sanger.ac.uk/) |
+| Junjun Zhang | [BioMart](/wiki/BioMart/) developer | [OICR](http://www.oicr.on.ca/) |
 
-Spring Harbor Laboratory</a> | Giles Velarde | Developer | ## Prerequisites
+## Prerequisites
 
-*The course requires a minimal level of Linux systems administration
-knowledge* (see [Computing
-Requirements](/wiki/Computing_Requirements)). By "a
-minimal level of Linux systems administration knowledge" we mean that
-participants should be comfortable installing packages under Linux. *A
-good benchmark for this level of knowledge is that you should be able to
-get a basic [GBrowse
-installation](/wiki/GBrowse_Install_HOWTO) (that is,
-GBrowse without [MySQL](/wiki/MySQL)) up and running with the example
-GBrowse data.* This also requires installing Apache, and
-[BioPerl](/wiki/BioPerl) and all its dependencies.
+*The course requires a minimal level of Linux systems administration knowledge* (see [Computing Requirements](/wiki/Computing_Requirements/)). By "a minimal level of Linux systems administration knowledge" we mean that participants should be comfortable installing packages under Linux. *A good benchmark for this level of knowledge is that you should be able to get a basic [GBrowse installation](/wiki/GBrowse_Install_HOWTO/) (that is, GBrowse without [MySQL](/wiki/MySQL/)) up and running with the example GBrowse data.* This also requires installing Apache, and [BioPerl](/wiki/BioPerl/) and all its dependencies.
 
-**Getting a basic GBrowse up and running on your system will be assigned
-as homework to be done prior to the course's start.**
+**Getting a basic GBrowse up and running on your system will be assigned as homework to be done prior to the course's start.**
 
 ### System Requirements
 
-<a href="http://www.vmware.com" rel="nofollow" title="VMware"><img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/ec/VmwareLogoSmall.jpg" width="100"
-height="26" alt="VMware" /></a> *Participants are required to bring
-their own laptops, already capable of running a
-The course started with getting a VMware image built specifically for
-the course up and running on your machine. We then built upon that image
-in each succeeding session.
+[<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/ec/VmwareLogoSmall.jpg" width="100" height="26" alt="VMware" />](http://www.vmware.com) *Participants are required to bring their own laptops, already capable of running a [VMware](http://www.vmware.com) system image.*
+
+The course started with getting a VMware image built specifically for the course up and running on your machine. We then built upon that image in each succeeding session.
 
 VMware on Windows and Linux
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a5/WindowsLogoSmall.jpg" width="49"
-height="48" alt="Windoze" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a5/WindowsLogoSmall.jpg" width="49" height="48" alt="Windoze" />
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/b1/LinuxLogoSmall.jpg" width="45" height="50"
-alt="Linux" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/b1/LinuxLogoSmall.jpg" width="45" height="50" alt="Linux" />
 
-A free VMware player is available for and
- [operating
-systems](/wiki/Glossary#Operating_System) from
+A free VMware player is available for Microsoft Windows and Linux [operating systems](/wiki/Glossary/#operating-system) from [VMware](http://vmware.com/products/player/). You will need to register to download it.
+
 VMware on Mac OS X
 
-Participants can also bring *newer Macs with Intel processors*. The
-Intel processor is a requirement for all the packages discussed below.
+Participants can also bring *newer Macs with Intel processors*. The Intel processor is a requirement for all the packages discussed below.
 
-<a href="http://www.apple.com/macosx/" rel="nofollow" title="Apple"><img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/82/AppleSmall.gif" width="48" height="48"
-alt="Apple" /></a>
+[<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/8/82/AppleSmall.gif" width="48" height="48" alt="Apple" />](http://www.apple.com/macosx/)
 
-There is no free VMware player that runs *directly* under . However, there are several
-other options, *all of which require an Intel Mac*:
+There is no free VMware player that runs *directly* under Mac OS X. However, there are several other options, *all of which require an Intel Mac*:
 
 VMware Fusion
 
-<a href="http://www.vmware.com/products/fusion/" rel="nofollow"><img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/02/VMWareFusionsLogo.jpg" width="48"
-height="48" alt="VMWareFusionsLogo.jpg" /></a>
+[<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/02/VMWareFusionsLogo.jpg" width="48" height="48" alt="VMWareFusionsLogo.jpg" />](http://www.vmware.com/products/fusion/)
 
-images, Windows and Linux under Mac OS. **We recommend this option for
-Mac users. There is a fully functional, 30 day free trial version of
-VMware Fusion available for download.**
+[VMware Fusion](http://www.vmware.com/products/fusion/) (~ £62 / €67) allows you to run VMware images, Windows and Linux under Mac OS. **We recommend this option for Mac users. There is a fully functional, 30 day free trial version of VMware Fusion available for download.**
 
 Mac OS 10.5 (Leopard) and Boot Camp
 
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/09/AppleBootCampLogo.jpg" width="48"
-height="60" alt="Boot Camp" /></a>
+[<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/09/AppleBootCampLogo.jpg" width="48" height="60" alt="Boot Camp" />](http://www.apple.com/macosx/features/bootcamp.html)
 
-The <a href="http://www.apple.com/macosx/features/bootcamp.html" class="external text" rel="nofollow">Boot Camp</a>, a feature that
-allows you to boot your Mac into another operating system, including
-Windows or Linux. From there you can install the VMware player for your
-OS.\*
+The [Leopard release of Mac OS (10.5)](http://www.apple.com/macosx/) includes [Boot Camp](http://www.apple.com/macosx/features/bootcamp.html), a feature that allows you to boot your Mac into another operating system, including Windows or Linux. From there you can install the VMware player for your OS.\*
 
-**\*** *Apple tells you that you can partition your disk drive at any
-time using Boot Camp. In practice, this appears to only work easily when
-you first get your system.*
+**\*** *Apple tells you that you can partition your disk drive at any time using Boot Camp. In practice, this appears to only work easily when you first get your system.*
 
 ## Cost
 
-Tuition for the course was £95. Participants were responsible for their
-own travel and living expenses.
+Tuition for the course was £95. Participants were responsible for their own travel and living expenses.
 
-Tuition for this course did not include registration for the [August
-2009 GMOD Meeting](/wiki/August_2009_GMOD_Meeting).
-The meeting had a separate registration cost from the summer school.
+Tuition for this course did not include registration for the [August 2009 GMOD Meeting](/wiki/August_2009_GMOD_Meeting/). The meeting had a separate registration cost from the summer school.
 
 ## Location
 
-The course was held at the
+The course was held at the [Medical Science Teaching Centre (MSTC)](http://www.mstc.ox.ac.uk/) at the [University of Oxford](http://www.ox.ac.uk/), in [Oxford, United Kingdom](http://www.oxfordcity.co.uk/).
+
 ## Transportation, Lodging, Meals
 
-See the
-[Transportation](/wiki/GMOD_Europe_2009#Transportation) and
-[Lodging](/wiki/GMOD_Europe_2009#Lodging) sections of the
-[GMOD Europe 2009](/wiki/GMOD_Europe_2009) page for
-information on transport and lodging for both the summer school and
-[August 2009 GMOD
-Meeting](/wiki/August_2009_GMOD_Meeting).
+See the [Transportation](/wiki/GMOD_Europe_2009/) and [Lodging](/wiki/GMOD_Europe_2009/) sections of the [GMOD Europe 2009](/wiki/GMOD_Europe_2009/) page for information on transport and lodging for both the summer school and [August 2009 GMOD Meeting](/wiki/August_2009_GMOD_Meeting/).
 
 ## Sponsors
 
-<a href="http://www.molbiol.ox.ac.uk/" rel="nofollow" title="CBRG"><img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/ad/Cbrg.jpg/300px-Cbrg.jpg"
-srcset="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/ad/Cbrg.jpg/450px-Cbrg.jpg 1.5x, https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/ad/Cbrg.jpg 2x"
-width="300" height="30" alt="CBRG" /></a>
+[<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/a/ad/Cbrg.jpg/300px-Cbrg.jpg" width="300" height="30" alt="CBRG" />](http://www.molbiol.ox.ac.uk/)
 
-We would like to thank the
-University of Oxford for hosting and financially supporting the week's
-events.
+We would like to thank the [Computational Biology Research Group (CBRG)](http://www.molbiol.ox.ac.uk/) at the University of Oxford for hosting and financially supporting the week's events.
 
 ## Feedback
 
 19 of 25 students provided feedback on the course.
 
-**Q: Would you recommend
-<a href="/wiki/GMOD_Summer_School" class="mw-redirect" title="GMOD Summer School">GMOD Summer School</a> to others?**
+**Q: Would you recommend [GMOD Summer School](/wiki/GMOD_Schools/) to others?**
 
-| No | Yes, with reservations | Yes | No opinion |
+| No  | Yes, with reservations | Yes | No opinion |
 |-----|------------------------|-----|------------|
-| 0% | 16% | 84% | 0% |
+| 0%  | 16%                    | 84% | 0%         |
 
-**Q: Please rate the quality of the sessions overall, from 1 (very poor)
-to 3 (average) to 5 (very good), or N.A. if you have no opinion.**
+**Q: Please rate the quality of the sessions overall, from 1 (very poor) to 3 (average) to 5 (very good), or N.A. if you have no opinion.**
 
-<table class="wikitable" style="width:100%;">
-<colgroup>
-<col style="width: 16%" />
-<col style="width: 16%" />
-<col style="width: 16%" />
-<col style="width: 16%" />
-<col style="width: 16%" />
-<col style="width: 16%" />
-</colgroup>
+<table style="width:100%;">
 <thead>
-<tr class="header">
+<tr>
 <th>Very Poor<br />
 1</th>
 <th>(Poor)<br />
@@ -348,6 +294,16 @@ to 3 (average) to 5 (very good), or N.A. if you have no opinion.**
 <th>Very Good<br />
 5</th>
 <th>N.A.</th>
-
+</tr>
 </thead>
+<tbody>
+<tr>
+<td>0%</td>
+<td>0%</td>
+<td>21%</td>
+<td>47%</td>
+<td>32%</td>
+<td>0%</td>
+</tr>
+</tbody>
 </table>

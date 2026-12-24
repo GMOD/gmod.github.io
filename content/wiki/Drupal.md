@@ -1,42 +1,18 @@
 ---
 title: "Drupal"
+date: 2010-11-18
 ---
-# Drupal
 
 # Overview
 
-individual, a community of users, or an enterprise to easily publish,
-manage and organize a wide variety of content on a website. It is a
-Content Management System (CMS). CMSs are platforms for storing,
-managing, disseminating data of any type. Often they have been used to
-drive websites, particularly the now popular 'blogs'. Of interest to
-informaticians is that some CMSs support a number of useful concepts
-such as the RDF, [XML](/wiki/Glossary#XML) and similar protocols,
-ontologies, controlled vocabularies and the other concepts relating to
-the Semantic Web. Further, CMSs often are a complete software package
-with tools for managing community-based data, such as users, roles and
-fine-grained permissions. Some are modular, allowing for users to code
-their our plugins and extend functionalities. Drupal is such as CMS. It
-is written in PHP, a language straightforward for nascent
-bioinformaticians to learn. It supports a number of database engines,
-including [MySQL](/wiki/MySQL), Oracle and the GMOD supported
-[PostgreSQL](/wiki/PostgreSQL). Further, it is built with
-security in mind, has powerful user management tools, is highly modular
-allowing for plugins to be developed and deployed in a very standardized
-and streamlined fashion. Importantly, it is popular, and therefore well
-documented, and has a very large active community of users and
-developers as it is used by both grassroot communities, scientific
-establishments and even the United Nations, the British Broadcasting
-Corporation and the White House (see
+[Drupal](http://drupal.org) is a free software package that allows an individual, a community of users, or an enterprise to easily publish, manage and organize a wide variety of content on a website. It is a Content Management System (CMS). CMSs are platforms for storing, managing, disseminating data of any type. Often they have been used to drive websites, particularly the now popular 'blogs'. Of interest to informaticians is that some CMSs support a number of useful concepts such as the RDF, [XML](/wiki/Glossary/#xml) and similar protocols, ontologies, controlled vocabularies and the other concepts relating to the Semantic Web. Further, CMSs often are a complete software package with tools for managing community-based data, such as users, roles and fine-grained permissions. Some are modular, allowing for users to code their our plugins and extend functionalities. Drupal is such as CMS. It is written in PHP, a language straightforward for nascent bioinformaticians to learn. It supports a number of database engines, including [MySQL](/wiki/MySQL/), Oracle and the GMOD supported [PostgreSQL](/wiki/PostgreSQL/). Further, it is built with security in mind, has powerful user management tools, is highly modular allowing for plugins to be developed and deployed in a very standardized and streamlined fashion. Importantly, it is popular, and therefore well documented, and has a very large active community of users and developers as it is used by both grassroot communities, scientific establishments and even the United Nations, the British Broadcasting Corporation and the White House (see <http://egressive.com/article/who-uses-drupal>).
 
 # Drupal for biosciences
 
 The following software currently exist for biosciences.
 
 - GMOD-compatible
- - [Tripal](/wiki/Tripal)
- - [GMOD-DBSF](/wiki/Gmod-dbsf),
- [genes4all](/wiki/Genes4all) and [Bioinformatics Software
- Bench](/wiki/Biosoftware_bench)
+  - [Tripal](/wiki/Tripal/)
+  - [GMOD-DBSF](/wiki/Gmod-dbsf/), [genes4all](/wiki/Genes4all/) and [Bioinformatics Software Bench](/wiki/Biosoftware_bench/)
 - Others
- - Scratchpads
+  - Scratchpads

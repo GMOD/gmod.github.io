@@ -1,27 +1,19 @@
 ---
 title: "Audit tracking by mods"
+date: 2010-04-05
 ---
-# Audit tracking by mods
 
 | MOD/group | GMOD's version | For chado schema | Brief Description | Use Cases | Contact Info |
 |----|----|----|----|----|----|
-| Flybase | **YES** | **YES** | Some brief description. More details available [here](#FlyBase) | Brief outline of supported use cases. More details available [here](#FlyBase). | someone@flybase.org |
-| CIRAD | **NO** | **YES** | Some brief description. More details available [here](#CIRAD) | Brief outline of supported use cases. More details available [here](#CIRAD). | someone@cirad.org |
-| Bovine Genome Database | **NO** | **YES** | Some brief description. More details available [here](#Bovine_Genome_Database) | Brief outline of supported use cases. More details available [here](#Bovine_Genome_Database). | someone@bovinegenome.org |
+| Flybase | **YES** | **YES** | Some brief description. More details available [here](#flybase) | Brief outline of supported use cases. More details available [here](#flybase). | <someone@flybase.org> |
+| CIRAD | **NO** | **YES** | Some brief description. More details available [here](#cirad) | Brief outline of supported use cases. More details available [here](#cirad). | <someone@cirad.org> |
+| Bovine Genome Database | **NO** | **YES** | Some brief description. More details available [here](#bovine-genome-database) | Brief outline of supported use cases. More details available [here](#bovine-genome-database). | <someone@bovinegenome.org> |
 
 MOD Audit Tracking System Listing
 
-*Note that I created this page merely to communicate to Dave and Scott a
-sample listing report page.*
-*Do not consider the information contained in this page to be
-accurate.*
+*Note that I created this page merely to communicate to Dave and Scott a sample listing report page.*\
+*Do not consider the information contained in this page to be accurate.*\
 *-Jay*
-
- Examples</span>](#Usage_Examples)
- - [FlyBase](#FlyBase)
- - [CIRAD](#CIRAD)
- - [Bovine
- Genome Database](#Bovine_Genome_Database)
 
 ## Usage Examples
 

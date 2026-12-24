@@ -1,186 +1,49 @@
 ---
 title: "Chado Mage Module"
+date: 2012-10-08
 ---
-# Chado Mage Module
-
- Introduction](#Introduction)
- - [Other
- Documentation](#Other_Documentation)
- - [Mage and
- Expression](#Mage_and_Expression)
- - [Entering
- and Querying](#Entering_and_Querying)
- - [Loading](#Loading)
- - [Querying](#Querying)
-- [Tables](#Tables)
- - [Table:
- acquisition](#Table:_acquisition)
- - [Table:
- acquisition_relationship](#Table:_acquisition_relationship)
- - [Table:
- acquisitionprop](#Table:_acquisitionprop)
- - [Table:
- arraydesign](#Table:_arraydesign)
- - [Table:
- arraydesignprop](#Table:_arraydesignprop)
- - [Table:
- assay](#Table:_assay)
- - [Table:
- assay_biomaterial](#Table:_assay_biomaterial)
- - [Table:
- assay_project](#Table:_assay_project)
- - [Table:
- assayprop](#Table:_assayprop)
- - [Table:
- biomaterial](#Table:_biomaterial)
- - [Table:
- biomaterial_dbxref](#Table:_biomaterial_dbxref)
- - [Table:
- biomaterial_relationship](#Table:_biomaterial_relationship)
- - [Table:
- biomaterial_treatment](#Table:_biomaterial_treatment)
- - [Table:
- biomaterialprop](#Table:_biomaterialprop)
- - [Table:
- channel](#Table:_channel)
- - [Table:
- control](#Table:_control)
- - [Table:
- element](#Table:_element)
- - [Table:
- element_relationship](#Table:_element_relationship)
- - [Table:
- elementresult](#Table:_elementresult)
- - [Table:
- elementresult_relationship](#Table:_elementresult_relationship)
- - [Table:
- magedocumentation](#Table:_magedocumentation)
- - [Table:
- mageml](#Table:_mageml)
- - [Table:
- protocol](#Table:_protocol)
- - [Table:
- protocolparam](#Table:_protocolparam)
- - [Table:
- quantification](#Table:_quantification)
- - [Table:
- quantification_relationship](#Table:_quantification_relationship)
- - [Table:
- quantificationprop](#Table:_quantificationprop)
- - [Table:
- study](#Table:_study)
- - [Table:
- study_assay](#Table:_study_assay)
- - [Table:
- studydesign](#Table:_studydesign)
- - [Table:
- studydesignprop](#Table:_studydesignprop)
- - [Table:
- studyfactor](#Table:_studyfactor)
- - [Table:
- studyfactorvalue](#Table:_studyfactorvalue)
- - [Table:
- treatment](#Table:_treatment)
 
 # Introduction
 
-The Mage module is designed to store data from microarray experiments.
-It is based on the
-contain the necessary foreign keys and satisfy the [Chado naming
-conventions](/wiki/Chado_Manual#Chado_Naming_Conventions). The
-Mage module is compatible with the
-<a href="http://www.mged.org/Workgroups/MAGE/mage.html" class="external text" rel="nofollow">MAGE standard</a>.
+The Mage module is designed to store data from microarray experiments. It is based on the [RAD database](http://www.cbil.upenn.edu/RAD2/) but has been substantially modified to contain the necessary foreign keys and satisfy the [Chado naming conventions](/wiki/Chado_Manual/#chado-naming-conventions). The Mage module is compatible with the [MAGE standard](http://www.mged.org/Workgroups/MAGE/mage.html).
 
 ## Other Documentation
 
-See the [Mage FAQ](/wiki/Mage_FAQ).
+See the [Mage FAQ](/wiki/Mage_FAQ/).
 
 ## Mage and Expression
 
-The Mage module and the [Expression
-module](/wiki/Chado_Expression_Module) can be
-considered overlapping but complementary. The Mage module can store data
-taken directly from the experimental results whereas the Expression
-module is typically used to store summary data taken from the biological
-literature, or extracted from the microarray data stored in Mage. The
-Mage module handles details about experiments that the Expression module
-does not whereas the Expression module can be thought of a simpler set
-of tables designed to tie ontologies concerned with expression to
-sequence features.
+The Mage module and the [Expression module](/wiki/Chado_Expression_Module/) can be considered overlapping but complementary. The Mage module can store data taken directly from the experimental results whereas the Expression module is typically used to store summary data taken from the biological literature, or extracted from the microarray data stored in Mage. The Mage module handles details about experiments that the Expression module does not whereas the Expression module can be thought of a simpler set of tables designed to tie ontologies concerned with expression to sequence features.
 
 ## Entering and Querying
 
-A typical case would be that the researcher had run some number of
-microarray experiments. She will need to load the resultant data into
-the Mage module and related tables, then query them. These tasks could
-be accomplished using some application but for illustrative purposes we
-will interact directly with the schema. Let's assume that the tissues
-being assayed come from *Drosophila melanogaster*. The relevant tables
-are shown below, the purpose is to show the relationships between the
-key tables.
+A typical case would be that the researcher had run some number of microarray experiments. She will need to load the resultant data into the Mage module and related tables, then query them. These tasks could be accomplished using some application but for illustrative purposes we will interact directly with the schema. Let's assume that the tissues being assayed come from *Drosophila melanogaster*. The relevant tables are shown below, the purpose is to show the relationships between the key tables.
 
-<img
-src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/41/Rad-query-1.png" width="1103" height="365"
-alt="Rad-query-1.png" />
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/41/Rad-query-1.png" width="1103" height="365" alt="Rad-query-1.png" />
 
-Red is for the *mage* tables, Yellow is for *companalysis* tables, Gray
-is for *organism* tables, Blue is for *sequence* tables, and Green is
-for the *cv* tables.
+Red is for the *mage* tables, Yellow is for *companalysis* tables, Gray is for *organism* tables, Blue is for *sequence* tables, and Green is for the *cv* tables.
 
 ### Loading
 
 The researcher would load the data into the database in this order:
 
-1. Assume that *forebrain*, or any other relevant ontology terms, are
- records in the *cvterm* table from a previously loaded anatomy
- ontology.
-2. Create a *biomaterial* record for the forebrain sample the
- expression was observed in. The *organism_id* would be for
- *Drosophila melanogaster* (assume all the relevant species are
- already loaded in *organism*).
-3. Create a *biomaterialprop* record to link records from **1**
- (*cvterm*) and **2** ( *biomaterial*).
-4. Create or use an *arraydesign* record for the assay platform. This
- could be something like *Drosophila2* (an Affymetrix platform), or
- even a string like *features* if we just want to report expression
- or lack thereof for all genes in the assayed sample.
-5. Create an *assay* record to represent the event where the forebrain
- sample was measured. It links to the record created in **4**
- (*arraydesign*).
-6. Link records from **2** (*biomaterial*) and **5** (*assay*) in
- *assay_biomaterial*. The relationship here is many-to-many between
- assays and biomaterials because of multichannel and multiplexed
- assay technology.
-7. Create an *acquisition* record that depends on **5** (*assay*). This
- is how the assay's results were digitized, typically using a digital
- camera or scanner, but it can refer to any data acquired from the
- assay in general.
-8. Create an *analysis* record. This is the algorithm that is used to
- process the data from **7** (*acquisition*).
-9. Create a *quantification* record. It depends on **7**
- (*acquisition*) and **8** (*analysis*), and represents data from
- **7** processed using **8**.
-10. Create *element* records, one per gene that is assayable using **4**
- (*arraydesign*). Each *element* record has a nullable attribute
- where it can point back to *feature* records to associate elements
- directly with genomic features.
-11. Create *elementresult* records, one for each record created in
- **10** (*element*) and pointing back to **9** (*quantification*)
- which ultimately links back to the sample. Experimental result data
- is stored here.
+1.  Assume that *forebrain*, or any other relevant ontology terms, are records in the *cvterm* table from a previously loaded anatomy ontology.
+2.  Create a *biomaterial* record for the forebrain sample the expression was observed in. The *organism_id* would be for *Drosophila melanogaster* (assume all the relevant species are already loaded in *organism*).
+3.  Create a *biomaterialprop* record to link records from **1** (*cvterm*) and **2** ( *biomaterial*).
+4.  Create or use an *arraydesign* record for the assay platform. This could be something like *Drosophila2* (an Affymetrix platform), or even a string like *features* if we just want to report expression or lack thereof for all genes in the assayed sample.
+5.  Create an *assay* record to represent the event where the forebrain sample was measured. It links to the record created in **4** (*arraydesign*).
+6.  Link records from **2** (*biomaterial*) and **5** (*assay*) in *assay_biomaterial*. The relationship here is many-to-many between assays and biomaterials because of multichannel and multiplexed assay technology.
+7.  Create an *acquisition* record that depends on **5** (*assay*). This is how the assay's results were digitized, typically using a digital camera or scanner, but it can refer to any data acquired from the assay in general.
+8.  Create an *analysis* record. This is the algorithm that is used to process the data from **7** (*acquisition*).
+9.  Create a *quantification* record. It depends on **7** (*acquisition*) and **8** (*analysis*), and represents data from **7** processed using **8**.
+10. Create *element* records, one per gene that is assayable using **4** (*arraydesign*). Each *element* record has a nullable attribute where it can point back to *feature* records to associate elements directly with genomic features.
+11. Create *elementresult* records, one for each record created in **10** (*element*) and pointing back to **9** (*quantification*) which ultimately links back to the sample. Experimental result data is stored here.
 
-You can store a boolean for 'expressed' or 'not expressed', or you could
-store the quantitative data and have some algorithm that determines from
-those data what is or is not expressed. Obviously the latter is less
-lossy but is also less straightforward for the casual observer to
-interpret.
+You can store a boolean for 'expressed' or 'not expressed', or you could store the quantitative data and have some algorithm that determines from those data what is or is not expressed. Obviously the latter is less lossy but is also less straightforward for the casual observer to interpret.
 
 ### Querying
 
-Once data has been loaded according to the general approach above the
-schema can be queryed. A typical question the researcher may ask is
-"which genes are expressed in the *Drosophila* forebrain". That question
-is roughly equivalent to this SQL query:
+Once data has been loaded according to the general approach above the schema can be queryed. A typical question the researcher may ask is "which genes are expressed in the *Drosophila* forebrain". That question is roughly equivalent to this SQL query:
 
 ``` de1
 SELECT uniquename FROM feature
@@ -203,39 +66,46 @@ WHERE elementresult.signal > 0;
 
 ## Table: acquisition
 
-This represents the scanning of hybridized material. The output of this
-process is typically a digital image of an array.
+This represents the scanning of hybridized material. The output of this process is typically a digital image of an array.
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | acquisition_id | serial | *PRIMARY KEY* |
-| [assay](/wiki/Chado_Tables#Table:_assay) | assay_id | integer | *NOT NULL* |
-| [protocol](/wiki/Chado_Tables#Table:_protocol) | protocol_id | integer | [channel](/wiki/Chado_Tables#Table:_channel) |
-| channel_id | integer | acquisitiondate | timestamp without time zone |
-| *DEFAULT ('now'::text)::timestamp(6) with time zone* | | name | text |
-| *UNIQUE* | | uri | text acquisition Structure |
+|  | acquisition_id | serial | *PRIMARY KEY* |
+| [assay](/wiki/Chado_Tables/#table-assay) | assay_id | integer | *NOT NULL* |
+| [protocol](/wiki/Chado_Tables/#table-protocol) | protocol_id | integer |  |
+| [channel](/wiki/Chado_Tables/#table-channel) | channel_id | integer |  |
+|  | acquisitiondate | timestamp without time zone | *DEFAULT ('now'::text)::timestamp(6) with time zone* |
+|  | name | text | *UNIQUE* |
+|  | uri | text |  |
+
+acquisition Structure
 
 Tables referencing this one via Foreign Key Constraints:
 
-- [acquisition_relationship](/wiki/Chado_Tables#Table:_acquisition_relationship)
-- [acquisitionprop](/wiki/Chado_Tables#Table:_acquisitionprop)
-- [quantification](/wiki/Chado_Tables#Table:_quantification)
+- [acquisition_relationship](/wiki/Chado_Tables/#table-acquisition_relationship)
+
+<!-- -->
+
+- [acquisitionprop](/wiki/Chado_Tables/#table-acquisitionprop)
+
+<!-- -->
+
+- [quantification](/wiki/Chado_Tables/#table-quantification)
 
 ------------------------------------------------------------------------
 
 ## Table: acquisition_relationship
 
-Multiple monochrome images may be merged to form a multi-color image.
-Red-green images of 2-channel hybridizations are an example of this.
+Multiple monochrome images may be merged to form a multi-color image. Red-green images of 2-channel hybridizations are an example of this.
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | acquisition_relationship_id | serial | *PRIMARY KEY* |
-| [acquisition](/wiki/Chado_Tables#Table:_acquisition) | subject_id | integer | *UNIQUE#1 NOT NULL* |
-| [cvterm](/wiki/Chado_Tables#Table:_cvterm) | type_id | integer | *UNIQUE#1 NOT NULL* |
-| [acquisition](/wiki/Chado_Tables#Table:_acquisition) | object_id | integer | *UNIQUE#1 NOT NULL* |
-| | value | text | rank |
-| integer | *UNIQUE#1 NOT NULL* | | |
+|  | acquisition_relationship_id | serial | *PRIMARY KEY* |
+| [acquisition](/wiki/Chado_Tables/#table-acquisition) | subject_id | integer | *UNIQUE#1 NOT NULL* |
+| [cvterm](/wiki/Chado_Tables/#table-cvterm) | type_id | integer | *UNIQUE#1 NOT NULL* |
+| [acquisition](/wiki/Chado_Tables/#table-acquisition) | object_id | integer | *UNIQUE#1 NOT NULL* |
+|  | value | text |  |
+|  | rank | integer | *UNIQUE#1 NOT NULL* |
 
 acquisition_relationship Structure
 
@@ -247,11 +117,11 @@ Parameters associated with image acquisition.
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | acquisitionprop_id | serial | *PRIMARY KEY* |
-| [acquisition](/wiki/Chado_Tables#Table:_acquisition) | acquisition_id | integer | *UNIQUE#1 NOT NULL* |
-| [cvterm](/wiki/Chado_Tables#Table:_cvterm) | type_id | integer | *UNIQUE#1 NOT NULL* |
-| | value | text | rank |
-| integer | *UNIQUE#1 NOT NULL* | | |
+|  | acquisitionprop_id | serial | *PRIMARY KEY* |
+| [acquisition](/wiki/Chado_Tables/#table-acquisition) | acquisition_id | integer | *UNIQUE#1 NOT NULL* |
+| [cvterm](/wiki/Chado_Tables/#table-cvterm) | type_id | integer | *UNIQUE#1 NOT NULL* |
+|  | value | text |  |
+|  | rank | integer | *UNIQUE#1 NOT NULL* |
 
 acquisitionprop Structure
 
@@ -259,31 +129,42 @@ acquisitionprop Structure
 
 ## Table: arraydesign
 
-General properties about an array. An array is a template used to
-generate physical slides, etc. It contains layout information, as well
-as global array properties, such as material (glass, nylon) and spot
-dimensions (in rows/columns).
+General properties about an array. An array is a template used to generate physical slides, etc. It contains layout information, as well as global array properties, such as material (glass, nylon) and spot dimensions (in rows/columns).
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | arraydesign_id | serial | *PRIMARY KEY* |
-| [contact](/wiki/Chado_Tables#Table:_contact) | manufacturer_id | integer | *NOT NULL* |
-| [cvterm](/wiki/Chado_Tables#Table:_cvterm) | platformtype_id | integer | *NOT NULL* |
-| [cvterm](/wiki/Chado_Tables#Table:_cvterm) | substratetype_id | integer | [protocol](/wiki/Chado_Tables#Table:_protocol) |
-| protocol_id | integer | [dbxref](/wiki/Chado_Tables#Table:_dbxref) | dbxref_id |
-| integer | name | text | *UNIQUE NOT NULL* |
-| | version | text | description |
-| text | array_dimensions | text | element_dimensions |
-| text | num_of_elements | integer | num_array_columns |
-| integer | num_array_rows | integer | num_grid_columns |
-| integer | num_grid_rows | integer | num_sub_columns |
-| integer | num_sub_rows | integer arraydesign Structure | |
+|  | arraydesign_id | serial | *PRIMARY KEY* |
+| [contact](/wiki/Chado_Tables/#table-contact) | manufacturer_id | integer | *NOT NULL* |
+| [cvterm](/wiki/Chado_Tables/#table-cvterm) | platformtype_id | integer | *NOT NULL* |
+| [cvterm](/wiki/Chado_Tables/#table-cvterm) | substratetype_id | integer |  |
+| [protocol](/wiki/Chado_Tables/#table-protocol) | protocol_id | integer |  |
+| [dbxref](/wiki/Chado_Tables/#table-dbxref) | dbxref_id | integer |  |
+|  | name | text | *UNIQUE NOT NULL* |
+|  | version | text |  |
+|  | description | text |  |
+|  | array_dimensions | text |  |
+|  | element_dimensions | text |  |
+|  | num_of_elements | integer |  |
+|  | num_array_columns | integer |  |
+|  | num_array_rows | integer |  |
+|  | num_grid_columns | integer |  |
+|  | num_grid_rows | integer |  |
+|  | num_sub_columns | integer |  |
+|  | num_sub_rows | integer |  |
+
+arraydesign Structure
 
 Tables referencing this one via Foreign Key Constraints:
 
-- [arraydesignprop](/wiki/Chado_Tables#Table:_arraydesignprop)
-- [assay](/wiki/Chado_Tables#Table:_assay)
-- [element](/wiki/Chado_Tables#Table:_element)
+- [arraydesignprop](/wiki/Chado_Tables/#table-arraydesignprop)
+
+<!-- -->
+
+- [assay](/wiki/Chado_Tables/#table-assay)
+
+<!-- -->
+
+- [element](/wiki/Chado_Tables/#table-element)
 
 ------------------------------------------------------------------------
 
@@ -293,11 +174,11 @@ Extra array design properties that are not accounted for in arraydesign.
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | arraydesignprop_id | serial | *PRIMARY KEY* |
-| [arraydesign](/wiki/Chado_Tables#Table:_arraydesign) | arraydesign_id | integer | *UNIQUE#1 NOT NULL* |
-| [cvterm](/wiki/Chado_Tables#Table:_cvterm) | type_id | integer | *UNIQUE#1 NOT NULL* |
-| | value | text | rank |
-| integer | *UNIQUE#1 NOT NULL* | | |
+|  | arraydesignprop_id | serial | *PRIMARY KEY* |
+| [arraydesign](/wiki/Chado_Tables/#table-arraydesign) | arraydesign_id | integer | *UNIQUE#1 NOT NULL* |
+| [cvterm](/wiki/Chado_Tables/#table-cvterm) | type_id | integer | *UNIQUE#1 NOT NULL* |
+|  | value | text |  |
+|  | rank | integer | *UNIQUE#1 NOT NULL* |
 
 arraydesignprop Structure
 
@@ -305,46 +186,64 @@ arraydesignprop Structure
 
 ## Table: assay
 
-An assay consists of a physical instance of an array, combined with the
-conditions used to create the array (protocols, technician information).
-The assay can be thought of as a hybridization.
+An assay consists of a physical instance of an array, combined with the conditions used to create the array (protocols, technician information). The assay can be thought of as a hybridization.
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | assay_id | serial | *PRIMARY KEY* |
-| [arraydesign](/wiki/Chado_Tables#Table:_arraydesign) | arraydesign_id | integer | *NOT NULL* |
-| [protocol](/wiki/Chado_Tables#Table:_protocol) | protocol_id | integer | assaydate |
-| timestamp without time zone | *DEFAULT ('now'::text)::timestamp(6) with time zone* | | arrayidentifier |
-| text | arraybatchidentifier | text | [contact](/wiki/Chado_Tables#Table:_contact) |
-| operator_id | integer | *NOT NULL* | [dbxref](/wiki/Chado_Tables#Table:_dbxref) |
-| dbxref_id | integer | name | text |
-| *UNIQUE* | | description | text assay Structure |
+|  | assay_id | serial | *PRIMARY KEY* |
+| [arraydesign](/wiki/Chado_Tables/#table-arraydesign) | arraydesign_id | integer | *NOT NULL* |
+| [protocol](/wiki/Chado_Tables/#table-protocol) | protocol_id | integer |  |
+|  | assaydate | timestamp without time zone | *DEFAULT ('now'::text)::timestamp(6) with time zone* |
+|  | arrayidentifier | text |  |
+|  | arraybatchidentifier | text |  |
+| [contact](/wiki/Chado_Tables/#table-contact) | operator_id | integer | *NOT NULL* |
+| [dbxref](/wiki/Chado_Tables/#table-dbxref) | dbxref_id | integer |  |
+|  | name | text | *UNIQUE* |
+|  | description | text |  |
+
+assay Structure
 
 Tables referencing this one via Foreign Key Constraints:
 
-- [acquisition](/wiki/Chado_Tables#Table:_acquisition)
-- [assay_biomaterial](/wiki/Chado_Tables#Table:_assay_biomaterial)
-- [assay_project](/wiki/Chado_Tables#Table:_assay_project)
-- [assayprop](/wiki/Chado_Tables#Table:_assayprop)
-- [control](/wiki/Chado_Tables#Table:_control)
-- [study_assay](/wiki/Chado_Tables#Table:_study_assay)
-- [studyfactorvalue](/wiki/Chado_Tables#Table:_studyfactorvalue)
+- [acquisition](/wiki/Chado_Tables/#table-acquisition)
+
+<!-- -->
+
+- [assay_biomaterial](/wiki/Chado_Tables/#table-assay_biomaterial)
+
+<!-- -->
+
+- [assay_project](/wiki/Chado_Tables/#table-assay_project)
+
+<!-- -->
+
+- [assayprop](/wiki/Chado_Tables/#table-assayprop)
+
+<!-- -->
+
+- [control](/wiki/Chado_Tables/#table-control)
+
+<!-- -->
+
+- [study_assay](/wiki/Chado_Tables/#table-study_assay)
+
+<!-- -->
+
+- [studyfactorvalue](/wiki/Chado_Tables/#table-studyfactorvalue)
 
 ------------------------------------------------------------------------
 
 ## Table: assay_biomaterial
 
-A biomaterial can be hybridized many times (technical replicates), or
-combined with other biomaterials in a single hybridization (for
-two-channel arrays).
+A biomaterial can be hybridized many times (technical replicates), or combined with other biomaterials in a single hybridization (for two-channel arrays).
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | assay_biomaterial_id | serial | *PRIMARY KEY* |
-| [assay](/wiki/Chado_Tables#Table:_assay) | assay_id | integer | *UNIQUE#1 NOT NULL* |
-| [biomaterial](/wiki/Chado_Tables#Table:_biomaterial) | biomaterial_id | integer | *UNIQUE#1 NOT NULL* |
-| [channel](/wiki/Chado_Tables#Table:_channel) | channel_id | integer | *UNIQUE#1* |
-| | rank | integer | *UNIQUE#1 NOT NULL* |
+|  | assay_biomaterial_id | serial | *PRIMARY KEY* |
+| [assay](/wiki/Chado_Tables/#table-assay) | assay_id | integer | *UNIQUE#1 NOT NULL* |
+| [biomaterial](/wiki/Chado_Tables/#table-biomaterial) | biomaterial_id | integer | *UNIQUE#1 NOT NULL* |
+| [channel](/wiki/Chado_Tables/#table-channel) | channel_id | integer | *UNIQUE#1* |
+|  | rank | integer | *UNIQUE#1 NOT NULL* |
 
 assay_biomaterial Structure
 
@@ -356,9 +255,9 @@ Link assays to projects.
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | assay_project_id | serial | *PRIMARY KEY* |
-| [assay](/wiki/Chado_Tables#Table:_assay) | assay_id | integer | *UNIQUE#1 NOT NULL* |
-| [project](/wiki/Chado_Tables#Table:_project) | project_id | integer | *UNIQUE#1 NOT NULL* |
+|  | assay_project_id | serial | *PRIMARY KEY* |
+| [assay](/wiki/Chado_Tables/#table-assay) | assay_id | integer | *UNIQUE#1 NOT NULL* |
+| [project](/wiki/Chado_Tables/#table-project) | project_id | integer | *UNIQUE#1 NOT NULL* |
 
 assay_project Structure
 
@@ -370,11 +269,11 @@ Extra assay properties that are not accounted for in assay.
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | assayprop_id | serial | *PRIMARY KEY* |
-| [assay](/wiki/Chado_Tables#Table:_assay) | assay_id | integer | *UNIQUE#1 NOT NULL* |
-| [cvterm](/wiki/Chado_Tables#Table:_cvterm) | type_id | integer | *UNIQUE#1 NOT NULL* |
-| | value | text | rank |
-| integer | *UNIQUE#1 NOT NULL* | | |
+|  | assayprop_id | serial | *PRIMARY KEY* |
+| [assay](/wiki/Chado_Tables/#table-assay) | assay_id | integer | *UNIQUE#1 NOT NULL* |
+| [cvterm](/wiki/Chado_Tables/#table-cvterm) | type_id | integer | *UNIQUE#1 NOT NULL* |
+|  | value | text |  |
+|  | rank | integer | *UNIQUE#1 NOT NULL* |
 
 assayprop Structure
 
@@ -382,28 +281,42 @@ assayprop Structure
 
 ## Table: biomaterial
 
-A biomaterial represents the MAGE concept of BioSource, BioSample, and
-LabeledExtract. It is essentially some biological material (tissue,
-cells, serum) that may have been processed. Processed biomaterials
-should be traceable back to raw biomaterials via the
-biomaterialrelationship table.
+A biomaterial represents the MAGE concept of BioSource, BioSample, and LabeledExtract. It is essentially some biological material (tissue, cells, serum) that may have been processed. Processed biomaterials should be traceable back to raw biomaterials via the biomaterialrelationship table.
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | biomaterial_id | serial | *PRIMARY KEY* |
-| [organism](/wiki/Chado_Tables#Table:_organism) | taxon_id | integer | [contact](/wiki/Chado_Tables#Table:_contact) |
-| biosourceprovider_id | integer | [dbxref](/wiki/Chado_Tables#Table:_dbxref) | dbxref_id |
-| integer | name | text | *UNIQUE* |
-| | description | text biomaterial Structure | |
+|  | biomaterial_id | serial | *PRIMARY KEY* |
+| [organism](/wiki/Chado_Tables/#table-organism) | taxon_id | integer |  |
+| [contact](/wiki/Chado_Tables/#table-contact) | biosourceprovider_id | integer |  |
+| [dbxref](/wiki/Chado_Tables/#table-dbxref) | dbxref_id | integer |  |
+|  | name | text | *UNIQUE* |
+|  | description | text |  |
+
+biomaterial Structure
 
 Tables referencing this one via Foreign Key Constraints:
 
-- [assay_biomaterial](/wiki/Chado_Tables#Table:_assay_biomaterial)
-- [biomaterial_dbxref](/wiki/Chado_Tables#Table:_biomaterial_dbxref)
-- [biomaterial_relationship](/wiki/Chado_Tables#Table:_biomaterial_relationship)
-- [biomaterial_treatment](/wiki/Chado_Tables#Table:_biomaterial_treatment)
-- [biomaterialprop](/wiki/Chado_Tables#Table:_biomaterialprop)
-- [treatment](/wiki/Chado_Tables#Table:_treatment)
+- [assay_biomaterial](/wiki/Chado_Tables/#table-assay_biomaterial)
+
+<!-- -->
+
+- [biomaterial_dbxref](/wiki/Chado_Tables/#table-biomaterial_dbxref)
+
+<!-- -->
+
+- [biomaterial_relationship](/wiki/Chado_Tables/#table-biomaterial_relationship)
+
+<!-- -->
+
+- [biomaterial_treatment](/wiki/Chado_Tables/#table-biomaterial_treatment)
+
+<!-- -->
+
+- [biomaterialprop](/wiki/Chado_Tables/#table-biomaterialprop)
+
+<!-- -->
+
+- [treatment](/wiki/Chado_Tables/#table-treatment)
 
 ------------------------------------------------------------------------
 
@@ -411,9 +324,9 @@ Tables referencing this one via Foreign Key Constraints:
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | biomaterial_dbxref_id | serial | *PRIMARY KEY* |
-| [biomaterial](/wiki/Chado_Tables#Table:_biomaterial) | biomaterial_id | integer | *UNIQUE#1 NOT NULL* |
-| [dbxref](/wiki/Chado_Tables#Table:_dbxref) | dbxref_id | integer | *UNIQUE#1 NOT NULL* |
+|  | biomaterial_dbxref_id | serial | *PRIMARY KEY* |
+| [biomaterial](/wiki/Chado_Tables/#table-biomaterial) | biomaterial_id | integer | *UNIQUE#1 NOT NULL* |
+| [dbxref](/wiki/Chado_Tables/#table-dbxref) | dbxref_id | integer | *UNIQUE#1 NOT NULL* |
 
 biomaterial_dbxref Structure
 
@@ -421,15 +334,14 @@ biomaterial_dbxref Structure
 
 ## Table: biomaterial_relationship
 
-Relate biomaterials to one another. This is a way to track a series of
-treatments or material splits/merges, for instance.
+Relate biomaterials to one another. This is a way to track a series of treatments or material splits/merges, for instance.
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | biomaterial_relationship_id | serial | *PRIMARY KEY* |
-| [biomaterial](/wiki/Chado_Tables#Table:_biomaterial) | subject_id | integer | *UNIQUE#1 NOT NULL* |
-| [cvterm](/wiki/Chado_Tables#Table:_cvterm) | type_id | integer | *UNIQUE#1 NOT NULL* |
-| [biomaterial](/wiki/Chado_Tables#Table:_biomaterial) | object_id | integer | *UNIQUE#1 NOT NULL* |
+|  | biomaterial_relationship_id | serial | *PRIMARY KEY* |
+| [biomaterial](/wiki/Chado_Tables/#table-biomaterial) | subject_id | integer | *UNIQUE#1 NOT NULL* |
+| [cvterm](/wiki/Chado_Tables/#table-cvterm) | type_id | integer | *UNIQUE#1 NOT NULL* |
+| [biomaterial](/wiki/Chado_Tables/#table-biomaterial) | object_id | integer | *UNIQUE#1 NOT NULL* |
 
 biomaterial_relationship Structure
 
@@ -437,16 +349,16 @@ biomaterial_relationship Structure
 
 ## Table: biomaterial_treatment
 
-Link biomaterials to treatments. Treatments have an order of operations
-(rank), and associated measurements (unittype_id, value).
+Link biomaterials to treatments. Treatments have an order of operations (rank), and associated measurements (unittype_id, value).
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | biomaterial_treatment_id | serial | *PRIMARY KEY* |
-| [biomaterial](/wiki/Chado_Tables#Table:_biomaterial) | biomaterial_id | integer | *UNIQUE#1 NOT NULL* |
-| [treatment](/wiki/Chado_Tables#Table:_treatment) | treatment_id | integer | *UNIQUE#1 NOT NULL* |
-| [cvterm](/wiki/Chado_Tables#Table:_cvterm) | unittype_id | integer | value |
-| real | rank | integer | *NOT NULL* |
+|  | biomaterial_treatment_id | serial | *PRIMARY KEY* |
+| [biomaterial](/wiki/Chado_Tables/#table-biomaterial) | biomaterial_id | integer | *UNIQUE#1 NOT NULL* |
+| [treatment](/wiki/Chado_Tables/#table-treatment) | treatment_id | integer | *UNIQUE#1 NOT NULL* |
+| [cvterm](/wiki/Chado_Tables/#table-cvterm) | unittype_id | integer |  |
+|  | value | real |  |
+|  | rank | integer | *NOT NULL* |
 
 biomaterial_treatment Structure
 
@@ -458,11 +370,11 @@ Extra biomaterial properties that are not accounted for in biomaterial.
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | biomaterialprop_id | serial | *PRIMARY KEY* |
-| [biomaterial](/wiki/Chado_Tables#Table:_biomaterial) | biomaterial_id | integer | *UNIQUE#1 NOT NULL* |
-| [cvterm](/wiki/Chado_Tables#Table:_cvterm) | type_id | integer | *UNIQUE#1 NOT NULL* |
-| | value | text | rank |
-| integer | *UNIQUE#1 NOT NULL* | | |
+|  | biomaterialprop_id | serial | *PRIMARY KEY* |
+| [biomaterial](/wiki/Chado_Tables/#table-biomaterial) | biomaterial_id | integer | *UNIQUE#1 NOT NULL* |
+| [cvterm](/wiki/Chado_Tables/#table-cvterm) | type_id | integer | *UNIQUE#1 NOT NULL* |
+|  | value | text |  |
+|  | rank | integer | *UNIQUE#1 NOT NULL* |
 
 biomaterialprop Structure
 
@@ -470,21 +382,23 @@ biomaterialprop Structure
 
 ## Table: channel
 
-Different array platforms can record signals from one or more channels
-(cDNA arrays typically use two CCD, but Affymetrix uses only one).
+Different array platforms can record signals from one or more channels (cDNA arrays typically use two CCD, but Affymetrix uses only one).
 
-| F-Key | Name | Type | Description |
+| F-Key | Name       | Type   | Description       |
 |-------|------------|--------|-------------------|
-| | channel_id | serial | *PRIMARY KEY* |
-| | name | text | *UNIQUE NOT NULL* |
-| | definition | text | *NOT NULL* |
+|       | channel_id | serial | *PRIMARY KEY*     |
+|       | name       | text   | *UNIQUE NOT NULL* |
+|       | definition | text   | *NOT NULL*        |
 
 channel Structure
 
 Tables referencing this one via Foreign Key Constraints:
 
-- [acquisition](/wiki/Chado_Tables#Table:_acquisition)
-- [assay_biomaterial](/wiki/Chado_Tables#Table:_assay_biomaterial)
+- [acquisition](/wiki/Chado_Tables/#table-acquisition)
+
+<!-- -->
+
+- [assay_biomaterial](/wiki/Chado_Tables/#table-assay_biomaterial)
 
 ------------------------------------------------------------------------
 
@@ -492,13 +406,14 @@ Tables referencing this one via Foreign Key Constraints:
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | control_id | serial | *PRIMARY KEY* |
-| [cvterm](/wiki/Chado_Tables#Table:_cvterm) | type_id | integer | *NOT NULL* |
-| [assay](/wiki/Chado_Tables#Table:_assay) | assay_id | integer | *NOT NULL* |
-| [tableinfo](/wiki/Chado_Tables#Table:_tableinfo) | tableinfo_id | integer | *NOT NULL* |
-| | row_id | integer | *NOT NULL* |
-| | name | text | value |
-| text | rank | integer | *NOT NULL* |
+|  | control_id | serial | *PRIMARY KEY* |
+| [cvterm](/wiki/Chado_Tables/#table-cvterm) | type_id | integer | *NOT NULL* |
+| [assay](/wiki/Chado_Tables/#table-assay) | assay_id | integer | *NOT NULL* |
+| [tableinfo](/wiki/Chado_Tables/#table-tableinfo) | tableinfo_id | integer | *NOT NULL* |
+|  | row_id | integer | *NOT NULL* |
+|  | name | text |  |
+|  | value | text |  |
+|  | rank | integer | *NOT NULL* |
 
 control Structure
 
@@ -506,38 +421,40 @@ control Structure
 
 ## Table: element
 
-Represents a feature of the array. This is typically a region of the
-array coated or bound to DNA.
+Represents a feature of the array. This is typically a region of the array coated or bound to DNA.
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | element_id | serial | *PRIMARY KEY* |
-| [feature](/wiki/Chado_Tables#Table:_feature) | feature_id | integer | *UNIQUE#1* |
-| [arraydesign](/wiki/Chado_Tables#Table:_arraydesign) | arraydesign_id | integer | *UNIQUE#1 NOT NULL* |
-| [cvterm](/wiki/Chado_Tables#Table:_cvterm) | type_id | integer | [dbxref](/wiki/Chado_Tables#Table:_dbxref) |
-| dbxref_id | integer element Structure | | |
+|  | element_id | serial | *PRIMARY KEY* |
+| [feature](/wiki/Chado_Tables/#table-feature) | feature_id | integer | *UNIQUE#1* |
+| [arraydesign](/wiki/Chado_Tables/#table-arraydesign) | arraydesign_id | integer | *UNIQUE#1 NOT NULL* |
+| [cvterm](/wiki/Chado_Tables/#table-cvterm) | type_id | integer |  |
+| [dbxref](/wiki/Chado_Tables/#table-dbxref) | dbxref_id | integer |  |
+
+element Structure
 
 Tables referencing this one via Foreign Key Constraints:
 
-- [element_relationship](/wiki/Chado_Tables#Table:_element_relationship)
-- [elementresult](/wiki/Chado_Tables#Table:_elementresult)
+- [element_relationship](/wiki/Chado_Tables/#table-element_relationship)
+
+<!-- -->
+
+- [elementresult](/wiki/Chado_Tables/#table-elementresult)
 
 ------------------------------------------------------------------------
 
 ## Table: element_relationship
 
-Sometimes we want to combine measurements from multiple elements to get
-a composite value. Affymetrix combines many probes to form a probeset
-measurement, for instance.
+Sometimes we want to combine measurements from multiple elements to get a composite value. Affymetrix combines many probes to form a probeset measurement, for instance.
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | element_relationship_id | serial | *PRIMARY KEY* |
-| [element](/wiki/Chado_Tables#Table:_element) | subject_id | integer | *UNIQUE#1 NOT NULL* |
-| [cvterm](/wiki/Chado_Tables#Table:_cvterm) | type_id | integer | *UNIQUE#1 NOT NULL* |
-| [element](/wiki/Chado_Tables#Table:_element) | object_id | integer | *UNIQUE#1 NOT NULL* |
-| | value | text | rank |
-| integer | *UNIQUE#1 NOT NULL* | | |
+|  | element_relationship_id | serial | *PRIMARY KEY* |
+| [element](/wiki/Chado_Tables/#table-element) | subject_id | integer | *UNIQUE#1 NOT NULL* |
+| [cvterm](/wiki/Chado_Tables/#table-cvterm) | type_id | integer | *UNIQUE#1 NOT NULL* |
+| [element](/wiki/Chado_Tables/#table-element) | object_id | integer | *UNIQUE#1 NOT NULL* |
+|  | value | text |  |
+|  | rank | integer | *UNIQUE#1 NOT NULL* |
 
 element_relationship Structure
 
@@ -545,39 +462,35 @@ element_relationship Structure
 
 ## Table: elementresult
 
-An element on an array produces a measurement when hybridized to a
-biomaterial (traceable through quantification_id). This is the base data
-from which tables that actually contain data inherit.
+An element on an array produces a measurement when hybridized to a biomaterial (traceable through quantification_id). This is the base data from which tables that actually contain data inherit.
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | elementresult_id | serial | *PRIMARY KEY* |
-| [element](/wiki/Chado_Tables#Table:_element) | element_id | integer | *UNIQUE#1 NOT NULL* |
-| [quantification](/wiki/Chado_Tables#Table:_quantification) | quantification_id | integer | *UNIQUE#1 NOT NULL* |
-| | signal | double precision | *NOT NULL* |
+|  | elementresult_id | serial | *PRIMARY KEY* |
+| [element](/wiki/Chado_Tables/#table-element) | element_id | integer | *UNIQUE#1 NOT NULL* |
+| [quantification](/wiki/Chado_Tables/#table-quantification) | quantification_id | integer | *UNIQUE#1 NOT NULL* |
+|  | signal | double precision | *NOT NULL* |
 
 elementresult Structure
 
 Tables referencing this one via Foreign Key Constraints:
 
-- [elementresult_relationship](/wiki/Chado_Tables#Table:_elementresult_relationship)
+- [elementresult_relationship](/wiki/Chado_Tables/#table-elementresult_relationship)
 
 ------------------------------------------------------------------------
 
 ## Table: elementresult_relationship
 
-Sometimes we want to combine measurements from multiple elements to get
-a composite value. Affymetrix combines many probes to form a probeset
-measurement, for instance.
+Sometimes we want to combine measurements from multiple elements to get a composite value. Affymetrix combines many probes to form a probeset measurement, for instance.
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | elementresult_relationship_id | serial | *PRIMARY KEY* |
-| [elementresult](/wiki/Chado_Tables#Table:_elementresult) | subject_id | integer | *UNIQUE#1 NOT NULL* |
-| [cvterm](/wiki/Chado_Tables#Table:_cvterm) | type_id | integer | *UNIQUE#1 NOT NULL* |
-| [elementresult](/wiki/Chado_Tables#Table:_elementresult) | object_id | integer | *UNIQUE#1 NOT NULL* |
-| | value | text | rank |
-| integer | *UNIQUE#1 NOT NULL* | | |
+|  | elementresult_relationship_id | serial | *PRIMARY KEY* |
+| [elementresult](/wiki/Chado_Tables/#table-elementresult) | subject_id | integer | *UNIQUE#1 NOT NULL* |
+| [cvterm](/wiki/Chado_Tables/#table-cvterm) | type_id | integer | *UNIQUE#1 NOT NULL* |
+| [elementresult](/wiki/Chado_Tables/#table-elementresult) | object_id | integer | *UNIQUE#1 NOT NULL* |
+|  | value | text |  |
+|  | rank | integer | *UNIQUE#1 NOT NULL* |
 
 elementresult_relationship Structure
 
@@ -587,11 +500,11 @@ elementresult_relationship Structure
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | magedocumentation_id | serial | *PRIMARY KEY* |
-| [mageml](/wiki/Chado_Tables#Table:_mageml) | mageml_id | integer | *NOT NULL* |
-| [tableinfo](/wiki/Chado_Tables#Table:_tableinfo) | tableinfo_id | integer | *NOT NULL* |
-| | row_id | integer | *NOT NULL* |
-| | mageidentifier | text | *NOT NULL* |
+|  | magedocumentation_id | serial | *PRIMARY KEY* |
+| [mageml](/wiki/Chado_Tables/#table-mageml) | mageml_id | integer | *NOT NULL* |
+| [tableinfo](/wiki/Chado_Tables/#table-tableinfo) | tableinfo_id | integer | *NOT NULL* |
+|  | row_id | integer | *NOT NULL* |
+|  | mageidentifier | text | *NOT NULL* |
 
 magedocumentation Structure
 
@@ -599,20 +512,19 @@ magedocumentation Structure
 
 ## Table: mageml
 
-This table is for storing extra bits of MAGEml in a denormalized form.
-More normalization would require many more tables.
+This table is for storing extra bits of MAGEml in a denormalized form. More normalization would require many more tables.
 
-| F-Key | Name | Type | Description |
+| F-Key | Name         | Type   | Description   |
 |-------|--------------|--------|---------------|
-| | mageml_id | serial | *PRIMARY KEY* |
-| | mage_package | text | *NOT NULL* |
-| | mage_ml | text | *NOT NULL* |
+|       | mageml_id    | serial | *PRIMARY KEY* |
+|       | mage_package | text   | *NOT NULL*    |
+|       | mage_ml      | text   | *NOT NULL*    |
 
 mageml Structure
 
 Tables referencing this one via Foreign Key Constraints:
 
-- [magedocumentation](/wiki/Chado_Tables#Table:_magedocumentation)
+- [magedocumentation](/wiki/Chado_Tables/#table-magedocumentation)
 
 ------------------------------------------------------------------------
 
@@ -622,38 +534,57 @@ Procedural notes on how data was prepared and processed.
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | protocol_id | serial | *PRIMARY KEY* |
-| [cvterm](/wiki/Chado_Tables#Table:_cvterm) | type_id | integer | *NOT NULL* |
-| [pub](/wiki/Chado_Tables#Table:_pub) | pub_id | integer | [dbxref](/wiki/Chado_Tables#Table:_dbxref) |
-| dbxref_id | integer | name | text |
-| *UNIQUE NOT NULL* | | uri | text |
-| protocoldescription | text | hardwaredescription | text |
-| softwaredescription | text protocol Structure | | |
+|  | protocol_id | serial | *PRIMARY KEY* |
+| [cvterm](/wiki/Chado_Tables/#table-cvterm) | type_id | integer | *NOT NULL* |
+| [pub](/wiki/Chado_Tables/#table-pub) | pub_id | integer |  |
+| [dbxref](/wiki/Chado_Tables/#table-dbxref) | dbxref_id | integer |  |
+|  | name | text | *UNIQUE NOT NULL* |
+|  | uri | text |  |
+|  | protocoldescription | text |  |
+|  | hardwaredescription | text |  |
+|  | softwaredescription | text |  |
+
+protocol Structure
 
 Tables referencing this one via Foreign Key Constraints:
 
-- [acquisition](/wiki/Chado_Tables#Table:_acquisition)
-- [arraydesign](/wiki/Chado_Tables#Table:_arraydesign)
-- [assay](/wiki/Chado_Tables#Table:_assay)
-- [protocolparam](/wiki/Chado_Tables#Table:_protocolparam)
-- [quantification](/wiki/Chado_Tables#Table:_quantification)
-- [treatment](/wiki/Chado_Tables#Table:_treatment)
+- [acquisition](/wiki/Chado_Tables/#table-acquisition)
+
+<!-- -->
+
+- [arraydesign](/wiki/Chado_Tables/#table-arraydesign)
+
+<!-- -->
+
+- [assay](/wiki/Chado_Tables/#table-assay)
+
+<!-- -->
+
+- [protocolparam](/wiki/Chado_Tables/#table-protocolparam)
+
+<!-- -->
+
+- [quantification](/wiki/Chado_Tables/#table-quantification)
+
+<!-- -->
+
+- [treatment](/wiki/Chado_Tables/#table-treatment)
 
 ------------------------------------------------------------------------
 
 ## Table: protocolparam
 
-Parameters related to a protocol. For example, if the protocol is a
-soak, this might include attributes of bath temperature and duration.
+Parameters related to a protocol. For example, if the protocol is a soak, this might include attributes of bath temperature and duration.
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | protocolparam_id | serial | *PRIMARY KEY* |
-| [protocol](/wiki/Chado_Tables#Table:_protocol) | protocol_id | integer | *NOT NULL* |
-| | name | text | *NOT NULL* |
-| [cvterm](/wiki/Chado_Tables#Table:_cvterm) | datatype_id | integer | [cvterm](/wiki/Chado_Tables#Table:_cvterm) |
-| unittype_id | integer | value | text |
-| rank | integer | *NOT NULL* | |
+|  | protocolparam_id | serial | *PRIMARY KEY* |
+| [protocol](/wiki/Chado_Tables/#table-protocol) | protocol_id | integer | *NOT NULL* |
+|  | name | text | *NOT NULL* |
+| [cvterm](/wiki/Chado_Tables/#table-cvterm) | datatype_id | integer |  |
+| [cvterm](/wiki/Chado_Tables/#table-cvterm) | unittype_id | integer |  |
+|  | value | text |  |
+|  | rank | integer | *NOT NULL* |
 
 protocolparam Structure
 
@@ -661,39 +592,45 @@ protocolparam Structure
 
 ## Table: quantification
 
-Quantification is the transformation of an image acquisition to numeric
-data. This typically involves statistical procedures.
+Quantification is the transformation of an image acquisition to numeric data. This typically involves statistical procedures.
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | quantification_id | serial | *PRIMARY KEY* |
-| [acquisition](/wiki/Chado_Tables#Table:_acquisition) | acquisition_id | integer | *NOT NULL* |
-| [contact](/wiki/Chado_Tables#Table:_contact) | operator_id | integer | [protocol](/wiki/Chado_Tables#Table:_protocol) |
-| protocol_id | integer | [analysis](/wiki/Chado_Tables#Table:_analysis) | analysis_id |
-| integer | *UNIQUE#1 NOT NULL* | | quantificationdate |
-| timestamp without time zone | *DEFAULT ('now'::text)::timestamp(6) with time zone* | | name |
-| text | *UNIQUE#1* | | uri |
-| text quantification Structure | | | |
+|  | quantification_id | serial | *PRIMARY KEY* |
+| [acquisition](/wiki/Chado_Tables/#table-acquisition) | acquisition_id | integer | *NOT NULL* |
+| [contact](/wiki/Chado_Tables/#table-contact) | operator_id | integer |  |
+| [protocol](/wiki/Chado_Tables/#table-protocol) | protocol_id | integer |  |
+| [analysis](/wiki/Chado_Tables/#table-analysis) | analysis_id | integer | *UNIQUE#1 NOT NULL* |
+|  | quantificationdate | timestamp without time zone | *DEFAULT ('now'::text)::timestamp(6) with time zone* |
+|  | name | text | *UNIQUE#1* |
+|  | uri | text |  |
+
+quantification Structure
 
 Tables referencing this one via Foreign Key Constraints:
 
-- [elementresult](/wiki/Chado_Tables#Table:_elementresult)
-- [quantification_relationship](/wiki/Chado_Tables#Table:_quantification_relationship)
-- [quantificationprop](/wiki/Chado_Tables#Table:_quantificationprop)
+- [elementresult](/wiki/Chado_Tables/#table-elementresult)
+
+<!-- -->
+
+- [quantification_relationship](/wiki/Chado_Tables/#table-quantification_relationship)
+
+<!-- -->
+
+- [quantificationprop](/wiki/Chado_Tables/#table-quantificationprop)
 
 ------------------------------------------------------------------------
 
 ## Table: quantification_relationship
 
-There may be multiple rounds of quantification, this allows us to keep
-an audit trail of what values went where.
+There may be multiple rounds of quantification, this allows us to keep an audit trail of what values went where.
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | quantification_relationship_id | serial | *PRIMARY KEY* |
-| [quantification](/wiki/Chado_Tables#Table:_quantification) | subject_id | integer | *UNIQUE#1 NOT NULL* |
-| [cvterm](/wiki/Chado_Tables#Table:_cvterm) | type_id | integer | *UNIQUE#1 NOT NULL* |
-| [quantification](/wiki/Chado_Tables#Table:_quantification) | object_id | integer | *UNIQUE#1 NOT NULL* |
+|  | quantification_relationship_id | serial | *PRIMARY KEY* |
+| [quantification](/wiki/Chado_Tables/#table-quantification) | subject_id | integer | *UNIQUE#1 NOT NULL* |
+| [cvterm](/wiki/Chado_Tables/#table-cvterm) | type_id | integer | *UNIQUE#1 NOT NULL* |
+| [quantification](/wiki/Chado_Tables/#table-quantification) | object_id | integer | *UNIQUE#1 NOT NULL* |
 
 quantification_relationship Structure
 
@@ -701,16 +638,15 @@ quantification_relationship Structure
 
 ## Table: quantificationprop
 
-Extra quantification properties that are not accounted for in
-quantification.
+Extra quantification properties that are not accounted for in quantification.
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | quantificationprop_id | serial | *PRIMARY KEY* |
-| [quantification](/wiki/Chado_Tables#Table:_quantification) | quantification_id | integer | *UNIQUE#1 NOT NULL* |
-| [cvterm](/wiki/Chado_Tables#Table:_cvterm) | type_id | integer | *UNIQUE#1 NOT NULL* |
-| | value | text | rank |
-| integer | *UNIQUE#1 NOT NULL* | | |
+|  | quantificationprop_id | serial | *PRIMARY KEY* |
+| [quantification](/wiki/Chado_Tables/#table-quantification) | quantification_id | integer | *UNIQUE#1 NOT NULL* |
+| [cvterm](/wiki/Chado_Tables/#table-cvterm) | type_id | integer | *UNIQUE#1 NOT NULL* |
+|  | value | text |  |
+|  | rank | integer | *UNIQUE#1 NOT NULL* |
 
 quantificationprop Structure
 
@@ -720,16 +656,22 @@ quantificationprop Structure
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | study_id | serial | *PRIMARY KEY* |
-| [contact](/wiki/Chado_Tables#Table:_contact) | contact_id | integer | *NOT NULL* |
-| [pub](/wiki/Chado_Tables#Table:_pub) | pub_id | integer | [dbxref](/wiki/Chado_Tables#Table:_dbxref) |
-| dbxref_id | integer | name | text |
-| *UNIQUE NOT NULL* | | description | text study Structure |
+|  | study_id | serial | *PRIMARY KEY* |
+| [contact](/wiki/Chado_Tables/#table-contact) | contact_id | integer | *NOT NULL* |
+| [pub](/wiki/Chado_Tables/#table-pub) | pub_id | integer |  |
+| [dbxref](/wiki/Chado_Tables/#table-dbxref) | dbxref_id | integer |  |
+|  | name | text | *UNIQUE NOT NULL* |
+|  | description | text |  |
+
+study Structure
 
 Tables referencing this one via Foreign Key Constraints:
 
-- [study_assay](/wiki/Chado_Tables#Table:_study_assay)
-- [studydesign](/wiki/Chado_Tables#Table:_studydesign)
+- [study_assay](/wiki/Chado_Tables/#table-study_assay)
+
+<!-- -->
+
+- [studydesign](/wiki/Chado_Tables/#table-studydesign)
 
 ------------------------------------------------------------------------
 
@@ -737,9 +679,9 @@ Tables referencing this one via Foreign Key Constraints:
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | study_assay_id | serial | *PRIMARY KEY* |
-| [study](/wiki/Chado_Tables#Table:_study) | study_id | integer | *UNIQUE#1 NOT NULL* |
-| [assay](/wiki/Chado_Tables#Table:_assay) | assay_id | integer | *UNIQUE#1 NOT NULL* |
+|  | study_assay_id | serial | *PRIMARY KEY* |
+| [study](/wiki/Chado_Tables/#table-study) | study_id | integer | *UNIQUE#1 NOT NULL* |
+| [assay](/wiki/Chado_Tables/#table-assay) | assay_id | integer | *UNIQUE#1 NOT NULL* |
 
 study_assay Structure
 
@@ -749,14 +691,19 @@ study_assay Structure
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | studydesign_id | serial | *PRIMARY KEY* |
-| [study](/wiki/Chado_Tables#Table:_study) | study_id | integer | *NOT NULL* |
-| | description | text studydesign Structure | |
+|  | studydesign_id | serial | *PRIMARY KEY* |
+| [study](/wiki/Chado_Tables/#table-study) | study_id | integer | *NOT NULL* |
+|  | description | text |  |
+
+studydesign Structure
 
 Tables referencing this one via Foreign Key Constraints:
 
-- [studydesignprop](/wiki/Chado_Tables#Table:_studydesignprop)
-- [studyfactor](/wiki/Chado_Tables#Table:_studyfactor)
+- [studydesignprop](/wiki/Chado_Tables/#table-studydesignprop)
+
+<!-- -->
+
+- [studyfactor](/wiki/Chado_Tables/#table-studyfactor)
 
 ------------------------------------------------------------------------
 
@@ -764,11 +711,11 @@ Tables referencing this one via Foreign Key Constraints:
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | studydesignprop_id | serial | *PRIMARY KEY* |
-| [studydesign](/wiki/Chado_Tables#Table:_studydesign) | studydesign_id | integer | *UNIQUE#1 NOT NULL* |
-| [cvterm](/wiki/Chado_Tables#Table:_cvterm) | type_id | integer | *UNIQUE#1 NOT NULL* |
-| | value | text | rank |
-| integer | *UNIQUE#1 NOT NULL* | | |
+|  | studydesignprop_id | serial | *PRIMARY KEY* |
+| [studydesign](/wiki/Chado_Tables/#table-studydesign) | studydesign_id | integer | *UNIQUE#1 NOT NULL* |
+| [cvterm](/wiki/Chado_Tables/#table-cvterm) | type_id | integer | *UNIQUE#1 NOT NULL* |
+|  | value | text |  |
+|  | rank | integer | *UNIQUE#1 NOT NULL* |
 
 studydesignprop Structure
 
@@ -778,15 +725,17 @@ studydesignprop Structure
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | studyfactor_id | serial | *PRIMARY KEY* |
-| [studydesign](/wiki/Chado_Tables#Table:_studydesign) | studydesign_id | integer | *NOT NULL* |
-| [cvterm](/wiki/Chado_Tables#Table:_cvterm) | type_id | integer | name |
-| text | *NOT NULL* | | description |
-| text studyfactor Structure | | | |
+|  | studyfactor_id | serial | *PRIMARY KEY* |
+| [studydesign](/wiki/Chado_Tables/#table-studydesign) | studydesign_id | integer | *NOT NULL* |
+| [cvterm](/wiki/Chado_Tables/#table-cvterm) | type_id | integer |  |
+|  | name | text | *NOT NULL* |
+|  | description | text |  |
+
+studyfactor Structure
 
 Tables referencing this one via Foreign Key Constraints:
 
-- [studyfactorvalue](/wiki/Chado_Tables#Table:_studyfactorvalue)
+- [studyfactorvalue](/wiki/Chado_Tables/#table-studyfactorvalue)
 
 ------------------------------------------------------------------------
 
@@ -794,11 +743,12 @@ Tables referencing this one via Foreign Key Constraints:
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | studyfactorvalue_id | serial | *PRIMARY KEY* |
-| [studyfactor](/wiki/Chado_Tables#Table:_studyfactor) | studyfactor_id | integer | *NOT NULL* |
-| [assay](/wiki/Chado_Tables#Table:_assay) | assay_id | integer | *NOT NULL* |
-| | factorvalue | text | name |
-| text | rank | integer | *NOT NULL* |
+|  | studyfactorvalue_id | serial | *PRIMARY KEY* |
+| [studyfactor](/wiki/Chado_Tables/#table-studyfactor) | studyfactor_id | integer | *NOT NULL* |
+| [assay](/wiki/Chado_Tables/#table-assay) | assay_id | integer | *NOT NULL* |
+|  | factorvalue | text |  |
+|  | name | text |  |
+|  | rank | integer | *NOT NULL* |
 
 studyfactorvalue Structure
 
@@ -806,20 +756,21 @@ studyfactorvalue Structure
 
 ## Table: treatment
 
-A biomaterial may undergo multiple treatments. Examples of treatments:
-apoxia, fluorophore and biotin labeling.
+A biomaterial may undergo multiple treatments. Examples of treatments: apoxia, fluorophore and biotin labeling.
 
 | F-Key | Name | Type | Description |
 |----|----|----|----|
-| | treatment_id | serial | *PRIMARY KEY* |
-| | rank | integer | *NOT NULL* |
-| [biomaterial](/wiki/Chado_Tables#Table:_biomaterial) | biomaterial_id | integer | *NOT NULL* |
-| [cvterm](/wiki/Chado_Tables#Table:_cvterm) | type_id | integer | *NOT NULL* |
-| [protocol](/wiki/Chado_Tables#Table:_protocol) | protocol_id | integer | name |
-| text treatment Structure | | | |
+|  | treatment_id | serial | *PRIMARY KEY* |
+|  | rank | integer | *NOT NULL* |
+| [biomaterial](/wiki/Chado_Tables/#table-biomaterial) | biomaterial_id | integer | *NOT NULL* |
+| [cvterm](/wiki/Chado_Tables/#table-cvterm) | type_id | integer | *NOT NULL* |
+| [protocol](/wiki/Chado_Tables/#table-protocol) | protocol_id | integer |  |
+|  | name | text |  |
+
+treatment Structure
 
 Tables referencing this one via Foreign Key Constraints:
 
-- [biomaterial_treatment](/wiki/Chado_Tables#Table:_biomaterial_treatment)
+- [biomaterial_treatment](/wiki/Chado_Tables/#table-biomaterial_treatment)
 
 ------------------------------------------------------------------------

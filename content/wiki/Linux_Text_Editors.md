@@ -1,14 +1,9 @@
 ---
 title: "Linux Text Editors"
+date: 2010-06-10
 ---
-# Linux Text Editors
 
-A text editor is a simple editor for viewing, creating and updating text
-files. Linux has a wide variety of text editors available. The Linux
-image used in the summer school has a couple of text editors that are
-available. Instructors, when they created pages, will show whatever
-editor they prefer. However, you can use any editor you prefer. Some
-text editors.
+A text editor is a simple editor for viewing, creating and updating text files. Linux has a wide variety of text editors available. The Linux image used in the summer school has a couple of text editors that are available. Instructors, when they created pages, will show whatever editor they prefer. However, you can use any editor you prefer. Some text editors.
 
 | Editor | Comments | Example |
 |----|----|----|
