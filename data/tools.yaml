@@ -1,0 +1,42 @@
+# Tools shown on the home page and at the top of the GMOD Components page.
+# Take a tool off this list when it stops being maintained.
+- name: JBrowse 2
+  logo: jbrowse2.png
+  about: Genome browser for the web and desktop, with linear, circular, dotplot and synteny views
+  site: https://jbrowse.org/jb2/
+  wiki: JBrowse2
+- name: Apollo 3
+  logo: apollo3.png
+  about: Collaborative editing of genome annotations, built on JBrowse 2
+  site: https://apollo.jbrowse.org/
+  wiki: Apollo3
+- name: Galaxy
+  logo: galaxy.png
+  about: Web platform for running and sharing data analyses and workflows
+  site: https://galaxyproject.org/
+  wiki: Galaxy
+- name: Tripal
+  logo: tripal.png
+  about: Drupal-based web front end for Chado databases
+  site: https://tripal.info/
+  wiki: Tripal
+- name: Chado
+  logo: chado.png
+  about: Modular relational schema for sequences, genotypes, phenotypes and more
+  site: https://github.com/GMOD/Chado
+  wiki: Chado
+- name: InterMine
+  logo: intermine.png
+  about: Data warehouse for integrating and querying biological data
+  site: http://intermine.org/
+  wiki: InterMine
+- name: MAKER
+  logo: maker.png
+  about: Genome annotation pipeline for smaller sequencing projects
+  site: https://www.yandell-lab.org/software/maker.html
+  wiki: MAKER
+- name: Canto
+  logo: canto.png
+  about: Literature annotation tool for curators and research communities
+  site: https://curation.pombase.org/
+  wiki: Canto

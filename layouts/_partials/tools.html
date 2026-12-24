@@ -1,0 +1,10 @@
+<ul class="tools">
+  {{- range site.Data.tools }}
+  <li>
+    <a class="plate" href="{{ .site }}" tabindex="-1" aria-hidden="true"><img src="/images/tools/{{ .logo }}" alt="" loading="lazy"></a>
+    <h3><a href="{{ .site }}">{{ .name }}</a></h3>
+    <p>{{ .about }}</p>
+    <p><a href="/wiki/{{ .wiki }}/">Wiki page</a></p>
+  </li>
+  {{- end }}
+</ul>

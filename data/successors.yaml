@@ -1,0 +1,20 @@
+# Pages whose name starts with `prefix` point readers at the newer tool.
+# The first match wins, so put longer prefixes first.
+- prefix: JBrowse2
+- prefix: Apollo3
+- prefix: JBrowse
+  text: This page covers JBrowse 1. New projects should use
+  name: JBrowse 2
+  url: https://jbrowse.org/jb2/
+- prefix: GBrowse
+  text: GBrowse is no longer developed. New projects should use
+  name: JBrowse 2
+  url: https://jbrowse.org/jb2/
+- prefix: WebApollo
+  text: This page covers an older Apollo. New projects should look at
+  name: Apollo 3
+  url: https://apollo.jbrowse.org/
+- prefix: Apollo
+  text: This page covers an older Apollo. New projects should look at
+  name: Apollo 3
+  url: https://apollo.jbrowse.org/
