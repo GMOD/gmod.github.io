@@ -105,12 +105,12 @@ footer li { padding: 3px 0; }
 .hero :focus-visible { outline-color: #fff; }
 
 .gears { display: block; width: 100%; align-self: stretch; min-height: 420px; }
-.gears .shade { fill: #06336f; opacity: 0.55; }
 .gears .big { fill: #dcdffa; }
 .gears .mid { fill: #4fa0ff; }
 .gears .small { fill: #a4a8c4; }
 .gears .ring { fill: none; stroke: #0b2b5c; stroke-opacity: 0.16; stroke-width: 3; }
-.gears .web { fill: var(--blue); }
+.gears .shade { opacity: 0.55; }
+.gears .shade .g { fill: #06336f; }
 @media (prefers-reduced-motion: no-preference) {
   /* Turn once on load, at speeds set by the tooth counts: 20, 13 and 9 */
   .gears .g { animation: turn 2.4s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
