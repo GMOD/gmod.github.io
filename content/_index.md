@@ -36,7 +36,7 @@ aliases:
 
 ## Take part
 
-- [Mailing lists](/wiki/GMOD_Mailing_Lists/) and the [help desk](/wiki/GMOD_Help_Desk/)
+- [Mailing lists](/wiki/GMOD_Mailing_Lists/)
 - [Google Summer of Code](/wiki/GSoC/) with Open Genome Informatics
 - [Contribute a tool or your time](/wiki/GMOD_Membership/)
 - [GMOD on GitHub](https://github.com/GMOD)
