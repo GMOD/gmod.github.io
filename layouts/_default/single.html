@@ -1,0 +1,39 @@
+{{ define "main" }}
+{{- $name := strings.TrimSuffix "/" (strings.TrimPrefix "/wiki/" (.RelPermalink | urls.PathUnescape)) }}
+{{- $toc := and (ne .Params.toc false) (ge (len (findRE `<h[1-3][^>]*id=` .Content)) 4) }}
+<div class="page{{ if $toc }} has-toc{{ end }}">
+  <article>
+    <h1>{{ .Title }}</h1>
+    <p class="meta">
+      {{- if not .Date.IsZero }}Last updated {{ .Date.Format "2 January 2006" }}{{ end }}
+      <a href="{{ site.Params.repo }}/edit/main/content/{{ path.Join (path.Split .File.Path).Dir (path.Split .File.Path).File | urls.PathEscape | replaceRE "%2F" "/" }}">Edit on GitHub</a>
+    </p>
+    {{- $next := dict }}
+    {{- range site.Data.successors }}{{ if and (not $next) (strings.HasPrefix $name .prefix) }}{{ $next = . }}{{ end }}{{ end }}
+    {{- $old := and (not .Date.IsZero) (lt .Date.Year 2020) }}
+    {{- if or $old $next.url }}
+    <p class="note" role="note">
+      {{- if $old }}<strong>This page dates from {{ .Date.Year }}</strong> and is kept for reference. Links, versions and commands may no longer work. {{ end }}
+      {{- if $next.url }}{{ $next.text }} <a href="{{ $next.url }}">{{ $next.name }}</a>.{{ end -}}
+    </p>
+    {{- end }}
+    {{- if $toc }}
+    <details class="toc-small"><summary>On this page</summary>{{ .TableOfContents }}</details>
+    {{- end }}
+    <div class="prose">{{ .Content }}</div>
+  </article>
+  {{- if $toc }}
+  <aside class="toc" aria-label="On this page"><p>On this page</p>{{ .TableOfContents }}</aside>
+  {{- end }}
+</div>
+<script>
+// Links made to the old wiki use MediaWiki anchors such as #What_is_a_GMOD.3F
+{
+  const h = decodeURIComponent(location.hash.slice(1))
+  if (h && !document.getElementById(h)) {
+    const id = h.replace(/\.[0-9A-F]{2}/g, '').replace(/_/g, '-').toLowerCase()
+    document.getElementById(id)?.scrollIntoView()
+  }
+}
+</script>
+{{ end }}

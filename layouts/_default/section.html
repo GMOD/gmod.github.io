@@ -1,0 +1,36 @@
+{{ define "main" }}
+{{- $pages := .RegularPagesRecursive }}
+<div class="page">
+  <article>
+    <h1>{{ .Title }}</h1>
+    <div class="prose">{{ .Content }}</div>
+    <div class="find"><label for="q">Filter by title</label><input id="q" type="search" autocomplete="off"></div>
+    <p id="n" role="status">{{ len $pages }} pages</p>
+    <ul class="all" id="all">
+      {{- range sort $pages "Title" }}
+      <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <span>{{ .Date.Format "2006" }}</span></li>
+      {{- end }}
+    </ul>
+  </article>
+</div>
+<script>
+{
+  const q = document.getElementById('q')
+  const n = document.getElementById('n')
+  const items = [...document.querySelectorAll('#all li')].map(li => [li, li.firstElementChild.textContent.toLowerCase()])
+  const run = () => {
+    const words = q.value.toLowerCase().split(/[\s_]+/).filter(Boolean)
+    let shown = 0
+    for (const [li, t] of items) {
+      const ok = words.every(w => t.includes(w))
+      li.hidden = !ok
+      shown += ok
+    }
+    n.textContent = shown === 1 ? '1 page' : shown ? `${shown} pages` : 'No page has that title. Try fewer words.'
+  }
+  q.value = new URLSearchParams(location.search).get('q') ?? ''
+  q.addEventListener('input', run)
+  run()
+}
+</script>
+{{ end }}

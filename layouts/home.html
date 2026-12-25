@@ -1,0 +1,23 @@
+{{ define "main" }}
+<section class="hero">
+  <div>
+    <h1>Open source tools for genome databases</h1>
+    <p>{{ site.Params.description }} The tools come from independent groups, and many of them work together.</p>
+    <p class="go"><a class="btn" href="/wiki/GMOD_Components/">Browse the tools</a> <a class="btn quiet" href="/wiki/Training_and_Outreach/">See tutorials</a></p>
+  </div>
+  {{ partial "gears.svg.html" . }}
+</section>
+<section class="band">
+  <h2>Tools</h2>
+  {{ partial "tools.html" . }}
+  <p><a href="/wiki/GMOD_Components/">See every GMOD component by function</a></p>
+</section>
+<section class="band lav">
+  <div class="cols">{{ .Content }}</div>
+</section>
+<section class="band">
+  <h2>Search the wiki archive</h2>
+  <p>GMOD.org was a community wiki until 2024. {{ len (where site.RegularPages "Section" "wiki") }} of its pages are kept here, including meeting reports, course notes and documentation for older tools.</p>
+  <form action="/wiki/" class="find"><label for="q">Find a page by title</label><div><input id="q" name="q" type="search" placeholder="For example, Chado or GFF3"><button class="btn">Find</button></div></form>
+</section>
+{{ end }}
