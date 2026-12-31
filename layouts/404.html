@@ -1,0 +1,29 @@
+{{ define "main" }}
+<div class="page">
+  <article>
+    <h1>This page isn't here</h1>
+    <div class="prose">
+      <p>GMOD.org was trimmed when it moved off MediaWiki, and pages that no longer had useful content were removed.</p>
+      <ul>
+        <li><a id="find" href="/wiki/">Look for it in the list of all pages</a></li>
+        <li><a id="wb" href="https://web.archive.org/web/2020*/gmod.org*">See an old copy in the Wayback Machine</a></li>
+        <li><a href="{{ site.Params.repo }}/issues">Tell us it should come back</a></li>
+      </ul>
+    </div>
+  </article>
+</div>
+<script>
+{
+  const p = location.pathname
+  // Old addresses could end in .html or .1, or contain colons that are now underscores
+  let q = p
+  try { q = decodeURIComponent(decodeURIComponent(p)) } catch {}
+  q = q.replace(/\.html$/, '').replace(/\.1$/, '').replace(/::?/g, '_').replace(/\/$/, '')
+  if (p.startsWith('/wiki/') && !/^\/wiki\/(Special|User|Category|Property|Talk|File|Template)_/.test(q) && encodeURI(q) !== p.replace(/\/$/, '') && q !== decodeURI(p).replace(/\/$/, ''))
+    location.replace(encodeURI(q) + '/' + location.hash)
+  document.getElementById('wb').href = 'https://web.archive.org/web/2020/http://gmod.org' + p
+  const name = p.split('/').filter(Boolean).pop() ?? ''
+  document.getElementById('find').href = '/wiki/?q=' + encodeURIComponent(name.replace(/\.html$/, '').split(/[_%:]/)[0])
+}
+</script>
+{{ end }}

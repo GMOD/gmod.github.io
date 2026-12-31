@@ -1,0 +1,397 @@
+---
+title: "September 2010 GMOD Meeting"
+date: 2012-11-30
+---
+
+<table>
+<tbody>
+<tr>
+<td><p><img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/4/40/Sept2010MtgLogo300.png/250px-Sept2010MtgLogo300.png" width="250" height="213" alt="Sept2010MtgLogo300.png" /></p></td>
+<td><strong>September 2010 GMOD Meeting</strong><br />
+13-14 September 2010<br />
+Cambridge, UK<br />
+<br />
+&#10;<p><img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/30/Sept2010Group.jpg" width="300" height="81" alt="Sept2010Group.jpg" /></p></td>
+<td><a href="/wiki/GMOD_Europe_2010/"><img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/d/d6/GMOD2010Europe300.png/200px-GMOD2010Europe300.png" width="200" height="171" alt="Part of GMOD Europe 2010" /></a>
+<p><a href="/wiki/GMOD_Europe_2010/">Part of GMOD Europe 2010</a></p></td>
+</tr>
+</tbody>
+</table>
+
+This [GMOD community meeting](/wiki/Meetings/) was held 13-14 September 2010, in Cambridge, UK, as part of [GMOD Europe 2010](/wiki/GMOD_Europe_2010/), which also included [Satellite Meetings](/wiki/Satellite_Meetings_-_GMOD_Europe_2010/), an [InterMine Workshop](/wiki/InterMine_Workshop_-_GMOD_Europe_2010/), and a [BioMart Workshop](/wiki/BioMart_Workshop_-_GMOD_Europe_2010/). The meeting was sponsored and hosted by the [Cambridge Computational Biology Institute](http://www.ccbi.cam.ac.uk/) at the University of Cambridge.
+
+[GMOD Meetings](/wiki/Meetings/) are a mix of [user](/wiki/GMOD_Membership/#users) and [developer](/wiki/GMOD_Membership/#developers) presentations, and are a great place to find out what is happening in the project, what's coming up, and what others are doing. The [January 2010 GMOD Meeting](/wiki/January_2010_GMOD_Meeting/) was the previous event. The next meeting is likely to be held in spring 2011.
+
+# Agenda
+
+[<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/8/80/JasonSwedlow.jpg/150px-JasonSwedlow.jpg" width="150" height="123" alt="Jason Swedlow" />](http://gre.lifesci.dundee.ac.uk/staff/jason_swedlow.html)
+
+Professor Jason Swedlow
+
+*The [Open Microscopy Environment](http://www.openmicroscopy.org/): Open Informatics for Biological Imaging*
+
+- Professor, [Wellcome Trust Centre for Gene Regulation and Expression](http://gre.lifesci.dundee.ac.uk/staff/jason_swedlow.html), [University of Dundee](http://www.dundee.ac.uk/)
+- Principal Investigator, [Open Microscopy Environment (OME)](http://www.openmicroscopy.org/)
+
+The meeting's guest speaker was Prof Jason Swedlow, who discussed his work with with the [Open Microscopy Environment (OME)](http://www.openmicroscopy.org/), an open international consortium that develops and releases data specifications and management tools for biological imaging. OME metadata enables image sharing, analysis, and integration with other data types.
+
+Dr Swedlow is a Professor at the [Wellcome Trust Centre for Gene Regulation and Expression](http://gre.lifesci.dundee.ac.uk/staff/jason_swedlow.html) and the [University of Dundee](http://www.dundee.ac.uk/). Jason's research focuses on mechanisms and regulation of chromosome segregation during mitotic cell division.
+
+## Monday, 13 September
+
+| Time | Topic | Presenter(s) | Links |
+|----|----|----|----|
+| 09:15 | Introductions | Scott Cain |  |
+| 10:00 | The State of GMOD | Scott Cain | [PDF](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/78/TheStateofGMODSept2010.pdf), [Summary](#the-state-of-gmod) |
+| 10:30 | Break |  |  |
+| 11:00 | [Help Desk](/wiki/GMOD_Help_Desk/) Update | Dave Clements | [PDF](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/bf/HelpDeskSept2010.pdf), [PPT](ftp://ftp.gmod.org/pub/gmod/Meetings/2010/GMODSeptember/HelpDeskSept2010.ppt), [Summary](#help-desk-update) |
+| 11:30 | Keynote: The [Open Microscopy Environment](http://www.openmicroscopy.org/): Open Informatics for Biological Imaging | Jason Swedlow |  |
+| Summary |  |  |  |
+| 12:30 | Catered Lunch |  |  |
+| 13:45 | [PSICQUIC](http://psicquic.googlecode.com): The PSI Common QUery Interface | Bruno Aranda | [PDF](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/d2/PSICQUICSept2010.pdf), Summary |
+| 14:15 | [MolGenIS](/wiki/MolGenIS/) and [XGAP](http://www.xgap.org) | Morris Swertz | [PDF](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/df/MolGenISXGAPSept2010.pdf), Summary |
+| 14:45 | The GMOD Chado Natural Diversity Module | Bob MacCallum | [PDF](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/02/ChadoNDSept2010.pdf), [PPT](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/cb/ChadoNDSept2010.ppt), [gdoc](https://docs.google.com/present/edit?id=0ASHJk7ao3qFUZGo2ODJydl8xMjNmZGh3eDVnNg&hl=en), Summary |
+| 15:15 | Break |  |  |
+| 15:45 | Cosmic [GBrowse](/wiki/GBrowse/): Visualising cancer mutations in genomic context | David Beare | [PDF](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/6c/CosmicGBrowseSept2010.pdf), [PPT](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/0/0e/CosMicGBrowseSept2010.ppt), Summary |
+| 16:15 | GMOD Projects at the Center for Genomics and Bioinformatics | Chris Hemmerich | [PDF](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/d/d1/ISGAWebGBrowseSept2010.pdf), [PPT](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3f/ISGAWebGBrowseSept2010.pptx), Summary |
+
+## Tuesday, 14 September
+
+| Time | Topic | Presenter(s) | Links |
+|----|----|----|----|
+| 09:15 | [GMOD RPC API](/wiki/GMOD_RPC_API/): The almost RESTful GMOD API | Josh Goodman | [PDF](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/ee/GMOD_RPC_Sept_2010.pdf), Summary |
+| 09:45 | Overview of current resources and update on [DAS](/wiki/DAS/) Meeting Cambridge 2010 | Jonathan Warren | [PDF](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e6/DAS_Sept2010.pdf), [PPT](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/e/e7/DAS_Sept2010.pptx), Summary |
+| 10:15 | [InterMine](/wiki/InterMine/): new Mines and new features | Richard Smith | [PDF](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/1/1c/InterMine_Sept2010.pdf), Summary |
+| 10:40 | Break |  |  |
+| 11:00 | Literature Curation in GMOD | Daniel Renfro | [PDF](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/6/62/Literature_Curation_Sept2010.pdf), [PPT](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/4/4d/Literature_Curation_Sept2010.ppt), Summary |
+| 11:30 | Towards a GO Annotation Tool: Curation Accelerator Software | Helen Field | [PDF](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/70/GO_Curation_Sept2010.pdf), [KEY](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/5/58/GO_Curation_Sept2010.key), Summary |
+| 12:00 | BioPivot: Applying Microsoft Live Labs Pivot to Problems in Bioinformatics | Steve Taylor | [PDF](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/ae/BioPivot_Sept2010.pdf), [PPT](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a2/BioPivot_Sept2010.ppt), Summary |
+| 12:30 | Catered Lunch |  |  |
+| 13:45 | CRAWL ([Chado](/wiki/Chado/) RESTful Access Web-service Layer) | Giles Verlarde | [PDF](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/3/3d/CRAWL_Sept2010.pdf), Summary |
+| 14:15 | Lessons the GMOD community can glean from the [Apache Software Foundation](http://www.slideshare.net/bosc2010/gardler-bosc2010-communitydevelopmentattheasf) |  | Summary |
+| 14:45 | Lightning talks |  | Summary |
+|  | GBrowse 2 and JBrowse Features | Scott Cain | Summary |
+|  | CpG Island and STR Annotator Plugins | Joan Pontius | Summary |
+|  | GMOD Sustainability and Organization | Dave Clements | Summary |
+| 15:15 | Break |  |  |
+
+## Wednesday & Thursday, 15-16 September
+
+[GMOD Europe 2010](/wiki/GMOD_Europe_2010/) continued after the GMOD meeting, starting with the [Satellite Meetings](/wiki/Satellite_Meetings_-_GMOD_Europe_2010/) (topics were [Post Reference Genome Tools](/wiki/Post_Reference_Genome_Tools/) and [Community Annotation](/wiki/Community_Annotation_-_September_2010_Satellite/)) and the [InterMine Workshop](/wiki/InterMine_Workshop_-_GMOD_Europe_2010/), and finishing with the [BioMart Workshop](/wiki/BioMart_Workshop_-_GMOD_Europe_2010/). See [GMOD Europe 2010](/wiki/GMOD_Europe_2010/#events) for a complete schedule.
+
+# Presentations
+
+Presentations spanned two days and covered a wide variety of topics.
+
+## By Topic
+
+The talks can be roughly categorized:
+
+<table>
+<tbody>
+<tr>
+<td><table>
+<tbody>
+<tr>
+<td>GMOD Project
+<ul>
+<li><a href="#the-state-of-gmod">The State of GMOD</a></li>
+<li><a href="#help-desk-update">Help Desk Update</a></li>
+<li>Lessons from the Apache Community</li>
+<li>GMOD Sustainability and Organization</li>
+</ul></td>
+</tr>
+<tr>
+<td>Components
+<ul>
+<li><a href="#whats-new">What's New</a></li>
+<li>JBrowse Development and JBrowse Grant Proposal</li>
+<li>New Components</li>
+<li>The GMOD Chado Natural Diversity Module</li>
+<li>Cosmic GBrowse: Visualising cancer mutations in genomic context</li>
+<li>GMOD Projects at the Center for Genomics and Bioinformatics</li>
+<li>GMOD RPC API: The almost RESTful GMOD API</li>
+<li>InterMine: new Mines and new features</li>
+<li>GBrowse 2 and JBrowse Features</li>
+</ul></td>
+</tr>
+<tr>
+<td>Extending GMOD
+<ul>
+<li>New Components</li>
+<li>PSICQUIC: The PSI Common QUery Interface</li>
+<li>MolGenIS and XGAP</li>
+<li>The GMOD Chado Natural Diversity Module</li>
+<li>GMOD Projects at the Center for Genomics and Bioinformatics</li>
+<li>GMOD RPC API: The almost RESTful GMOD API</li>
+<li>Towards a GO Annotation Tool: Curation Accelerator Software</li>
+<li>BioPivot</li>
+<li>CRAWL (Chado RESTful Access Web-service Layer)</li>
+<li>CpG Island and STR Annotator Plugins</li>
+<li><em>Also see the <a href="/wiki/Post_Reference_Genome_Tools/">Post Reference Genome Tools</a> Satellite Meeting.</em></li>
+</ul></td>
+</tr>
+</tbody>
+</table></td>
+<td><table>
+<tbody>
+<tr>
+<td>Data Types
+<ul>
+<li>The Open Microscopy Environment: Open Informatics for Biological Imaging (Images)</li>
+<li>PSICQUIC: The PSI Common QUery Interface (Molecular Interactions)</li>
+<li>Cosmic GBrowse: Visualising cancer mutations in genomic context (Mutations)</li>
+<li>Literature Curation in GMOD (Literature)</li>
+<li>Towards a GO Annotation Tool: Curation Accelerator Software (GO)</li>
+<li>CpG Island and STR Annotator Plugins (CpG islands and short tandem repeats)</li>
+</ul></td>
+</tr>
+<tr>
+<td>Community Annotation
+<ul>
+<li>Literature Curation in GMOD</li>
+<li>Towards a GO Annotation Tool: Curation Accelerator Software</li>
+<li>CRAWL (Chado RESTful Access Web-service Layer)</li>
+<li><em>See also the <a href="/wiki/Community_Annotation_-_September_2010_Satellite/">Community Annotation</a> Satellite Meeting.</em></li>
+</ul></td>
+</tr>
+<tr>
+<td>Visualization
+<ul>
+<li>Cosmic GBrowse: Visualising cancer mutations in genomic context</li>
+<li>BioPivot</li>
+<li>GBrowse 2 and JBrowse Features</li>
+<li>Some Interesting Documents</li>
+<li>CpG Island and STR Annotator Plugins</li>
+</ul></td>
+</tr>
+<tr>
+<td>Web Services and Distributed Resources
+<ul>
+<li>PSICQUIC: The PSI Common QUery Interface</li>
+<li>GMOD RPC API: The almost RESTful GMOD API</li>
+<li>Overview of current resources and update on DAS Meeting Cambridge 2010</li>
+<li>CRAWL (Chado RESTful Access Web-service Layer)</li>
+</ul></td>
+</tr>
+</tbody>
+</table></td>
+</tr>
+</tbody>
+</table>
+
+## The State of GMOD
+
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c0/ScottSept2010.jpg" width="100" height="135" alt="Scott Cain" />
+
+Scott Cain, [PDF](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/7/78/TheStateofGMODSept2010.pdf)
+
+GMOD is:
+
+- A set of interoperable open-source **software** components for visualizing, annotating, and managing biological data.
+- An active **community** of developers and users asking diverse questions, and facing common challenges, with their biological data.
+
+These two things are equally important.
+
+GMOD is used by
+
+- hundreds of organizations
+- large and small
+- corporate and academic
+- all over the world
+- across the tree of life
+
+### What's New
+
+[GBrowse](/wiki/GBrowse/)
+
+- Releases
+  - 1.70, 2.14
+- Features
+  - Rubberband region selection
+  - Drag and drop track ordering
+  - Collapsible tracks
+  - Popup balloons
+  - Allele/gentotype frequency
+  - Geolocation popups
+  - Circular genome support (1.71)
+  - Asynchronous updates (2.0)
+  - User authentication
+  - Multiple server support (2.0)
+  - SQLite, SAMtools (NGS) adaptors
+
+[JBrowse](/wiki/JBrowse/)
+
+- GMOD's 2nd Generation Genome Browser
+- It's *fast*
+- Completely new genome browser implementation:
+  - Client side rendering
+  - Heavy use of [AJAX](/wiki/Glossary/#ajax)
+  - Uses [JSON](/wiki/Glossary/#json) and [Nested Containment Lists](http://bioinformatics.oxfordjournals.org/cgi/content/short/23/11/1386)
+
+[GBrowse_syn](/wiki/GBrowse_syn/)
+
+- [GBrowse](/wiki/GBrowse/) based comparative genomics viewer
+- Shows a reference sequence compared to 2+ others
+- Can also show any GBrowse-based annotations
+- Syntenic blocks do not have to be collinear
+- Can also show duplications
+
+[Chado](/wiki/Chado/)
+
+- Chado is the GMOD [schema](/wiki/Glossary/#schema); it is modular and extensible, allowing the addition of new data types “easily.” Covered data types in ontologies, organisms, sequence features, genotypes, phenotypes, libraries, stocks, microarrays, with natural diversity recently being rolled into the schema (but not yet released).
+- 1.0 Release solidified the Chado that most people were already using from source.
+- 1.1 Introduced support for GBrowse to use full text searching and “summary statistics” (i.e., feature density plots). Version 0.30 of [Bio::DB::Das::Chado](http://search.cpan.org/perldoc?Bio::DB::Das::Chado) is needed for these functions.
+
+[Tripal](/wiki/Tripal/)
+
+- New (2009) web front end for [Chado](/wiki/Chado/) databases
+- Set of Drupal modules
+- Modules approximately correspond to Chado modules
+- Easy to create new modules
+- Includes user authentication, job management, curation support
+
+[TableEdit](/wiki/TableEdit/)
+
+- A MediaWiki extension (MediaWiki software used at Wikipedia, GMOD.org)
+- Provides graphical user interface (GUI) to wiki tables
+- Can also provide GUI to database tables
+- Work in progress to use this with [Chado](/wiki/Chado/)
+- Potential to give wiki access to a Chado database
+- See <http://ecoliwiki.net>
+
+[BioMart](/wiki/BioMart/)
+
+- BioMart is a query-oriented data management system
+- Provides a web based query interface
+- Strong data federation
+- [BioMart Workshop](/wiki/BioMart_Workshop_-_GMOD_Europe_2010/) on Thursday.
+
+[InterMine](/wiki/InterMine/)
+
+- InterMine is a query-oriented data management system
+- Provides a web based query interface
+- Very flexible queries and query optimization
+- [InterMine Workshop](/wiki/InterMine_Workshop_-_GMOD_Europe_2010/) on Wednesday
+
+[MAKER](/wiki/MAKER/)
+
+- Genome annotation pipeline for creating gene models
+- Output can be loaded into [GBrowse](/wiki/GBrowse/), [Apollo](/wiki/Apollo/), [Chado](/wiki/Chado/), …
+- Incorporates
+  - SNAP, RepeatMasker, exonerate, BLAST, Augustus, FGENESH, GeneMark, MPI
+- Other capabilities
+- Map existing annotation onto new assemblies
+- Merge multiple legacy annotation sets into a consensus set
+- Update existing annotations with new evidence
+- Integrate raw InterProScan results
+- MAKER Online in beta
+
+[Apollo](/wiki/Apollo/)
+
+- Java-based GUI application for browsing and annotating genomic sequences
+- Can be installed via WebStart (i.e., by clicking on a link)
+- Can read/write to [Chado](/wiki/Chado/), [GFF3](/wiki/GFF3/), GenBank, GAME XML
+
+### Next [GMOD Meeting](/wiki/Meetings/)?
+
+[<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/1/1b/GMODAmericas2011Logo.jpg/100px-GMODAmericas2011Logo.jpg.png" width="100" height="100" alt="March 2011 GMOD Meeting" />](/wiki/GMOD_Americas_2011/)
+
+- Next Spring Sometime:
+- ABRF: Association of Biomolecular Resource Facilities
+  - Feb. 19-22, San Antonio, TX
+- Biology of Genomes
+  - May 10-14, Cold Spring Harbor Lab, NY
+- Suggestions?
+
+**Note: The next meeting is the [March 2011 GMOD Meeting](/wiki/March_2011_GMOD_Meeting/) being held at [NESCent](http://nescent.org), in Durham, North Carolina, United States, as part of [GMOD Americas 2011](/wiki/GMOD_Americas_2011/).**
+
+## [Help Desk](/wiki/GMOD_Help_Desk/) Update
+
+Dave Clements, [PDF](https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/b/bf/HelpDeskSept2010.pdf), [PPT](ftp://ftp.gmod.org/pub/gmod/Meetings/2010/GMODSeptember/HelpDeskSept2010.ppt)
+
+### Mailing List Archives
+
+[GMOD Mailing Lists](/wiki/GMOD_Mailing_Lists/) are all over. Many are hosted at SourceForge, but several are elsewhere (EBI, Bluehost, Berkeley, ...). Some don't have public archives and those that do are spread around The lists at SourceForge have searchable archives but the search interface is frustrating.
+
+Since May/June 2010, all emails to GMOD mailing lists have been archived in a single [searchable hierarchy at Nabble](http://gmod.827538.n3.nabble.com/). Nabble has a functional search capability and you can now search all lists, or just a single list.
+
+### [GMOD Membership](/wiki/GMOD_Membership/) Requirements
+
+[GMOD's requirements for software to join GMOD](/wiki/GMOD_Membership/) were codified in February 2010, following the [January 2010 GMOD Meeting](/wiki/January_2010_GMOD_Meeting/). These requirements were in use before February, but were inconsistently applied.
+
+Version 1 Requirements:
+
+- Meets a common need
+- Useful over time
+- Configurable and Extensible
+- Open source license for all users
+- Interoperable with existing [GMOD Components](/wiki/GMOD_Components/)
+- Commitment of support
+
+For next version, want to add:
+
+- Support [mailing list](/wiki/GMOD_Mailing_Lists/) that is publicly archived
+- Publicly accessible code repository
+
+Discussion favored these additions. The issue of incompatible open source licenses also came up. GMOD currently requires any [OSI approved license](http://www.opensource.org/licenses). However, some of those licenses are not compatible with each other, meaning they such components can't be bundled together.
+
+### [GMOD Promotion](/wiki/GMOD_Promotion/)
+
+[<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/c/c2/PoweredByGMOD150.png" width="150" height="71" alt="Powered by GMOD" />](/wiki/Powered_by_GMOD/)
+
+Help spread the word about GMOD components and the GMOD project.
+
+Why?
+
+- Increased visibility leads to → Increased adoption, which leads to → more projects contributing back
+- Increased adoption & development leads to → increased funding
+
+How?
+
+- [Cite](/wiki/GMOD_Promotion/#citing-gmod) GMOD, GMOD Components in your papers, presentations, grants
+- [Powered by GMOD](/wiki/Powered_by_GMOD/) icons
+- [Speakers](/wiki/GMOD_Promotion/#speakers) at [your event](/wiki/Calendar/#gmod-event-list); not just Scott and Dave. PIs and developers are also available.
+- [Graphics & slides](/wiki/GMOD_Promotion/#presentation-material) for your presentations, posters
+- [Presentation and event promotion](/wiki/GMOD_Promotion/)
+- [Brochures](/wiki/GMOD_Promotion/) (GMOD project, events)
+- [Bling!](/wiki/GMOD_Promotion/)
+
+The [GMOD Promotion](/wiki/GMOD_Promotion/) page launched in July 2010.
+
+### [GMOD Logo Program](/wiki/GMOD_Logo_Program/)
+
+\| <img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/1/1b/ApolloLogo.png/100px-ApolloLogo.png" width="100" height="36" alt="ApolloLogo.png" /> \| <img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/0/04/GBrowseLogo.png/110px-GBrowseLogo.png" width="110" height="26" alt="GBrowseLogo.png" /> \| <img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/1/1d/RedFlyLogo.png/50px-RedFlyLogo.png" width="50" height="35" alt="RedFlyLogo.png" /> \| <img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/b/b6/MetabolicMineLogoWide.png/130px-MetabolicMineLogoWide.png" width="130" height="28" alt="MetabolicMineLogoWide.png" /> \| <img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/3/33/CMapLogo.png/40px-CMapLogo.png" width="40" height="46" alt="CMapLogo.png" /> \| <img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/3/3d/PhenoteLogo_Medium.png/100px-PhenoteLogo_Medium.png" width="100" height="19" alt="PhenoteLogo Medium.png" /> \| <img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/5/5e/PomBaseLogo.png/100px-PomBaseLogo.png" width="100" height="27" alt="PomBaseLogo.png" /> \| <img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/4/44/GBrowse_syn_logo.png/100px-GBrowse_syn_logo.png" width="100" height="32" alt="GBrowse syn logo.png" /> \| <img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/1/13/InterMineLogo.png/120px-InterMineLogo.png" width="120" height="15" alt="InterMineLogo.png" /> \|
+
+Nine projects got new logos in the [Spring 2010 Logo Program](/wiki/Spring_2010_Logo_Program/). Logos were done by John Aikman's Spring 2010 Advanced Design class at Linn-Benton Community College, Albany, Oregon, United States. Each project worked with 2-3 students during the quarter to produce the selected logos.
+
+We might do this again in 2011.
+
+### 2010 GMOD Community Survey
+
+The [2008 GMOD Community Survey](/wiki/2008_GMOD_Community_Survey/) covered components and project wide topics. The [2009 GMOD Community Survey](/wiki/2009_GMOD_Community_Survey/) focused on genome and comparative genomics browsing. The 2010 GMOD Community Survey will cover components and project wide topics. We may use it to produce a *GMOD Project publication*.
+
+These surveys help guide the project and also show potential and current GMOD users what the larger community is doing.
+
+Look for the 2010 survey in October.
+
+### Events
+
+[Satellite Meetings](/wiki/Satellite_Meetings_-_GMOD_Europe_2010/)!
+
+The satellites at the [January 2010 GMOD Meeting](/wiki/January_2010_GMOD_Meeting/) were such a success that we decided to do them again. Satellites are *birds of a feather* discussions where participants with a common interest discuss that topic. The satellites at this meeting were:
+
+- [Post Reference Genome Tools](/wiki/Post_Reference_Genome_Tools/)
+- [Community Annotation](/wiki/Community_Annotation_-_September_2010_Satellite/)
+
+See the satellite meeting pages for summaries of the discussion.
+
+[GMOD Summer School](/wiki/GMOD_Schools/)
+
+In 2010 we held our [4th summer school](/wiki/2010_GMOD_Summer_School_-_Americas/) in May at NESCent, in Durham, North Carolina, US. We had 62 applicants for 25 slots.
+
+The 2011 course will likely be at NESCent again. However, starting in 2011, summer school expenses will no longer be covered by a grant (see below). This means that we will start charging tuition, and that we will also start seeking sponsors.
+
+Summer school sessions become online tutorials that include starting and ending VMware images, step by step instructions, and example datasets.
+
+Other [Upcoming Events of Note](/wiki/Calendar/)

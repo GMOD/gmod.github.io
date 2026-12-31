@@ -1,0 +1,48 @@
+---
+title: "Satellite Meetings - GMOD Americas 2011"
+date: 2012-10-08
+---
+
+<img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/thumb/8/8e/2011GMODAmericasSatellitesLogo.png/600px-2011GMODAmericasSatellitesLogo.png" width="600" height="238" alt="GMOD Americas 2011" />
+
+The [March 2011 GMOD Meeting](/wiki/March_2011_GMOD_Meeting/) will be followed with a day of *Satellite Meetings.* Satellite meetings are birds-of-a-feather gatherings at GMOD events where community members with common interests gather for part or all of a day to discuss and work on a topic of interest to them. This is the third event that will have satellite meetings.
+
+## Topics
+
+Topics for satellites are put forward by community members and GMOD staff. If you have a topic you would like to suggest please add it to the list below. This list will become more solid the week before the event, but topics will also likely be added during the [March 2011 GMOD Meeting](/wiki/March_2011_GMOD_Meeting/).
+
+| Topic | Proposers and/or Organizers | Time | Comments |
+|----|----|----|----|
+| [GMOD Evo Hackathon Followup](/wiki/GMOD_Evo_Hackathon/#march-2011-satellite) | Duke Leto | TBD | [Followup meeting](/wiki/GMOD_Evo_Hackathon/#march-2011-satellite) to the [GMOD Evo Hackathon](/wiki/GMOD_Evo_Hackathon/) held at NESCent in November 2011. |
+| [Extending Embedding and Customizing JBrowse](/wiki/Extending_Embedding_and_Customizing_JBrowse/) | Mitch Skinner | TBD | [JBrowse](/wiki/JBrowse/) has a few different extension points, but they're not (yet) well-documented or widely used. The GMOD meeting would be a good time to review those [APIs](/wiki/Glossary/#api), relate them to the things that people want to do with them, discuss any potential changes or new APIs to support specific use cases, and potentially start to implement an extension. |
+| [GMOD Web services toolkit](/wiki/GMOD_RPC_API/) | Josh Goodman | Cancelled | ~~Come to work on or discuss the [GMOD Web services API and the toolkit](/wiki/GMOD_RPC_API/).~~ |
+| [GMOD in the Sequencing Center](/wiki/GMOD_in_the_Sequencing_Center/) | Chris Hemmerich, Dave Clements | TBD | Sequencing centers have tremendous bioinformatics needs that GMOD can help address. Attend this satellite to find out what other sequencing centers are doing with GMOD, and how GMOD can help you help your researchers. |
+
+## Previous Topics
+
+Previous satellite topics include:
+
+- *[Post Reference Genome Tools](/wiki/Post_Reference_Genome_Tools/)* at [GMOD Europe 2010](/wiki/GMOD_Europe_2010/)
+- *[Community Annotation](/wiki/Community_Annotation_-_September_2010_Satellite/)* at [GMOD Europe 2010](/wiki/GMOD_Europe_2010/)
+- *[GMOD REST Hackathon](/wiki/GMOD_REST_Hackathon/)* at the [January 2010 GMOD Meeting](/wiki/January_2010_GMOD_Meeting/)
+- *[BioPerl](http://www.bioperl.org/wiki/GMOD_2010_Meeting)* at the [January 2010 GMOD Meeting](/wiki/January_2010_GMOD_Meeting/)
+- *[Tripal Working Group](/wiki/Tripal_Working_Group/)* at the [January 2010 GMOD Meeting](/wiki/January_2010_GMOD_Meeting/)
+- *[Chado Natural Diversity Module Working Group](/wiki/Chado_Natural_Diversity_Module_Working_Group/)* - at the [January 2010 GMOD Meeting](/wiki/January_2010_GMOD_Meeting/)
+
+## About GMOD
+
+**GMOD** is the Generic Model Organism Database project, a collection of interoperable open-source [software components](/wiki/GMOD_Components/) for annotating, visualizing, managing and analyzing biological data. GMOD is also an active community of software developers and biologists addressing common challenges with their data.
+
+The GMOD suite includes widely used tools such as [GBrowse](/wiki/GBrowse/) and [JBrowse](/wiki/JBrowse/) (and [WebGBrowse](/wiki/WebGBrowse/)) for genome browsing, [Apollo](/wiki/Apollo/) and [MAKER](/wiki/MAKER/) for genome annotation, [GBrowse_syn](/wiki/GBrowse_syn/) and [CMap](/wiki/CMap/) for comparative genomics visualization, [Chado](/wiki/Chado/), [BioMart](/wiki/BioMart/) and [InterMine](/wiki/InterMine/) for data integration, management, and querying, and [Galaxy](/wiki/Galaxy/) and [Ergatis](/wiki/Ergatis/) (and [ISGA](/wiki/ISGA/)) for data analysis.
+
+## Help Get the Word Out
+
+<table>
+<tbody>
+<tr>
+<td>Help spread the word about <a href="/wiki/GMOD_Americas_2011/">GMOD Americas 2011</a> events by posting and distributing <a href="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/ac/GMODAmericas2011Flier.pdf">this flier</a>, or the event announcements to your communities, mailing lists, and organizations.
+<p>There are many organizations out there that are struggling to cope with the volume of data that have and will continue to get in the future. GMOD is an excellent option for helping these groups get a grip on and exploit their data.</p></td>
+<td><img src="https://raw.githubusercontent.com/GMOD/gmod.github.io/main/mediawiki/images/a/a4/GMODAmericas2011FlierThumb.png" width="131" height="170" alt="GMODAmericas2011FlierThumb.png" /></td>
+</tr>
+</tbody>
+</table>

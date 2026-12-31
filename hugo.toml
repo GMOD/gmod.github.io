@@ -1,0 +1,31 @@
+baseURL = 'https://gmod.org/'
+languageCode = 'en-us'
+title = 'GMOD'
+disablePathToLower = true
+disableKinds = ['taxonomy', 'term', 'rss']
+
+[params]
+  description = 'GMOD is a collection of open source software tools for managing, visualising, storing and sharing genomic data.'
+  repo = 'https://github.com/GMOD/gmod.github.io'
+
+# Every page is also written to /wiki/Name.html, the address the Jekyll site
+# used, as a redirect to /wiki/Name/.
+[outputFormats.legacy]
+  mediaType = 'text/html'
+  isHTML = true
+  ugly = true
+  permalinkable = false
+
+[outputs]
+  page = ['html', 'legacy']
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[markup.goldmark.parser.attribute]
+  block = false
+  title = false
+
+[markup.tableOfContents]
+  startLevel = 1
+  endLevel = 3
